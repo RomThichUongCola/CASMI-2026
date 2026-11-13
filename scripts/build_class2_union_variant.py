@@ -195,14 +195,24 @@ def build_variant(
     union_library_tau: float | None = None,
     prelude_extra: str | None = None,
 ) -> None:
-    source = Path(source)
-    output = Path(output)
+    source = Path(source).resolve()
+    output = Path(output).resolve()
+    if output == source or source in output.parents or output in source.parents:
+        raise ValueError("output must not overlap the source tree")
     if output.exists():
+        # Sentinels: never recursively delete a directory that is not a previous
+        # variant build (env override could otherwise point at real work).
+        if not (output / "kernel-metadata.json").is_file():
+            raise ValueError(
+                f"refusing to delete {output}: no kernel-metadata.json sentinel"
+            )
         shutil.rmtree(output)
     shutil.copytree(source, output)
     metadata_path = output / "kernel-metadata.json"
     metadata = json.loads(metadata_path.read_text(encoding="utf-8"))
     source_code_file = str(metadata.get("code_file", "notebook.ipynb"))
+    if Path(source_code_file).name != source_code_file:
+        raise ValueError("kernel-metadata code_file must be a plain basename")
     source_notebook = output / source_code_file
     if not source_notebook.is_file():
         candidates = sorted(output.glob("*.ipynb"))
