@@ -20,7 +20,15 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from eval_c3_sampler_coverage import _key14, _mol, sample_candidates  # noqa: E402
 from eval_gen_class3 import adduct_id, instrument_id  # noqa: E402
 from prepare_gen_train import normalize_adduct  # noqa: E402
-from train_gen_bf16 import N_BINS, bin_spectrum, make_model, metadata_vector  # noqa: E402
+from train_gen_bf16 import (  # noqa: E402
+    DEFAULT_PEAK_TOKENS,
+    N_BINS,
+    PEAK_DIM,
+    bin_spectrum,
+    make_model,
+    metadata_vector,
+    peak_features,
+)
 
 
 def main() -> None:
@@ -47,6 +55,8 @@ def main() -> None:
         use_binned_spectrum=config.get("use_binned_spectrum", True),
         encoder=config.get("encoder", "linear"),
         conv_channels=config.get("conv_channels", 128),
+        peak_dim=config.get("peak_dim", PEAK_DIM),
+        peak_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS),
     ).to(device)
     model.load_state_dict(obj["model"])
     model.eval()
@@ -97,11 +107,16 @@ def main() -> None:
         print(f"  đáp án         : {str(row.smiles)[:70]}")
         print(f"  token đầu      : {first}")
         for temperature in (1.0, 1.5, 2.0):
+            pk = pm = None
+            if model.peak_in is not None:
+                pk, pm = peak_features(
+                    mz, it, n_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS)
+                )
             gen = sample_candidates(
                 model, spectrum, prec_cond, meta, str(row.adduct),
                 str(getattr(row, "instrument", "QTOF")), stoi, itos,
                 n=args.samples, maxlen=args.maxlen, temperature=temperature,
-                device=device,
+                device=device, peaks=pk, peak_mask=pm,
             )
             keys = {_key14(s) for s in gen if _key14(s)}
             mols = sum(1 for s in gen if _mol(s) is not None)

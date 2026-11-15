@@ -15,6 +15,9 @@ Ba chỉ số dưới đây là điều kiện CẦN, phải đo TRƯỚC khi b�
 
 Không đạt thì coverage@N = 0 không nói lên điều gì về dữ liệu — nó chỉ nói đường vào của
 phổ vẫn hỏng.
+
+Lưu ý: với kiến trúc `peaks`, phép xáo trộn tác động lên CHÍNH token đỉnh. Xáo trộn vector
+2000 bin trên một mô hình không dùng vector đó sẽ luôn cho delta = 0 một cách vô nghĩa.
 """
 
 from __future__ import annotations
@@ -35,11 +38,14 @@ from eval_c3_sampler_coverage import _mol, sample_candidates  # noqa: E402
 from eval_gen_class3 import adduct_id, instrument_id  # noqa: E402
 from prepare_gen_train import normalize_adduct  # noqa: E402
 from train_gen_bf16 import (  # noqa: E402
+    DEFAULT_PEAK_TOKENS,
     N_BINS,
+    PEAK_DIM,
     bin_spectrum,
     encode_smiles,
     make_model,
     metadata_vector,
+    peak_features,
 )
 
 GATE_DELTA_LOSS = 0.20
@@ -60,14 +66,16 @@ def _load_model(checkpoint: Path, device: torch.device):
         use_binned_spectrum=config.get("use_binned_spectrum", True),
         encoder=config.get("encoder", "linear"),
         conv_channels=config.get("conv_channels", 128),
+        peak_dim=config.get("peak_dim", PEAK_DIM),
+        peak_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS),
     ).to(device)
     model.load_state_dict(obj["model"])
     model.eval()
     return model, config, obj
 
 
-def _prepare(frame: pd.DataFrame):
-    spec, prec, meta, add, inst, seqs, rows = [], [], [], [], [], [], []
+def _prepare(frame: pd.DataFrame, peak_tokens: int):
+    spec, prec, meta, add, inst, peaks, masks, seqs, rows = [], [], [], [], [], [], [], [], []
     for row in frame.itertuples(index=False):
         mz = np.asarray(row.ms2_mzs, float)
         it = np.asarray(row.ms2_it, float)
@@ -76,8 +84,11 @@ def _prepare(frame: pd.DataFrame):
         vec, p = bin_spectrum(mz, it, float(row.precursor_mz))
         adduct = str(getattr(row, "adduct", "") or "")
         instrument = str(getattr(row, "instrument", "Other") or "Other")
+        feats, pmask = peak_features(mz, it, peak_tokens)
         spec.append(vec)
         prec.append(p)
+        peaks.append(feats)
+        masks.append(pmask)
         meta.append(metadata_vector(
             float(row.precursor_mz), float(getattr(row, "neutral_mass", 0.0)), 0.0,
             normalize_adduct(adduct),
@@ -88,7 +99,8 @@ def _prepare(frame: pd.DataFrame):
         rows.append(row)
     return (
         np.stack(spec), np.asarray(prec, dtype=np.float32), np.stack(meta),
-        np.asarray(add, dtype=np.int64), np.asarray(inst, dtype=np.int64), seqs, rows,
+        np.asarray(add, dtype=np.int64), np.asarray(inst, dtype=np.int64),
+        np.stack(peaks), np.stack(masks), seqs, rows,
     )
 
 
@@ -108,9 +120,10 @@ def main() -> None:
     stoi = config["vocab"]
     itos = {i: t for t, i in stoi.items()}
     pad = stoi["<pad>"]
+    peak_tokens = config.get("peak_tokens", DEFAULT_PEAK_TOKENS)
 
     frame = pd.read_parquet(args.proxy).iloc[: args.rows]
-    spec, prec, meta, add, inst, seqs, rows = _prepare(frame)
+    spec, prec, meta, add, inst, peaks, masks, seqs, rows = _prepare(frame, peak_tokens)
     lengths = [len(encode_smiles(s, stoi, config["maxlen"])) for s in seqs]
     width = max(lengths)
     target = torch.full((len(seqs), width), pad, dtype=torch.long)
@@ -122,29 +135,41 @@ def main() -> None:
     M = torch.as_tensor(meta, dtype=torch.float32, device=device)
     A = torch.as_tensor(add, dtype=torch.long, device=device)
     I = torch.as_tensor(inst, dtype=torch.long, device=device)
+    PK = torch.as_tensor(peaks, dtype=torch.float32, device=device)
+    PM = torch.as_tensor(masks, dtype=torch.float32, device=device)
     T = target.to(device)
+    uses_peaks = model.peak_in is not None
+    print(f"[gate] encoder={config.get('encoder')} uses_peaks={uses_peaks} rows={len(S)}",
+          flush=True)
 
-    def token_loss(sp):
+    def token_loss(sp=None, pk=None):
         with torch.inference_mode():
-            logits = model(sp, P, T, metadata=M, adduct_ids=A, instrument_ids=I)
+            logits = model(
+                sp if sp is not None else S, P, T, metadata=M, adduct_ids=A,
+                instrument_ids=I, peaks=pk if pk is not None else PK, peak_mask=PM,
+            )
             return float(torch.nn.functional.cross_entropy(
                 logits[:, :-1].reshape(-1, logits.shape[-1]),
                 T[:, 1:].reshape(-1), ignore_index=pad,
             ))
 
-    base = token_loss(S)
-    zero = token_loss(torch.zeros_like(S))
+    base = token_loss()
     perm = torch.randperm(len(S), device=device)
-    shuf = token_loss(S[perm])
+    if uses_peaks:
+        zero = token_loss(pk=torch.zeros_like(PK))
+        shuf = token_loss(pk=PK[perm])
+        what = "token dinh"
+    else:
+        zero = token_loss(sp=torch.zeros_like(S))
+        shuf = token_loss(sp=S[perm])
+        what = "vector bin"
 
-    def first_probs(index, sp=None, p=None, m=None, a=None, i=None):
+    def first_probs(index):
         with torch.inference_mode():
             enc, cond = model.encode_condition(
-                (S[index:index + 1] if sp is None else sp),
-                (P[index:index + 1] if p is None else p),
-                metadata=(M[index:index + 1] if m is None else m),
-                adduct_ids=(A[index:index + 1] if a is None else a),
-                instrument_ids=(I[index:index + 1] if i is None else i),
+                S[index:index + 1], P[index:index + 1], metadata=M[index:index + 1],
+                adduct_ids=A[index:index + 1], instrument_ids=I[index:index + 1],
+                peaks=PK[index:index + 1], peak_mask=PM[index:index + 1],
             )
             bias = model.decoder_cond(cond) if model.decoder_cond is not None else None
             tok = torch.full((1, 1), stoi["<bos>"], dtype=torch.long, device=device)
@@ -174,6 +199,8 @@ def main() -> None:
             str(getattr(rows[i], "instrument", "Other") or "Other"),
             stoi, itos, n=args.samples, maxlen=min(config["maxlen"], 120),
             temperature=args.temperature, device=device,
+            peaks=peaks[i] if uses_peaks else None,
+            peak_mask=masks[i] if uses_peaks else None,
         )
         valid_rates.append(sum(1 for s in gen if _mol(s) is not None) / max(len(gen), 1))
     valid = float(np.mean(valid_rates))
@@ -193,6 +220,7 @@ def main() -> None:
         "encoder": config.get("encoder", "linear"),
         "epoch": obj.get("epoch"),
         "rows": int(len(S)),
+        "xao_tron_tac_dong_len": what,
         "loss_dung_pho": round(base, 5),
         "loss_pho_khong": round(zero, 5),
         "loss_pho_xao_tron": round(shuf, 5),

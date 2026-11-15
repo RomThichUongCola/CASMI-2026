@@ -141,6 +141,8 @@ class LoadedDataset:
     sequences: list[list[int]]
     keys: list[str]
     embeddings: np.ndarray | None = None
+    peaks: np.ndarray | None = None
+    peak_mask: np.ndarray | None = None
 
 
 def tokenize_smiles(smiles: str) -> list[str]:
@@ -174,6 +176,62 @@ def bin_spectrum(mzs, intensities, precursor_mz: float) -> tuple[np.ndarray, flo
     if total > 0:
         vec /= total
     return vec, min(float(precursor_mz) / 1000.0, 2.0)
+
+
+PEAK_FOURIER = (1.0, 2.0, 4.0, 8.0, 16.0, 32.0, 64.0)
+PEAK_DIM = 2 * len(PEAK_FOURIER) + 1
+DEFAULT_PEAK_TOKENS = 128
+
+
+def peak_features(mzs, intensities, n_tokens: int = DEFAULT_PEAK_TOKENS):
+    """Mã hoá danh sách đỉnh thành token, giữ nguyên cấu trúc thưa của phổ.
+
+    Vì sao không dùng vector 2000 bin: phổ MS2 thật chỉ có trung vị 21 bin khác 0 trên 2000.
+    Một lớp tích chập trên vector dày đó có đầu ra gần như hằng số (đo được: độ lệch chuẩn
+    GIỮA các phổ khác nhau chỉ 0,00011), vì phần lớn cửa sổ không chứa đỉnh nào. Đưa từng
+    đỉnh thành một token thì mọi token đều mang thông tin.
+
+    Đặc trưng mỗi đỉnh: sin/cos Fourier của m/z ở nhiều tần số (để phân giải vị trí chính xác)
+    cộng cường độ đã chuẩn hoá căn bậc hai. Trả về (đặc trưng [n_tokens, PEAK_DIM], mask).
+    """
+    mz = np.asarray(mzs, dtype=np.float64).ravel()
+    inten = np.asarray(intensities, dtype=np.float64).ravel()
+    feats = np.zeros((n_tokens, PEAK_DIM), dtype=np.float32)
+    mask = np.zeros((n_tokens,), dtype=np.float32)
+    if mz.size == 0 or mz.shape != inten.shape:
+        return feats, mask
+    weight = np.sqrt(np.clip(inten, 0.0, None))
+    order = np.argsort(-weight)[:n_tokens]
+    mz = mz[order]
+    weight = weight[order]
+    keep = np.argsort(mz)
+    mz = mz[keep]
+    weight = weight[keep]
+    top = float(weight.max()) if weight.size else 0.0
+    if top > 0:
+        weight = weight / top
+    n = len(mz)
+    for index, freq in enumerate(PEAK_FOURIER):
+        angle = 2.0 * np.pi * freq * mz / 1000.0
+        feats[:n, 2 * index] = np.sin(angle)
+        feats[:n, 2 * index + 1] = np.cos(angle)
+    feats[:n, -1] = weight
+    mask[:n] = 1.0
+    return feats, mask
+
+
+def drop_peak_tokens(peaks, peak_mask, keep: float):
+    """Tăng cường: bỏ ngẫu nhiên một phần đỉnh, giữ lại ít nhất một đỉnh mỗi mẫu."""
+    if keep >= 1.0 or peak_mask is None:
+        return peaks, peak_mask
+    ratio = max(float(keep), 0.0)
+    draw = torch.rand(peak_mask.shape, device=peak_mask.device)
+    kept = peak_mask * (draw < ratio).float()
+    empty = kept.sum(dim=1) == 0
+    if bool(empty.any()):
+        first = peak_mask.argmax(dim=1)
+        kept[empty, first[empty]] = 1.0
+    return peaks * kept.unsqueeze(-1), kept
 
 
 def adduct_id(value) -> int:
@@ -309,6 +367,8 @@ class Seq2Seq(nn.Module):
         use_binned_spectrum: bool = True,
         encoder: str = "linear",
         conv_channels: int = 128,
+        peak_dim: int = PEAK_DIM,
+        peak_tokens: int = DEFAULT_PEAK_TOKENS,
     ):
         super().__init__()
         self.maxlen = maxlen
@@ -320,12 +380,26 @@ class Seq2Seq(nn.Module):
             raise ValueError(
                 "DreaMS-only mode requires a positive embedding_dim"
             )
-        self.proj = nn.Linear(n_bins, d_model) if use_binned_spectrum else None
-        # Vì sao có conv: với memory dài 1, cross-attention của decoder suy biến thành
-        # "cộng một hằng số theo từng mẫu", nên phổ không có kênh nào để tác động lên
-        # từng vị trí của chuỗi SMILES. Đo được: thay phổ bằng 0 chỉ đổi loss 5e-5.
-        # Tích chập cho ra K token, khôi phục cross-attention thật.
-        if use_binned_spectrum and encoder == "cnn":
+        # Vì sao có ba kiểu đầu vào phổ:
+        #  - "linear": Linear(2000 -> d) rồi memory dài 1. Cross-attention của decoder suy
+        #    biến thành "cộng một hằng số theo từng mẫu"; đo được thay phổ bằng 0 chỉ đổi
+        #    loss 5e-5, tức mô hình bỏ qua phổ hoàn toàn.
+        #  - "cnn": tích chập trên vector 2000 bin cho ra 125 token. Vẫn hỏng, vì phổ thật
+        #    chỉ có trung vị 21 bin khác 0; độ lệch chuẩn của đầu ra tích chập GIỮA các phổ
+        #    khác nhau chỉ 0,00011, gần như hằng số.
+        #  - "peaks": mỗi đỉnh là một token. Giữ nguyên cấu trúc thưa; đây là kiểu duy nhất
+        #    mà mọi token đều mang thông tin.
+        self.peak_in = None
+        self.conv = None
+        self.proj = None
+        if use_binned_spectrum and encoder == "peaks":
+            self.peak_in = nn.Linear(peak_dim, d_model)
+            if peak_tokens > maxlen:
+                raise ValueError(
+                    f"số token đỉnh {peak_tokens} > maxlen {maxlen}"
+                )
+        elif use_binned_spectrum and encoder == "cnn":
+            self.proj = nn.Linear(n_bins, d_model)
             token_count = -(-(-(-(-(-n_bins // 4) // 2) // 2)))
             if token_count > maxlen:
                 raise ValueError(
@@ -340,8 +414,8 @@ class Seq2Seq(nn.Module):
                 nn.Conv1d(conv_channels, d_model, 5, stride=2, padding=2),
                 nn.GELU(),
             )
-        else:
-            self.conv = None
+        elif use_binned_spectrum:
+            self.proj = nn.Linear(n_bins, d_model)
         self.embedding_proj = (
             nn.Linear(embedding_dim, d_model, bias=False)
             if embedding_dim > 0
@@ -391,6 +465,8 @@ class Seq2Seq(nn.Module):
         adduct_ids=None,
         instrument_ids=None,
         embeddings=None,
+        peaks=None,
+        peak_mask=None,
     ):
         condition = self.prec(precursor[:, None])
         if metadata is not None:
@@ -404,6 +480,20 @@ class Seq2Seq(nn.Module):
                 raise ValueError("model was not configured for spectrum embeddings")
             normalized = F.normalize(embeddings, dim=-1)
             condition = condition + self.embedding_proj(normalized)
+        if self.peak_in is not None:
+            if peaks is None:
+                raise ValueError("peak tokens are required")
+            tokens = self.peak_in(peaks)
+            length = tokens.shape[1]
+            positions = torch.arange(
+                min(length, self.pos.num_embeddings), device=tokens.device
+            )
+            encoder_input = tokens + self.pos(positions)[None] + condition.unsqueeze(1)
+            key_mask = None
+            if peak_mask is not None:
+                key_mask = ~(peak_mask > 0.5)
+            encoded = self.enc(encoder_input, src_key_padding_mask=key_mask)
+            return encoded, condition
         if self.use_binned_spectrum:
             if spectrum is None:
                 raise ValueError("binned spectrum is required")
@@ -442,6 +532,8 @@ class Seq2Seq(nn.Module):
         adduct_ids=None,
         instrument_ids=None,
         embeddings=None,
+        peaks=None,
+        peak_mask=None,
     ):
         batch_size, target_len = target.shape
         encoded, condition = self.encode_condition(
@@ -451,6 +543,8 @@ class Seq2Seq(nn.Module):
             adduct_ids=adduct_ids,
             instrument_ids=instrument_ids,
             embeddings=embeddings,
+            peaks=peaks,
+            peak_mask=peak_mask,
         )
         positions = torch.arange(target_len, device=target.device)
         hidden = self.tok(target) + self.pos(positions)[None]
@@ -477,6 +571,7 @@ def load_dataset(
     maxlen: int,
     limit: int = 0,
     embeddings_path: Path | None = None,
+    peak_tokens: int = DEFAULT_PEAK_TOKENS,
 ) -> LoadedDataset:
     import pandas as pd
 
@@ -524,10 +619,15 @@ def load_dataset(
     instruments = []
     encoded = []
     keys = []
+    peaks = []
+    peak_masks = []
     for row in frame.itertuples(index=False):
         precursor_mz = float(row.precursor_mz)
         vec, precursor = bin_spectrum(row.mz, row.intensity, precursor_mz)
         spectra.append(vec)
+        feats, pmask = peak_features(row.mz, row.intensity, peak_tokens)
+        peaks.append(feats)
+        peak_masks.append(pmask)
         precursors.append(precursor)
         metadata.append(
             metadata_vector(
@@ -557,6 +657,8 @@ def load_dataset(
             if embedding_matrix is not None
             else None
         ),
+        peaks=np.stack(peaks) if peaks else None,
+        peak_mask=np.stack(peak_masks) if peak_masks else None,
     )
 
 
@@ -585,6 +687,8 @@ def validation_loss(
     device: torch.device,
     amp_dtype: torch.dtype | None,
     embeddings: np.ndarray | None = None,
+    peaks: np.ndarray | None = None,
+    peak_mask: np.ndarray | None = None,
 ) -> float:
     model.eval()
     losses = []
@@ -603,6 +707,16 @@ def validation_loss(
                 if embeddings is not None
                 else None
             )
+            pk = (
+                torch.as_tensor(peaks[start:stop], device=device)
+                if peaks is not None
+                else None
+            )
+            pm = (
+                torch.as_tensor(peak_mask[start:stop], device=device)
+                if peak_mask is not None
+                else None
+            )
             target = make_targets(sequences[start:stop], pad_id, device)
             with torch.autocast(
                 device_type=device.type,
@@ -617,6 +731,8 @@ def validation_loss(
                     adduct_ids=add,
                     instrument_ids=inst,
                     embeddings=emb,
+                    peaks=pk,
+                    peak_mask=pm,
                 )
                 loss = F.cross_entropy(
                     logits.reshape(-1, logits.shape[-1]),
@@ -653,6 +769,7 @@ def train(args) -> dict:
         args.maxlen,
         args.limit,
         embeddings_path=Path(args.embeddings) if args.embeddings else None,
+        peak_tokens=args.peak_tokens,
     )
     train_keys, val_keys = split_keys(data.keys, args.seed, args.val_fraction)
     train_key_set = set(train_keys)
@@ -688,6 +805,8 @@ def train(args) -> dict:
         use_binned_spectrum=not args.dreams_only,
         encoder=args.encoder,
         conv_channels=args.conv_channels,
+        peak_dim=PEAK_DIM,
+        peak_tokens=args.peak_tokens,
     ).to(device)
     optimizer = torch.optim.AdamW(
         model.parameters(), lr=args.lr, weight_decay=args.weight_decay
@@ -729,6 +848,8 @@ def train(args) -> dict:
         "use_binned_spectrum": not args.dreams_only,
         "encoder": args.encoder,
         "conv_channels": args.conv_channels,
+        "peak_dim": PEAK_DIM,
+        "peak_tokens": args.peak_tokens,
         "vram_limit_gib": args.vram_limit_gib,
         "min_peak_keep": args.min_peak_keep,
         "rows": len(data.spectra),
@@ -763,6 +884,11 @@ def train(args) -> dict:
             batch_rows = train_rows[order[start : start + args.batch_size]]
             spec = torch.as_tensor(data.spectra[batch_rows], device=device)
             spec = drop_peaks(spec, args.min_peak_keep)
+            pk = pm = None
+            if data.peaks is not None:
+                pk = torch.as_tensor(data.peaks[batch_rows], device=device)
+                pm = torch.as_tensor(data.peak_mask[batch_rows], device=device)
+                pk, pm = drop_peak_tokens(pk, pm, args.min_peak_keep)
             prec = torch.as_tensor(data.precursors[batch_rows], device=device)
             meta = torch.as_tensor(data.metadata[batch_rows], device=device)
             add = torch.as_tensor(data.adducts[batch_rows], device=device)
@@ -792,6 +918,8 @@ def train(args) -> dict:
                     adduct_ids=add,
                     instrument_ids=inst,
                     embeddings=emb,
+                    peaks=pk,
+                    peak_mask=pm,
                 )
                 correct_loss = F.cross_entropy(
                     logits.reshape(-1, logits.shape[-1]),
@@ -876,6 +1004,10 @@ def train(args) -> dict:
             embeddings=(
                 data.embeddings[val_rows] if data.embeddings is not None else None
             ),
+            peaks=data.peaks[val_rows] if data.peaks is not None else None,
+            peak_mask=(
+                data.peak_mask[val_rows] if data.peak_mask is not None else None
+            ),
         )
         record = {
             "epoch": epoch + 1,
@@ -918,11 +1050,12 @@ def parse_args():
     ap.add_argument("--lr", type=float, default=3e-4)
     ap.add_argument("--weight-decay", type=float, default=0.01)
     ap.add_argument(
-        "--encoder", choices=["linear", "cnn"], default="linear",
+        "--encoder", choices=["linear", "cnn", "peaks"], default="linear",
         help="linear = Linear(2000->d) rồi memory dài 1 (bản cũ); "
              "cnn = tích chập cho ra ~125 token để cross-attention có tác dụng",
     )
     ap.add_argument("--conv-channels", type=int, default=128)
+    ap.add_argument("--peak-tokens", type=int, default=DEFAULT_PEAK_TOKENS)
     ap.add_argument("--d-model", type=int, default=256)
     ap.add_argument("--layers", type=int, default=4)
     ap.add_argument("--maxlen", type=int, default=320)

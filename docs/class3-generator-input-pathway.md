@@ -54,6 +54,25 @@ q3 'C':0.777 'O':0.187 'N':0.027 'F':0.004 'c':0.003
 Khoảng cách L1 trung bình **0,0017** (0,17%). Hoán đổi phổ giữa hai truy vấn đổi phân phối
 0,0020 — cùng cỡ với khác biệt giữa hai phân tử khác nhau.
 
+### 3. coverage@200 = 0, kể cả TRONG MIỀN
+
+Checkpoint cuối của lần chạy (epoch 6, 200 mẫu mỗi truy vấn, lấy mẫu ở T=1,0):
+
+| | trong miền (100 dòng val) | Class-3 proxy (31) |
+|---|---|---|
+| coverage@200 | **0/100** | **0/31** |
+| khoá duy nhất, trung vị | 136 | 135 |
+| truy vấn có công thức đúng | **2/100** | **0/31** |
+| Tanimoto tốt nhất, trung vị | 0,2675 | 0,2073 |
+
+Mô hình sinh ra ~136 cấu trúc **hợp lệ và phân biệt** mỗi truy vấn — không phải sụp mode về
+một chuỗi — nhưng gần như không bao giờ trúng công thức của phân tử đích. Điểm quan trọng:
+**coverage trong miền cũng bằng 0**. Nên đây không thể quy cho lệch miền Class-3; mô hình
+không tổng quát hoá nổi sang cấu trúc chưa thấy ngay trong miền huấn luyện.
+
+(Số proxy đo với `--force-adduct "" --force-instrument Other` để khử nhiễu embedding chưa
+train mô tả ở dưới.)
+
 ## Cơ chế
 
 `Seq2Seq.encode_condition` trong `scripts/train_gen_bf16.py`:
@@ -85,6 +104,42 @@ Decoder không phân biệt được vị trí nào qua cross-attention khi memo
 Với đường vào yếu như vậy, cực tiểu hoá token-CE đưa mô hình thẳng tới nghiệm dễ: **học phân
 phối biên của SMILES, bỏ qua phổ**. Teacher forcing che mất điều này vì luôn cho tiền tố đúng;
 loss thấp mà năng lực sinh bằng 0.
+
+## Lần sửa thứ nhất: tích chập trên vector bin — vẫn hỏng
+
+Thêm `--encoder cnn` (ba tầng `Conv1d` cho ra 125 token) để decoder cross-attend vào memory
+dài 125 thay vì 1. Kết quả sau 3 epoch: **cổng KHÔNG ĐẠT**, và lý do rất cụ thể.
+
+Phổ MS2 thật **cực thưa**: trung vị **21 bin khác 0 trên 2000**. Đo trên 64 phổ val:
+
+| | độ lệch chuẩn GIỮA các phổ khác nhau | độ lệch chuẩn TRONG một phổ |
+|---|---|---|
+| đầu ra thô của tích chập | **0,00011** | 0,00043 |
+
+Đầu ra tích chập gần như **giống hệt nhau cho mọi phổ**: phần lớn cửa sổ tích chập (receptive
+field 49 bin) không chứa đỉnh nào nên chỉ trả về bias. Train thêm không chữa được điều này —
+đường vào đã chết về mặt cấu trúc, không phải vì thiếu epoch.
+
+Cổng epoch 3 ghi nhận: `delta_loss_xao_tron = 0,0` (chính xác đến 5 chữ số),
+`L1_token_dau = 0,00486`, `ty_le_hop_le = 0,5175` — cả ba dưới ngưỡng.
+
+## Lần sửa thứ hai: token đỉnh
+
+Thay vì vector dày, đưa **mỗi đỉnh thành một token**: đặc trưng là sin/cos Fourier của m/z ở
+7 tần số cộng cường độ chuẩn hoá căn bậc hai (15 chiều), tối đa 128 đỉnh mỗi phổ, có mask che
+các vị trí đệm. Encoder attention trên các token này; decoder cross-attend vào ~83 đỉnh thật
+(trung bình đo được trên tập train).
+
+Phép thử ở **khởi tạo, chưa train** — mức loss xấu đi khi xáo trộn đầu vào giữa các mẫu:
+
+| kiến trúc | loss thật | loss xáo trộn | Δ |
+|---|---|---|---|
+| **peaks** | 4,4417 | 4,4766 | **+0,0349** |
+| cnn | 6,2533 | 6,2533 | +0,0000 |
+| linear | 5,2499 | 5,2499 | −0,0001 |
+
+Chỉ biểu diễn token đỉnh mang tín hiệu theo từng mẫu ngay từ đầu. Đây là điều kiện cần; cổng
+đăng ký trước ở trên mới là điều kiện đủ.
 
 ## Kết luận: dữ liệu KHÔNG phải nút thắt
 

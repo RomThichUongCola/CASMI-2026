@@ -50,10 +50,13 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from eval_gen_class3 import adduct_id, instrument_id  # noqa: E402
 from prepare_gen_train import normalize_adduct  # noqa: E402
 from train_gen_bf16 import (  # noqa: E402
+    DEFAULT_PEAK_TOKENS,
     N_BINS,
+    PEAK_DIM,
     bin_spectrum,
     make_model,
     metadata_vector,
+    peak_features,
 )
 
 RDLogger.DisableLog("rdApp.*")
@@ -129,6 +132,8 @@ def sample_candidates(
     device,
     top_k=0,
     generator=None,
+    peaks=None,
+    peak_mask=None,
 ):
     """Lấy mẫu n chuỗi SMILES song song từ phân phối của decoder."""
     model.eval()
@@ -139,8 +144,19 @@ def sample_candidates(
     add = torch.as_tensor([adduct_id(adduct)], dtype=torch.long, device=device)
     inst = torch.as_tensor([instrument_id(instrument)], dtype=torch.long, device=device)
 
+    pk = (
+        torch.as_tensor(peaks[None], dtype=torch.float32, device=device)
+        if peaks is not None
+        else None
+    )
+    pm = (
+        torch.as_tensor(peak_mask[None], dtype=torch.float32, device=device)
+        if peak_mask is not None
+        else None
+    )
     encoded, condition = model.encode_condition(
-        spec, prec, metadata=meta, adduct_ids=add, instrument_ids=inst
+        spec, prec, metadata=meta, adduct_ids=add, instrument_ids=inst,
+        peaks=pk, peak_mask=pm,
     )
     bias = model.decoder_cond(condition) if model.decoder_cond is not None else None
 
@@ -230,6 +246,8 @@ def main() -> None:
         use_binned_spectrum=config.get("use_binned_spectrum", True),
         encoder=config.get("encoder", "linear"),
         conv_channels=config.get("conv_channels", 128),
+        peak_dim=config.get("peak_dim", PEAK_DIM),
+        peak_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS),
     ).to(device)
     model.load_state_dict(obj["model"])
     model.eval()
@@ -266,11 +284,17 @@ def main() -> None:
             precursor, neutral, 0.0, normalize_adduct(adduct_text)
         )
 
+        pk = pm = None
+        if model.peak_in is not None:
+            pk, pm = peak_features(
+                mz, it, n_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS)
+            )
         generated = sample_candidates(
             model, spectrum, prec_cond, meta, adduct_text,
             instrument_text, stoi, itos,
             n=args.samples, maxlen=args.maxlen, temperature=args.temperature,
             device=device, top_k=args.top_k, generator=gen,
+            peaks=pk, peak_mask=pm,
         )
 
         truth_smiles = str(row.smiles)
