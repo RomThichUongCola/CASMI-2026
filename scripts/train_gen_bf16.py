@@ -541,6 +541,7 @@ class Seq2Seq(nn.Module):
         peaks=None,
         peak_mask=None,
         condition_drop=None,
+        peak_drop=None,
     ):
         condition = self.prec(precursor[:, None])
         if metadata is not None:
@@ -562,6 +563,8 @@ class Seq2Seq(nn.Module):
             tokens = self.peak_in(peaks)
             if condition_drop is not None:
                 tokens = tokens.masked_fill(condition_drop[:, None, None], 0.0)
+            if peak_drop is not None:
+                tokens = tokens.masked_fill(peak_drop[:, None, None], 0.0)
             length = tokens.shape[1]
             positions = torch.arange(
                 min(length, self.pos.num_embeddings), device=tokens.device
@@ -635,6 +638,7 @@ class Seq2Seq(nn.Module):
         peak_mask=None,
         return_memory=False,
         condition_drop=None,
+        peak_drop=None,
     ):
         batch_size, target_len = target.shape
         encoded, condition = self.encode_condition(
@@ -647,6 +651,7 @@ class Seq2Seq(nn.Module):
             peaks=peaks,
             peak_mask=peak_mask,
             condition_drop=condition_drop,
+            peak_drop=peak_drop,
         )
         positions = torch.arange(target_len, device=target.device)
         hidden = self.tok(target) + self.pos(positions)[None]

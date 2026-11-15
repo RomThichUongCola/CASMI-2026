@@ -56,6 +56,8 @@ def main() -> None:
         default=20000,
         help="so dong dau doc tu parquet; phai nho, vi dung dac trung dinh cho ca 150k\ndong ton ~1,3 GB RAM va tung lam nghen instance 15 GB",
     )
+    ap.add_argument("--cfg-sweep", default="1,1.5,2,3,5",
+                    help="cac he so guidance de quet")
     args = ap.parse_args()
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -121,19 +123,21 @@ def main() -> None:
             target=make_targets([data.sequences[i] for i in sel_idx], data.stoi["<pad>"], device),
         )
 
-    def run(b, cdrop=None):
+    def run(b, cdrop=None, pdrop=None):
         with torch.inference_mode():
             return model(
                 b["spec"], b["prec"], b["target"][:, :-1],
                 metadata=b["meta"], adduct_ids=b["add"], instrument_ids=b["inst"],
-                peaks=b["pk"], peak_mask=b["pm"], condition_drop=cdrop,
+                peaks=b["pk"], peak_mask=b["pm"], condition_drop=cdrop, peak_drop=pdrop,
             )
 
     b = batch(idx)
     n = b["spec"].shape[0]
     pad = data.stoi["<pad>"]
+    ones = torch.ones(n, dtype=torch.bool, device=device)
     logits_c = run(b)
-    logits_u = run(b, torch.ones(n, dtype=torch.bool, device=device))
+    logits_u = run(b, cdrop=ones)      # bo TAT CA dieu kien
+    logits_p = run(b, pdrop=ones)      # chi bo DINH, giu tien chat/khoi luong
 
     ce_c = float(F.cross_entropy(logits_c.reshape(-1, logits_c.shape[-1]),
                                  b["target"][:, 1:].reshape(-1), ignore_index=pad))
@@ -142,10 +146,15 @@ def main() -> None:
     gap = (logits_c - logits_u).abs()
     gap_mean = float(gap.mean())
     gap_max = float(gap.max())
+    gap_pk = (logits_c - logits_p).abs()
+    gap_pk_mean = float(gap_pk.mean())
+    gap_pk_max = float(gap_pk.max())
 
     pc = torch.softmax(logits_c[:, 0], -1)
     pu = torch.softmax(logits_u[:, 0], -1)
+    pp = torch.softmax(logits_p[:, 0], -1)
     first_l1 = float((pc - pu).abs().sum(-1).mean())
+    first_l1_pk = float((pc - pp).abs().sum(-1).mean())
     # L1 giua hai mau KHAC nhau, ca hai deu co dieu kien
     if n >= 2:
         cross_l1 = float((pc[:-1] - pc[1:]).abs().sum(-1).mean())
@@ -164,16 +173,58 @@ def main() -> None:
     print(f"  CE co dieu kien        : {ce_c:.5f}")
     print(f"  CE vo dieu kien        : {ce_u:.5f}   (delta {ce_u - ce_c:+.5f})")
     print(f"  CE khi xao tron dinh   : {ce_shuf:.5f}   (delta {ce_shuf - ce_c:+.5f})")
-    print(f"  |logits_c - logits_u|  : trung binh {gap_mean:.5f}  cao nhat {gap_max:.3f}")
-    print(f"  L1 token dau cung mau  : {first_l1:.5f}")
+    ce_pk = float(F.cross_entropy(run(b, pdrop=ones).reshape(-1, logits_c.shape[-1]),
+                                  b["target"][:, 1:].reshape(-1), ignore_index=pad))
+    print(f"  CE chi bo dinh        : {ce_pk:.5f}   (delta {ce_pk - ce_c:+.5f})")
+    print()
+    print(f"  |logits_c - logits_u| (bo TAT CA)  : trung binh {gap_mean:.5f}  cao nhat {gap_max:.3f}")
+    print(f"  |logits_c - logits_p| (chi bo DINH): trung binh {gap_pk_mean:.5f}  cao nhat {gap_pk_max:.3f}")
+    print(f"  L1 token dau cung mau (tat ca)     : {first_l1:.5f}")
+    print(f"  L1 token dau cung mau (chi dinh)   : {first_l1_pk:.5f}")
     print(f"  L1 token dau khac mau  : {cross_l1:.5f}")
     print()
     ok_gap = gap_mean >= GATE_LOGIT_GAP
     ok_l1 = first_l1 >= GATE_FIRST_L1
+    share = (gap_pk_mean / gap_mean) if gap_mean > 0 else 0.0
+    print()
+    print(f"  phan gap do DINH dong gop: {share:.1%}")
+    if gap_pk_mean < GATE_LOGIT_GAP:
+        print("  => tin hieu dieu kien KHONG den tu pho, ma tu tien chat/khoi luong.")
     print(f"  cong logit gap >= {GATE_LOGIT_GAP}: {'DAT' if ok_gap else 'KHONG DAT'}")
     print(f"  cong L1 cung mau >= {GATE_FIRST_L1}: {'DAT' if ok_l1 else 'KHONG DAT'}")
     if not ok_gap:
         print("  => CFG khong co gi de khuech dai. Dung lai, dung train tiep.")
+        return
+
+    # Quet he so guidance tren CE teacher-forced: chi la phep tinh tren logits da co san,
+    # khong them luot forward nao. Hai bien the:
+    #   full  : lu + w*(lc - lu)  -> khuech dai toan bo dieu kien
+    #   peaks : lp + w*(lc - lp)  -> chi khuech dai phan PHO, giu nguyen tien chat
+    ws = [float(x) for x in str(args.cfg_sweep).split(",") if x.strip()]
+    print()
+    print(f"  {'w':>5} | {'CE full':>9} {'delta':>8} | {'CE peaks':>9} {'delta':>8}")
+    best_full = (ce_c, 1.0)
+    best_pk = (ce_c, 1.0)
+    for w in ws:
+        lg_f = logits_u + w * (logits_c - logits_u)
+        lg_p = logits_p + w * (logits_c - logits_p)
+        cf = float(F.cross_entropy(lg_f.reshape(-1, lg_f.shape[-1]),
+                                   b["target"][:, 1:].reshape(-1), ignore_index=pad))
+        cp = float(F.cross_entropy(lg_p.reshape(-1, lg_p.shape[-1]),
+                                   b["target"][:, 1:].reshape(-1), ignore_index=pad))
+        if cf < best_full[0]:
+            best_full = (cf, w)
+        if cp < best_pk[0]:
+            best_pk = (cp, w)
+        print(f"  {w:5.2f} | {cf:9.5f} {cf - ce_c:+8.5f} | {cp:9.5f} {cp - ce_c:+8.5f}")
+    print()
+    print(f"  tot nhat full : w={best_full[1]:.2f} CE {best_full[0]:.5f} (delta {best_full[0] - ce_c:+.5f})")
+    print(f"  tot nhat peaks: w={best_pk[1]:.2f} CE {best_pk[0]:.5f} (delta {best_pk[0] - ce_c:+.5f})")
+    base = min(ce_c, ce_u)
+    if min(best_full[0], best_pk[0]) < base - 1e-4:
+        print("  => guidance CO tac dung: CE xuong duoi ca ban tot nhat khong guidance.")
+    else:
+        print("  => guidance KHONG giup: khong he so nao tot hon bo dieu kien han.")
 
 
 if __name__ == "__main__":

@@ -410,3 +410,60 @@ Chỉ khi cả ba đạt mới đo `coverage@N` và mới có ý nghĩa bàn t�
   cột `key14` của parquet proxy (cột đó chuẩn hoá tautomer; bản RDKit trên instance Vast có
   binding `TautomerEnumerator` hỏng và rơi về khoá thô — khoá thô là thước đo chặt hơn, nên
   coverage đo được là cận dưới).
+
+
+## Classifier-free guidance: nhạy cảm nhưng KHÔNG liên quan
+
+Sau khi xác định nút thắt là decoder, can thiệp tiếp theo nhắm thẳng vào nó: **bỏ điều kiện
+ngẫu nhiên khi huấn luyện** (`--condition-dropout 0.15`) để mô hình có một nhánh vô điều kiện
+thật, rồi lúc giải mã khuếch đại `logits_u + w·(logits_c − logits_u)`. Không có bước bỏ khi
+huấn luyện thì lượt forward "vô điều kiện" nằm ngoài phân phối và không có gì để khuếch đại.
+
+`scripts/probe_c3_cfg.py` là dụng cụ chặn trước, đo trên cùng một mẫu.
+
+| | epoch 1 | epoch 2 |
+|---|---|---|
+| `\|logits_c − logits_u\|` bỏ tất cả điều kiện | 0,338 | 0,275 |
+| `\|logits_c − logits_p\|` **chỉ bỏ đỉnh** | — | **0,136** (49,5% tổng gap) |
+| L1 token đầu, cùng mẫu, bỏ tất cả | 0,0398 | 0,0488 |
+| L1 token đầu, cùng mẫu, chỉ bỏ đỉnh | — | 0,0264 |
+| L1 token đầu, hai mẫu khác nhau | 0,0356 | 0,0463 |
+| CE có điều kiện | 1,0335 | 0,84816 |
+| CE vô điều kiện | **1,0258** | **0,84526** |
+| ΔCE khi bỏ đỉnh | — | +0,0008 |
+
+Ba điều đo được, theo thứ tự quan trọng:
+
+1. **Nhánh vô điều kiện có thật.** Gap 0,27–0,34 vượt xa ngưỡng 0,05. Các lần chạy trước không
+   có gì để khuếch đại; nay có. Cơ chế bỏ điều kiện hoạt động đúng thiết kế.
+2. **Phổ đóng góp một nửa tín hiệu đó** (0,136/0,275). Nên câu "decoder bỏ qua phổ" là **quá
+   thô** — mô hình *phản ứng* với phổ rõ rệt.
+3. **Nhưng phản ứng ấy không liên quan tới cấu trúc đúng.** ΔCE khi bỏ đỉnh chỉ +0,0008, và
+   CE vô điều kiện vẫn *tốt hơn* CE có điều kiện ở cả hai epoch.
+
+Quét hệ số guidance, CE teacher-forced, epoch 2:
+
+| w | CE (full) | Δ | CE (chỉ phần phổ) | Δ |
+|---|---|---|---|---|
+| 1,00 | 0,84816 | 0 | 0,84816 | 0 |
+| 1,50 | 0,85417 | +0,00601 | 0,84888 | +0,00071 |
+| 2,00 | 0,86332 | +0,01515 | 0,85031 | +0,00214 |
+| 3,00 | 0,89141 | +0,04324 | 0,85524 | +0,00708 |
+| 5,00 | 0,99022 | +0,14206 | 0,87299 | +0,02483 |
+
+Đơn điệu xấu đi ở **cả hai** biến thể, kể cả biến thể chỉ khuếch đại phần phổ. Kết luận: mô
+hình **nhạy cảm với phổ nhưng độ nhạy đó trỏ sai hướng**; khuếch đại nó chỉ làm hại.
+
+Điều kiện tiên quyết để CFG có nghĩa là `CE_có_điều_kiện < CE_vô_điều_kiện`. Hiện ngược lại,
+nên hướng này chỉ đáng theo tiếp nếu điều kiện trở nên *có ích* theo epoch.
+
+### Lỗi dụng cụ đã mắc và đã sửa
+
+`load_dataset` dựng lại từ vựng trên khung dữ liệu được đọc; đọc một lát cắt 20.000 dòng cho
+từ vựng khác với checkpoint, nên probe đầu tiên báo CE 9,45 trong khi cùng checkpoint ấy kiểm
+định ở 1,05. Đã thêm tham số `stoi` để truyền từ vựng đã lưu. Các số đo nhánh không phụ thuộc
+nhãn nên vẫn đúng; các số CE thì phải đo lại.
+
+Và một lỗi vận hành: probe đầu tiên nạp đặc trưng đỉnh cho cả 150.000 dòng (~1,3 GB) chồng lên
+tiến trình huấn luyện, đẩy RAM 15 GB về 0, làm treo instance hai giờ và giết một lượt huấn
+luyện khác trên cùng máy. Nay `--limit` mặc định 20.000, cắt khung **trước** khi dựng đặc trưng.
