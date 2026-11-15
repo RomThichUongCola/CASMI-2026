@@ -233,7 +233,7 @@ Tất cả trên `artifacts/gen_train_cnn150k.parquet` (150.000 cặp phổ–c�
 | `gen_run_cnn150k` | bin, tích chập 125 token | CE | 0,0000 | 0,00486 | – |
 | `gen_run_align150k` | token đỉnh | CE + InfoNCE | 0,00036 | 0,01647 | 0/200 |
 | `gen_run_margin150k` | token đỉnh | CE + margin | 0,00014 ± 0,0007 | 0,01045 | – |
-| `gen_run_fpskip150k` | token đỉnh + skip | CE + vân tay Morgan | −0,00028 ± 0,00058 | 0,01974 | xem dưới |
+| `gen_run_fpskip150k` | token đỉnh + skip | CE + vân tay Morgan | −0,00028 ± 0,00058 | 0,01974 | 0/200 |
 
 Ngưỡng cổng: Δ ≥ 0,20 nats. Không lần nào đạt, kể cả khi hình phạt trực tiếp là 1,0 nats
 hoặc khi đích là một vector 2048 bit phân biệt được từng cấu trúc.
@@ -242,7 +242,27 @@ hoặc khi đích là một vector 2048 bit phân biệt được từng cấu t
 cũng không học được, vì memory **gộp bằng trung bình** trên ~83 đỉnh làm mất chính thông tin
 cần dự đoán.
 
-Riêng coverage Class-3 proxy: 0/31 ở mọi lần chạy đã đo.
+Coverage Class-3 proxy: **0/31 ở mọi lần chạy**. Lần cuối (`fpskip150k`, epoch 8, 200 mẫu mỗi
+truy vấn): trong miền 0/200 với 4/200 truy vấn có công thức đúng và Tanimoto tốt nhất trung vị
+0,2564; Class-3 0/31, 0/31 công thức đúng, Tanimoto 0,2360.
+
+## Phép đo khép lại: memory chỉ là hàm của khối lượng
+
+Hồi quy ridge trên memory gộp của checkpoint cuối (100 dòng học / 100 dòng kiểm trên val),
+dự đoán vân tay Morgan của cấu trúc đích, đo soft Tanimoto trung vị:
+
+| nguồn đại diện | soft Tanimoto |
+|---|---|
+| memory gộp từ **phổ thật** | 0,1244 |
+| memory gộp từ **phổ xáo trộn** | 0,1204 |
+| **chỉ `condition`** (khối lượng, không có phổ) | **0,1333** |
+
+Phổ đóng góp **+0,004** Tanimoto. Chỉ riêng khối lượng đã đạt 0,1333 — *cao hơn* khi có phổ.
+Kết luận không thể rõ hơn: encoder đã học đúng một việc là chép khối lượng vào memory; toàn
+bộ phần phổ bị bỏ. Điều này cũng giải thích `fp_loss` đứng ở 0,86 — đầu vân tay chỉ chạm được
+đúng mức cơ sở "khối lượng → cấu trúc".
+
+Đây là lý do gốc của cả sáu thất bại, và nó không phải chuyện chọn hàm mục tiêu.
 
 ## Kết luận: dữ liệu KHÔNG phải nút thắt
 
