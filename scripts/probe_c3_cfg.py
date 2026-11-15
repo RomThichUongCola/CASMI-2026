@@ -100,6 +100,7 @@ def main() -> None:
         embeddings_path=None,
         peak_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS),
         fp_bits=config.get("fp_bits", 0),
+        stoi=config["vocab"],
     )
     _, val_keys = split_keys(data.keys, args.seed, args.val_fraction)
     val_set = set(val_keys)

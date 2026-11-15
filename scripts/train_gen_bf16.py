@@ -752,6 +752,7 @@ def load_dataset(
     peak_tokens: int = DEFAULT_PEAK_TOKENS,
     fp_bits: int = 0,
     want_structure_ids: bool = False,
+    stoi: dict | None = None,
 ) -> LoadedDataset:
     import pandas as pd
 
@@ -791,7 +792,9 @@ def load_dataset(
     ]
     original_indices = frame.index.to_numpy(dtype=np.int64)
     frame = frame.reset_index(drop=True)
-    stoi = build_vocab(frame["smiles"].drop_duplicates())
+    # `stoi` truyen vao de tai lap dung tu vung cua mot checkpoint da luu. Khong co no,
+    # doc mot lat cat cua parquet se dung tu vung khac va token id lech hoan toan.
+    stoi = stoi if stoi is not None else build_vocab(frame["smiles"].drop_duplicates())
     spectra = []
     precursors = []
     metadata = []
