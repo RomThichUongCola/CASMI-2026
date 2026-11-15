@@ -286,6 +286,11 @@ ref 58377399 | 08:50Z | PENDING (QUEUED tu 08:49Z) | kernel nguynhucng/casmi26-l
   quet lam tren LB that: 0 -> 0,487 | 0,15 -> 0,487 | 0,25 -> 0,488 | 0,35 -> 0,492 | 0,50 -> 0,484.
   Duong cong CO DINH o 0,35, khong don dieu. Ky vong that cua luot nay: 0,492.
 
+  -> DIEM: 58377399 = 0,492. KHOP TRAN CONG KHAI (mathleteutd, 0,492).
+     Lam 0,25 -> 0,488 ; lam 0,35 -> 0,492. Buoc +0,004 = nua lan lat hang 1.
+     Ba luot hom nay: 0,488, 0,488, 0,492. Day la ngay DIEM DUONG dau tien
+     sau 8 luot null lien tiep (11/11-14/11).
+
   -> DIEM: 58367696 = 0,488 va 58367806 = 0,488.
      NEN CU 0,487 tai lap 4 lan (58280382, 58294737, 58294980, 58347260) => 0,488 la
      buoc that, khong phai nhieu. Cong 0,001 = 1/8 mot lan lat hang 1.
