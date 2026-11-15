@@ -120,10 +120,18 @@ Gate is delta >= 0.20 nats; nothing clears it. In-domain coverage@200 is 0/200 a
 proxy coverage@200 is 0/31 for every run that finished.
 
 The reason is structural, not a tuning miss. **Encoder collapse is a stationary point of every
-objective that compares two forward passes.** The margin loss penalises
+objective whose target is a function of the model itself.** The margin loss penalises
 `relu(margin + CE(correct) - CE(shuffled))`; once `memory(correct) == memory(shuffled)` the
 gradient of that difference with respect to the encoder is exactly zero, so the penalty cannot
-pull the encoder apart. Token CE and InfoNCE share the same fixed point.
+pull the encoder apart. Token CE and an InfoNCE whose structure side is the mean of the model's
+own token embeddings share that fixed point: the latter sat at exactly log(batch) for six
+epochs, because those embeddings have cosine 0.9970 between different molecules.
+
+The fixed point disappears when each structure owns a **free learnable vector**. A CLIP-style
+contrastive between the pooled spectrum memory and a per-inchikey14 embedding table falls
+5.50 -> 4.21 -> 2.20 -> 0.43 -> 0.10 in 60 steps on a 96-row batch. Options are
+`--struct-contrast-weight` and `--struct-dim`; the table is 126k x 256, about 32M parameters.
+This is the design the public notebook `arsenii228` uses for its v2 encoder (0.057 -> 0.089).
 
 Peak tokens do carry the signal at initialisation: the first-token distributions of four
 different val molecules sit at L1 = 0.6616, and training erases that (L1 0.011 by epoch 4). The

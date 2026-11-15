@@ -144,6 +144,8 @@ class LoadedDataset:
     peaks: np.ndarray | None = None
     peak_mask: np.ndarray | None = None
     fingerprints: np.ndarray | None = None
+    structure_ids: np.ndarray | None = None
+    n_structures: int = 0
 
 
 def tokenize_smiles(smiles: str) -> list[str]:
@@ -243,6 +245,27 @@ def morgan_fingerprints(smiles_list, bits: int = 2048, radius: int = 2) -> np.nd
             continue
         out[index] = np.frombuffer(text.encode("ascii"), dtype=np.uint8) - ord("0")
     return out
+
+
+def structure_ids(smiles_list):
+    """Gan moi cau truc mot chi so duy nhat (theo InChIKey14) de co vector rieng.
+
+    Vi sao khong dung lai trung binh embedding token lam dai dien cau truc: cosine giua cac
+    phan tu khac nhau do duoc 0,9970, nen InfoNCE ket o log(batch) va khong tao ap luc nao.
+    Bang embedding theo cau truc thi luon tach duoc, nen khong co diem dung sap.
+    """
+    from rdkit import Chem, RDLogger
+
+    RDLogger.DisableLog("rdApp.*")
+    lookup = {}
+    ids = np.zeros((len(smiles_list),), dtype=np.int64)
+    for index, smiles in enumerate(smiles_list):
+        molecule = Chem.MolFromSmiles(str(smiles))
+        key = Chem.MolToInchiKey(molecule)[:14] if molecule is not None else f"unknown{index}"
+        if key not in lookup:
+            lookup[key] = len(lookup)
+        ids[index] = lookup[key]
+    return ids, len(lookup)
 
 
 def drop_peak_tokens(peaks, peak_mask, keep: float):
@@ -397,6 +420,8 @@ class Seq2Seq(nn.Module):
         fp_bits: int = 0,
         decoder_skip: bool = False,
         encoder_condition: bool = True,
+        n_structures: int = 0,
+        struct_dim: int = 256,
     ):
         super().__init__()
         self.maxlen = maxlen
@@ -498,6 +523,12 @@ class Seq2Seq(nn.Module):
         # khối transformer không giúp gì cho việc này. Skip cộng thẳng memory đã gộp vào
         # hidden của decoder, cho phổ một đường ngắn hơn nhiều tới loss.
         self.skip_in = nn.Linear(d_model, d_model) if decoder_skip else None
+        self.struct_emb = (
+            nn.Embedding(n_structures, struct_dim) if n_structures > 0 else None
+        )
+        self.struct_proj = (
+            nn.Linear(d_model, struct_dim) if n_structures > 0 else None
+        )
 
     def encode_condition(
         self,
@@ -681,6 +712,27 @@ def fingerprint_loss(model: Seq2Seq, memory, fingerprints, peak_mask=None):
     return bce + (1.0 - soft).mean()
 
 
+def structure_contrast_loss(
+    model: Seq2Seq, memory, struct_ids, peak_mask=None, temperature: float = 0.07
+):
+    """CLIP-style: memory pho phai khop dung vector cua cau truc dich trong batch.
+
+    Khac `alignment_loss`: dich la tham so hoc duoc rieng cho tung cau truc, khong phai mot
+    ham cua chinh mo hinh. Nho vay sap memory khong con la diem dung — bang embedding luon
+    tach duoc cac cau truc, buoc phia pho phai bam theo.
+    """
+    if peak_mask is not None:
+        weights = peak_mask.unsqueeze(-1)
+        pooled = (memory * weights).sum(1) / weights.sum(1).clamp(min=1.0)
+    else:
+        pooled = memory.mean(1)
+    z = torch.nn.functional.normalize(model.struct_proj(pooled), dim=-1)
+    g = torch.nn.functional.normalize(model.struct_emb(struct_ids), dim=-1)
+    logits = z @ g.t() / temperature
+    labels = torch.arange(z.shape[0], device=z.device)
+    return torch.nn.functional.cross_entropy(logits, labels)
+
+
 def make_model(**kwargs) -> Seq2Seq:
     return Seq2Seq(**kwargs)
 
@@ -692,6 +744,7 @@ def load_dataset(
     embeddings_path: Path | None = None,
     peak_tokens: int = DEFAULT_PEAK_TOKENS,
     fp_bits: int = 0,
+    want_structure_ids: bool = False,
 ) -> LoadedDataset:
     import pandas as pd
 
@@ -763,6 +816,7 @@ def load_dataset(
         keys.append(str(row.key))
     if not spectra:
         raise ValueError("no usable training rows")
+    ids, n_struct = (structure_ids(frame["smiles"].tolist()) if want_structure_ids else (None, 0))
     return LoadedDataset(
         spectra=np.stack(spectra),
         precursors=np.asarray(precursors, dtype=np.float32),
@@ -784,6 +838,8 @@ def load_dataset(
             if fp_bits > 0
             else None
         ),
+        structure_ids=ids,
+        n_structures=n_struct,
     )
 
 
@@ -896,6 +952,7 @@ def train(args) -> dict:
         embeddings_path=Path(args.embeddings) if args.embeddings else None,
         peak_tokens=args.peak_tokens,
         fp_bits=args.fp_bits if args.fp_weight > 0 else 0,
+        want_structure_ids=args.struct_contrast_weight > 0,
     )
     train_keys, val_keys = split_keys(data.keys, args.seed, args.val_fraction)
     train_key_set = set(train_keys)
@@ -936,6 +993,8 @@ def train(args) -> dict:
         fp_bits=args.fp_bits if args.fp_weight > 0 else 0,
         decoder_skip=args.decoder_skip,
         encoder_condition=not args.no_encoder_condition,
+        n_structures=data.n_structures if args.struct_contrast_weight > 0 else 0,
+        struct_dim=args.struct_dim,
     ).to(device)
     optimizer = torch.optim.AdamW(
         model.parameters(), lr=args.lr, weight_decay=args.weight_decay
@@ -983,6 +1042,9 @@ def train(args) -> dict:
         "fp_bits": args.fp_bits if args.fp_weight > 0 else 0,
         "decoder_skip": args.decoder_skip,
         "encoder_condition": not args.no_encoder_condition,
+        "n_structures": data.n_structures if args.struct_contrast_weight > 0 else 0,
+        "struct_dim": args.struct_dim,
+        "struct_contrast_weight": args.struct_contrast_weight,
         "vram_limit_gib": args.vram_limit_gib,
         "min_peak_keep": args.min_peak_keep,
         "rows": len(data.spectra),
@@ -1015,6 +1077,7 @@ def train(args) -> dict:
         running = 0.0
         running_align = 0.0
         running_fp = 0.0
+        running_struct = 0.0
         for start in range(0, len(order), args.batch_size):
             batch_rows = train_rows[order[start : start + args.batch_size]]
             spec = torch.as_tensor(data.spectra[batch_rows], device=device)
@@ -1045,7 +1108,11 @@ def train(args) -> dict:
                 dtype=amp_dtype,
                 enabled=amp_dtype is not None,
             ):
-                want_memory = args.align_weight > 0 or args.fp_weight > 0
+                want_memory = (
+                    args.align_weight > 0
+                    or args.fp_weight > 0
+                    or args.struct_contrast_weight > 0
+                )
                 outputs = model(
                     spec,
                     prec,
@@ -1074,6 +1141,19 @@ def train(args) -> dict:
                     )
                     loss = loss + args.align_weight * align
                     running_align += float(align)
+                if (
+                    want_memory
+                    and args.struct_contrast_weight > 0
+                    and data.structure_ids is not None
+                ):
+                    ids_batch = torch.as_tensor(
+                        data.structure_ids[batch_rows], dtype=torch.long, device=device
+                    )
+                    scl = structure_contrast_loss(
+                        model, memory, ids_batch, peak_mask=memory_mask
+                    )
+                    loss = loss + args.struct_contrast_weight * scl
+                    running_struct += float(scl)
                 if want_memory and args.fp_weight > 0 and data.fingerprints is not None:
                     fp_target = torch.as_tensor(
                         data.fingerprints[batch_rows], dtype=torch.float32, device=device
@@ -1175,6 +1255,12 @@ def train(args) -> dict:
                 f"[train] fp_loss_trung_binh={running_fp / max(micro_batches, 1):.4f}",
                 flush=True,
             )
+        if args.struct_contrast_weight > 0:
+            print(
+                f"[train] struct_loss_trung_binh="
+                f"{running_struct / max(micro_batches, 1):.4f}",
+                flush=True,
+            )
         record = {
             "epoch": epoch + 1,
             "step": global_step,
@@ -1227,6 +1313,11 @@ def parse_args():
         help="trọng số dự đoán vân tay Morgan từ memory; 0 = tắt",
     )
     ap.add_argument("--fp-bits", type=int, default=2048)
+    ap.add_argument(
+        "--struct-contrast-weight", type=float, default=0.0,
+        help="trong so InfoNCE giua memory pho va bang embedding theo cau truc; 0 = tat",
+    )
+    ap.add_argument("--struct-dim", type=int, default=256)
     ap.add_argument(
         "--no-encoder-condition", action="store_true",
         help="bỏ condition (precursor/khoi luong/adduct/instrument) khỏi token dau vao, "

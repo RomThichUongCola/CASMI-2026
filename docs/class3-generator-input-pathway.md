@@ -286,6 +286,26 @@ Hai hệ quả:
    Nếu thử lại hướng này, phải đổi cả phép gộp (attention pool) lẫn đích (vân tay có trọng số
    theo kích thước, hoặc chính công thức + đếm nguyên tố).
 
+## Sửa lại điểm dừng: phụ thuộc vào ĐÍCH, không phải vào kiểu hàm
+
+Lập luận "sập encoder là điểm dừng" đúng với InfoNCE và margin loss vì đích của chúng là một
+**hàm của chính mô hình**: khi memory sập, hai vế của hiệu trùng nhau và đạo hàm bằng 0.
+
+Nó **không** đúng khi mỗi cấu trúc có một vector **tham số học được riêng**. Khi đó bảng
+embedding luôn có thể tách các cấu trúc ra, nên loss luôn còn đường giảm và phía phổ buộc phải
+bám theo. Đo trên một batch 96 mẫu:
+
+| hàm mục tiêu | loss sau 60 bước |
+|---|---|
+| InfoNCE với đích = trung bình embedding token | **4,5646** = log(96), kẹt suốt 6 epoch |
+| InfoNCE với đích = bảng embedding theo cấu trúc | 5,50 → 4,21 → 2,20 → 0,43 → **0,10** |
+
+Đây là dạng CLIP-style mà notebook công khai `arsenii228` dùng cho v2 (0,057 → 0,089 public).
+Ý tưởng lấy từ đó; phần chẩn đoán vì sao bản trước của ta vô hiệu là của phiên này.
+
+Cài đặt: `--struct-contrast-weight`, `--struct-dim` trong `scripts/train_gen_bf16.py`; bảng
+embedding 126k × 256 ≈ 32M tham số.
+
 ## Kết luận: dữ liệu KHÔNG phải nút thắt
 
 Dữ liệu dùng ở đây đủ và sạch:
