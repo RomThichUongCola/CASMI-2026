@@ -68,6 +68,8 @@ def _load_model(checkpoint: Path, device: torch.device):
         conv_channels=config.get("conv_channels", 128),
         peak_dim=config.get("peak_dim", PEAK_DIM),
         peak_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS),
+        fp_bits=config.get("fp_bits", 0),
+        decoder_skip=config.get("decoder_skip", False),
     ).to(device)
     model.load_state_dict(obj["model"])
     model.eval()
@@ -112,6 +114,12 @@ def main() -> None:
     ap.add_argument("--queries", type=int, default=4)
     ap.add_argument("--samples", type=int, default=100)
     ap.add_argument("--temperature", type=float, default=0.9)
+    ap.add_argument(
+        "--shuffle-repeats", type=int, default=8,
+        help="số hoán vị lấy trung bình cho delta loss; 1 hoán vị duy nhất có độ nhiễu "
+             "cùng cỡ với hiệu ứng cần đo",
+    )
+    ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--out", type=Path, default=ROOT / "artifacts/c3_gate")
     args = ap.parse_args()
 
@@ -154,14 +162,26 @@ def main() -> None:
             ))
 
     base = token_loss()
-    perm = torch.randperm(len(S), device=device)
+    # Vì sao lấy trung bình nhiều hoán vị: chạy lại cổng trên CÙNG một checkpoint với các
+    # hoán vị khác nhau cho delta 0,00048 / 0,00068 / 0,00139 — chênh nhau 3 lần. Một hoán
+    # vị duy nhất có độ nhiễu cùng cỡ với hiệu ứng cần đo, nên không thể kết luận xu hướng
+    # từ nó.
+    generator = torch.Generator(device=device)
+    generator.manual_seed(args.seed)
+    samples = []
+    for _ in range(max(args.shuffle_repeats, 1)):
+        perm = torch.randperm(len(S), device=device, generator=generator)
+        if uses_peaks:
+            samples.append(token_loss(pk=PK[perm]))
+        else:
+            samples.append(token_loss(sp=S[perm]))
+    shuf = float(np.mean(samples))
+    shuffle_std = float(np.std(samples))
     if uses_peaks:
         zero = token_loss(pk=torch.zeros_like(PK))
-        shuf = token_loss(pk=PK[perm])
         what = "token dinh"
     else:
         zero = token_loss(sp=torch.zeros_like(S))
-        shuf = token_loss(sp=S[perm])
         what = "vector bin"
 
     def first_probs(index):
@@ -171,7 +191,7 @@ def main() -> None:
                 adduct_ids=A[index:index + 1], instrument_ids=I[index:index + 1],
                 peaks=PK[index:index + 1], peak_mask=PM[index:index + 1],
             )
-            bias = model.decoder_cond(cond) if model.decoder_cond is not None else None
+            bias = model.decoder_bias(cond, enc, PM[index:index + 1])
             tok = torch.full((1, 1), stoi["<bos>"], dtype=torch.long, device=device)
             hidden = model.tok(tok) + model.pos(
                 torch.zeros(1, dtype=torch.long, device=device)
@@ -207,6 +227,8 @@ def main() -> None:
 
     checks = {
         "delta_loss_xao_tron": round(shuf - base, 5),
+        "delta_loss_std": round(shuffle_std, 5),
+        "shuffle_repeats": int(max(args.shuffle_repeats, 1)),
         "L1_token_dau": round(mean_l1, 5),
         "ty_le_hop_le": round(valid, 4),
     }

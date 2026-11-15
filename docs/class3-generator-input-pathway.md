@@ -141,6 +141,109 @@ Phép thử ở **khởi tạo, chưa train** — mức loss xấu đi khi xáo 
 Chỉ biểu diễn token đỉnh mang tín hiệu theo từng mẫu ngay từ đầu. Đây là điều kiện cần; cổng
 đăng ký trước ở trên mới là điều kiện đủ.
 
+## Phát hiện chính: train XOÁ BỎ phụ thuộc đầu vào
+
+Token đỉnh mang tín hiệu ở khởi tạo (Δ +0,0349). Sau 4 epoch, đo lại đúng bốn truy vấn đó:
+
+| | L1 phân phối token đầu | Δloss khi xáo trộn đỉnh |
+|---|---|---|
+| khởi tạo | **0,66160** | +0,0349 |
+| epoch 2 | 0,00496 | +0,00071 |
+| epoch 4 | **0,01132** | **−0,00009** |
+
+L1 giảm **58 lần**. Mô hình không thất bại trong việc học dùng đầu vào — nó **chủ động triệt
+tiêu** sự phụ thuộc vốn có. Đường gradient rẻ nhất để giảm cross-entropy next-token là bỏ qua
+phổ và học phân phối SMILES vô điều kiện; điều kiện hoá bị đẩy về 0 trong quá trình tối ưu.
+
+Vì `encode_condition` đưa cả `condition` (precursor, khối lượng, adduct, instrument) vào
+encoder, và decoder chỉ chạm tới mọi thứ qua cross-attention, nên khi phổ bị bỏ qua thì
+**khối lượng cũng bị bỏ qua**. Mô hình thoái hoá thành mô hình ngôn ngữ SMILES thuần.
+
+Đây là lời giải đầy đủ cho câu hỏi "dữ liệu hay mô hình": không phải dữ liệu, không phải biểu
+diễn đầu vào — mà là **hàm mục tiêu**.
+
+## Hướng sửa: áp lực căn chỉnh
+
+Thêm `--align-weight` với InfoNCE trong batch: memory gộp (trung bình có mask trên các đỉnh)
+phải khớp đúng cấu trúc của chính nó, mọi cấu trúc khác trong batch là âm bản. Đây là hạng tử
+duy nhất trong huấn luyện phạt trực tiếp việc bỏ qua đầu vào; nó chặn nghiệm "mô hình ngôn
+ngữ thuần" mà CE một mình luôn rơi vào.
+
+Chỉ số cần theo dõi khi chạy: `align_loss_trung_binh` phải giảm từ ~log(batch) xuống; và cổng
+`delta_loss_xao_tron` phải vượt 0,20 nats — nếu không thì căn chỉnh chỉ dạy mô hình một không
+gian ẩn đẹp mà vẫn không dùng phổ khi giải mã tự do.
+
+### Lần thử InfoNCE: vô hiệu vì đích căn chỉnh suy biến
+
+`--align-weight 1.0`, đích là trung bình embedding token của SMILES đích. `align_loss` đứng
+yên ở **4,5646** suốt 6 epoch, đúng bằng `log(96)` — mức ngẫu nhiên tuyệt đối.
+
+Chẩn đoán: cosine giữa đại diện cấu trúc của các phân tử khác nhau là **0,9970**. Mọi cấu
+trúc gần như trùng nhau, nên nhiệm vụ tương phản **không thể** giải được và không tạo áp lực
+nào. Cổng cuối: Δ 0,00036; coverage trong miền **0/200**, Class-3 **0/31**.
+
+Đây là lỗi thiết kế của phép thử, không phải bằng chứng về mô hình. Đích thay thế đã dựng:
+vân tay Morgan (46,5 bit bật trung bình, Jaccard 0,105 giữa hai cấu trúc khác nhau; loss giảm
+1,7477 → 0,8630 trong 40 bước trên một batch nhỏ).
+
+### Lỗ hổng thứ ba: margin loss là no-op với kiến trúc peaks
+
+`--condition-margin-weight` hoán vị `spec`, `prec`, `meta`, `add`, `inst` nhưng **không** hoán
+vị token đỉnh. Với kiến trúc `peaks`, decoder không đọc `spec`, nên hạng tử này không tác động
+gì. Đã vá để nó xáo đúng thứ decoder tiêu thụ. Đây là đòn trực tiếp nhất: nó phạt chính
+`shuffled_loss < correct_loss + margin`, tức tối ưu thẳng vào đại lượng mà cổng đo.
+
+### Vì sao margin loss không thể hoạt động: sập encoder là điểm dừng
+
+`conditioning_margin_loss` phạt `relu(margin + CE(m_correct) − CE(m_shuffled))`. Khi encoder
+đã sập, `m_correct = m_shuffled`, nên đạo hàm của **hiệu** theo tham số encoder bằng **0 tuyệt
+đối**: sập encoder là một điểm dừng của hàm mục tiêu đó, gradient không thể thoát ra.
+
+Đo được, epoch 3 của lần chạy `--condition-margin-weight 1.0`:
+
+| | giá trị |
+|---|---|
+| Δ loss trên val (16 hoán vị) | **0,00014 ± 0,0007** |
+| train_loss | 1,92 (CE ~0,88 + hình phạt ~1,0 chưa hề được trả) |
+
+Δ không phân biệt được với 0 dù hình phạt trực tiếp là 1,0 nats. Cùng lý do với InfoNCE và
+CE thuần: ba hàm mục tiêu, một điểm dừng.
+
+### Bài học về dụng cụ đo
+
+Chạy cổng ba lần trên **cùng một checkpoint** với các hoán vị khác nhau cho Δ = 0,00068 /
+0,00048 / **0,00139** — chênh nhau 3 lần. Ở độ lớn này, một hoán vị duy nhất có độ nhiễu cùng
+cỡ với hiệu ứng cần đo; "xu hướng tăng gấp đôi" qua epoch 1→2→3 là nhiễu, không phải tín hiệu.
+Cổng nay lấy trung bình **16 hoán vị có seed** và báo cả độ lệch chuẩn.
+
+### Hướng còn lại: đích tuyệt đối
+
+Thoát khỏi điểm dừng cần một đích **tuyệt đối**, không phải hiệu của hai lần gọi giống nhau.
+Vân tay Morgan là đích như vậy: nếu memory sập thành hằng số, loss vân tay đứng ở mức tệ nhất
+và gradient vẫn khác 0. Đo trên một batch nhỏ: 1,7477 → 0,8630 trong 40 bước.
+
+## Bảng tổng hợp: sáu can thiệp, một kết cục
+
+Tất cả trên `artifacts/gen_train_cnn150k.parquet` (150.000 cặp phổ–cấu trúc, mỗi cấu trúc
+đúng một phổ), ~7,5–8M tham số, BatchNorm-free transformer, BF16.
+
+| lần chạy | biểu diễn đầu vào | hàm mục tiêu | Δloss khi xáo trộn | L1 token đầu | coverage trong miền |
+|---|---|---|---|---|---|
+| `gen_run_cov150k` | bin, Linear(2000→d) | CE | −0,00005 | 0,0017 | 0/100 |
+| `gen_run_cnn150k` | bin, tích chập 125 token | CE | 0,0000 | 0,00486 | – |
+| `gen_run_align150k` | token đỉnh | CE + InfoNCE | 0,00036 | 0,01647 | 0/200 |
+| `gen_run_margin150k` | token đỉnh | CE + margin | 0,00014 ± 0,0007 | 0,01045 | – |
+| `gen_run_fpskip150k` | token đỉnh + skip | CE + vân tay Morgan | −0,00028 ± 0,00058 | 0,01974 | xem dưới |
+
+Ngưỡng cổng: Δ ≥ 0,20 nats. Không lần nào đạt, kể cả khi hình phạt trực tiếp là 1,0 nats
+hoặc khi đích là một vector 2048 bit phân biệt được từng cấu trúc.
+
+`fp_loss` của lần chạy cuối đứng yên ở 0,8558 → 0,8661 → 0,8600 qua 8 epoch: đích tuyệt đối
+cũng không học được, vì memory **gộp bằng trung bình** trên ~83 đỉnh làm mất chính thông tin
+cần dự đoán.
+
+Riêng coverage Class-3 proxy: 0/31 ở mọi lần chạy đã đo.
+
 ## Kết luận: dữ liệu KHÔNG phải nút thắt
 
 Dữ liệu dùng ở đây đủ và sạch:

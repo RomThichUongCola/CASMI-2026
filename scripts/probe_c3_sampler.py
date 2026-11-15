@@ -57,6 +57,8 @@ def main() -> None:
         conv_channels=config.get("conv_channels", 128),
         peak_dim=config.get("peak_dim", PEAK_DIM),
         peak_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS),
+        fp_bits=config.get("fp_bits", 0),
+        decoder_skip=config.get("decoder_skip", False),
     ).to(device)
     model.load_state_dict(obj["model"])
     model.eval()

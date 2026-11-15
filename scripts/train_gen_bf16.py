@@ -143,6 +143,7 @@ class LoadedDataset:
     embeddings: np.ndarray | None = None
     peaks: np.ndarray | None = None
     peak_mask: np.ndarray | None = None
+    fingerprints: np.ndarray | None = None
 
 
 def tokenize_smiles(smiles: str) -> list[str]:
@@ -218,6 +219,30 @@ def peak_features(mzs, intensities, n_tokens: int = DEFAULT_PEAK_TOKENS):
     feats[:n, -1] = weight
     mask[:n] = 1.0
     return feats, mask
+
+
+def morgan_fingerprints(smiles_list, bits: int = 2048, radius: int = 2) -> np.ndarray:
+    """Vân tay Morgan nhị phân, dùng làm đích căn chỉnh.
+
+    Vì sao cần: lấy trung bình embedding token làm đại diện cấu trúc thì cosine giữa các
+    phân tử khác nhau đo được 0,9970 — gần như trùng nhau, nên InfoNCE kẹt ở log(B) và
+    không tạo được áp lực nào. Vân tay Morgan phân biệt được cấu trúc thật.
+    """
+    from rdkit import Chem, RDLogger
+    from rdkit.Chem import rdFingerprintGenerator
+
+    RDLogger.DisableLog("rdApp.*")
+    generator = rdFingerprintGenerator.GetMorganGenerator(radius=radius, fpSize=bits)
+    out = np.zeros((len(smiles_list), bits), dtype=np.uint8)
+    for index, smiles in enumerate(smiles_list):
+        molecule = Chem.MolFromSmiles(str(smiles))
+        if molecule is None:
+            continue
+        text = generator.GetFingerprint(molecule).ToBitString()
+        if len(text) != bits:
+            continue
+        out[index] = np.frombuffer(text.encode("ascii"), dtype=np.uint8) - ord("0")
+    return out
 
 
 def drop_peak_tokens(peaks, peak_mask, keep: float):
@@ -369,6 +394,8 @@ class Seq2Seq(nn.Module):
         conv_channels: int = 128,
         peak_dim: int = PEAK_DIM,
         peak_tokens: int = DEFAULT_PEAK_TOKENS,
+        fp_bits: int = 0,
+        decoder_skip: bool = False,
     ):
         super().__init__()
         self.maxlen = maxlen
@@ -456,6 +483,19 @@ class Seq2Seq(nn.Module):
         )
         self.dec = nn.TransformerDecoder(dec_layer, layers)
         self.out = nn.Linear(d_model, vocab_size)
+        # Vì sao có hai đầu căn chỉnh: CE next-token một mình có nghiệm dễ là mô hình ngôn
+        # ngữ SMILES thuần. Đo được: L1 giữa phân phối token đầu của các phân tử khác nhau
+        # là 0,66 lúc khởi tạo và chỉ còn 0,011 sau 4 epoch — train đã XOÁ bỏ phụ thuộc đầu
+        # vào. Hạng tử tương phản dưới đây phạt trực tiếp việc memory không phân biệt được
+        # cấu trúc, nên nó chặn nghiệm dễ đó.
+        self.align_mem = nn.Linear(d_model, d_model)
+        self.align_smi = nn.Linear(d_model, d_model)
+        self.fp_head = nn.Linear(d_model, fp_bits) if fp_bits > 0 else None
+        # Vì sao có skip: giữa encoder và decoder KHÔNG có đường tắt nào — mọi thông tin phổ
+        # phải đi qua cross-attention, và decoder học cách bỏ qua nó. residual bên trong các
+        # khối transformer không giúp gì cho việc này. Skip cộng thẳng memory đã gộp vào
+        # hidden của decoder, cho phổ một đường ngắn hơn nhiều tới loss.
+        self.skip_in = nn.Linear(d_model, d_model) if decoder_skip else None
 
     def encode_condition(
         self,
@@ -513,6 +553,21 @@ class Seq2Seq(nn.Module):
         encoded = self.enc(encoder_input)
         return encoded, condition
 
+    def decoder_bias(self, condition, memory=None, peak_mask=None):
+        """Bias cộng thẳng vào hidden của decoder: điều kiện + (tuỳ chọn) memory đã gộp."""
+        bias = None
+        if self.decoder_cond is not None:
+            bias = self.decoder_cond(condition)
+        if self.skip_in is not None and memory is not None:
+            if peak_mask is not None:
+                weights = peak_mask.unsqueeze(-1)
+                pooled = (memory * weights).sum(1) / weights.sum(1).clamp(min=1.0)
+            else:
+                pooled = memory.mean(1)
+            add = self.skip_in(pooled)
+            bias = add if bias is None else bias + add
+        return bias.unsqueeze(1) if bias is not None else None
+
     def decode_logits(self, hidden, memory, condition, causal_mask):
         decoded = self.dec(hidden, memory, tgt_mask=causal_mask)
         if self.decoder_film is not None:
@@ -534,6 +589,7 @@ class Seq2Seq(nn.Module):
         embeddings=None,
         peaks=None,
         peak_mask=None,
+        return_memory=False,
     ):
         batch_size, target_len = target.shape
         encoded, condition = self.encode_condition(
@@ -548,8 +604,9 @@ class Seq2Seq(nn.Module):
         )
         positions = torch.arange(target_len, device=target.device)
         hidden = self.tok(target) + self.pos(positions)[None]
-        if self.decoder_cond is not None:
-            hidden = hidden + self.decoder_cond(condition).unsqueeze(1)
+        bias = self.decoder_bias(condition, encoded, peak_mask)
+        if bias is not None:
+            hidden = hidden + bias
         causal_mask = torch.triu(
             torch.ones(target_len, target_len, device=target.device, dtype=torch.bool),
             1,
@@ -559,7 +616,61 @@ class Seq2Seq(nn.Module):
             if encoded.shape[1] == 1
             else encoded
         )
-        return self.decode_logits(hidden, memory, condition, causal_mask)
+        logits = self.decode_logits(hidden, memory, condition, causal_mask)
+        if return_memory:
+            return logits, encoded, peak_mask
+        return logits
+
+
+def alignment_loss(
+    model: Seq2Seq,
+    memory,
+    target,
+    pad_id: int,
+    peak_mask=None,
+    temperature: float = 0.07,
+):
+    """InfoNCE: memory phải khớp đúng cấu trúc của chính nó trong batch.
+
+    Pooled memory đại diện cho phổ; trung bình embedding token đại diện cho cấu trúc đích.
+    Cặp đúng là đường chéo; mọi cặp lệch là âm bản trong batch. Đây là hạng tử DUY NHẤT
+    trong huấn luyện phạt trực tiếp việc bỏ qua đầu vào.
+    """
+    if peak_mask is not None:
+        weights = peak_mask.unsqueeze(-1)
+        pooled = (memory * weights).sum(1) / weights.sum(1).clamp(min=1.0)
+    else:
+        pooled = memory.mean(1)
+    structure = model.tok(target)
+    valid = (target != pad_id).unsqueeze(-1).to(structure.dtype)
+    structure = (structure * valid).sum(1) / valid.sum(1).clamp(min=1.0)
+
+    z = torch.nn.functional.normalize(model.align_mem(pooled), dim=-1)
+    g = torch.nn.functional.normalize(model.align_smi(structure), dim=-1)
+    logits = z @ g.t() / temperature
+    labels = torch.arange(z.shape[0], device=z.device)
+    return torch.nn.functional.cross_entropy(logits, labels)
+
+
+def fingerprint_loss(model: Seq2Seq, memory, fingerprints, peak_mask=None):
+    """Memory gộp phổ phải dự đoán được vân tay Morgan của chính cấu trúc đích.
+
+    Khác InfoNCE ở chỗ đích là vector 2048 bit phân biệt được từng cấu trúc, nên áp lực
+    không thể bị "giải" bằng cách làm mọi đại diện trùng nhau.
+    """
+    if peak_mask is not None:
+        weights = peak_mask.unsqueeze(-1)
+        pooled = (memory * weights).sum(1) / weights.sum(1).clamp(min=1.0)
+    else:
+        pooled = memory.mean(1)
+    logits = model.fp_head(pooled)
+    target = fingerprints.to(logits.dtype)
+    bce = F.binary_cross_entropy_with_logits(logits, target)
+    prob = torch.sigmoid(logits)
+    inter = (prob * target).sum(1)
+    union = prob.sum(1) + target.sum(1) - inter
+    soft = inter / union.clamp(min=1e-6)
+    return bce + (1.0 - soft).mean()
 
 
 def make_model(**kwargs) -> Seq2Seq:
@@ -572,6 +683,7 @@ def load_dataset(
     limit: int = 0,
     embeddings_path: Path | None = None,
     peak_tokens: int = DEFAULT_PEAK_TOKENS,
+    fp_bits: int = 0,
 ) -> LoadedDataset:
     import pandas as pd
 
@@ -659,6 +771,11 @@ def load_dataset(
         ),
         peaks=np.stack(peaks) if peaks else None,
         peak_mask=np.stack(peak_masks) if peak_masks else None,
+        fingerprints=(
+            morgan_fingerprints(frame["smiles"].tolist(), bits=fp_bits)
+            if fp_bits > 0
+            else None
+        ),
     )
 
 
@@ -770,6 +887,7 @@ def train(args) -> dict:
         args.limit,
         embeddings_path=Path(args.embeddings) if args.embeddings else None,
         peak_tokens=args.peak_tokens,
+        fp_bits=args.fp_bits if args.fp_weight > 0 else 0,
     )
     train_keys, val_keys = split_keys(data.keys, args.seed, args.val_fraction)
     train_key_set = set(train_keys)
@@ -807,6 +925,8 @@ def train(args) -> dict:
         conv_channels=args.conv_channels,
         peak_dim=PEAK_DIM,
         peak_tokens=args.peak_tokens,
+        fp_bits=args.fp_bits if args.fp_weight > 0 else 0,
+        decoder_skip=args.decoder_skip,
     ).to(device)
     optimizer = torch.optim.AdamW(
         model.parameters(), lr=args.lr, weight_decay=args.weight_decay
@@ -850,6 +970,9 @@ def train(args) -> dict:
         "conv_channels": args.conv_channels,
         "peak_dim": PEAK_DIM,
         "peak_tokens": args.peak_tokens,
+        "align_weight": args.align_weight,
+        "fp_bits": args.fp_bits if args.fp_weight > 0 else 0,
+        "decoder_skip": args.decoder_skip,
         "vram_limit_gib": args.vram_limit_gib,
         "min_peak_keep": args.min_peak_keep,
         "rows": len(data.spectra),
@@ -880,6 +1003,8 @@ def train(args) -> dict:
         order = rng.permutation(len(train_rows))
         micro_batches = 0
         running = 0.0
+        running_align = 0.0
+        running_fp = 0.0
         for start in range(0, len(order), args.batch_size):
             batch_rows = train_rows[order[start : start + args.batch_size]]
             spec = torch.as_tensor(data.spectra[batch_rows], device=device)
@@ -910,7 +1035,8 @@ def train(args) -> dict:
                 dtype=amp_dtype,
                 enabled=amp_dtype is not None,
             ):
-                logits = model(
+                want_memory = args.align_weight > 0 or args.fp_weight > 0
+                outputs = model(
                     spec,
                     prec,
                     target[:, :-1],
@@ -920,13 +1046,31 @@ def train(args) -> dict:
                     embeddings=emb,
                     peaks=pk,
                     peak_mask=pm,
+                    return_memory=want_memory,
                 )
+                if want_memory:
+                    logits, memory, memory_mask = outputs
+                else:
+                    logits = outputs
                 correct_loss = F.cross_entropy(
                     logits.reshape(-1, logits.shape[-1]),
                     target[:, 1:].reshape(-1),
                     ignore_index=data.stoi["<pad>"],
                 )
                 loss = correct_loss
+                if want_memory and len(batch_rows) > 1 and args.align_weight > 0:
+                    align = alignment_loss(
+                        model, memory, target, data.stoi["<pad>"], peak_mask=memory_mask
+                    )
+                    loss = loss + args.align_weight * align
+                    running_align += float(align)
+                if want_memory and args.fp_weight > 0 and data.fingerprints is not None:
+                    fp_target = torch.as_tensor(
+                        data.fingerprints[batch_rows], dtype=torch.float32, device=device
+                    )
+                    fpl = fingerprint_loss(model, memory, fp_target, peak_mask=memory_mask)
+                    loss = loss + args.fp_weight * fpl
+                    running_fp += float(fpl)
                 if args.condition_margin_weight > 0 and len(batch_rows) > 1:
                     permutation = torch.arange(
                         len(batch_rows), device=device
@@ -941,6 +1085,8 @@ def train(args) -> dict:
                         embeddings=(
                             emb[permutation] if emb is not None else None
                         ),
+                        peaks=(pk[permutation] if pk is not None else None),
+                        peak_mask=(pm[permutation] if pm is not None else None),
                     )
                     shuffled_loss = F.cross_entropy(
                         shuffled_logits.reshape(-1, shuffled_logits.shape[-1]),
@@ -1009,6 +1155,16 @@ def train(args) -> dict:
                 data.peak_mask[val_rows] if data.peak_mask is not None else None
             ),
         )
+        if args.align_weight > 0:
+            print(
+                f"[train] align_loss_trung_binh={running_align / max(micro_batches, 1):.4f}",
+                flush=True,
+            )
+        if args.fp_weight > 0:
+            print(
+                f"[train] fp_loss_trung_binh={running_fp / max(micro_batches, 1):.4f}",
+                flush=True,
+            )
         record = {
             "epoch": epoch + 1,
             "step": global_step,
@@ -1056,6 +1212,19 @@ def parse_args():
     )
     ap.add_argument("--conv-channels", type=int, default=128)
     ap.add_argument("--peak-tokens", type=int, default=DEFAULT_PEAK_TOKENS)
+    ap.add_argument(
+        "--fp-weight", type=float, default=0.0,
+        help="trọng số dự đoán vân tay Morgan từ memory; 0 = tắt",
+    )
+    ap.add_argument("--fp-bits", type=int, default=2048)
+    ap.add_argument(
+        "--decoder-skip", action="store_true",
+        help="cộng thẳng memory đã gộp vào hidden của decoder (không chỉ qua cross-attention)",
+    )
+    ap.add_argument(
+        "--align-weight", type=float, default=0.0,
+        help="trọng số InfoNCE giữa memory phổ và cấu trúc đích; 0 = tắt (hành vi cũ)",
+    )
     ap.add_argument("--d-model", type=int, default=256)
     ap.add_argument("--layers", type=int, default=4)
     ap.add_argument("--maxlen", type=int, default=320)
