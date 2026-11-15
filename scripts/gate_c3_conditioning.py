@@ -1,0 +1,216 @@
+"""Cổng đăng ký trước cho bộ sinh: mô hình có THẬT SỰ dùng phổ không.
+
+Vì sao có script này
+--------------------
+Một bộ sinh spectrum→SMILES có thể đạt token-loss thấp mà vẫn phớt lờ phổ: nó học phân phối
+biên của SMILES, còn teacher forcing che mất điều đó vì luôn được cho tiền tố đúng. Đo được
+trên `gen_run_cov150k`: thay toàn bộ phổ bằng số 0 chỉ đổi loss −0,00005 nats, và phân phối
+token đầu của bốn phân tử khác nhau chỉ cách nhau L1 = 0,0017.
+
+Ba chỉ số dưới đây là điều kiện CẦN, phải đo TRƯỚC khi bàn tới coverage@N:
+
+    delta_loss_xao_tron  >= 0,20 nats   mô hình dùng phổ
+    L1_token_dau         >= 0,05        đầu ra phụ thuộc đầu vào
+    ty_le_hop_le         >= 0,80        đã học ngữ pháp SMILES
+
+Không đạt thì coverage@N = 0 không nói lên điều gì về dữ liệu — nó chỉ nói đường vào của
+phổ vẫn hỏng.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import torch
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from eval_c3_sampler_coverage import _mol, sample_candidates  # noqa: E402
+from eval_gen_class3 import adduct_id, instrument_id  # noqa: E402
+from prepare_gen_train import normalize_adduct  # noqa: E402
+from train_gen_bf16 import (  # noqa: E402
+    N_BINS,
+    bin_spectrum,
+    encode_smiles,
+    make_model,
+    metadata_vector,
+)
+
+GATE_DELTA_LOSS = 0.20
+GATE_L1 = 0.05
+GATE_VALID = 0.80
+
+
+def _load_model(checkpoint: Path, device: torch.device):
+    obj = torch.load(checkpoint, map_location=device, weights_only=False)
+    config = obj["config"]
+    model = make_model(
+        vocab_size=len(config["vocab"]), n_bins=N_BINS, d_model=config["d_model"],
+        layers=config["layers"], maxlen=config["maxlen"],
+        n_adducts=len(config["adducts"]), n_instruments=len(config["instruments"]),
+        embedding_dim=config.get("embedding_dim", 0),
+        decoder_conditioning=config.get("decoder_conditioning", False),
+        decoder_film=config.get("decoder_film", False),
+        use_binned_spectrum=config.get("use_binned_spectrum", True),
+        encoder=config.get("encoder", "linear"),
+        conv_channels=config.get("conv_channels", 128),
+    ).to(device)
+    model.load_state_dict(obj["model"])
+    model.eval()
+    return model, config, obj
+
+
+def _prepare(frame: pd.DataFrame):
+    spec, prec, meta, add, inst, seqs, rows = [], [], [], [], [], [], []
+    for row in frame.itertuples(index=False):
+        mz = np.asarray(row.ms2_mzs, float)
+        it = np.asarray(row.ms2_it, float)
+        if len(it):
+            it = it / max(float(it.max()), 1e-9)
+        vec, p = bin_spectrum(mz, it, float(row.precursor_mz))
+        adduct = str(getattr(row, "adduct", "") or "")
+        instrument = str(getattr(row, "instrument", "Other") or "Other")
+        spec.append(vec)
+        prec.append(p)
+        meta.append(metadata_vector(
+            float(row.precursor_mz), float(getattr(row, "neutral_mass", 0.0)), 0.0,
+            normalize_adduct(adduct),
+        ))
+        add.append(adduct_id(adduct))
+        inst.append(instrument_id(instrument))
+        seqs.append(str(row.smiles))
+        rows.append(row)
+    return (
+        np.stack(spec), np.asarray(prec, dtype=np.float32), np.stack(meta),
+        np.asarray(add, dtype=np.int64), np.asarray(inst, dtype=np.int64), seqs, rows,
+    )
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--checkpoint", type=Path, required=True)
+    ap.add_argument("--proxy", type=Path, default=ROOT / "artifacts/gen_val_proxy_cnn.parquet")
+    ap.add_argument("--rows", type=int, default=64)
+    ap.add_argument("--queries", type=int, default=4)
+    ap.add_argument("--samples", type=int, default=100)
+    ap.add_argument("--temperature", type=float, default=0.9)
+    ap.add_argument("--out", type=Path, default=ROOT / "artifacts/c3_gate")
+    args = ap.parse_args()
+
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    model, config, obj = _load_model(args.checkpoint, device)
+    stoi = config["vocab"]
+    itos = {i: t for t, i in stoi.items()}
+    pad = stoi["<pad>"]
+
+    frame = pd.read_parquet(args.proxy).iloc[: args.rows]
+    spec, prec, meta, add, inst, seqs, rows = _prepare(frame)
+    lengths = [len(encode_smiles(s, stoi, config["maxlen"])) for s in seqs]
+    width = max(lengths)
+    target = torch.full((len(seqs), width), pad, dtype=torch.long)
+    for i, s in enumerate(seqs):
+        target[i, : lengths[i]] = torch.as_tensor(encode_smiles(s, stoi, config["maxlen"]))
+
+    S = torch.as_tensor(spec, dtype=torch.float32, device=device)
+    P = torch.as_tensor(prec, dtype=torch.float32, device=device)
+    M = torch.as_tensor(meta, dtype=torch.float32, device=device)
+    A = torch.as_tensor(add, dtype=torch.long, device=device)
+    I = torch.as_tensor(inst, dtype=torch.long, device=device)
+    T = target.to(device)
+
+    def token_loss(sp):
+        with torch.inference_mode():
+            logits = model(sp, P, T, metadata=M, adduct_ids=A, instrument_ids=I)
+            return float(torch.nn.functional.cross_entropy(
+                logits[:, :-1].reshape(-1, logits.shape[-1]),
+                T[:, 1:].reshape(-1), ignore_index=pad,
+            ))
+
+    base = token_loss(S)
+    zero = token_loss(torch.zeros_like(S))
+    perm = torch.randperm(len(S), device=device)
+    shuf = token_loss(S[perm])
+
+    def first_probs(index, sp=None, p=None, m=None, a=None, i=None):
+        with torch.inference_mode():
+            enc, cond = model.encode_condition(
+                (S[index:index + 1] if sp is None else sp),
+                (P[index:index + 1] if p is None else p),
+                metadata=(M[index:index + 1] if m is None else m),
+                adduct_ids=(A[index:index + 1] if a is None else a),
+                instrument_ids=(I[index:index + 1] if i is None else i),
+            )
+            bias = model.decoder_cond(cond) if model.decoder_cond is not None else None
+            tok = torch.full((1, 1), stoi["<bos>"], dtype=torch.long, device=device)
+            hidden = model.tok(tok) + model.pos(
+                torch.zeros(1, dtype=torch.long, device=device)
+            )[None]
+            if bias is not None:
+                hidden = hidden + bias
+            logits = model.decode_logits(
+                hidden, enc, cond, torch.zeros(1, 1, dtype=torch.bool, device=device)
+            )[0, -1]
+            return torch.softmax(logits, -1).float().cpu().numpy()
+
+    n_q = min(args.queries, len(S))
+    probs = [first_probs(i) for i in range(n_q)]
+    l1 = [
+        float(np.abs(probs[i] - probs[j]).sum()) / 2.0
+        for i in range(n_q) for j in range(i + 1, n_q)
+    ]
+    mean_l1 = float(np.mean(l1)) if l1 else 0.0
+
+    valid_rates = []
+    for i in range(n_q):
+        gen = sample_candidates(
+            model, spec[i], float(prec[i]), meta[i],
+            str(getattr(rows[i], "adduct", "") or ""),
+            str(getattr(rows[i], "instrument", "Other") or "Other"),
+            stoi, itos, n=args.samples, maxlen=min(config["maxlen"], 120),
+            temperature=args.temperature, device=device,
+        )
+        valid_rates.append(sum(1 for s in gen if _mol(s) is not None) / max(len(gen), 1))
+    valid = float(np.mean(valid_rates))
+
+    checks = {
+        "delta_loss_xao_tron": round(shuf - base, 5),
+        "L1_token_dau": round(mean_l1, 5),
+        "ty_le_hop_le": round(valid, 4),
+    }
+    passed = {
+        "delta_loss_xao_tron": checks["delta_loss_xao_tron"] >= GATE_DELTA_LOSS,
+        "L1_token_dau": checks["L1_token_dau"] >= GATE_L1,
+        "ty_le_hop_le": checks["ty_le_hop_le"] >= GATE_VALID,
+    }
+    report = {
+        "checkpoint": str(args.checkpoint),
+        "encoder": config.get("encoder", "linear"),
+        "epoch": obj.get("epoch"),
+        "rows": int(len(S)),
+        "loss_dung_pho": round(base, 5),
+        "loss_pho_khong": round(zero, 5),
+        "loss_pho_xao_tron": round(shuf, 5),
+        **checks,
+        "nguong": {
+            "delta_loss_xao_tron": GATE_DELTA_LOSS,
+            "L1_token_dau": GATE_L1,
+            "ty_le_hop_le": GATE_VALID,
+        },
+        "dat": passed,
+        "ket_luan": "DAT" if all(passed.values()) else "KHONG DAT",
+    }
+    args.out.mkdir(parents=True, exist_ok=True)
+    (args.out / "gate.json").write_text(json.dumps(report, indent=2))
+    for key, value in report.items():
+        print(f"  {key}: {value}")
+    print(f"-> {args.out / 'gate.json'}")
+
+
+if __name__ == "__main__":
+    main()
