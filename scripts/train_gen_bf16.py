@@ -540,6 +540,7 @@ class Seq2Seq(nn.Module):
         embeddings=None,
         peaks=None,
         peak_mask=None,
+        condition_drop=None,
     ):
         condition = self.prec(precursor[:, None])
         if metadata is not None:
@@ -553,10 +554,14 @@ class Seq2Seq(nn.Module):
                 raise ValueError("model was not configured for spectrum embeddings")
             normalized = F.normalize(embeddings, dim=-1)
             condition = condition + self.embedding_proj(normalized)
+        if condition_drop is not None:
+            condition = condition.masked_fill(condition_drop[:, None], 0.0)
         if self.peak_in is not None:
             if peaks is None:
                 raise ValueError("peak tokens are required")
             tokens = self.peak_in(peaks)
+            if condition_drop is not None:
+                tokens = tokens.masked_fill(condition_drop[:, None, None], 0.0)
             length = tokens.shape[1]
             positions = torch.arange(
                 min(length, self.pos.num_embeddings), device=tokens.device
@@ -629,6 +634,7 @@ class Seq2Seq(nn.Module):
         peaks=None,
         peak_mask=None,
         return_memory=False,
+        condition_drop=None,
     ):
         batch_size, target_len = target.shape
         encoded, condition = self.encode_condition(
@@ -640,6 +646,7 @@ class Seq2Seq(nn.Module):
             embeddings=embeddings,
             peaks=peaks,
             peak_mask=peak_mask,
+            condition_drop=condition_drop,
         )
         positions = torch.arange(target_len, device=target.device)
         hidden = self.tok(target) + self.pos(positions)[None]
@@ -1048,6 +1055,7 @@ def train(args) -> dict:
         "decoder_conditioning": args.decoder_conditioning,
         "decoder_film": args.decoder_film,
         "condition_margin_weight": args.condition_margin_weight,
+        "condition_dropout": args.condition_dropout,
         "use_binned_spectrum": not args.dreams_only,
         "encoder": args.encoder,
         "conv_channels": args.conv_channels,
@@ -1118,6 +1126,10 @@ def train(args) -> dict:
                 for row in order[start : start + args.batch_size]
             ]
             target = make_targets(targets, data.stoi["<pad>"], device)
+            cdrop = None
+            if args.condition_dropout > 0:
+                cdrop = torch.rand(spec.shape[0], device=device) < args.condition_dropout
+            keep = None if cdrop is None else ~cdrop
             with torch.autocast(
                 device_type="cuda",
                 dtype=amp_dtype,
@@ -1139,6 +1151,7 @@ def train(args) -> dict:
                     peaks=pk,
                     peak_mask=pm,
                     return_memory=want_memory,
+                    condition_drop=cdrop,
                 )
                 if want_memory:
                     logits, memory, memory_mask = outputs
@@ -1151,8 +1164,11 @@ def train(args) -> dict:
                 )
                 loss = correct_loss
                 if want_memory and len(batch_rows) > 1 and args.align_weight > 0:
+                    _m = memory if keep is None else memory[keep]
+                    _y = target if keep is None else target[keep]
+                    _pm = memory_mask if (keep is None or memory_mask is None) else memory_mask[keep]
                     align = alignment_loss(
-                        model, memory, target, data.stoi["<pad>"], peak_mask=memory_mask
+                        model, _m, _y, data.stoi["<pad>"], peak_mask=_pm
                     )
                     loss = loss + args.align_weight * align
                     running_align += float(align)
@@ -1164,16 +1180,23 @@ def train(args) -> dict:
                     ids_batch = torch.as_tensor(
                         data.structure_ids[batch_rows], dtype=torch.long, device=device
                     )
-                    scl = structure_contrast_loss(
-                        model, memory, ids_batch, peak_mask=memory_mask
-                    )
-                    loss = loss + args.struct_contrast_weight * scl
-                    running_struct += float(scl)
+                    _m = memory if keep is None else memory[keep]
+                    _ids = ids_batch if keep is None else ids_batch[keep]
+                    _pm = memory_mask if (keep is None or memory_mask is None) else memory_mask[keep]
+                    if _m.shape[0] > 1:
+                        scl = structure_contrast_loss(
+                            model, _m, _ids, peak_mask=_pm
+                        )
+                        loss = loss + args.struct_contrast_weight * scl
+                        running_struct += float(scl)
                 if want_memory and args.fp_weight > 0 and data.fingerprints is not None:
                     fp_target = torch.as_tensor(
                         data.fingerprints[batch_rows], dtype=torch.float32, device=device
                     )
-                    fpl = fingerprint_loss(model, memory, fp_target, peak_mask=memory_mask)
+                    _m = memory if keep is None else memory[keep]
+                    _fp = fp_target if keep is None else fp_target[keep]
+                    _pm = memory_mask if (keep is None or memory_mask is None) else memory_mask[keep]
+                    fpl = fingerprint_loss(model, _m, _fp, peak_mask=_pm)
                     loss = loss + args.fp_weight * fpl
                     running_fp += float(fpl)
                 if args.condition_margin_weight > 0 and len(batch_rows) > 1:
@@ -1363,6 +1386,12 @@ def parse_args():
     ap.add_argument("--decoder-conditioning", action="store_true")
     ap.add_argument("--decoder-film", action="store_true")
     ap.add_argument("--condition-margin-weight", type=float, default=0.0)
+    ap.add_argument(
+        "--condition-dropout",
+        type=float,
+        default=0.0,
+        help="ti le mau bi bo dieu kien khi huan luyen; bat buoc > 0 de dung duoc CFG",
+    )
     ap.add_argument("--dreams-only", action="store_true")
     ap.add_argument("--vram-limit-gib", type=float, default=0.0)
     ap.add_argument("--max-steps", type=int, default=0)

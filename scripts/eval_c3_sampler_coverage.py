@@ -134,8 +134,14 @@ def sample_candidates(
     generator=None,
     peaks=None,
     peak_mask=None,
+    cfg_weight=1.0,
 ):
-    """Lấy mẫu n chuỗi SMILES song song từ phân phối của decoder."""
+    """Lấy mẫu n chuỗi SMILES song song từ phân phối của decoder.
+
+    `cfg_weight > 1` bật classifier-free guidance: mỗi bước tính thêm một lượt forward với
+    điều kiện bị bỏ, rồi lấy `logits_uncond + w * (logits_cond - logits_uncond)`. Chỉ dùng
+    được với checkpoint huấn luyện kèm `--condition-dropout`.
+    """
     model.eval()
     bos, eos, pad = stoi["<bos>"], stoi["<eos>"], stoi["<pad>"]
     spec = torch.as_tensor(spectrum[None], dtype=torch.float32, device=device)
@@ -160,6 +166,15 @@ def sample_candidates(
     )
     bias = model.decoder_bias(condition, encoded, pm)
 
+    use_cfg = cfg_weight is not None and abs(float(cfg_weight) - 1.0) > 1e-9
+    if use_cfg:
+        drop = torch.ones(1, dtype=torch.bool, device=device)
+        enc_u, cond_u = model.encode_condition(
+            spec, prec, metadata=meta, adduct_ids=add, instrument_ids=inst,
+            peaks=pk, peak_mask=pm, condition_drop=drop,
+        )
+        bias_u = model.decoder_bias(cond_u, enc_u, pm)
+
     seqs = torch.full((n, 1), bos, dtype=torch.long, device=device)
     done = torch.zeros(n, dtype=torch.bool, device=device)
     for _ in range(maxlen):
@@ -183,6 +198,24 @@ def sample_candidates(
             condition.expand(n, -1),
             mask,
         )[:, -1]
+        if use_cfg:
+            hidden_u = model.tok(seqs) + model.pos(
+                torch.arange(length, device=device)
+            )[None]
+            if bias_u is not None:
+                hidden_u = hidden_u + bias_u
+            memory_u = (
+                enc_u.expand(n, length, model.d_model)
+                if enc_u.shape[1] == 1
+                else enc_u.expand(n, -1, -1)
+            )
+            logits_u = model.decode_logits(
+                hidden_u,
+                memory_u,
+                cond_u.expand(n, -1),
+                mask,
+            )[:, -1]
+            logits = logits_u + float(cfg_weight) * (logits - logits_u)
 
         logits[:, bos] = float("-inf")
         logits[:, pad] = float("-inf")
@@ -216,6 +249,12 @@ def main() -> None:
     ap.add_argument("--samples", type=int, default=200, help="N mẫu cho mỗi truy vấn")
     ap.add_argument("--temperature", type=float, default=1.0)
     ap.add_argument("--top-k", type=int, default=0)
+    ap.add_argument(
+        "--cfg-weight",
+        type=float,
+        default=1.0,
+        help="he so classifier-free guidance; 1.0 la tat",
+    )
     ap.add_argument("--maxlen", type=int, default=72)
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--seed", type=int, default=0)
@@ -299,7 +338,7 @@ def main() -> None:
             instrument_text, stoi, itos,
             n=args.samples, maxlen=args.maxlen, temperature=args.temperature,
             device=device, top_k=args.top_k, generator=gen,
-            peaks=pk, peak_mask=pm,
+            peaks=pk, peak_mask=pm, cfg_weight=args.cfg_weight,
         )
 
         truth_smiles = str(row.smiles)
