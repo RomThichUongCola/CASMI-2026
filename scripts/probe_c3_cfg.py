@@ -50,6 +50,12 @@ def main() -> None:
     ap.add_argument("--rows", type=int, default=96)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--val-fraction", type=float, default=0.05)
+    ap.add_argument(
+        "--limit",
+        type=int,
+        default=20000,
+        help="so dong dau doc tu parquet; phai nho, vi dung dac trung dinh cho ca 150k\ndong ton ~1,3 GB RAM va tung lam nghen instance 15 GB",
+    )
     args = ap.parse_args()
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -90,6 +96,7 @@ def main() -> None:
     data = load_dataset(
         args.train,
         maxlen=config["maxlen"],
+        limit=args.limit,
         embeddings_path=None,
         peak_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS),
         fp_bits=config.get("fp_bits", 0),
