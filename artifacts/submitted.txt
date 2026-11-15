@@ -1,0 +1,298 @@
+e2r2
+dualgate
+stack53
+apexfull_ds_pub
+apexfull_ds_pub_tb
+apexfull_ds_pub_tb5
+apexfull_ds_pub_gre
+apexfull_ds
+apexfull_ds_pub_g075
+apexfull_ds_pub_n1x
+apexfull_ds_pub_n1x_tb5
+apexfull_ds_pub_g10
+apexfull_ds_pub_tice5
+fork_m477_v1 (ref 57742442, 2026-10-28 16:13 UTC) -> LB 0.477
+fork_c3r5_v1 (ref 57760535, 2026-10-29 05:47 UTC) - Class3 chen hang 5 xep parent-rank
+fork_c3r1_v1 (ref 57776186, 2026-10-29 16:02 UTC) -> LB 0.327 - Class3 chen HANG 1 (PHA hạng 1 mọi phân tử)
+fork_c3g2_v1 (ref 57790910, 2026-10-30) -> LB 0.469 - Class3 chen HANG 2 co cong cong-thuc
+fork_fch_v1 (ref 57834938, 2026-10-31 09:2x UTC) - kenh loc CONG THUC PubChem + manh pho, chen top-5 hang 8
+fork_wt010_v1 (2026-10-31) - w_top=0.10 tren nen m477
+  -> DIEM 0.478 (+0.001 vs nen 0.477). Do offline du doan +0.0031 MRR tren 248 ca Class-2
+     => anh xa offline->LB KHOP lan dau. Nhung tran cua co che nay chi ~+0.002 vi dap an
+     nam o hang trung vi 32,5/361 trong nhom dong cong thuc (do lai 2026-11-01).
+fork_wt010_v1 (ref 57835599, 2026-10-31 10:21 UTC) -> LB 0.477. w_top tu 0.10 den 0.25 phang;
+     cao nguyen da day du: 0.10=0.477, 0.25=0.477, 0.50=0.448, 1.00=0.359. DUNG QUET LAI.
+baidalinadilzhan/casmi26-midx-exact-dedup-fill-0-479 (2026-10-31 11:29 UTC, nop 2 lan)
+  -> LB 0.479 CA HAI LAN (tat dinh, khong phai may man). Prior tai lieu cua ho la that
+  tren tap an, du do offline cua ta tren dan pop vang be (13%) noi am.
+fork_479fch_v1 (ref 57847517, 2026-10-31 18:34 UTC) - nen 0.479 + kenh CONG THUC chen top-5 hang 8
+  Ky vong +0.001..0.002. Luu y: ban commit cua notebook nay chi la smoke (12 phan tu,
+  khong ghi submission.csv) nen overlay KHONG duoc kiem chung o ban commit; no chi chay
+  trong luot cham lai. try/except bao dam te nhat = 0.479.
+fork_glf_v3 (hen gio nop 2026-11-01 00:01 UTC) - nen 0.479 + GLACIER cham ung vien DONG CONG THUC
+  tu PubChem (ngoai be), chen top-5 hang 8, cong lib_max<0.9, ngan sach GL 6000s.
+  Co che do tren: 98 ca pho timsTOF that, top-5 0,061 -> 0,378, hang trung vi 55 -> 8.
+  Chieu 248 ca Class-2 co tinh day lui: +0,0135 MRR => uoc +0,005..0,008 LB (~0,6-1,0 phan tu).
+  Smoke test (lib_tau=1.1): processed 12 / gl_scored 11 / inserted 12 -> duong ong chay dung.
+  Neu te nhat: try/except giu nguyen 0.479.
+  -> DA NOP ref 57853837 luc 2026-11-01 00:01 UTC.
+fork_rescue_v1 (2026-11-01 ~02:50 UTC) - nen 0.479 + tail rescue=3. Ky vong +0.002..0.005 (duoi nguong).
+  Luot commit khong kiem chung duoc: 12 phan tu that deu la library-hit nen cong active loai het.
+  -> DIEM 0.479 (= nen, KHONG doi). Kenh GLACIER khong dich chuyen duoc LB o nguong 1 phan tu.
+     Luu y: khong xac minh duoc overlay co chay trong luot cham hay khong (luot cham khong tra log),
+     va ngan sach GL 6000s co the da cat som. Ket qua nay KHONG loai bo co che, chi noi no duoi nguong.
+fork_libmatch_v1 (2026-11-01 ~09:20 UTC) - nen 0.479 + tra cuu thu vien pho mo, chen hang 2 khi cosine>=0.90.
+  Audit luot commit: processed 12, matched 0, inserted 0, cos_median 0.233 => 12 phan tu hien thi
+  KHONG co trong thu vien mo. Tin hieu nghieng AM (chung la nhom de nhat ma van khong phu).
+  Do luong train: top1 0.62 sau khi loai ban ghi trung; phu theo nguon: enveda-180 1,2% / enveda-np-examples 94,4%.
+  -> DIEM 0.477 (-0.002 vs nen 0.479). Overlay CO chen trong luot cham that (khac 0.479 => khac file),
+     va chen SAI: cosine>=0.90 khong du tin cay tren tap an. Cung co ket luan tap an KHONG nam trong
+     thu vien cong khai (audit 12/12 phan tu de nhat: cos_median 0.233, 0 khop).
+
+fork_baseonly_v1 (ref 57885906, 2026-11-02) - nen submit-psim8 + ghi de submission bang
+  BASE_TAIL_CANDIDATES[:25] (thu hang THO cua engine v1/v3.6, bo toan bo fusion/ICEBERG/GLACIER/tail).
+  Co che: tren holdout 400 phan tu (dung bang cach BO phan tu khoi train), base_tail MRR 0.9800 /
+  top1 0.963 vs submission cuoi 0.8302 / 0.718; cheo hang 1: chi BASE dung 105, chi final dung 7.
+  Tren enveda-180: 0.8533 vs 0.5378; 75 ca bi day khoi hang 1, 0 ca duoc cuu.
+  prefusion la TAP CON THUC SU cua base_tail tren CA HAI tap (0 ca nguoc lai).
+  Audit commit run: changed 12/12, nhung chi 1/12 doi HANG 1 (12 phan tu visible deu la library-hit)
+  => commit run KHONG kiem chung duoc co che, giong bai hoc fork_rescue.
+  Cau hoi: BASE-vs-fusion tren tap an chua tung duoc tra loi bang LB.
+  -> DIEM 0.363 (-0.116 vs nen 0.479). LB BAC BO co che: thu hang THO cua engine KHONG tot hon
+     hau xu ly. Con so nay gan trung 0.359 cua "ep neural len hang 1" — engine tho va neural
+     scorer tuong duong nhau o hang 1, ca hai deu thua consensus.
+     Hai benchmark noi bo (holdout 0.980 vs 0.830; enveda-180 0.853 vs 0.538) deu LAC QUAN MANH:
+     ca hai bao hoa o vung de (co pho gan-trung trong thu vien) nen bat ky thu gi "khong pha"
+     deu thang. Tren tap an tin hieu yeu, chinh hau xu ly moi tao ra 0.479.
+
+fork_glrr_v1 (ref 57937601, 2026-11-03) - nen 0.479 + GLACIER ap TOAN CUC, xep lai top-8 bang
+  RRF w=0.5, cong lib_max<0.9. Khac fork-glf: glf cham ung vien DONG CONG THUC tu PubChem roi
+  chen hang 8; o day cham dung 25 ung vien dang co va xep lai, nen no CHAM duoc ung vien KHAC
+  cong thuc — dung lo hong ma memory da danh dau tu truoc.
+  Do offline (248 ca Class-2 that, pho timsTOF cuoc thi): 163 ca khong hang 1 gom 82 loi DONG PHAN
+  va 81 loi ISOBAR (|dmass|<=10ppm, trung vi 3.3ppm). GLACIER toan cuc dua 14/81 ca isobar len
+  hang 1. RRF top-8 w=0.5: MRR 0.4509->0.4656, top1 0.343->0.355. Chia doi: nua A duong ca 3
+  seed, nua B duong 2/3. Tren 209 ca GLACIER phu: 0.4416->0.4591.
+  Commit run KHONG kiem chung duoc: ca 12 phan tu visible deu library_max>=0.9 nen cong loai het
+  (changed 0) — giong y bai hoc fork_rescue. Nhung worst case an toan: neu SMILES khong khop khoa
+  diem thi changed=0 => submission = nen 0.479, khong the te hon.
+  -> DIEM 0.448 (-0.031 vs nen 0.479). GBAC BO: xep lai top-8 bang GLACIER (co cham hang 1)
+     lam MAT diem, dung nhu bang chung cua dong nay: w_top 0.50 -> 0.448, 1.00 -> 0.359 tren
+     nen 0.472 (alexchilton/casmi26-lb-0-480-neural-ensemble, cell 23).
+     Do offline +0.0118 MRR nhung LB -0.031 => benchmark noi bo lai lac quan ve hang 1.
+     Ket luan: HANG 1 KHONG SUA DUOC bang bat ky bo cham ngoai nao da thu (neural, base tho, GLACIER).
+     Con lai: xep lai CHI hang 2-25 (khoa hang 1) — offline +0.0118, chua thu tren LB.
+
+fork_glrr25_v1 (ref 57948102, 2026-11-03) - nhu glrr NHUNG KHOA HANG 1: chi xep lai hang 2-12
+  bang RRF w=0.5 voi GLACIER, hang 1 giu nguyen. Cong lib_max<0.9.
+  Do offline 248 ca Class-2: MRR 0.4509->0.4627 (+0.0118), top1 KHONG doi (0.343).
+  Day la dang thay doi ma alexchilton/casmi26-lb-0-480 dung (chi hang 2-25) va da cho LB +0.001
+  tren nen 0.479 cua ho. Ky vong thuc te thap, nhung rui ro thap: khong cham hang 1.
+
+fork_glswap_v1 (ref 57948742, 2026-11-03) - TIEBREAK 1<->2 co dieu kien GLACIER: doi cho hang 1 va
+  hang 2 khi diem GLACIER(hang2) > diem GLACIER(hang1); moi ung vien khac giu nguyen. Cong lib_max<0.9.
+  Do offline 248 ca Class-2: 30 ca du dieu kien, SUA 9 / PHA 4 / khong doi 17 => top1 0.343->0.363,
+  MRR 0.4509->0.4610. Phan lon loi ich den tu nhom KHAC cong thuc (isobar), khong phai dong phan
+  (chi dong phan: 0.4529; chi khac CT: 0.4590).
+  CANH BAO: cham hang 1, va day la lan thu 3 trong 2 ngay cham hang 1 (0.363 va 0.448 deu am).
+  Nhung day la dang DUY NHAT tung cho LB duong trong lich su: tiebreak co dieu kien +0.004 tren
+  nen 0.456. Mau nho (9 vs 4, binomial p~0.27) nen coi la chua chac.
+  -> DIEM 0.478 (-0.001 vs nen 0.479). TRONG NGUONG NHIEU (1 phan tu = 0.008). Offline +0.0118
+     MRR KHONG dich chuyen duoc LB — lan thu tu trong hai ngay. Khop voi alexchilton: thay doi
+     o hang 2-25 chi dang +0.001 tren LB cua ho.
+     => Xep lai hang 2-25 bang GLACIER: NULL. Ket hop voi glrr (0.448): GLACIER khong dong gop
+     duoc o BAT KY vi tri nao trong 25 — hang 1 thi pha, hang 2-12 thi khong doi.
+  -> DIEM 0.459 (-0.020 vs nen 0.479). CHAM HANG 1 LAN THU 3 TRONG 2 NGAY, ca ba deu am:
+       xep lai top-8 vo dieu kien   -> 0.448
+       tiebreak 1<->2 co dieu kien  -> 0.459
+       thu hang tho (base-only)     -> 0.363
+     Va khong cham hang 1 (xep lai 2-12) -> 0.478 (null).
+     => TREN NEN 0.479, GLACIER KHONG CON GIA TRI O BAT KY VI TRI NAO trong 25.
+     Luu y lich su: chinh co che tiebreak nay tung cho +0.004 tren nen 0.456. Nen 0.479 da
+     hap thu het phan cai thien do; gio no chi con pha.
+fork_c2honest_v1 (ref 58265197, 2026-11-12 07:26 UTC)
+  Source 0.487 + honest base/engine2 source-count mass prior, library gate <0.9.
+  Offline gated proxy: MRR 0.4509199593 -> 0.4610006045, delta +0.0100806452,
+  4 better / 0 worse / 244 tied; 18 leader moves, 0 truth-rank losses.
+  Kaggle smoke v1 completed; CLASS2_HONEST_MASS ran, candidate_set_unchanged=true;
+  visible audit: 12 library_gate, 388 too_short, 0 moves. Submission is PENDING.
+class1_library_only_v1 (ref 58273150, 2026-11-12 12:42 UTC)
+  Source: prvsiyan/casmi-library-only-probe-v1, notebook SHA-256
+  8161925f3f16d224904bb99bc65e0a5c3248fbd05cca007efe6f41046e7c001b.
+  Fork: nguynhucng/casmi26-class1-library-only. CPU-only spectral-library retrieval
+  from train.parquet by neutral mass and entropy similarity; no PubChem/COCONUT/
+  analog/neural/GLACIER/ICEBERG channels and no isomer correction.
+  Commit run: 400/400 rows, 400 unique molecule IDs, no CCO fallback.
+  -> PUBLIC MRR@25 0.151. This is the combined hidden-test MRR over Classes 1-3,
+     not the Class-1-only MRR; class proportions are not disclosed.
+
+fork_c2union_clean_v1 (ref 58279637, 2026-11-12 16:59 UTC)
+  Source: kaggle/pulled-487 (notebook goc 0.487), CHI them rerank union tail-safe.
+  Tat mass prior (UNION_MASS_MIN_SOURCES=99), rank 1 duoc bao ve, COMMIT_MODE smoke.
+  Build: scripts/build_class2_union_variant.py voi C2U_PRELUDE (knob moi).
+  Smoke/commit-run audit: 400 rows, 12 hang that bi library_gate, 388 placeholder too_short,
+  changed_tail=0, changed_top1=0, mass_prior_moves=0 -> dung thiet ke, KHONG phai no-op.
+  Day la A/B sach de tra loi: luat union tail (+0.027 offline tren 248 ca) co duong tren LB khong.
+
+  BOI CANH QUAN TRONG (phat hien cung ngay):
+    58268746 (kênh Class-3 DreaMS) da cham: 0.475.
+    58265197 (union + honest) cung 0.475.
+    Hai overlay KHAC NHAU ma cung ra 0.475 => gia thuyet manh: NEN CUA FORK la 0.475,
+    khong phai 0.487; 0.487 la diem cua notebook goc chua fork.
+    Khac biet fork vs goc: (a) them dataset alexchilton/rdkit-2025-3-6-cp313 (doi ban RDKit),
+    (b) COMMIT_MODE fast -> smoke. Gia thuyet uu tien: doi ban RDKit.
+    Neu dung, con 1,5 phan tu (~0,012 LB) dang mat mien phi o moi fork.
+
+baseline_repro_v1 (ref 58280382, 2026-11-12 17:31 UTC)
+  Cau hoi: diem 0.487 co tai lap duoc khi chay lai y nguyen notebook goc khong?
+  Build: scripts/build_baseline_repro_notebook.py, copy byte-for-byte tu kaggle/pulled-487.
+  Assert: 30 o, cell text KHONG doi, 12 dataset y nguyen (KHONG co alexchilton/rdkit-2025-3-6-cp313),
+  COMMIT_MODE='fast', khong overlay. Kernel nguynhucng/casmi26-baseline-repro-487 v1.
+  Commit run 112s, ghi dummy SMILES (dung fast mode); log: "Fast commit: unique dummy SMILES
+  written cleanly; scoring rerun runs full pipeline." => diem den tu luot cham an.
+  Vi sao: hai overlay khac nhau (union+honest, kênh C3 DreaMS) deu ra 0.475, trong khi ban goc 0.487.
+  Builder fork luon them alexchilton/rdkit-2025-3-6-cp313 BEN CANH metric/rdkit-2026-3-3-wheel
+  cua ban goc -> nghi ngo doi phien ban RDKit lam lech chuan hoa cau truc/InChIKey.
+  KIEM CHUNG (offline, khong ton luot nop): exec overlay class2_union_tail.py, bo qua cong thu vien,
+  chay _class2_union_rank tren 12 danh sach THAT + GLACIER that (gl_work/gl_out.json):
+    11/12 doi phan duoi (tail_same=False), 100% giu nguyen hang 1, 1 ca glacier_missing.
+  => Co che fusion hoat dong dung; changed_tail=0 o commit run la do cong lib_max<0.9 chan
+    12 phan tu visible, KHONG phai loi khoa dinh danh. Ket qua cham an se doc duoc.
+  -> KET QUA: baseline_repro 0.487 | c2union_clean 0.480.
+     baseline_repro = 0.487: notebook goc TAI LAP CHINH XAC khi copy y nguyen, khong drift.
+     c2union_clean = 0.480 (-0.007 vs 0.487, duoi nguong nhieu 0.008) nhung van con dataset RDKit cu.
+     Toan bo fork co alexchilton/rdkit-2025-3-6-cp313: 0.475 (c2honest), 0.475 (c3dreams), 0.480 (c2union_clean)
+     vs 0.487 khi khong co. => Dataset RDKit cu lam mat ~0.007-0.012 (~1 phan tu) tren MOI fork.
+     DA SUA: build_class2_union_variant.py khong con append alexchilton/rdkit-2025-3-6-cp313.
+     LUAT UNION: 0.480 vs nen sach 0.487, hieu ung thuan trong khoang [-0.012, +0.005] => NULL theo
+     nguong da chot truoc. +0.027 offline khong dich chuyen duoc. Dong ho rerank duoi cua Class 2.
+
+fork_c2pool18m_487b (CHUA NOP) - kenh do phu be 18M tren nen 0.487
+  Build: scripts/build_pool18m_variant.py, P18_SRC=kaggle/pulled-487, khong wheel RDKit cu,
+  13 dataset (them rishavae/casmi-2026-candidate-database), COMMIT_MODE fast.
+  Kernel: nguynhucng/casmi26-c2pool18m-487b v4 (v3/v4 deu complete).
+  Audit commit-run (SMILES gia): with_mass=398, shards=71, cand_pool=737073,
+  scored_existing=398, scored_new=398, replaced=398, budget_hit=0, 341s.
+  LOGI DA SUA trong cell:
+    (a) _g vua la import glob vua la bien groupby -> AttributeError, doi thanh _p18g/_grp;
+    (b) vong thay the cham index 0 khi danh sach co 1 phan tu -> gio chi xet 1..n-1;
+    (c) _ex (diem fragment cua ung vien dang co) duoc tinh nhung KHONG dung => luat thay
+        vo dieu kien, co the xoa dap an o hang 21-25. Gio chi thay khi diem moi CAO HON.
+  Kiem: artifacts/_test_p18_guard.py dat 5/5 tinh chat.
+  GIOI HAN: commit-run dung SMILES gia nen audit khong chung minh duoc hieu luc cua guard;
+  artifact offline khong gan ung vien voi truy van nen khong do lai duoc luat co guard.
+  Ky vong: luat khong cham hang 1 => khong the doi top-1; chi chen o duoi, gia tri LB uoc ~+0.001..+0.005.
+  -> BIEN CO version: push bao "Kernel version 3/4/5/6" nhung so do la BO DEM TOAN CUC, khong phai
+     version cua kernel. Hau qua: -v 3/-v 4 tra 400 Bad Request ba lan; -v 1 moi nhan.
+     Kiem ra: kernel 487b/1 la mot ban CU khong co channel nao (log "fast commit", 0 dong p18c)
+     => luot 58294737 vo tinh la mot ban NEN, khong phai thi nghiem do phu. Da ton 1 luot.
+     QUY TAC RUT RA: kernel moi tao thi version de nop la 1, bat ke CLI in so nao.
+  -> NOP LAI DUNG BAN: kernel nguynhucng/casmi26-c2pool18m-d v1, ref 58294980.
+     Audit: with_mass=398, cand_pool=737073, scored_existing/new=398, replaced=398, 335.8s, khong FAILED.
+  -> DIEM: c2pool18m_d 58294980 = 0.487 (DUNG BANG NEN) | v1_nochannel 58294737 = 0.487.
+     Do phu be 18M: NULL tren LB (0.487 = nen sach). Luat chi cham hang 2-25 va co guard
+     "chi thay khi diem fragment cao hon", nen no gan nhu khong doi gi. Dong huong do phu 18M.
+     Nen 0.487 tai lap lan thu 3 (58280382, 58294737, va ban dong cung 0.487).
+
+================================================================================
+2026-11-13 (chieu) - DOI BIEN GIOI CONG KHAI: v80 ensemble + overlay hai tang
+================================================================================
+BOI CANH: chan doan holdout 400 (docs/holdout-diagnosis-400.md) cho thay moi luat chi
+cham hang 2-25 deu co tran < 0,008. Bang xep hang cung ngay: top 0,541; mot cum day
+o 0,500-0,507; ta 0,487.
+PHUONG PHAP: keo 3 notebook 0,500+ ve, so cau truc voi pulled-487.
+  - ca ba deu gan kernel_sources popwenman/casmi26-scorer-train-v80
+    (= kit cong khai sanpier/casmi-spectrum-model-v1 Apache-2.0, chi doi epochs 16->80)
+  - v589 (0,484) va ionwraith (0,487) CUNG da gan v80 => v80 KHONG phai +0,013
+  - bang alex chilton: V8='BOTH' 0,461 vs V8='MASS' 0,481 => bat lai isomer reranker CO HAI
+  - chi ozertuu (tu cong bo 0,500+, CHUA xac minh duoc diem LB) co overlay thu vien
+    ngoai HAI TANG biet adduct, cham hang 1
+
+A: kernel nguynhucng/casmi26-v80ens-487 v1, ref 58308437
+   Build: scripts/build_v80_ensemble_variant.py tu kaggle/pulled-487.
+   Chi 2 va trong o 14: sorted(rglob) + chon bundle co 'scorer-train-v80' truoc.
+   Log commit: "OURS SELECTION: 2 candidates, 1 preferred" va
+   "OURS BUNDLE READY: [...] from /kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/..."
+   => ensemble 0,5*z(public) + 0,5*z(v80) chay that, khong suy bien.
+   Du doan: ~0,487 (doi chung). Gia tri: xac nhan nen ensemble khong lam mat diem.
+
+B: kernel nguynhucng/casmi26-v80apex-487 v1, ref 58308442
+   Build: scripts/build_dual_tier_overlay_variant.py, thay o 23 (11314 -> 14257 ky tu).
+   Giu nguyen V8='MASS', LIB_HIT_GATE=0.75, NP_PROMO_MARGIN=0.048, 12 dataset.
+   Log commit: [apex-extlib] 200724 refs Source A + MassBank => 324884, khong exception.
+   Tier1=0/Tier2=0/Tier3=0 o commit run la vo nghia (commit dung SMILES gia).
+   => CAU HOI DUY NHAT: overlay hai tang co chuyen duoc len LB khong.
+
+  -> DIEM (13/11 17:07 UTC):
+     A: v80 ensemble          58308437 = 0,487  (DUNG BANG NEN)
+     B: v80 + overlay 2 tang  58308442 = 0,486  (thap hon nen 0,001, duoi buoc luong tu 0,008)
+  KET LUAN:
+     1. v80 ensemble NULL, dung nhu da du bao tu ionwraith (0,487) va v589 (0,484) -
+        ca hai da gan v80 ma khong doi diem. Co che ensemble chay that
+        ("OURS SELECTION: 2 candidates, 1 preferred") nhung khong co gia tri.
+     2. Overlay hai tang NULL/am nhe. Day la CAU TRA LOI DUY NHAT cho claim "0,500+" cua
+        ozertuu: khong tai lap duoc. Bang chung phu: log cong khai cua ho la FAST COMMIT
+        (Tier1=0/Tier2=0/Tier3=0 tren SMILES gia), va ho chay V8='BOTH' - cau hinh ma
+        bang alex chilton do 0,461 (te hon MASS 0,481).
+     3. Khoang 0,487 -> 0,50 VAN CHUA duoc giai thich boi bat ky code cong khai nao.
+        Bon doi dan dau (0,527-0,541) khong public notebook.
+  GHI CHU KY THUAT: `kaggle kernels logs <ref>` doc duoc log lan chay cong khai, nhung
+  log cua luot cham diem an thi KHONG. Khong co truong diem cho notebook thi dau trong
+  `kernels list` (ke ca --format json). Trang notebook la vo JS 8,8 KB.
+
+================================================================================
+2026-11-14 - c2honest-487b: do lai luat honest mass prior tren nen SACH
+================================================================================
+ref 58347260 | kernel nguynhucng/casmi26-c2honest-487b v1
+Build: scripts/build_class2_honest_variant.py (da va: chan duong dan + header dung su that)
+  nguon kaggle/pulled-487 (0,487 tai lap 3 lan) + dung 1 o overlay
+  30 o dau trung khit | 12 dataset y nguyen | KHONG co alexchilton/rdkit-2025-3-6-cp313
+LY DO DO LAI: luot duy nhat truoc (58265197 = 0,475) bi nhiem DONG THOI
+  (a) union rerank van bat, (b) wheel RDKit thu hai (-0,007..-0,012), (c) tai khoan cu.
+CO SO: paired +0,0101, CI [+0,0020, +0,0208], 4 tot / 0 xau, 18 lan doi leader (248 truy van
+  MassBank that); trung tinh tuyet doi tren 400 phan tu holdout timsTOF.
+HAN CHE DA BIET: commit run KHONG chay duoc overlay ("submission or candidate payload
+  missing; skipped") vi commit dung SMILES gia => khong kiem truoc duoc, chi doc o luot cham.
+KY VONG: 0,487-0,490. XAU NHAT: 0,480.
+
+  -> DIEM: c2honest-487b (ref 58347260) = 0,487 - DUNG BANG NEN.
+     Luat honest mass prior: +0,0101 in-domain (CI [+0,0020,+0,0208], 4 tot/0 xau),
+     trung tinh tren holdout timsTOF, do SACH (khong union, khong wheel RDKit cu)
+     => van NULL tren LB. Day la luat CHAM HANG 1 cuoi cung con lai, va no cung khong chuyen.
+  TONG KET 2026-11-13/14: 5 luot nop, 0 luot cai thien. Moi co che cham hang 1 deu dong.
+
+================================================================================
+2026-11-15 - N-1c: luot DIEM DUONG dau tien sau 6 luot null
+================================================================================
+Ba luot hom nay, ledger truoc do KHONG ghi (bo sung 2026-11-15 19:25).
+
+ref 58367696 | 03:48Z | complete | 0,488
+  "N-1c transductive molecular-network rerank on verified 0.487 base; one cell only,
+   runs before APEX overlay"  (kernel nguynhucng/casmi26-n1c-487)
+  => MOT O duy nhat tren nen 0,487 da tai lap 4 lan. Day la phep do sach nhat.
+
+ref 58367806 | 03:52Z | complete | 0,488
+  "Verbatim fork of analyticaobscura/casmi-2026 (LB 0.488): v589 lineage + v80 scorer
+   + N-1c network rerank"  (kernel nguynhucng/casmi26-analyticao-488)
+  => tai lap dung diem cong khai.
+
+ref 58377399 | 08:50Z | PENDING (QUEUED tu 08:49Z) | kernel nguynhucng/casmi26-l4-lam035
+  "Notebook casmi26-l4-lam035 | Version 1"
+  Build: notebook 0,488 cong khai, doi N-1c LAM 0,25 -> 0,35, TAU 0,6 giu nguyen.
+  Du doan: bang ablation cua chinh tac gia trong cell 1 ghi
+    LAM 0,25 -> 0,50 : 0,488 -> 0,484
+    TAU  0,60 -> 0,50: 0,488 -> 0,488 (khong doi)
+  noi suy tuyen tinh cho LAM 0,35 ~ 0,486. Ky vong: 0,486-0,488, KHONG phai cai thien.
+
+  -> DIEM: 58367696 = 0,488 va 58367806 = 0,488.
+     NEN CU 0,487 tai lap 4 lan (58280382, 58294737, 58294980, 58347260) => 0,488 la
+     buoc that, khong phai nhieu. Cong 0,001 = 1/8 mot lan lat hang 1.
+     NGUON: N-1c o LAM=0,25. ref 58367696 la mot o duy nhat tren nen sach.
+     v80 ensemble da duoc do la NULL truoc do (58308437 = 0,487) nen khong the la nguon.
+  KET LUAN:
+     1. docs/n1c-transductive-network.md ket luan "dung tieu luot nop cho N-1c" vi
+        holdout do duoc +0,0002 (CI vat qua 0) va 0 lan doi hang 1. LB tra loi khac:
+        +0,001 DUONG. Du doan dung chieu nhung qua bi quan. Da sua lai tai lieu.
+     2. Day la co che CHI XAO HANG 2-25 dau tien chuyen duoc thanh diem, du chi 0,001.
+        No KHONG doi hang 1 (holdout: 0 lan doi leader tren 136 danh sach).
+     3. Tran CONG KHAI hien tai = 0,488. Bon doi dan dau (0,527-0,541) khong public.
