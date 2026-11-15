@@ -66,8 +66,21 @@ Hệ quả cho thiết kế: N-1c là cơ chế **đầu tiên** chỉ xáo hạ
 không chuyển được *qua holdout*, nhưng mạng transductive có cấu trúc phụ thuộc tập test nên
 holdout không đại diện được cho nó.
 
-`λ = 0,35` đang chờ chấm (ref 58377399). Bảng ablation của chính tác giả công khai ghi
-λ=0,25 → 0,50 cho 0,488 → 0,484, nên nội suy λ=0,35 ≈ 0,486.
+## λ = 0,35: đường cong KHÔNG đơn điệu, đỉnh ở 0,35
+
+Notebook công khai `mathleteutd/casmi26-0-492-network-rerank-learned-reranker` công bố quét λ
+trên LB thật, năm điểm:
+
+| `LAM` | 0 | 0,15 | 0,25 | **0,35** | 0,50 |
+|---|---|---|---|---|---|
+| public LB | 0,487 | 0,487 | 0,488 | **0,492** | 0,484 |
+
+Nội suy tuyến tính từ hai điểm 0,25 và 0,50 — cách tôi đã dự đoán λ=0,35 ≈ 0,486 — là **sai**,
+vì đường cong có đỉnh chứ không đơn điệu. Bài học: hai điểm không xác định được một đỉnh; khi
+một tham số liên tục có cả phía "quá nhỏ thì vô hiệu" và phía "quá lớn thì hại", đỉnh nằm
+giữa và phải đo, không suy ra được.
+
+`λ = 0,35` là cấu hình tốt nhất đã biết trên LB.
 
 ## Giới hạn
 

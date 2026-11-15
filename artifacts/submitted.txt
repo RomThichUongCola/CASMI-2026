@@ -282,7 +282,9 @@ ref 58377399 | 08:50Z | PENDING (QUEUED tu 08:49Z) | kernel nguynhucng/casmi26-l
   Du doan: bang ablation cua chinh tac gia trong cell 1 ghi
     LAM 0,25 -> 0,50 : 0,488 -> 0,484
     TAU  0,60 -> 0,50: 0,488 -> 0,488 (khong doi)
-  noi suy tuyen tinh cho LAM 0,35 ~ 0,486. Ky vong: 0,486-0,488, KHONG phai cai thien.
+  SUA 19:40: du doan "noi suy ~0,486" la SAI. Notebook mathleteutd/casmi26-0-492 cong bo
+  quet lam tren LB that: 0 -> 0,487 | 0,15 -> 0,487 | 0,25 -> 0,488 | 0,35 -> 0,492 | 0,50 -> 0,484.
+  Duong cong CO DINH o 0,35, khong don dieu. Ky vong that cua luot nay: 0,492.
 
   -> DIEM: 58367696 = 0,488 va 58367806 = 0,488.
      NEN CU 0,487 tai lap 4 lan (58280382, 58294737, 58294980, 58347260) => 0,488 la
