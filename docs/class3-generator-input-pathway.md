@@ -130,26 +130,33 @@ Thay vì vector dày, đưa **mỗi đỉnh thành một token**: đặc trưng 
 các vị trí đệm. Encoder attention trên các token này; decoder cross-attend vào ~83 đỉnh thật
 (trung bình đo được trên tập train).
 
-Phép thử ở **khởi tạo, chưa train** — mức loss xấu đi khi xáo trộn đầu vào giữa các mẫu:
+Bằng chứng đầu vào có tác dụng, đo ở **khởi tạo**: phân phối token đầu của bốn phân tử val
+khác nhau cách nhau **L1 = 0,6616**; sau 4 epoch chỉ còn 0,011. Đó là bằng chứng vững vì phép
+đo này tất định.
 
-| kiến trúc | loss thật | loss xáo trộn | Δ |
-|---|---|---|---|
-| **peaks** | 4,4417 | 4,4766 | **+0,0349** |
-| cnn | 6,2533 | 6,2533 | +0,0000 |
-| linear | 5,2499 | 5,2499 | −0,0001 |
+Một đính chính quan trọng: con số Δ = +0,0349 ở khởi tạo mà bản nháp trước ghi là **sai** —
+nó là kết quả của **một** hoán vị duy nhất. Đo lại với 8 hoán vị có seed cho
+**−0,0032 ± 0,0059**, tức bằng 0. Điều này hợp lý: ở khởi tạo đầu ra là một hàm ngẫu nhiên của
+đầu vào, nên cross-entropy với cặp đúng và cặp xáo trộn giống nhau về trung bình. Δ ≈ 0 lúc
+khởi tạo **không** phải dấu hiệu hỏng; chỉ số có ý nghĩa ở khởi tạo là L1.
 
-Chỉ biểu diễn token đỉnh mang tín hiệu theo từng mẫu ngay từ đầu. Đây là điều kiện cần; cổng
-đăng ký trước ở trên mới là điều kiện đủ.
+Cùng lúc đó phát hiện một lỗi nữa trong cổng: nó hoán vị `peaks` nhưng **không** hoán vị
+`peak_mask`. Các phổ có số đỉnh khác nhau (trung bình 44, từ 5 đến 128), nên sau khi xáo trộn
+mask không còn khớp: đỉnh thật bị che và vị trí đệm bị coi là thật. Cả hai phép thử giờ hoán
+vị cả mask.
 
 ## Phát hiện chính: train XOÁ BỎ phụ thuộc đầu vào
 
-Token đỉnh mang tín hiệu ở khởi tạo (Δ +0,0349). Sau 4 epoch, đo lại đúng bốn truy vấn đó:
+Token đỉnh mang tín hiệu ở khởi tạo. Sau 4 epoch, đo lại đúng bốn truy vấn đó:
 
-| | L1 phân phối token đầu | Δloss khi xáo trộn đỉnh |
-|---|---|---|
-| khởi tạo | **0,66160** | +0,0349 |
-| epoch 2 | 0,00496 | +0,00071 |
-| epoch 4 | **0,01132** | **−0,00009** |
+| | L1 phân phối token đầu |
+|---|---|
+| khởi tạo | **0,66160** |
+| epoch 2 | 0,00496 |
+| epoch 4 | **0,01132** |
+
+(Cột Δloss ở bản nháp trước đã bỏ: các giá trị đó đo bằng một hoán vị duy nhất, ở khởi tạo
+còn mắc thêm lỗi không hoán vị mask; xem mục đính chính ở trên.)
 
 L1 giảm **58 lần**. Mô hình không thất bại trong việc học dùng đầu vào — nó **chủ động triệt
 tiêu** sự phụ thuộc vốn có. Đường gradient rẻ nhất để giảm cross-entropy next-token là bỏ qua

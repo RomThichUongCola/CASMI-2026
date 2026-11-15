@@ -125,10 +125,17 @@ objective that compares two forward passes.** The margin loss penalises
 gradient of that difference with respect to the encoder is exactly zero, so the penalty cannot
 pull the encoder apart. Token CE and InfoNCE share the same fixed point.
 
-Peak tokens do carry the signal at initialisation — delta +0.0349 and first-token L1 0.6616
-between four different molecules — and training erases it (L1 0.011 by epoch 4). So the data
-is exonerated and so is the input representation; what fails is the training signal available
-at this scale.
+Peak tokens do carry the signal at initialisation: the first-token distributions of four
+different val molecules sit at L1 = 0.6616, and training erases that (L1 0.011 by epoch 4). The
+data is exonerated and so is the input representation; what fails is the training signal
+available at this scale.
+
+Two instrument corrections, both of which produced wrong claims before they were caught.
+A delta measured with a single permutation is noise: at initialisation it reads +0.0349 with
+one permutation and -0.0032 +- 0.0059 with eight, so delta close to zero at initialisation is
+expected and is not a sign of failure; L1 is the meaningful initialisation statistic. And the
+gate permuted `peaks` without permuting `peak_mask`, so with spectra holding 5 to 128 peaks the
+mask stopped matching the permuted rows and the probe was corrupted. Both now shuffle the mask.
 
 Two escapes were implemented and both failed, for informative reasons. The Morgan-fingerprint
 target is an absolute objective whose gradient does not vanish at collapse, but its head reads

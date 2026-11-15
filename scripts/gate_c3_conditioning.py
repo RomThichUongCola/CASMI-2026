@@ -70,6 +70,7 @@ def _load_model(checkpoint: Path, device: torch.device):
         peak_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS),
         fp_bits=config.get("fp_bits", 0),
         decoder_skip=config.get("decoder_skip", False),
+        encoder_condition=config.get("encoder_condition", True),
     ).to(device)
     model.load_state_dict(obj["model"])
     model.eval()
@@ -150,11 +151,12 @@ def main() -> None:
     print(f"[gate] encoder={config.get('encoder')} uses_peaks={uses_peaks} rows={len(S)}",
           flush=True)
 
-    def token_loss(sp=None, pk=None):
+    def token_loss(sp=None, pk=None, pm=None):
         with torch.inference_mode():
             logits = model(
                 sp if sp is not None else S, P, T, metadata=M, adduct_ids=A,
-                instrument_ids=I, peaks=pk if pk is not None else PK, peak_mask=PM,
+                instrument_ids=I, peaks=pk if pk is not None else PK,
+                peak_mask=pm if pm is not None else PM,
             )
             return float(torch.nn.functional.cross_entropy(
                 logits[:, :-1].reshape(-1, logits.shape[-1]),
@@ -172,7 +174,7 @@ def main() -> None:
     for _ in range(max(args.shuffle_repeats, 1)):
         perm = torch.randperm(len(S), device=device, generator=generator)
         if uses_peaks:
-            samples.append(token_loss(pk=PK[perm]))
+            samples.append(token_loss(pk=PK[perm], pm=PM[perm]))
         else:
             samples.append(token_loss(sp=S[perm]))
     shuf = float(np.mean(samples))

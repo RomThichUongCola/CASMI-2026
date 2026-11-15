@@ -250,6 +250,7 @@ def main() -> None:
         peak_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS),
         fp_bits=config.get("fp_bits", 0),
         decoder_skip=config.get("decoder_skip", False),
+        encoder_condition=config.get("encoder_condition", True),
     ).to(device)
     model.load_state_dict(obj["model"])
     model.eval()

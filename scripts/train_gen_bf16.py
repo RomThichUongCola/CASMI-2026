@@ -396,11 +396,13 @@ class Seq2Seq(nn.Module):
         peak_tokens: int = DEFAULT_PEAK_TOKENS,
         fp_bits: int = 0,
         decoder_skip: bool = False,
+        encoder_condition: bool = True,
     ):
         super().__init__()
         self.maxlen = maxlen
         self.d_model = d_model
         self.encoder_kind = encoder
+        self.encoder_condition = encoder_condition
         self.embedding_dim = embedding_dim
         self.use_binned_spectrum = use_binned_spectrum
         if not use_binned_spectrum and embedding_dim <= 0:
@@ -528,7 +530,9 @@ class Seq2Seq(nn.Module):
             positions = torch.arange(
                 min(length, self.pos.num_embeddings), device=tokens.device
             )
-            encoder_input = tokens + self.pos(positions)[None] + condition.unsqueeze(1)
+            encoder_input = tokens + self.pos(positions)[None]
+            if self.encoder_condition:
+                encoder_input = encoder_input + condition.unsqueeze(1)
             key_mask = None
             if peak_mask is not None:
                 key_mask = ~(peak_mask > 0.5)
@@ -543,9 +547,13 @@ class Seq2Seq(nn.Module):
                 positions = torch.arange(
                     min(length, self.pos.num_embeddings), device=tokens.device
                 )
-                encoder_input = tokens + self.pos(positions)[None] + condition.unsqueeze(1)
-            else:
+                encoder_input = tokens + self.pos(positions)[None]
+                if self.encoder_condition:
+                    encoder_input = encoder_input + condition.unsqueeze(1)
+            elif self.encoder_condition:
                 encoder_input = (self.proj(spectrum) + condition).unsqueeze(1)
+            else:
+                encoder_input = self.proj(spectrum).unsqueeze(1)
         else:
             if embeddings is None:
                 raise ValueError("DreaMS-only mode requires spectrum embeddings")
@@ -927,6 +935,7 @@ def train(args) -> dict:
         peak_tokens=args.peak_tokens,
         fp_bits=args.fp_bits if args.fp_weight > 0 else 0,
         decoder_skip=args.decoder_skip,
+        encoder_condition=not args.no_encoder_condition,
     ).to(device)
     optimizer = torch.optim.AdamW(
         model.parameters(), lr=args.lr, weight_decay=args.weight_decay
@@ -973,6 +982,7 @@ def train(args) -> dict:
         "align_weight": args.align_weight,
         "fp_bits": args.fp_bits if args.fp_weight > 0 else 0,
         "decoder_skip": args.decoder_skip,
+        "encoder_condition": not args.no_encoder_condition,
         "vram_limit_gib": args.vram_limit_gib,
         "min_peak_keep": args.min_peak_keep,
         "rows": len(data.spectra),
@@ -1217,6 +1227,11 @@ def parse_args():
         help="trọng số dự đoán vân tay Morgan từ memory; 0 = tắt",
     )
     ap.add_argument("--fp-bits", type=int, default=2048)
+    ap.add_argument(
+        "--no-encoder-condition", action="store_true",
+        help="bỏ condition (precursor/khoi luong/adduct/instrument) khỏi token dau vao, "
+             "de pho la kenh duy nhat toi decoder",
+    )
     ap.add_argument(
         "--decoder-skip", action="store_true",
         help="cộng thẳng memory đã gộp vào hidden của decoder (không chỉ qua cross-attention)",
