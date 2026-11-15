@@ -71,6 +71,8 @@ def _load_model(checkpoint: Path, device: torch.device):
         fp_bits=config.get("fp_bits", 0),
         decoder_skip=config.get("decoder_skip", False),
         encoder_condition=config.get("encoder_condition", True),
+        n_structures=config.get("n_structures", 0),
+        struct_dim=config.get("struct_dim", 256),
     ).to(device)
     model.load_state_dict(obj["model"])
     model.eval()

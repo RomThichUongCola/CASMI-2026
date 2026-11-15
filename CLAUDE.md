@@ -153,6 +153,23 @@ decoder skip (`--decoder-skip`) gives the memory a direct path into the decoder 
 instead of cross-attention only, but a constant memory produces a constant bias, so it does not
 break the fixed point either.
 
+The decisive run: a working per-structure contrastive. With `struct_emb` given its own learning
+rate of 3e-3 and removed from weight decay, `struct_loss` falls 4.9318, 4.5836, 4.1457, 3.8474,
+3.6057 across five epochs against log(96) = 4.564, so the memory really does start carrying
+structure identity. Over the same epochs the decoder moves the other way: shuffle delta stays
+at zero (-0.00017, +0.00018, +0.00025 against a shuffle std of about 0.0005) and the first-token
+L1 falls 0.02104, 0.01232, 0.00834.
+
+The encoder and the decoder are decoupled. A memory that carries structure does not make the
+decoder use it; the decoder minimises token CE with the unconditional SMILES distribution
+whatever the memory holds, and a richer memory is simply ignored. The bottleneck is the
+decoder's use of conditioning, not the availability of information in the encoder.
+
+Two engineering lessons from that run. Weight decay on a 126k-row embedding table is harmful:
+each row is touched about once per epoch, so decay pulls the rare rows to zero exactly when they
+need to separate. And a local convergence test that reuses the same 96 rows 60 times says
+nothing about convergence over 126,705 structures.
+
 Do not spend more GPU on objectives for this decoder. The remaining options are a pretrained
 molecule language model conditioned on formula, or the retrieval-plus-edit channel that is
 already the measured strong in-domain path.

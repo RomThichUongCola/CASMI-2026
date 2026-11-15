@@ -996,9 +996,24 @@ def train(args) -> dict:
         n_structures=data.n_structures if args.struct_contrast_weight > 0 else 0,
         struct_dim=args.struct_dim,
     ).to(device)
-    optimizer = torch.optim.AdamW(
-        model.parameters(), lr=args.lr, weight_decay=args.weight_decay
-    )
+    # Bảng embedding theo cấu trúc phải nằm ngoài weight decay và có lr riêng: nó có 126k
+    # hàng mà mỗi hàng chỉ được chạm tới ~1 lần mỗi epoch, nên decay kéo các hàng hiếm về 0
+    # đúng lúc chúng cần giãn ra xa nhau.
+    struct_params = []
+    regular_params = []
+    for name, param in model.named_parameters():
+        if name.startswith("struct_emb."):
+            struct_params.append(param)
+        else:
+            regular_params.append(param)
+    groups = [{"params": regular_params, "lr": args.lr, "weight_decay": args.weight_decay}]
+    if struct_params:
+        groups.append({
+            "params": struct_params,
+            "lr": args.struct_lr,
+            "weight_decay": 0.0,
+        })
+    optimizer = torch.optim.AdamW(groups)
     if args.resume:
         checkpoint = torch.load(args.resume, map_location=device, weights_only=False)
         model.load_state_dict(checkpoint["model"])
@@ -1318,6 +1333,10 @@ def parse_args():
         help="trong so InfoNCE giua memory pho va bang embedding theo cau truc; 0 = tat",
     )
     ap.add_argument("--struct-dim", type=int, default=256)
+    ap.add_argument(
+        "--struct-lr", type=float, default=3e-3,
+        help="lr riêng cho bảng embedding theo cấu trúc, tách khỏi weight decay",
+    )
     ap.add_argument(
         "--no-encoder-condition", action="store_true",
         help="bỏ condition (precursor/khoi luong/adduct/instrument) khỏi token dau vao, "

@@ -306,6 +306,38 @@ bám theo. Đo trên một batch 96 mẫu:
 Cài đặt: `--struct-contrast-weight`, `--struct-dim` trong `scripts/train_gen_bf16.py`; bảng
 embedding 126k × 256 ≈ 32M tham số.
 
+## Kết quả quyết định: encoder học được, decoder vẫn không dùng
+
+Lần chạy `gen_run_struct_v2`: InfoNCE với bảng embedding theo cấu trúc, lr riêng `3e-3` và
+**tách khỏi weight decay** (bản đầu áp decay 0,01 lên cả bảng 126k hàng, kéo các hàng hiếm về
+0 đúng lúc chúng cần giãn ra).
+
+`struct_loss` (log(96) = 4,564):
+
+| epoch | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| giá trị | 4,9318 | 4,5836 | 4,1457 | 3,8474 | **3,6057** |
+
+Hàm mục tiêu **hoạt động đúng thiết kế**: memory phổ dần mang thông tin nhận dạng cấu trúc.
+
+Cổng thì đi ngược chiều:
+
+| epoch | Δloss khi xáo trộn đỉnh (16 hoán vị) | L1 phân phối token đầu |
+|---|---|---|
+| 1 | −0,00017 ± 0,00047 | 0,02104 |
+| 2 | +0,00018 ± 0,00044 | 0,01232 |
+| 4 | +0,00025 ± 0,00055 | **0,00834** |
+
+Encoder càng mang nhiều thông tin cấu trúc thì decoder càng ít phụ thuộc vào phổ. **Hai thứ
+tách rời nhau.** Đây là kết quả sắc nét nhất của cả phiên, vì can thiệp đã chạy đúng như thiết
+kế mà kết cục vẫn không đổi:
+
+> Nút thắt không phải là encoder thiếu thông tin, mà là **decoder không dùng** thông tin ấy.
+
+Decoder tối ưu cross-entropy bằng phân phối SMILES vô điều kiện bất kể memory chứa gì; nó chỉ
+cần memory không đổi để ổn định đầu ra, và một encoder càng giàu thông tin thì càng bị
+cross-attention bỏ qua.
+
 ## Kết luận: dữ liệu KHÔNG phải nút thắt
 
 Dữ liệu dùng ở đây đủ và sạch:
