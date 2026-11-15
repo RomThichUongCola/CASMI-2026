@@ -264,6 +264,21 @@ bộ phần phổ bị bỏ. Điều này cũng giải thích `fp_loss` đứng 
 
 Đây là lý do gốc của cả sáu thất bại, và nó không phải chuyện chọn hàm mục tiêu.
 
+## Lưu ý về thước đo Tanimoto: va chạm vân tay trên chuỗi béo dài
+
+`best_tanimoto` lớn nhất trong miền là **1,0000** nhưng `n_formula_match` của truy vấn đó là 0.
+Kiểm tra tận tay: đáp án là C46H84O6, ứng viên giống nhất là C59H102O6 — chênh 13 carbon — mà
+Morgan bán kính 2 vẫn cho Tanimoto 1,0. Chuỗi béo dài lặp cùng vài môi trường hoá học nên chỉ
+bật vài bit giống nhau. InChIKey14 hai bên khác hoàn toàn.
+
+Hai hệ quả:
+1. Coverage = 0 là **đúng**, không phải lỗi so khớp; phép so dùng InChIKey14 chứ không dùng
+   Tanimoto.
+2. Đích vân tay của `--fp-weight` vừa bị **hai** khuyết điểm cộng lại: gộp bằng trung bình trên
+   ~83 đỉnh, và đích Morgan bán kính 2 khó phân biệt với phần lớn phân tử chuỗi dài trong tập.
+   Nếu thử lại hướng này, phải đổi cả phép gộp (attention pool) lẫn đích (vân tay có trọng số
+   theo kích thước, hoặc chính công thức + đếm nguyên tố).
+
 ## Kết luận: dữ liệu KHÔNG phải nút thắt
 
 Dữ liệu dùng ở đây đủ và sạch:
