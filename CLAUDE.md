@@ -170,6 +170,36 @@ each row is touched about once per epoch, so decay pulls the rare rows to zero e
 need to separate. And a local convergence test that reuses the same 96 rows 60 times says
 nothing about convergence over 126,705 structures.
 
+### Class-3 generator: conditioning dropout — sensitivity without relevance (CLOSED)
+
+`--condition-dropout` gives the model a real unconditional branch, so classifier-free guidance
+becomes possible: `logits = logits_uncond + w*(logits_cond - logits_uncond)`. This was the one
+intervention aimed at the decoder's *use* of conditioning rather than at the encoder.
+
+Four independent probes, two corpora, agree. Mean `|logits_cond - logits_uncond|` is
+0.26-0.33 against a 0.05 gate, and removing **only the peak tokens** leaves 41-50% of that, so
+the spectrum does drive a large part of the conditioning signal. The earlier framing that the
+decoder ignores the spectrum is too coarse.
+
+What the model does with it is the problem. The unconditional branch predicts the correct
+SMILES **better** at every measurement — 150k epoch 1 (1.0258 vs 1.0335), 150k epoch 2
+(0.84526 vs 0.84816), 60k epoch 2 (1.07920 vs 1.08686), 60k epoch 4 (0.87910 vs 0.88387) —
+and dropping the peaks moves the CE by only +0.0006 to +0.0009. Sensitivity is present,
+relevance is not.
+
+Guidance cannot rescue that. Teacher-forced CE rises monotonically in `w` for full guidance
+and for peak-only guidance, at every checkpoint: at 60k epoch 2, full guidance goes
+1.08686 -> 1.09741 -> 1.11259 -> 1.15773 -> 1.31971 at w = 1, 1.5, 2, 3, 5. Amplifying a
+direction that does not predict the structure only hurts.
+
+The prerequisite for revisiting CFG is `CE_cond < CE_uncond`. Four measurements say it never
+happens at this scale. `scripts/probe_c3_cfg.py` reports all of it, plus three instrument
+repairs worth remembering: a parquet slice rebuilds the vocabulary and silently corrupts CE
+(9.45 against a 1.05 validation — pass the stored `stoi`); peak features for 150k rows is
+~1.3 GB and took a 15 GB box to zero memory, killing another job on it (`--limit` defaults to
+20000 and truncates before any features are built); and `tail -22` on the probe output hides
+the four CE lines that carry the verdict.
+
 MIST (coleygroup/MIST, MIT, explicitly permitted by the host in discussion 757307) was also
 tried and does not transfer. `mist_msg_noaug.ckpt` predicts 4096-bit Morgan fingerprints from
 spectra, not SMILES. On the 31-case proxy, 29 queries are runnable and 2 are dropped because
