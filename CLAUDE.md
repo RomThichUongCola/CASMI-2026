@@ -170,6 +170,19 @@ each row is touched about once per epoch, so decay pulls the rare rows to zero e
 need to separate. And a local convergence test that reuses the same 96 rows 60 times says
 nothing about convergence over 126,705 structures.
 
+MIST (coleygroup/MIST, MIT, explicitly permitted by the host in discussion 757307) was also
+tried and does not transfer. `mist_msg_noaug.ckpt` predicts 4096-bit Morgan fingerprints from
+spectra, not SMILES. On the 31-case proxy, 29 queries are runnable and 2 are dropped because
+MIST's ion list has no negative-mode `[M+CH3COO]-`. Soft Tanimoto to the truth fingerprint:
+median **0.1224**, mean 0.1163, max 0.1440; hard Tanimoto median 0.1389. Our own trained
+predictors reach 0.21-0.29 on the same proxy, so MIST is worse and would make the rerank worse
+than the 0.0579 baseline.
+
+The reason is measured: MIST's core input is a subformula assignment per peak, and on these
+MassBank QTOF spectra only **13.9 of about 53 peaks** receive one, because
+`assign_subformulae` at 20 ppm cannot place the rest. MIST needs low-resolution-rich, high
+peak-count spectra of the kind MassSpecGym contains; the proxy is not that.
+
 Do not spend more GPU on objectives for this decoder. The remaining options are a pretrained
 molecule language model conditioned on formula, or the retrieval-plus-edit channel that is
 already the measured strong in-domain path.

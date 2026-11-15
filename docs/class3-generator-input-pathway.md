@@ -338,6 +338,22 @@ Decoder tối ưu cross-entropy bằng phân phối SMILES vô điều kiện b�
 cần memory không đổi để ổn định đầu ra, và một encoder càng giàu thông tin thì càng bị
 cross-attention bỏ qua.
 
+## MIST: mô hình huấn luyện sẵn, kết quả kém hơn
+
+`coleygroup/MIST` (MIT, được host cho phép rõ ràng ở topic 757307) dự đoán **vân tay Morgan
+4096 bit** từ phổ, không sinh SMILES. Chạy `mist_msg_noaug.ckpt` (MassSpecGym, 72M tham số) trên
+31 ca proxy: 29 ca chạy được, 2 ca bị bỏ vì danh sách ion của MIST không có `[M+CH3COO]-`.
+
+| | soft Tanimoto trung vị | hard Tanimoto trung vị | cao nhất |
+|---|---|---|---|
+| MIST (MassSpecGym) | **0,1224** | 0,1389 | 0,1440 |
+| bộ tự huấn luyện của ta | 0,21–0,29 | – | – |
+| oracle cần cho MRR 0,1326 | 1,0 | – | – |
+
+Nguyên nhân đo được: đầu vào cốt lõi của MIST là **công thức con gán cho từng đỉnh**, và trên
+phổ MassBank QTOF này chỉ **13,9/53 đỉnh** nhận được gán ở ngưỡng 20 ppm. MIST cần phổ nhiều
+đỉnh kiểu MassSpecGym; proxy không phải loại đó.
+
 ## Kết luận: dữ liệu KHÔNG phải nút thắt
 
 Dữ liệu dùng ở đây đủ và sạch:
