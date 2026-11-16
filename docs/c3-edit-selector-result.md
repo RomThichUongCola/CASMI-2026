@@ -30,6 +30,8 @@ Không đặc trưng nào qua được. Delta MRR@25 so với thứ tự hiện 
 | sai khối lượng tăng dần | −0,0158 | −0,0035 | −0,0130 |
 | Tanimoto tới parent giảm dần | −0,0176 | −0,0042 | −0,0215 |
 | `steps` tăng dần | 0,0000 | 0,0000 | 0,0000 |
+| số parent có Tanimoto ≥ 0,3 (đồng thuận nguồn) | +0,0248 | +0,0084 | **−0,0074** |
+| thành viên COCONUT / PubChemLite | 0,0000 | 0,0000 | 0,0000 |
 | **điểm phổ (MetFrag-lite), nhóm proton hoá** | **+0,0214** | **+0,0024** | **−0,0375** |
 | điểm phổ, toàn bộ | +0,0129 | +0,0017 | −0,0219 |
 | điểm phổ, nhóm nhị phân (sau khi vá carrier) | +0,0045 | +0,0007 | −0,0013 |
@@ -41,6 +43,12 @@ nhóm duy nhất giống bộ test — không nhúc nhích.
 
 `steps` bằng 0 tuyệt đối vì mọi ứng viên trong một danh sách gần như luôn cùng số bước, nên nó
 là no-op chứ không phải một phép đo.
+
+"Đồng thuận nguồn" — họ tín hiệu đã có thành tích trong repo (`class2_honest_mass_prior`) — là
+ứng viên mạnh nhất trong tất cả: nó đếm bao nhiêu parent độc lập có cấu trúc gần ứng viên. Vẫn
+đổi dấu ở seed 2. Thành viên thư viện bằng 0 tuyệt đối và không xếp hạng được gì, vì miền
+timsTOF là thư viện sàng lọc tổng hợp gần như không có trong thư viện công khai (0,3% so với
+9,3% của train toàn cục — xem `CLAUDE.md`).
 
 Nhóm proton hoá được tách riêng vì bộ chấm `casmi.frag_rescore` chỉ được kiểm định trên adduct
 proton hoá: `_carriers` ban đầu không có nhánh cho `[2M+Na]+`, `[2M+H]+`, `[2M-H]-`, mà đó là
