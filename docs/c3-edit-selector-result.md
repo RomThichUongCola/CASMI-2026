@@ -32,6 +32,8 @@ Không đặc trưng nào qua được. Delta MRR@25 so với thứ tự hiện 
 | `steps` tăng dần | 0,0000 | 0,0000 | 0,0000 |
 | số parent có Tanimoto ≥ 0,3 (đồng thuận nguồn) | +0,0248 | +0,0084 | **−0,0074** |
 | thành viên COCONUT / PubChemLite | 0,0000 | 0,0000 | 0,0000 |
+| "độ thật": Tanimoto cao nhất tới 150k cấu trúc thật | −0,0069 | −0,0081 | −0,0219 |
+| *cùng phép đo nhưng KHÔNG loại khoá truy vấn* | *+0,1167* | *+0,0524* | *+0,0632* |
 | **điểm phổ (MetFrag-lite), nhóm proton hoá** | **+0,0214** | **+0,0024** | **−0,0375** |
 | điểm phổ, toàn bộ | +0,0129 | +0,0017 | −0,0219 |
 | điểm phổ, nhóm nhị phân (sau khi vá carrier) | +0,0045 | +0,0007 | −0,0013 |
@@ -86,6 +88,19 @@ phép *chọn*, không làm hỏng phép *đo tỉ lệ*.
 Đóng nhánh bộ chọn phép sửa. Phép kiểm phá bác đạt nhưng không có tín hiệu nào — mô tả phân tử
 hay bằng chứng phổ — vượt được thứ tự hiện tại với cùng dấu trên hai seed. Với 41/19/32 ca
 trúng và hiệu ứng đổi dấu, một bộ chọn học được chỉ có thể khớp nhiễu.
+
+Họ thứ tám — "độ thật", tức Tanimoto cao nhất tới 140k cấu trúc thật của chính miền này — là họ
+đầu tiên không đổi dấu: âm ở cả ba seed. Nhưng nó âm vì một lý do có cấu trúc, và lý do đó đáng
+nhớ hơn con số: ứng viên của kênh edit LÀ những phép sửa của cấu trúc trong gallery, nên chúng
+thừa hưởng độ giống gallery; còn đáp án thì bị loại khỏi gallery theo thiết kế của split. Vì
+vậy mọi tín hiệu kiểu "phân tử này có thật/giống thư viện không" đều nghiêng về phía SAI trong
+một split key-disjoint. Đây là cùng một lý do làm thành viên COCONUT/PubChemLite trả về 0.
+
+Lần đo đầu của họ này cho +0,1167 và suýt được ghi nhận là một phát hiện: Tanimoto của đáp án
+bằng **1,000**, tức đáp án nằm sẵn trong gallery. Loại đúng 192 khoá truy vấn ra khỏi 150k cấu
+trúc đảo dấu ngay thành −0,0069/−0,0081/−0,0219. Bất kỳ tín hiệu nào tính trên một thư viện cấu
+trúc phải loại khoá truy vấn TRƯỚC khi đọc số, và phải in ra Tanimoto của đáp án như một phép
+tự kiểm — nếu nó bằng 1,0 thì phép đo đang đọc chính đáp án.
 
 Đừng dựng bộ chọn LTR trên các đặc trưng này. Nếu quay lại, điều kiện tiên quyết là một bộ chấm
 phổ **đúng trên adduct nhị phân** và **phân biệt được giữa các công thức** — hai điều kiện mà
