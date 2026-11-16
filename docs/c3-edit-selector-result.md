@@ -102,6 +102,18 @@ trúc đảo dấu ngay thành −0,0069/−0,0081/−0,0219. Bất kỳ tín hi
 trúc phải loại khoá truy vấn TRƯỚC khi đọc số, và phải in ra Tanimoto của đáp án như một phép
 tự kiểm — nếu nó bằng 1,0 thì phép đo đang đọc chính đáp án.
 
+Họ thứ chín, khác về LOẠI chứ không về đặc trưng: ràng buộc xuyên truy vấn (transductive). Một
+cấu trúc lặp lại ở nhiều truy vấn là sản phẩm phụ của phép sửa; đáp án thì thuộc về đúng một
+phân tử. Đo trên cả ba split: **100% ứng viên chỉ xuất hiện ở đúng một truy vấn**
+(3029/3029, 2561/2561, 2956/2956), nên delta đúng bằng 0,0000 — phép sắp xếp là no-op. Không
+phải nhiễu, mà là không có thông tin: mỗi ứng viên là phép sửa của một parent truy hồi riêng cho
+một phổ riêng, nên các tập ứng viên rời nhau theo thiết kế.
+
+Lần đo đầu của họ này cho delta bằng **đúng trần oracle** (0,2135/0,0990/0,1667) và suýt được ghi
+nhận. Nguyên nhân: khóa sắp xếp có số hạng `df - (1 if key == truth else 0)` — tức dùng nhãn đáp
+án. Một delta trùng khít trần oracle là dấu hiệu rò rỉ nhãn, không phải một phát hiện; hãy nghi
+ngờ mọi kết quả bằng đúng cận trên.
+
 Đừng dựng bộ chọn LTR trên các đặc trưng này. Nếu quay lại, điều kiện tiên quyết là một bộ chấm
 phổ **đúng trên adduct nhị phân** và **phân biệt được giữa các công thức** — hai điều kiện mà
 `casmi.frag_rescore` hiện không có, vì nó được thiết kế để tách đồng phân *trong cùng một công
