@@ -536,6 +536,31 @@ scorer that is correct on dimer adducts and discriminating across formulae; `cas
 is built to separate isomers *within* one formula and is neither. Read
 `docs/c3-edit-selector-result.md`.
 
+### The timsTOF domain is a synthetic library with no public overlap
+
+Measured 2026-11-16 against the two structure libraries on disk. Sampled InChIKey14 from
+`data/raw/train.parquet` and matched against
+`data/external/casmi26_panel/pubchemlite_annotations.parquet` (385,760 keys) and
+`artifacts/datasets/coconut/coconut_casmi26_keys.parquet` (466,617 keys):
+
+| structure source | in PubChemLite | in COCONUT |
+|---|---:|---:|
+| competition train, all instruments | 9.3% | 10.2% |
+| competition train, timsTOF only | **0.3%** | — |
+| edit-channel candidates (generated from the timsTOF gallery) | **0.01%** | 0.0% |
+
+The key spaces agree — RDKit reproduces COCONUT's own keys exactly (thioanisole gives
+`HNKJADCVZUBCPG`), and 9-10% of train matches — so this is chemistry, not a key mismatch. The
+timsTOF subset is a synthetic screening library with almost no public-library overlap, which
+explains three things at once: why COCONUT/PubChem candidate injection scores near zero on
+timsTOF, why the MassBank Class-3 proxy behaves nothing like it, and why "is this candidate in a
+public library" is useless as a ranking feature here (it ranks nothing: 0 of 3029 seed-0
+candidates are in COCONUT). The structures the pipeline does cover for timsTOF come from the
+contest's own large internal pool, not from anything public.
+
+Consequence for Class 3 on the hidden test: no external library will supply the structure, so
+generation or analogue editing is the only route, and both are closed on ranking.
+
 **The test set contains no dimer adducts.** `data/raw/test.parquet` has 1213 rows and seven
 adduct values, all monomeric (79% `[M+H]+`, 16% `[M-H]-`), while the train timsTOF subset is
 28.7% `[2M+...]` — the host filtered multimers out. So the protonated subset is the one that
