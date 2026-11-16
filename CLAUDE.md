@@ -323,6 +323,45 @@ Reproduce with `scripts/probe_c3_oracle_fp.py`; the flag is
 `--oracle-fp-condition` and the gate is 0.20 nats. Read `docs/c3-edit-selector-result.md` for the
 ranking half of the same wall.
 
+### Copy/edit decoder and its parent-oracle gate: the copy cannot localise the edit
+
+Built after the oracle-fingerprint null, `scripts/train_copy_edit.py` puts the structure in the
+*output* space instead of a memory: at each step the distribution spans `[emit a token | copy
+from position j of a retrieved parent]`, the pointer-generator form, so the parent cannot be
+ignored for free. Parent = binned-spectrum cosine neighbour from an 8k train gallery.
+
+Six epochs, 12k timsTOF rows, gate = parent-shuffled CE minus parent-true CE (0.20 nats):
+
+| epoch | CE parent true | shuffled | zeroed | shuffle gap |
+|---|---:|---:|---:|---:|
+| 1 | 1.1526 | 1.1580 | 1.3191 | +0.0054 |
+| 6 | 0.7893 | 0.7990 | 0.8959 | +0.0097 |
+
+Zeroing the parent costs 0.107 nats while shuffling it costs 0.010, so the copy channel is live
+but uses the parent for what SMILES look like in general, not for which molecule this is.
+
+`scripts/probe_copy_edit_parent.py` separates a broken mechanism from a broken retriever by
+handing the decoder the *best possible* parent: the gallery structure with the highest Morgan
+Tanimoto to the answer (median 0.458). Against 256 val rows at epoch 6:
+
+| parent | CE | delta vs true |
+|---|---:|---:|
+| best-possible (oracle), Tanimoto 0.458 | 0.78235 | - |
+| shuffled | 0.79723 | +0.01488 |
+| none | 0.89606 | +0.11371 |
+
+The oracle parent buys 0.007 CE over the spectrally retrieved one and lifts the shuffle gap only
+from 0.0097 to 0.0149. **Retrieval is not the bottleneck** -- an ideal retriever would add almost
+nothing -- and even the oracle parent is an order of magnitude below the gate. Copying cannot
+localise which part of the parent to change.
+
+Do not spend more GPU on token-level copy. What the measurement asks for is a pair representation
+that names the edit rather than the position. But note where that converges: a small discrete set
+of edit operations relative to a parent is exactly the fragment-vocabulary channel, whose blocker
+is *selection*, already closed with seven feature families failing and a ceiling of +0.0034 on
+the leaderboard. Treat "rewrite the pair representation" as unexplored only if it produces a
+different selection signal, not merely a different encoding of the same candidate set.
+
 ### Class-3 generator: measured boundary
 
 Treat validation loss as an optimization diagnostic only. It is teacher-forced token
