@@ -56,3 +56,28 @@ chẩn đoán đổi: điểm mất nằm ở **lớp hợp nhất và xếp h�
 
 Đây là chẩn đoán trên dữ liệu rò rỉ, nên phải đọc như một giả thuyết cần kiểm trên bể sạch, không
 phải một kết luận.
+
+## Ở cỡ thật: 273.544 cấu trúc
+
+`scripts/clean_pool_decomposition.py`, 2.000 truy vấn, cửa sổ ±10 ppm, một phổ đại diện mỗi
+cấu trúc trên toàn bộ `data/raw/train.parquet`:
+
+| đại lượng | giá trị |
+|---|---:|
+| cấu trúc | 273.544 |
+| ứng viên mỗi truy vấn (trung vị) | 57 |
+| đáp án ở hạng 1 | **1998/2000** |
+| MRR | **0,9995** |
+
+Cửa sổ dày gấp ~6 lần bản 30k và kết quả gần như không đổi. **Sức phân biệt của phổ không phải
+nút thắt**, kể cả ở mật độ thật.
+
+### Điều phép đo này KHÔNG nói
+
+Đây là **self-retrieval**: phổ của truy vấn chính là một phần tử của bể, cùng tiền xử lý, cùng
+lần đo. Nó trả lời "cosine có tách được cấu trúc khỏi các đồng khối lượng không" — câu trả lời
+là có. Nó KHÔNG trả lời "phổ của một lần đo khác có khớp không", và nó không đo phần phủ, vì bể
+được dựng quanh chính đáp án.
+
+Nên kết luận đúng phạm vi: loại bỏ được giả thuyết "phổ yếu, không phân biệt nổi". Không chứng
+minh được rằng xếp hạng trong pipeline thật đã đủ tốt.
