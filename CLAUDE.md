@@ -288,6 +288,36 @@ step; `beam_search` in `eval_gen_class3.py` runs one forward per beam per step, 
 `--encoder linear` default; `--encoder cnn` gives the decoder 125 memory tokens instead of 1.
 Read `docs/class3-generator-input-pathway.md`.
 
+### Class-3 generator: an oracle structure condition proves the decoder is the wall
+
+Six interventions concluded that the decoder minimises the unconditional SMILES distribution
+whatever the memory holds, but that was inferred from a memory that only *nearly* carried
+structure. Measured 2026-11-16 with `--oracle-fp-condition`: the decoder cross-attends to the
+true Morgan fingerprint of the structure instead of the spectrum memory, so the question becomes
+"can the decoder use a correct structural condition at all", with the encoder out of the picture.
+
+30k timsTOF spectra, 30k-row parquet, 3 epochs, 128 val rows, RTX 3060:
+
+| condition | CE |
+|---|---:|
+| true fingerprint of the molecule | 0.77662 |
+| fingerprint zeroed | 0.77593 |
+| fingerprint of a different molecule | 0.77739 |
+
+The gap against no conditioning is **-0.00069**, and shuffling it costs +0.00078 — both at noise
+level. Handing this decoder the correct answer as a fingerprint changes nothing.
+
+`CE_memory_pho` reads 2.56 in the same probe, but that path was not trained in this run and is
+out of distribution; it is not a finding.
+
+This settles the question the six interventions left open and rules out the whole encoder line: a
+better encoder cannot help a decoder that ignores structure even when it is exact. The only
+remaining Class-3 route is a decoder whose dependence on structure is structural rather than
+learned — a copy/edit decoder over a retrieved parent, where each output token is either copied
+from the parent or emitted. Reproduce with `scripts/probe_c3_oracle_fp.py`; the flag is
+`--oracle-fp-condition` and the gate is 0.20 nats. Read `docs/c3-edit-selector-result.md` for the
+ranking half of the same wall.
+
 ### Class-3 generator: measured boundary
 
 Treat validation loss as an optimization diagnostic only. It is teacher-forced token
