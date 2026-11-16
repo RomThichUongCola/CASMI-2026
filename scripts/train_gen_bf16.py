@@ -7,6 +7,7 @@ import hashlib
 import json
 import math
 import random
+import re
 import time
 from dataclasses import dataclass
 from pathlib import Path
@@ -322,6 +323,39 @@ def metadata_vector(
     )
 
 
+ELEMENTS = ("C", "H", "N", "O", "P", "S", "F", "Cl", "Br", "I", "Si", "B")
+COMPOSITION_DIM = len(ELEMENTS) + 2   # dem tung nguyen to + tong nguyen tu nang + DBE
+
+
+def composition_features(smiles: str) -> np.ndarray:
+    """Thanh phan nguyen to cua mot SMILES: tin hieu roi rac, giau thong tin hon khoi luong.
+
+    Khoi luong la mot so thuc; cong thuc la mot vector dem rang buoc cau truc manh hon nhieu.
+    Day la dieu kien thu ba duoc thu: khoi luong (mo hinh dung duoc, ridge probe 0,1333),
+    pho (khong dung duoc), cong thuc (chua tung thu o quy mo nay).
+    """
+    from rdkit import Chem, RDLogger
+    from rdkit.Chem.rdMolDescriptors import CalcMolFormula
+    RDLogger.DisableLog("rdApp.*")
+    counts = dict.fromkeys(ELEMENTS, 0.0)
+    mol = Chem.MolFromSmiles(smiles)
+    if mol is not None:
+        for el, n in re.findall(r"([A-Z][a-z]?)(\d*)", CalcMolFormula(mol)):
+            if el in counts:
+                counts[el] += float(n) if n else 1.0
+    heavy = sum(v for k, v in counts.items() if k != "H")
+    dbe = (
+        counts["C"]
+        - (counts["H"] + counts["F"] + counts["Cl"] + counts["Br"] + counts["I"]) / 2.0
+        + counts["N"] / 2.0
+        + 1.0
+    )
+    vec = [np.log1p(counts[e]) / np.log(64.0) for e in ELEMENTS]
+    vec.append(np.log1p(heavy) / np.log(64.0))
+    vec.append(max(min(dbe, 40.0), 0.0) / 20.0)
+    return np.asarray(vec, dtype=np.float32)
+
+
 def drop_peaks(
     spectra: torch.Tensor,
     min_keep: float = 0.25,
@@ -422,6 +456,7 @@ class Seq2Seq(nn.Module):
         encoder_condition: bool = True,
         n_structures: int = 0,
         struct_dim: int = 256,
+        meta_dim: int = 4,
     ):
         super().__init__()
         self.maxlen = maxlen
@@ -483,7 +518,7 @@ class Seq2Seq(nn.Module):
         )
         self.prec = nn.Linear(1, d_model)
         self.meta = nn.Sequential(
-            nn.Linear(4, d_model),
+            nn.Linear(meta_dim, d_model),
             nn.GELU(),
             nn.Linear(d_model, d_model),
         )
@@ -757,6 +792,7 @@ def load_dataset(
     peak_tokens: int = DEFAULT_PEAK_TOKENS,
     fp_bits: int = 0,
     want_structure_ids: bool = False,
+    want_composition: bool = False,
     stoi: dict | None = None,
 ) -> LoadedDataset:
     import pandas as pd
@@ -817,14 +853,15 @@ def load_dataset(
         peaks.append(feats)
         peak_masks.append(pmask)
         precursors.append(precursor)
-        metadata.append(
-            metadata_vector(
-                precursor_mz,
-                float(row.neutral_mass),
-                collision_energy_mean(row.collision_energy_ev),
-                str(row.adduct),
-            )
+        vec_meta = metadata_vector(
+            precursor_mz,
+            float(row.neutral_mass),
+            collision_energy_mean(row.collision_energy_ev),
+            str(row.adduct),
         )
+        if want_composition:
+            vec_meta = np.concatenate([vec_meta, composition_features(str(row.smiles))])
+        metadata.append(vec_meta)
         adducts.append(adduct_id(row.adduct))
         instruments.append(instrument_id(row.instrument))
         encoded.append(encode_smiles(str(row.smiles), stoi, maxlen))
@@ -968,6 +1005,7 @@ def train(args) -> dict:
         peak_tokens=args.peak_tokens,
         fp_bits=args.fp_bits if args.fp_weight > 0 else 0,
         want_structure_ids=args.struct_contrast_weight > 0,
+        want_composition=args.formula_conditioning,
     )
     train_keys, val_keys = split_keys(data.keys, args.seed, args.val_fraction)
     train_key_set = set(train_keys)
@@ -1010,6 +1048,7 @@ def train(args) -> dict:
         encoder_condition=not args.no_encoder_condition,
         n_structures=data.n_structures if args.struct_contrast_weight > 0 else 0,
         struct_dim=args.struct_dim,
+        meta_dim=(4 + COMPOSITION_DIM) if args.formula_conditioning else 4,
     ).to(device)
     # Bảng embedding theo cấu trúc phải nằm ngoài weight decay và có lr riêng: nó có 126k
     # hàng mà mỗi hàng chỉ được chạm tới ~1 lần mỗi epoch, nên decay kéo các hàng hiếm về 0
@@ -1064,6 +1103,8 @@ def train(args) -> dict:
         "decoder_film": args.decoder_film,
         "condition_margin_weight": args.condition_margin_weight,
         "condition_dropout": args.condition_dropout,
+        "formula_conditioning": args.formula_conditioning,
+        "meta_dim": (4 + COMPOSITION_DIM) if args.formula_conditioning else 4,
         "use_binned_spectrum": not args.dreams_only,
         "encoder": args.encoder,
         "conv_channels": args.conv_channels,
@@ -1394,6 +1435,11 @@ def parse_args():
     ap.add_argument("--decoder-conditioning", action="store_true")
     ap.add_argument("--decoder-film", action="store_true")
     ap.add_argument("--condition-margin-weight", type=float, default=0.0)
+    ap.add_argument(
+        "--formula-conditioning",
+        action="store_true",
+        help="noi vector thanh phan nguyen to vao metadata (dieu kien roi rac)",
+    )
     ap.add_argument(
         "--condition-dropout",
         type=float,

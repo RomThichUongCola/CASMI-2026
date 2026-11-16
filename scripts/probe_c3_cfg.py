@@ -85,6 +85,7 @@ def main() -> None:
         encoder_condition=config.get("encoder_condition", True),
         n_structures=config.get("n_structures", 0),
         struct_dim=config.get("struct_dim", 256),
+        meta_dim=config.get("meta_dim", 4),
     ).to(device)
     model.load_state_dict(obj["model"])
     model.eval()
@@ -135,6 +136,16 @@ def main() -> None:
     n = b["spec"].shape[0]
     pad = data.stoi["<pad>"]
     ones = torch.ones(n, dtype=torch.bool, device=device)
+    meta_dim = config.get("meta_dim", 4)
+    logits_nf = None
+    if meta_dim > 4:
+        # metadata = [khoi luong, CE, co_CE, phan cuc | vector thanh phan ...]
+        # xoa tu cot 4 tro di => con lai dung dieu kien khoi luong, tren CUNG mot mo hinh.
+        b_nf = dict(b)
+        m2 = b["meta"].clone()
+        m2[:, 4:] = 0.0
+        b_nf["meta"] = m2
+        logits_nf = run(b_nf)
     logits_c = run(b)
     logits_u = run(b, cdrop=ones)      # bo TAT CA dieu kien
     logits_p = run(b, pdrop=ones)      # chi bo DINH, giu tien chat/khoi luong
@@ -175,6 +186,10 @@ def main() -> None:
     print(f"  CE khi xao tron dinh   : {ce_shuf:.5f}   (delta {ce_shuf - ce_c:+.5f})")
     ce_pk = float(F.cross_entropy(run(b, pdrop=ones).reshape(-1, logits_c.shape[-1]),
                                   b["target"][:, 1:].reshape(-1), ignore_index=pad))
+    if logits_nf is not None:
+        ce_nf = float(F.cross_entropy(logits_nf.reshape(-1, logits_c.shape[-1]),
+                                      b["target"][:, 1:].reshape(-1), ignore_index=pad))
+        print(f"  CE khong co CONG THUC  : {ce_nf:.5f}   (delta {ce_nf - ce_c:+.5f})")
     print(f"  CE chi bo dinh        : {ce_pk:.5f}   (delta {ce_pk - ce_c:+.5f})")
     print()
     print(f"  |logits_c - logits_u| (bo TAT CA)  : trung binh {gap_mean:.5f}  cao nhat {gap_max:.3f}")
