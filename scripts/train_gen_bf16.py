@@ -1104,6 +1104,7 @@ def train(args) -> dict:
         "condition_margin_weight": args.condition_margin_weight,
         "condition_dropout": args.condition_dropout,
         "formula_conditioning": args.formula_conditioning,
+        "train_constrain_formula": args.train_constrain_formula,
         "meta_dim": (4 + COMPOSITION_DIM) if args.formula_conditioning else 4,
         "use_binned_spectrum": not args.dreams_only,
         "encoder": args.encoder,
@@ -1206,6 +1207,20 @@ def train(args) -> dict:
                     logits, memory, memory_mask = outputs
                 else:
                     logits = outputs
+                if args.train_constrain_formula:
+                    from c3_formula_constraint import prefix_allowed_mask as _pam
+                    _m = _pam(
+                        [data.sequences[i] for i in batch_rows],
+                        {i: k for k, i in data.stoi.items()},
+                        logits.shape[-1],
+                    )
+                    _L = int(logits.shape[1])
+                    if _m.shape[1] < _L:      # chuoi ngan hon: phan du coi nhu duoc phep
+                        import numpy as _np2
+                        _pad = _np2.ones((_m.shape[0], _L - _m.shape[1], _m.shape[2]), bool)
+                        _m = _np2.concatenate([_m, _pad], axis=1)
+                    _mt = torch.as_tensor(_m[:, :_L, :], device=device)
+                    logits = logits.masked_fill(~_mt, -1e4)
                 correct_loss = F.cross_entropy(
                     logits.reshape(-1, logits.shape[-1]),
                     target[:, 1:].reshape(-1),
@@ -1435,6 +1450,11 @@ def parse_args():
     ap.add_argument("--decoder-conditioning", action="store_true")
     ap.add_argument("--decoder-film", action="store_true")
     ap.add_argument("--condition-margin-weight", type=float, default=0.0)
+    ap.add_argument(
+        "--train-constrain-formula",
+        action="store_true",
+        help="chan token vuot qua cong thuc ngay trong loss, de mo hinh hoc cach giu rang buoc",
+    )
     ap.add_argument(
         "--formula-conditioning",
         action="store_true",

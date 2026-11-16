@@ -47,13 +47,17 @@ from rdkit.Chem import rdFingerprintGenerator
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from eval_gen_class3 import adduct_id, instrument_id  # noqa: E402
+from eval_gen_class3 import adduct_id, instrument_id
+from c3_formula_constraint import parse_formula as _parse_formula
+from c3_formula_constraint import atoms_in_partial as _atoms_in_partial
+from c3_formula_constraint import token_allowed as _token_allowed  # noqa: E402
 from prepare_gen_train import normalize_adduct  # noqa: E402
 from train_gen_bf16 import (  # noqa: E402
     DEFAULT_PEAK_TOKENS,
     N_BINS,
     PEAK_DIM,
     bin_spectrum,
+    composition_features,
     make_model,
     metadata_vector,
     peak_features,
@@ -135,6 +139,7 @@ def sample_candidates(
     peaks=None,
     peak_mask=None,
     cfg_weight=1.0,
+    target_formula=None,
 ):
     """Lấy mẫu n chuỗi SMILES song song từ phân phối của decoder.
 
@@ -161,8 +166,13 @@ def sample_candidates(
         else None
     )
     encoded, condition = model.encode_condition(
-        spec, prec, metadata=meta, adduct_ids=add, instrument_ids=inst,
-        peaks=pk, peak_mask=pm,
+        spec,
+        prec,
+        metadata=meta,
+        adduct_ids=add,
+        instrument_ids=inst,
+        peaks=pk,
+        peak_mask=pm,
     )
     bias = model.decoder_bias(condition, encoded, pm)
 
@@ -170,18 +180,24 @@ def sample_candidates(
     if use_cfg:
         drop = torch.ones(1, dtype=torch.bool, device=device)
         enc_u, cond_u = model.encode_condition(
-            spec, prec, metadata=meta, adduct_ids=add, instrument_ids=inst,
-            peaks=pk, peak_mask=pm, condition_drop=drop,
+            spec,
+            prec,
+            metadata=meta,
+            adduct_ids=add,
+            instrument_ids=inst,
+            peaks=pk,
+            peak_mask=pm,
+            condition_drop=drop,
         )
         bias_u = model.decoder_bias(cond_u, enc_u, pm)
 
+    vocab_items = list(stoi.items())
+    tf = _parse_formula(target_formula) if target_formula else None
     seqs = torch.full((n, 1), bos, dtype=torch.long, device=device)
     done = torch.zeros(n, dtype=torch.bool, device=device)
     for _ in range(maxlen):
         length = seqs.shape[1]
-        hidden = model.tok(seqs) + model.pos(
-            torch.arange(length, device=device)
-        )[None]
+        hidden = model.tok(seqs) + model.pos(torch.arange(length, device=device))[None]
         if bias is not None:
             hidden = hidden + bias
         mask = torch.triu(
@@ -199,9 +215,9 @@ def sample_candidates(
             mask,
         )[:, -1]
         if use_cfg:
-            hidden_u = model.tok(seqs) + model.pos(
-                torch.arange(length, device=device)
-            )[None]
+            hidden_u = (
+                model.tok(seqs) + model.pos(torch.arange(length, device=device))[None]
+            )
             if bias_u is not None:
                 hidden_u = hidden_u + bias_u
             memory_u = (
@@ -219,6 +235,16 @@ def sample_candidates(
 
         logits[:, bos] = float("-inf")
         logits[:, pad] = float("-inf")
+        if tf is not None:
+            cur = seqs.tolist()
+            blocked = torch.zeros_like(logits, dtype=torch.bool)
+            for r, row_toks in enumerate(cur):
+                toks = [itos.get(t, "") for t in row_toks[1:]]
+                used = _atoms_in_partial(toks)
+                for tok, idx in vocab_items:
+                    if not _token_allowed(tok, used, tf):
+                        blocked[r, idx] = True
+            logits = logits.masked_fill(blocked, float("-inf"))
         scaled = logits / max(temperature, 1e-6)
         if top_k and top_k < scaled.shape[-1]:
             cutoff = torch.topk(scaled, top_k, dim=-1).values[:, -1:]
@@ -245,10 +271,17 @@ def sample_candidates(
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--checkpoint", type=Path, required=True)
-    ap.add_argument("--proxy", type=Path, default=ROOT / "artifacts/class3_proxy.parquet")
+    ap.add_argument(
+        "--proxy", type=Path, default=ROOT / "artifacts/class3_proxy.parquet"
+    )
     ap.add_argument("--samples", type=int, default=200, help="N mẫu cho mỗi truy vấn")
     ap.add_argument("--temperature", type=float, default=1.0)
     ap.add_argument("--top-k", type=int, default=0)
+    ap.add_argument(
+        "--constrain-formula",
+        action="store_true",
+        help="chan token lam vuot qua cong thuc cua truy van",
+    )
     ap.add_argument(
         "--cfg-weight",
         type=float,
@@ -259,12 +292,14 @@ def main() -> None:
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument(
-        "--force-adduct", default=None,
+        "--force-adduct",
+        default=None,
         help="ép adduct về giá trị này (dùng khi train không có cột adduct, "
-             "tránh bơm embedding adduct CHƯA TRAIN vào conditioning)",
+        "tránh bơm embedding adduct CHƯA TRAIN vào conditioning)",
     )
     ap.add_argument(
-        "--force-instrument", default=None,
+        "--force-instrument",
+        default=None,
         help="ép instrument về giá trị này (cùng lý do)",
     )
     ap.add_argument("--out", type=Path, default=ROOT / "artifacts/c3_sampler_coverage")
@@ -276,9 +311,13 @@ def main() -> None:
     stoi = config["vocab"]
     itos = {index: token for token, index in stoi.items()}
     model = make_model(
-        vocab_size=len(stoi), n_bins=N_BINS, d_model=config["d_model"],
-        layers=config["layers"], maxlen=config["maxlen"],
-        n_adducts=len(config["adducts"]), n_instruments=len(config["instruments"]),
+        vocab_size=len(stoi),
+        n_bins=N_BINS,
+        d_model=config["d_model"],
+        layers=config["layers"],
+        maxlen=config["maxlen"],
+        n_adducts=len(config["adducts"]),
+        n_instruments=len(config["instruments"]),
         embedding_dim=config.get("embedding_dim", 0),
         decoder_conditioning=config.get("decoder_conditioning", False),
         decoder_film=config.get("decoder_film", False),
@@ -292,6 +331,7 @@ def main() -> None:
         encoder_condition=config.get("encoder_condition", True),
         n_structures=config.get("n_structures", 0),
         struct_dim=config.get("struct_dim", 256),
+        meta_dim=config.get("meta_dim", 4),
     ).to(device)
     model.load_state_dict(obj["model"])
     model.eval()
@@ -324,9 +364,11 @@ def main() -> None:
             if args.force_instrument is not None
             else str(getattr(row, "instrument", "QTOF"))
         )
-        meta = metadata_vector(
-            precursor, neutral, 0.0, normalize_adduct(adduct_text)
-        )
+        meta = metadata_vector(precursor, neutral, 0.0, normalize_adduct(adduct_text))
+        if config.get("formula_conditioning"):
+            # checkpoint duoc huan luyen voi vector thanh phan noi vao metadata; thieu no thi
+            # tang Linear(18 -> d) nhan vao vector 4 chieu va chet ngay.
+            meta = np.concatenate([meta, composition_features(str(row.smiles))])
 
         pk = pm = None
         if model.peak_in is not None:
@@ -334,11 +376,24 @@ def main() -> None:
                 mz, it, n_tokens=config.get("peak_tokens", DEFAULT_PEAK_TOKENS)
             )
         generated = sample_candidates(
-            model, spectrum, prec_cond, meta, adduct_text,
-            instrument_text, stoi, itos,
-            n=args.samples, maxlen=args.maxlen, temperature=args.temperature,
-            device=device, top_k=args.top_k, generator=gen,
-            peaks=pk, peak_mask=pm, cfg_weight=args.cfg_weight,
+            model,
+            spectrum,
+            prec_cond,
+            meta,
+            adduct_text,
+            instrument_text,
+            stoi,
+            itos,
+            n=args.samples,
+            maxlen=args.maxlen,
+            temperature=args.temperature,
+            device=device,
+            top_k=args.top_k,
+            generator=gen,
+            peaks=pk,
+            peak_mask=pm,
+            cfg_weight=args.cfg_weight,
+            target_formula=(str(row.formula) if args.constrain_formula else None),
         )
 
         truth_smiles = str(row.smiles)
@@ -368,17 +423,19 @@ def main() -> None:
                     best_fm_tan = max(best_fm_tan, tan)
 
         rank = keys.index(truth_key) + 1 if truth_key in keys else None
-        rows.append(dict(
-            key14=truth_key,
-            n_generated=len(generated),
-            n_mol=n_mol,
-            n_unique_keys=len(set(keys)),
-            n_formula_match=sum(1 for f in formulas if f == truth_formula),
-            covered=int(rank is not None),
-            rank=rank,
-            best_tanimoto=round(best_tan, 4),
-            best_formula_match_tanimoto=round(best_fm_tan, 4),
-        ))
+        rows.append(
+            dict(
+                key14=truth_key,
+                n_generated=len(generated),
+                n_mol=n_mol,
+                n_unique_keys=len(set(keys)),
+                n_formula_match=sum(1 for f in formulas if f == truth_formula),
+                covered=int(rank is not None),
+                rank=rank,
+                best_tanimoto=round(best_tan, 4),
+                best_formula_match_tanimoto=round(best_fm_tan, 4),
+            )
+        )
         if (i + 1) % 5 == 0:
             print(
                 f"  {i + 1}/{len(frame)} phủ={sum(r['covered'] for r in rows)} "
