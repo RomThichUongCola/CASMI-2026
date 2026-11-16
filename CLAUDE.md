@@ -536,6 +536,18 @@ scorer that is correct on dimer adducts and discriminating across formulae; `cas
 is built to separate isomers *within* one formula and is neither. Read
 `docs/c3-edit-selector-result.md`.
 
+**The test set contains no dimer adducts.** `data/raw/test.parquet` has 1213 rows and seven
+adduct values, all monomeric (79% `[M+H]+`, 16% `[M-H]-`), while the train timsTOF subset is
+28.7% `[2M+...]` — the host filtered multimers out. So the protonated subset is the one that
+resembles the test, and every internal timsTOF measurement that mixes in dimers is measuring a
+domain the test does not have. Fixing dimer handling is still worth doing for internal
+correctness: `adduct_delta` returned `None` for the whole family until 2026-11-16, which broke
+`neutral_mass` for 14.1% of train and 28.7% of its timsTOF subset, and silently disabled
+`c3_salt_tail`, `c3_dreams_channel` and the fragment scorer on those rows. The dimer entries
+live in `MULTIMER_ADDUCTS`, deliberately **not** in `ADDUCTS`: every caller of `adduct_delta`
+computes `mz - delta` itself and would get twice the right mass, so only `neutral_mass`
+divides. But do not expect it to move the leaderboard.
+
 ### MassBank Class-3 key-disjoint holdout: measured signal
 
 The MassBank-specific vocabulary is separate from the timsTOF vocabulary above.
