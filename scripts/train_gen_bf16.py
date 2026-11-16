@@ -452,6 +452,7 @@ class Seq2Seq(nn.Module):
         peak_dim: int = PEAK_DIM,
         peak_tokens: int = DEFAULT_PEAK_TOKENS,
         fp_bits: int = 0,
+        oracle_fp_condition: bool = False,
         decoder_skip: bool = False,
         encoder_condition: bool = True,
         n_structures: int = 0,
@@ -553,6 +554,14 @@ class Seq2Seq(nn.Module):
         self.align_mem = nn.Linear(d_model, d_model)
         self.align_smi = nn.Linear(d_model, d_model)
         self.fp_head = nn.Linear(d_model, fp_bits) if fp_bits > 0 else None
+        # Dieu kien ORACLE: cho decoder cross-attend vao CHINH dau van tay cua cau truc dung,
+        # thay cho memory cua pho. Day la phep do co che, khong phai mo hinh de nop: no tra loi
+        # "decoder CO dung duoc dieu kien khong" tach khoi "encoder co trich duoc cau truc khong".
+        # Dung dau van tay chu khong dung vector hoc duoc la co chu y: vector hoc duoc se bi hoc
+        # thuoc tung cau truc va thang gia.
+        self.fp_cond = (
+            nn.Linear(fp_bits, d_model) if (oracle_fp_condition and fp_bits > 0) else None
+        )
         # Vì sao có skip: giữa encoder và decoder KHÔNG có đường tắt nào — mọi thông tin phổ
         # phải đi qua cross-attention, và decoder học cách bỏ qua nó. residual bên trong các
         # khối transformer không giúp gì cho việc này. Skip cộng thẳng memory đã gộp vào
@@ -577,6 +586,7 @@ class Seq2Seq(nn.Module):
         peak_mask=None,
         condition_drop=None,
         peak_drop=None,
+        oracle_fp=None,
     ):
         condition = self.prec(precursor[:, None])
         if metadata is not None:
@@ -611,7 +621,7 @@ class Seq2Seq(nn.Module):
             if peak_mask is not None:
                 key_mask = ~(peak_mask > 0.5)
             encoded = self.enc(encoder_input, src_key_padding_mask=key_mask)
-            return encoded, condition
+            return self._condition_memory(encoded, oracle_fp), condition
         if self.use_binned_spectrum:
             if spectrum is None:
                 raise ValueError("binned spectrum is required")
@@ -633,7 +643,13 @@ class Seq2Seq(nn.Module):
                 raise ValueError("DreaMS-only mode requires spectrum embeddings")
             encoder_input = condition.unsqueeze(1)
         encoded = self.enc(encoder_input)
-        return encoded, condition
+        return self._condition_memory(encoded, oracle_fp), condition
+
+    def _condition_memory(self, encoded, oracle_fp):
+        # Thay memory cua pho bang memory tu dau van tay cau truc dung (che do oracle).
+        if self.fp_cond is None or oracle_fp is None:
+            return encoded
+        return self.fp_cond(oracle_fp).unsqueeze(1)
 
     def decoder_bias(self, condition, memory=None, peak_mask=None):
         """Bias cộng thẳng vào hidden của decoder: điều kiện + (tuỳ chọn) memory đã gộp."""
@@ -674,6 +690,7 @@ class Seq2Seq(nn.Module):
         return_memory=False,
         condition_drop=None,
         peak_drop=None,
+        oracle_fp=None,
     ):
         batch_size, target_len = target.shape
         encoded, condition = self.encode_condition(
@@ -687,6 +704,7 @@ class Seq2Seq(nn.Module):
             peak_mask=peak_mask,
             condition_drop=condition_drop,
             peak_drop=peak_drop,
+            oracle_fp=oracle_fp,
         )
         positions = torch.arange(target_len, device=target.device)
         hidden = self.tok(target) + self.pos(positions)[None]
@@ -1003,7 +1021,8 @@ def train(args) -> dict:
         args.limit,
         embeddings_path=Path(args.embeddings) if args.embeddings else None,
         peak_tokens=args.peak_tokens,
-        fp_bits=args.fp_bits if args.fp_weight > 0 else 0,
+        fp_bits=args.fp_bits if (args.fp_weight > 0 or args.oracle_fp_condition) else 0,
+        oracle_fp_condition=args.oracle_fp_condition,
         want_structure_ids=args.struct_contrast_weight > 0,
         want_composition=args.formula_conditioning,
     )
@@ -1043,7 +1062,8 @@ def train(args) -> dict:
         conv_channels=args.conv_channels,
         peak_dim=PEAK_DIM,
         peak_tokens=args.peak_tokens,
-        fp_bits=args.fp_bits if args.fp_weight > 0 else 0,
+        fp_bits=args.fp_bits if (args.fp_weight > 0 or args.oracle_fp_condition) else 0,
+        oracle_fp_condition=args.oracle_fp_condition,
         decoder_skip=args.decoder_skip,
         encoder_condition=not args.no_encoder_condition,
         n_structures=data.n_structures if args.struct_contrast_weight > 0 else 0,
@@ -1112,7 +1132,8 @@ def train(args) -> dict:
         "peak_dim": PEAK_DIM,
         "peak_tokens": args.peak_tokens,
         "align_weight": args.align_weight,
-        "fp_bits": args.fp_bits if args.fp_weight > 0 else 0,
+        "fp_bits": args.fp_bits if (args.fp_weight > 0 or args.oracle_fp_condition) else 0,
+        "oracle_fp_condition": bool(args.oracle_fp_condition),
         "decoder_skip": args.decoder_skip,
         "encoder_condition": not args.no_encoder_condition,
         "n_structures": data.n_structures if args.struct_contrast_weight > 0 else 0,
@@ -1188,8 +1209,14 @@ def train(args) -> dict:
                 want_memory = (
                     args.align_weight > 0
                     or args.fp_weight > 0
+                    or args.oracle_fp_condition
                     or args.struct_contrast_weight > 0
                 )
+                _oracle_fp = None
+                if args.oracle_fp_condition and data.fingerprints is not None:
+                    _oracle_fp = torch.as_tensor(
+                        data.fingerprints[batch_rows], dtype=torch.float32, device=device
+                    )
                 outputs = model(
                     spec,
                     prec,
@@ -1202,6 +1229,7 @@ def train(args) -> dict:
                     peak_mask=pm,
                     return_memory=want_memory,
                     condition_drop=cdrop,
+                    oracle_fp=_oracle_fp,
                 )
                 if want_memory:
                     logits, memory, memory_mask = outputs
@@ -1410,6 +1438,11 @@ def parse_args():
     )
     ap.add_argument("--conv-channels", type=int, default=128)
     ap.add_argument("--peak-tokens", type=int, default=DEFAULT_PEAK_TOKENS)
+    ap.add_argument(
+        "--oracle-fp-condition",
+        action="store_true",
+        help="cho decoder cross-attend vao dau van tay CAU TRUC DUNG thay cho memory pho; phep do co che, khong dung de nop",
+    )
     ap.add_argument(
         "--fp-weight", type=float, default=0.0,
         help="trọng số dự đoán vân tay Morgan từ memory; 0 = tắt",
