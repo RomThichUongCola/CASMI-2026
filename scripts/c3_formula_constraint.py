@@ -90,6 +90,11 @@ def feasible_mask(vocab_items, used: dict[str, int], target: dict[str, int],
     return torch.as_tensor(ok, device=device)
 
 
+def is_complete(used: dict, target: dict) -> bool:
+    """Da ghep du tung nguyen to theo cong thuc dich chua."""
+    return all(used.get(el, 0) >= n for el, n in target.items())
+
+
 def prefix_allowed_mask(sequences, itos, vocab_size):
     """Mat na [B, L, V] cho huan luyen co rang buoc.
 
@@ -131,4 +136,11 @@ def prefix_allowed_mask(sequences, itos, vocab_size):
             for tok, idx in elem_idx:
                 el = _TWO.get(tok, _ORGANIC.get(tok))
                 mask[r, t, idx] = used.get(el, 0) + 1 <= target.get(el, 0)
+            # chi duoc ket thuc khi da ghep du cong thuc; neu khong, dung som la duong re
+            # nhat de khong vi pham, va mo hinh se khong bao gio hoc cach hoan thanh.
+            eos_idx = itos.get("<eos>")
+            end_idx = itos.get("</s>")
+            for cand in (eos_idx, end_idx):
+                if cand is not None:
+                    mask[r, t, cand] = is_complete(used, target)
     return mask

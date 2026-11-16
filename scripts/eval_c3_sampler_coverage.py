@@ -50,7 +50,8 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from eval_gen_class3 import adduct_id, instrument_id
 from c3_formula_constraint import parse_formula as _parse_formula
 from c3_formula_constraint import atoms_in_partial as _atoms_in_partial
-from c3_formula_constraint import token_allowed as _token_allowed  # noqa: E402
+from c3_formula_constraint import token_allowed as _token_allowed
+from c3_formula_constraint import is_complete as _is_complete  # noqa: E402
 from prepare_gen_train import normalize_adduct  # noqa: E402
 from train_gen_bf16 import (  # noqa: E402
     DEFAULT_PEAK_TOKENS,
@@ -192,6 +193,7 @@ def sample_candidates(
         bias_u = model.decoder_bias(cond_u, enc_u, pm)
 
     vocab_items = list(stoi.items())
+    eos_id = eos
     tf = _parse_formula(target_formula) if target_formula else None
     seqs = torch.full((n, 1), bos, dtype=torch.long, device=device)
     done = torch.zeros(n, dtype=torch.bool, device=device)
@@ -241,9 +243,14 @@ def sample_candidates(
             for r, row_toks in enumerate(cur):
                 toks = [itos.get(t, "") for t in row_toks[1:]]
                 used = _atoms_in_partial(toks)
+                done_now = _is_complete(used, tf)
                 for tok, idx in vocab_items:
                     if not _token_allowed(tok, used, tf):
                         blocked[r, idx] = True
+                if not done_now:      # chua du cong thuc thi khong duoc ket thuc
+                    for cand in (eos_id, stoi.get("</s>")):
+                        if cand is not None:
+                            blocked[r, cand] = True
             logits = logits.masked_fill(blocked, float("-inf"))
         scaled = logits / max(temperature, 1e-6)
         if top_k and top_k < scaled.shape[-1]:

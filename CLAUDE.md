@@ -485,6 +485,57 @@ the exact runtime arguments. Read `docs/c3-runtime-expanded.md` and
 `kaggle/overlays/c3_runtime_expanded.py` before changing its parent count,
 vocabulary, gate, or submission contract.
 
+### Class-3 edit selector: falsification passes, no signal exists (CLOSED)
+
+The edit channel was reframed as a **selection** problem in `docs/c3-edit-selector.md`. Both
+checks are now measured, and the first passes while the second fails.
+
+The falsification check required counting, among the hits, how many queries have more than one
+candidate. The per-query lists were already stored: `generated_top25` in the
+`timstof_fragment_editing_adapter_*_top200_seed*.json` artifacts holds every candidate with
+SMILES, score, support and steps. Only 1 of 41 hits (seed 0) and 1 of 32 (seed 2) had a single
+candidate; the median hit sits inside 17-28 candidates and the perfect-selector ceiling is
+`0.2135` against `0.0968` on seed 0. There is a real set to choose from.
+
+No available feature ranks it. Delta MRR@25 against the current order, three splits:
+
+| feature | seed 0 | seed 1 | seed 2 |
+|---|---:|---:|---:|
+| `support` descending | +0.0118 | -0.0109 | -0.0162 |
+| absolute mass error ascending | -0.0158 | -0.0035 | -0.0130 |
+| Tanimoto to parent descending | -0.0176 | -0.0042 | -0.0215 |
+| `steps` ascending | 0.0000 | 0.0000 | 0.0000 |
+| spectral score (MetFrag-lite), protonated | +0.0214 | +0.0024 | **-0.0375** |
+
+The pre-registered gate needed the same sign on seeds 1 and 2; nothing clears it. `steps` is a
+no-op, not a measurement, because candidates in one list almost always share a step count. The
+spectral row is broken out by adduct because `casmi.frag_rescore._carriers` has no branch for
+`[2M+Na]+`, `[2M+H]+` or `[2M-H]-`, and those are 93/177 of seed-0 spectra; even restricted to
+protonated spectra the sign flips at seed 2. The headroom is large and the spectral score makes
+it *worse* there, so the gap is not a missing scorer.
+
+Two instrument faults found while measuring, both worth remembering.
+
+`fragment_levels` calls a `njit(cache=True)` kernel. Run as `python scripts/x.py` with the
+**repository root** absent from `sys.path`, numba cannot reload the cached module,
+`fragment_levels` returns `None` for every candidate, every score becomes `None`, the sort
+becomes a no-op, and the selector reports `delta = 0.0000` — which reads exactly like "no
+effect". The first run produced that number. `scripts/eval_c3_edit_selector.py` now inserts both
+the root and `src/`, and warns loudly when every query has zero spread.
+
+`scripts/build_timstof_holdout_keys.py` takes `pd.unique(subset["key"])` from a key-sorted
+parquet and cuts `[:192]`, so all 192 queries are the alphabetically-first keys (`AAA…`) while
+the gallery is uniform A-Z. Sorting candidates by InChIKey string therefore promotes the truth
+to rank 1 in 38/41 hits and lifts MRR `0.0968 -> 0.2057` against a `0.2135` ceiling — a large
+apparent discovery that is pure split artefact. Any selector keyed on lexicographic InChIKey
+order will win falsely here. Because the key is a hash the query set is still a random chemical
+sample, so the fault damages *selection* experiments, not *rate* estimates.
+
+Do not build an LTR selector on these features. The prerequisite for returning is a spectral
+scorer that is correct on dimer adducts and discriminating across formulae; `casmi.frag_rescore`
+is built to separate isomers *within* one formula and is neither. Read
+`docs/c3-edit-selector-result.md`.
+
 ### MassBank Class-3 key-disjoint holdout: measured signal
 
 The MassBank-specific vocabulary is separate from the timsTOF vocabulary above.

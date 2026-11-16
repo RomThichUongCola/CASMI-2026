@@ -2,6 +2,9 @@
 
 Ngày 2026-11-16. Viết sau bốn can thiệp âm liên tiếp lên bộ sinh spectrum→SMILES.
 
+> **KẾT QUẢ (cùng ngày):** phép kiểm phá bác ĐẠT, phép kiểm tín hiệu TRƯỢT — nhánh đã đóng.
+> Đọc `docs/c3-edit-selector-result.md` trước khi làm tiếp bất cứ điều gì trong tài liệu này.
+
 ## Vì sao đổi cách đặt bài toán
 
 Cả bốn can thiệp (điều kiện hoá bằng công thức, CFG, ràng buộc công thức lúc suy luận, ràng

@@ -303,3 +303,25 @@ ref 58377399 | 08:50Z | PENDING (QUEUED tu 08:49Z) | kernel nguynhucng/casmi26-l
      2. Day la co che CHI XAO HANG 2-25 dau tien chuyen duoc thanh diem, du chi 0,001.
         No KHONG doi hang 1 (holdout: 0 lan doi leader tren 136 danh sach).
      3. Tran CONG KHAI hien tai = 0,488. Bon doi dan dau (0,527-0,541) khong public.
+
+================================================================================
+2026-11-16 — quét LAM quanh 0.35 (ngày reset 17:00Z 15/11, hạn mức mới)
+Nen: nguynhucng/casmi26-l4-lam035 = 0.492 (ref 58377399), tai lap dung con so
+cong khai cua mathleteutd. Base tai lai tu Kaggle de chac chan byte-for-byte:
+artifacts/pull-l4-lam035/, va patch duy nhat la dong _n1c(LAM=0.35, TAU=0.6).
+Builder: scripts/build_lam_sweep.py (khang dinh neo xuat hien dung MOT lan).
+
+ref 58424763 | 09:2xZ | PENDING | nguynhucng/casmi26-l4-lam40 v1
+  LAM 0.35 -> 0.40.
+ref 58424803 | 09:2xZ | PENDING | nguynhucng/casmi26-l4-lam30 v1
+  LAM 0.35 -> 0.30.
+Cho chay: casmi26-l4-lam45 (LAM 0.45), casmi26-l4-tau70 (TAU 0.6 -> 0.7, LAM 0.35).
+
+Ghi chu do luong:
+  - Log commit run cua lam30: "[n1c] LAM=0.3 ... changed lists 0, top1 changed 0" —
+    dung, vi commit run chi co 12 phan tu that, con lai la placeholder. Phep xao
+    that chi chay o scoring rerun. Khong duoc doc dong nay nhu ket qua.
+  - APEX extlib overlay: 0 library matches tren visible -> inert o commit run.
+  - Quet offline holdout 400 (scripts/eval_n1c_sweep.py, 11 phut): toan bo luoi
+    TAU x min_peaks x tap adduct o LAM=0.35 roi vao +0.0016..+0.0021, 5-8 tot
+    hon / 5-9 xau di => DUOI do phan giai, holdout khong chon duoc bien the.
