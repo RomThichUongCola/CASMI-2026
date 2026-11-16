@@ -314,7 +314,12 @@ This settles the question the six interventions left open and rules out the whol
 better encoder cannot help a decoder that ignores structure even when it is exact. The only
 remaining Class-3 route is a decoder whose dependence on structure is structural rather than
 learned — a copy/edit decoder over a retrieved parent, where each output token is either copied
-from the parent or emitted. Reproduce with `scripts/probe_c3_oracle_fp.py`; the flag is
+from the parent or emitted. A 12-epoch run on 256 val rows moves the three numbers to 0.62581 / 0.60563 / 0.62938, so the
+gap is **-0.02018** -- conditioning on the correct answer is very slightly *worse* than none,
+and never approaches the gate. `fp_cond.weight` moves `max|dW| = 0.122` against an initial
+`max|0.039|`, so the layer trains and the null is not a dead layer.
+
+Reproduce with `scripts/probe_c3_oracle_fp.py`; the flag is
 `--oracle-fp-condition` and the gate is 0.20 nats. Read `docs/c3-edit-selector-result.md` for the
 ranking half of the same wall.
 
