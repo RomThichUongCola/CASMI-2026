@@ -121,3 +121,27 @@ thức*.
 
 Tái lập: `.venv/bin/python scripts/eval_c3_edit_selector.py --report <artifact> --out <json>`.
 Kết quả ở `artifacts/c3_edit_selector_seed{0,1,2}.json`.
+
+## Số bước của đáp án: mọi ca trúng đều là MỘT phép sửa
+
+Đếm `steps` và `method` của ứng viên trùng đáp án trong ba split:
+
+| split | ca trúng | một bước | hai bước | cách `fragment` |
+|---|---:|---:|---:|---:|
+| seed 0 | 41 | **41** | 0 | 40 |
+| seed 1 | 19 | **18** | 1 | 18 |
+| seed 2 | 32 | **32** | 0 | 31 |
+
+Đây là dữ kiện thiết kế quan trọng nhất còn lại, và nó giải thích vì sao copy/edit decoder
+token-level thất bại: nó được tự do chép từ bất kỳ vị trí nào trên cả phân tử, trong khi cấu
+trúc thật của đáp án là "**thay đúng một nhóm thế ở đúng một ngữ cảnh gắn**".
+
+Hệ quả cho mô hình: không gian đầu ra không phải chuỗi SMILES, mà là một lựa chọn rời rạc
+`(ngữ cảnh gắn, nhóm thế)` trong từ vựng đã khai mỏ. Đó là bài toán phân loại trên ~10³ lớp chứ
+không phải sinh trên ~10²⁰ chuỗi, và nhãn dương có thật: khoảng 21% truy vấn có đáp án đạt được
+bằng đúng một phép thay như vậy, tức hàng nghìn mẫu dương trên tập huấn luyện 30k — khác hẳn 92
+mẫu dương mà chín họ đặc trưng thủ công phải làm việc với.
+
+Khác biệt so với kênh từ vựng hiện có: kênh đó LIỆT KÊ mọi phép sửa rồi cần một bộ chọn; mô hình
+dự đoán phép sửa phát ra phân phối xác suất trên chính không gian đó, nên thứ tự ứng viên là
+đầu ra chứ không phải bước sau.
