@@ -200,6 +200,32 @@ repairs worth remembering: a parquet slice rebuilds the vocabulary and silently 
 20000 and truncates before any features are built); and `tail -22` on the probe output hides
 the four CE lines that carry the verdict.
 
+### Class-3 generator: formula conditioning also fails to help (CLOSED)
+
+Third condition offered to the model, after mass (used, ridge probe 0.1333) and the spectrum
+(used in a direction that does not predict structure). `--formula-conditioning` appends a
+14-wide composition vector — twelve element counts, heavy-atom count, double-bond equivalents —
+to the metadata, so the model gets exact composition rather than a single scalar mass. On 30k
+timsTOF spectra with real adducts, 12 epochs, probed at six checkpoints:
+
+| epoch | CE_uncond - CE_cond | CE without formula - CE | CE without peaks - CE |
+|---|---|---|---|
+| 1 | -0.00523 | -0.00056 | +0.00596 |
+| 2 | -0.01036 | -0.00044 | -0.00037 |
+| 4 | -0.00293 | +0.00037 | -0.00053 |
+| 6 | -0.00099 | +0.00022 | -0.00101 |
+| 8 | -0.00394 | +0.00077 | -0.00344 |
+| 12 | -0.00194 | -0.00052 | -0.00062 |
+
+The formula delta oscillates around zero (-0.0006 to +0.0008) with no trend, and so does the
+peak delta. Reading the epoch 4 and 8 points as "formula turns useful, peaks turn harmful" was
+over-reading two consecutive checkpoints; epoch 12 reversed both. Two points are not a trend.
+
+What never changes sign is `CE_uncond < CE_cond`, at all six checkpoints across 12 epochs. A
+richer discrete condition does not rescue conditioning, which strengthens the conclusion: this
+is not a poverty-of-signal problem but the objective driving the model to the unconditional
+distribution.
+
 MIST (coleygroup/MIST, MIT, explicitly permitted by the host in discussion 757307) was also
 tried and does not transfer. `mist_msg_noaug.ckpt` predicts 4096-bit Morgan fingerprints from
 spectra, not SMILES. On the 31-case proxy, 29 queries are runnable and 2 are dropped because
