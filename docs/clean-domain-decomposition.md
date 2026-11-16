@@ -25,7 +25,26 @@ Bể chỉ 30k cấu trúc, nên cửa sổ khối lượng chỉ còn ~10 ứng
 tức cửa sổ dày hơn khoảng 10 lần. Phép đo này nói "phổ có sức phân biệt", không nói "xếp hạng
 trong bể thật đã đủ tốt". Và nó dùng chính phổ của cấu trúc, cùng tiền xử lý, nên là self-test.
 
-## Chỗ mất điểm thật, theo holdout đã có
+## Số −0,15 của lớp trộn là ảo ảnh — đã kiểm và bác
+
+`overlay_effect` so `final` với `prefusion`, mà `prefusion` là nguồn bị rò rỉ nặng nhất. Kiểm
+trực tiếp trên `per_molecule.csv`, tách theo tập sạch 15 phân tử:
+
+| | tất cả 400 | 15 dòng sạch | 385 dòng rò rỉ |
+|---|---:|---:|---:|
+| `prefusion` | 0,9560 | **0,4611** | 0,9753 |
+| `final` | 0,8052 | **0,7356** | 0,8079 |
+
+Trên tập sạch, lớp trộn **tốt hơn 9/15 và tệ hơn 1/15** so với `prefusion`, và nâng MRR
+0,4611 -> 0,7356. Nói cách khác: lớp trộn không hề vứt bỏ giá trị; nó đang *không tin* một nguồn
+mà trên dữ liệu sạch chỉ đáng 0,46. Con số −0,15 xuất hiện vì `prefusion` đạt 0,98 nhờ chứa sẵn
+cấu trúc đánh giá.
+
+Hệ quả: **không có bằng chứng nào cho thấy lớp hợp nhất là chỗ mất điểm.** Chẩn đoán nêu ở lượt
+trước là sai và đã bị chính phép kiểm này bác. Lưu ý 15 phân tử là quá ít để kết luận, nhưng
+hướng thì rõ và cơ chế thì giải thích được.
+
+## Ghi chú cũ (đã bị bác ở trên)
 
 `holdout_diag_400/report.json` — dù rò rỉ — vẫn chứa một con số đáng chú ý:
 
