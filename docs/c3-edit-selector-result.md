@@ -31,15 +31,25 @@ Không đặc trưng nào qua được. Delta MRR@25 so với thứ tự hiện 
 | Tanimoto tới parent giảm dần | −0,0176 | −0,0042 | −0,0215 |
 | `steps` tăng dần | 0,0000 | 0,0000 | 0,0000 |
 | **điểm phổ (MetFrag-lite), nhóm proton hoá** | **+0,0214** | **+0,0024** | **−0,0375** |
-| điểm phổ, toàn bộ | +0,0114 | +0,0015 | −0,0247 |
+| điểm phổ, toàn bộ | +0,0129 | +0,0017 | −0,0219 |
+| điểm phổ, nhóm nhị phân (sau khi vá carrier) | +0,0045 | +0,0007 | −0,0013 |
+
+Bản vá carrier nhị phân (`[2M+Na]+` v.v. trong `frag_rescore.CARRIERS`) đưa nhóm nhị phân từ
+chỗ chấm ra 0,0 hoặc hằng số lên mức có phân biệt, và dịch delta từ +0,0016/+0,0004/−0,0079
+thành +0,0045/+0,0007/−0,0013. Nó không đổi kết luận: seed 2 vẫn âm, và nhóm proton hoá —
+nhóm duy nhất giống bộ test — không nhúc nhích.
 
 `steps` bằng 0 tuyệt đối vì mọi ứng viên trong một danh sách gần như luôn cùng số bước, nên nó
 là no-op chứ không phải một phép đo.
 
 Nhóm proton hoá được tách riêng vì bộ chấm `casmi.frag_rescore` chỉ được kiểm định trên adduct
-proton hoá: `_carriers` không có nhánh cho `[2M+Na]+`, `[2M+H]+`, `[2M-H]-`, mà đó là **93/177**
-phổ seed 0. Trên các phổ đó bộ chấm chiếu sai khối lượng và mọi đỉnh trượt. Kể cả khi đã tách
-đúng nhóm, tín hiệu vẫn đổi dấu ở seed 2.
+proton hoá: `_carriers` ban đầu không có nhánh cho `[2M+Na]+`, `[2M+H]+`, `[2M-H]-`, mà đó là
+**93/177** phổ seed 0. Đã vá, nhưng kể cả khi tách đúng nhóm, tín hiệu vẫn đổi dấu ở seed 2.
+
+Lưu ý phạm vi: bộ test thật **không có** adduct nhị phân. Đo trên `data/raw/test.parquet`:
+1213 dòng, 7 giá trị adduct, toàn đơn phân tử (79% `[M+H]+`, 16% `[M-H]-`), trong khi tập
+timsTOF của train có 28,7% nhị phân. Nên **nhóm proton hoá mới là nhóm giống bộ test**, và vá
+adduct nhị phân là sửa tính đúng đắn cho đo lường nội bộ, không phải một cải thiện LB.
 
 Điều đáng chú ý nhất: **trần rất lớn** (seed 2: 0,1087 → 0,1893) nhưng điểm phổ lại *làm giảm*
 MRR ở đó. Khoảng trống không phải chỗ thiếu phương pháp chấm, mà là chỗ niềm tin vào thứ tự

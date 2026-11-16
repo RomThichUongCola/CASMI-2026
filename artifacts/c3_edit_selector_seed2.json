@@ -4,9 +4,9 @@
   "all": {
    "n": 169,
    "baseline_mrr": 0.10866,
-   "fragment_mrr": 0.083944,
+   "fragment_mrr": 0.086799,
    "oracle_mrr": 0.189349,
-   "delta": -0.024716
+   "delta": -0.02186
   },
   "proton": {
    "n": 96,
@@ -18,9 +18,9 @@
   "dimer/other": {
    "n": 73,
    "baseline_mrr": 0.079306,
-   "fragment_mrr": 0.071373,
+   "fragment_mrr": 0.077984,
    "oracle_mrr": 0.150685,
-   "delta": -0.007932
+   "delta": -0.001321
   }
  },
  "discriminating": {
@@ -32,11 +32,11 @@
    "delta": -0.042832
   },
   "dimer/other": {
-   "n": 36,
-   "baseline_mrr": 0.054333,
-   "fragment_mrr": 0.042877,
-   "oracle_mrr": 0.166667,
-   "delta": -0.011455
+   "n": 47,
+   "baseline_mrr": 0.041617,
+   "fragment_mrr": 0.028926,
+   "oracle_mrr": 0.12766,
+   "delta": -0.012691
   }
  },
  "per_query": [
@@ -74,7 +74,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": 2,
    "frag_rank": 3,
-   "score_spread": 0.011856
+   "score_spread": 0.093256
   },
   {
    "key": "AAMYHNUXYNLQJB",
@@ -164,7 +164,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 6.4e-05
+   "score_spread": 0.012669
   },
   {
    "key": "ABAPKHZBFOLIAK",
@@ -182,7 +182,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.071854
   },
   {
    "key": "ABCUQPUBNFWBIP",
@@ -227,7 +227,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.002752
+   "score_spread": 0.002605
   },
   {
    "key": "ABJKBOUXYQQKHF",
@@ -236,7 +236,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.034359
   },
   {
    "key": "ABKWKBDTVXRGBT",
@@ -362,7 +362,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.132242
+   "score_spread": 0.236546
   },
   {
    "key": "ACCYVPOSZYCNET",
@@ -407,7 +407,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.003946
+   "score_spread": 0.173313
   },
   {
    "key": "ACJSJEGLHCNBIH",
@@ -506,7 +506,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.056876
+   "score_spread": 0.113429
   },
   {
    "key": "ADFWNXRHVJRHFL",
@@ -524,7 +524,7 @@
    "adduct": "[2M+CH2O2-H]-",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.119427
+   "score_spread": 0.034321
   },
   {
    "key": "ADPRDFGJFUPSOG",
@@ -614,7 +614,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.00602
+   "score_spread": 0.006554
   },
   {
    "key": "AELZHTSSZYOPFJ",
@@ -632,7 +632,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.101633
+   "score_spread": 0.151092
   },
   {
    "key": "AERVEPZASZQDFA",
@@ -641,7 +641,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.011918
+   "score_spread": 0.119932
   },
   {
    "key": "AEUDERUKJSPYNO",
@@ -686,7 +686,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.00037
   },
   {
    "key": "AEYLWGVNKBOTFL",
@@ -722,7 +722,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000547
+   "score_spread": 0.001064
   },
   {
    "key": "AFCFRQPILRCKEW",
@@ -776,7 +776,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.003929
+   "score_spread": 0.046208
   },
   {
    "key": "AFLRPVGGASYYKB",
@@ -911,7 +911,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.020124
   },
   {
    "key": "AGNSLZSBZWAAMF",
@@ -947,7 +947,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000548
+   "score_spread": 0.10972
   },
   {
    "key": "AGXQVCFBYYQANF",
@@ -1072,8 +1072,8 @@
    "n": 25,
    "adduct": "[2M+Na]+",
    "base_rank": 16,
-   "frag_rank": 13,
-   "score_spread": 0.007603
+   "frag_rank": 7,
+   "score_spread": 0.02495
   },
   {
    "key": "AIBRWMIDHXEICP",
@@ -1109,7 +1109,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000108
+   "score_spread": 0.000107
   },
   {
    "key": "AILDDGXOZZHOBE",
@@ -1145,7 +1145,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 2.1e-05
   },
   {
    "key": "AIOKRSWKYOOUQZ",
@@ -1163,7 +1163,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.016043
   },
   {
    "key": "AIXTWSOXLKDTMR",
@@ -1208,7 +1208,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000855
+   "score_spread": 0.164401
   },
   {
    "key": "AJGNLWFVCQZJTJ",
@@ -1262,7 +1262,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000841
+   "score_spread": 0.001688
   },
   {
    "key": "AJWWGDJZGGPMBZ",
@@ -1289,7 +1289,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.002292
+   "score_spread": 0.136002
   },
   {
    "key": "AKFKXJNPUNNKEX",
@@ -1387,8 +1387,8 @@
    "n": 25,
    "adduct": "[2M+Na]+",
    "base_rank": 10,
-   "frag_rank": 2,
-   "score_spread": 0.008291
+   "frag_rank": 4,
+   "score_spread": 0.08629
   },
   {
    "key": "AKUIGOZANPAVSG",
@@ -1397,7 +1397,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0054
+   "score_spread": 0.097265
   },
   {
    "key": "ALESFESXAHERDH",
@@ -1406,7 +1406,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.092056
   },
   {
    "key": "ALGDTRILMVRFSZ",
@@ -1432,8 +1432,8 @@
    "n": 9,
    "adduct": "[2M+Na]+",
    "base_rank": 2,
-   "frag_rank": 3,
-   "score_spread": 3.9e-05
+   "frag_rank": 1,
+   "score_spread": 6.5e-05
   },
   {
    "key": "ALWQIRFEGADZFL",
@@ -1442,7 +1442,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.000125
   },
   {
    "key": "AMAKHEKGUATMKY",
@@ -1550,7 +1550,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.009894
   },
   {
    "key": "ANDLQSVBQQOWOR",

@@ -4,9 +4,9 @@
   "all": {
    "n": 169,
    "baseline_mrr": 0.052924,
-   "fragment_mrr": 0.054455,
+   "fragment_mrr": 0.054595,
    "oracle_mrr": 0.112426,
-   "delta": 0.001531
+   "delta": 0.001672
   },
   "proton": {
    "n": 92,
@@ -18,9 +18,9 @@
   "dimer/other": {
    "n": 77,
    "baseline_mrr": 0.018187,
-   "fragment_mrr": 0.01862,
+   "fragment_mrr": 0.01893,
    "oracle_mrr": 0.051948,
-   "delta": 0.000433
+   "delta": 0.000742
   }
  },
  "discriminating": {
@@ -32,11 +32,11 @@
    "delta": 0.002652
   },
   "dimer/other": {
-   "n": 40,
-   "baseline_mrr": 0.029167,
-   "fragment_mrr": 0.03,
-   "oracle_mrr": 0.05,
-   "delta": 0.000833
+   "n": 50,
+   "baseline_mrr": 0.02619,
+   "fragment_mrr": 0.027333,
+   "oracle_mrr": 0.06,
+   "delta": 0.001143
   }
  },
  "per_query": [
@@ -74,7 +74,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.007707
+   "score_spread": 0.012845
   },
   {
    "key": "AAFGIBIGPAEOCJ",
@@ -182,7 +182,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.019056
   },
   {
    "key": "AAZHLGCMBFXKMT",
@@ -281,7 +281,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.036834
+   "score_spread": 0.024658
   },
   {
    "key": "ABODJXDKPIPVLI",
@@ -290,7 +290,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.002168
+   "score_spread": 0.171424
   },
   {
    "key": "ABOZEBBRDMXUOR",
@@ -317,7 +317,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.003065
+   "score_spread": 0.001166
   },
   {
    "key": "ABVWBNHAKXCVBZ",
@@ -335,7 +335,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.001012
   },
   {
    "key": "ABYANYMIZDPJPV",
@@ -550,8 +550,8 @@
    "n": 21,
    "adduct": "[2M+Na]+",
    "base_rank": 7,
-   "frag_rank": 7,
-   "score_spread": 0.0
+   "frag_rank": 6,
+   "score_spread": 0.023328
   },
   {
    "key": "AEAOUJFCCFBTQO",
@@ -605,7 +605,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000203
+   "score_spread": 0.000237
   },
   {
    "key": "AEKBXZVMMRIDTN",
@@ -614,7 +614,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.00602
+   "score_spread": 0.006554
   },
   {
    "key": "AELPXJGIUYRSTL",
@@ -686,7 +686,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 6.7e-05
+   "score_spread": 0.111833
   },
   {
    "key": "AFAKZWWHSQCHIA",
@@ -695,7 +695,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000311
+   "score_spread": 0.148837
   },
   {
    "key": "AFBLGMNLRZHYHR",
@@ -830,7 +830,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000672
+   "score_spread": 0.106537
   },
   {
    "key": "AGGVFGCXRWLKPI",
@@ -839,7 +839,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.001123
+   "score_spread": 0.0043
   },
   {
    "key": "AGIMOUQRDZNOEB",
@@ -848,7 +848,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000833
+   "score_spread": 0.140121
   },
   {
    "key": "AGLMSXHTTUWGMJ",
@@ -1064,7 +1064,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000143
+   "score_spread": 0.00012
   },
   {
    "key": "AIJIFSMZNWFGMH",
@@ -1073,7 +1073,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.016084
   },
   {
    "key": "AILBOZABANPSRQ",
@@ -1379,7 +1379,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.000505
+   "score_spread": 0.012298
   },
   {
    "key": "ALJMQIAWVAAWOB",
@@ -1424,7 +1424,7 @@
    "adduct": "[2M+Na]+",
    "base_rank": null,
    "frag_rank": null,
-   "score_spread": 0.0
+   "score_spread": 0.501605
   },
   {
    "key": "ALYVSVFEADWAGP",
