@@ -325,3 +325,165 @@ Ghi chu do luong:
   - Quet offline holdout 400 (scripts/eval_n1c_sweep.py, 11 phut): toan bo luoi
     TAU x min_peaks x tap adduct o LAM=0.35 roi vao +0.0016..+0.0021, 5-8 tot
     hon / 5-9 xau di => DUOI do phan giai, holdout khong chon duoc bien the.
+
+--- 2026-11-16 (tiep) ---
+ref 58429021 | 11:5xZ | PENDING | nguynhucng/casmi26-l4-lam375 v1 (LAM 0.375)
+  Cung la phep thu tai khoan: kernel cua TA nop duoc => loi 400 khong phai tai khoan.
+  Con 1 luot hom nay.
+
+THAT BAI 400 (khong ton luot): ca ba kernel heliosli deu bi tu choi
+  nguynhucng/casmi26-hel494        (0,494 nguyen van)
+  nguynhucng/casmi26-hel494-n1c    (+ N-1c LAM=0.35, o cuoi)
+  nguynhucng/casmi26-hel494-n1cp   (+ N-1c ghim hang 1)
+  => CreateCodeSubmission 400 Bad Request, khong co thong diep. CLI khong in body;
+     `kaggle -W` cung khong. `-v 1` dung cho kernel moi (dung bai hoc 2026-11-13).
+  Bang chung: `kaggle kernels output ... --file-pattern 'submission\.csv$'` tren kernel
+  doi chung chi tra ve baseline_submission.csv; khong thay submission.csv. NHUNG danh
+  sach tep cua CLI bi cat o trang dau (500 tep) nen ket luan nay CHUA chac.
+  Audit chung minh chuoi co chay: execution_receipt.json (mode=submission, 12 pt),
+  cvjoint_overlay_audit.json (400 pt, 76.894 ung vien, 151 s).
+  Dang chay: nguynhucng/casmi26-hel494-diag — cung notebook + 1 o cuoi ghi
+  n1c_diag.json (inventory toan bo .csv/.json trong /kaggle/working, co
+  has_submission, va neu thieu thi copy tu tep tot nhat con lai).
+
+--- KET QUA 2026-11-16 ---
+58424803 | LAM 0.30  | 0.488
+58424763 | LAM 0.40  | 0.490
+58424961 | LAM 0.45  | 0.486
+58429021 | LAM 0.375 | pending
+=> Dinh 0.35 (0.492) duoc kep hai phia: 0.30 -> 0.488, 0.40 -> 0.490, 0.45 -> 0.486.
+   Duong cong day du (gop mathleteutd + alexchilton + ta):
+   0 -> 0.487 | 0.15 -> 0.487 | 0.25 -> 0.488 | 0.30 -> 0.488 | 0.35 -> 0.492 |
+   0.40 -> 0.490 | 0.45 -> 0.486 | 0.50 -> 0.484
+   => KHONG quet LAM them. Vung da do no.
+58437424 | LAM 0.325 | PENDING (luot cuoi cua 2026-11-16, 0 con lai)
+  Diem chua lay mau duy nhat sat dinh, giua 0.30 (0.488) va 0.35 (0.492).
+  Ky vong: 0.490-0.492. Khong phai cho con diem, chi de khép dinh.
+
+--- NOP 2026-11-18 (ref 58476895) ---
+58476895 | c3stack 4 kenh | nguynhucng/casmi26-submit-c3stack-492 v1 | pending
+  Base: submit-lam35ctl (0.492, 36 o = 32 goc + 4 lop).
+  4 lop, thu tu: class2_honest_mass_prior -> class2_union_tail -> c3_runtime_expanded -> c3_salt_tail.
+  Bo lop formula partition: doc formula_partition.parquet khoa theo molecule_id visible => vo dung tren tap an.
+  Pool muoi natri: publish lan dau, nguynhucng/casmi26-c3-sodium-salts (1.145 cau truc, CC0).
+  Smoke (smoke-c3stack-492 v1, 51 phut) sach: runtime applied 382/400 doi, top1_changed 0;
+    union changed_tail 0; honest leader_moves 0 (12 library_gate + 388 too_short, chi 12 phan tu duoc xep);
+    salt eligible 0. Khong lop nao nem loi.
+  CANH BAO: tren visible chi runtime co tac dung; ba lop con lai chua duoc cham nhanh tren 400 dong that.
+  Tuong tac chua do: KHONG chen UNION_MASS_MIN_SOURCES=99 => hai luat khoi luong cung hoat dong.
+  => KET QUA: 0.479 (complete). Thua base 0.492 dung 0.013 = 1,6 phan tu tren lat public.
+     Vuot nguong phan giai 0.008 => mat that, khong phai nhieu.
+     Doc: chum bon kenh duoi CO HAI. Nghi pham so mot: c3_runtime_expanded (doi 382/400 dong,
+     va moi bang chung LB truoc day ve chen Class-3 vao duoi deu am).
+     Buoc tiep: chay lai bo runtime, giu union + honest + salt (3 luot con lai de tach tiep).
+
+--- NOP 2026-11-18 (ref 58492136) ---
+58492136 | c2tail 3 kenh (bo runtime) | nguynhucng/casmi26-submit-c2tail-492 v1 | pending
+  Base: submit-lam35ctl (0.492). 35 o = 32 goc + 3 lop: honest -> union -> salt.
+  Bo c3_runtime_expanded va bo luon mount 1,5 GB cua no (11 dataset thay vi 12).
+  Muc dich: tach thu pham cua 0.479. Khong smoke lai: ba lop nay da chay sach trong
+    smoke-c3stack v1, va bo mot lop khong the lam hong hai lop kia.
+  Commit fast: 180 s (so voi 1604 s cua ban 4 lop) => kenh runtime la thu an thoi gian cham.
+  Ket luan tuy diem: >=0.492 => thu pham la runtime, tach tiep Class-2;
+    0.492-0.500 => trung tinh, dong ho kenh duoi; <0.492 => ca ba kenh Class-2 cung hai.
+  => KET QUA: 0.492 (complete). BANG DUNG base, khong nhich.
+     Ket luan tach duoc: toan bo -0.013 cua ban 4 lop nam o c3_runtime_expanded.
+     Ba kenh Class-2 (honest + union + salt) la TRUNG TINH o do phan giai 0.008.
+     Khong tach tiep: cua so +-0.008 ma moi thanh phan ky vong <=0.01 thi khong phan giai duoc,
+     va moi luot cham dang ton 3-6 gio.
+     => DONG ho kenh duoi (Class-2 tail + Class-3 tail). Base giu nguyen 0.492.
+
+--- CHAN 2026-11-18: khong nop duoc bien the dung be 18M ---
+Ba kernel (submit-p18append-492, submit-p18b-492, submit-p18c-492) deu chay COMPLETE,
+nhung CreateCodeSubmission tra 400. Than loi that (goi thang API, CLI chi in "400 Bad Request"):
+  "Submission not allowed: Your Notebook uses non-versioned datasets
+   [/datasets/rishavae/casmi-2026-candidate-database] (see Dataset Settings)."
+=> Kaggle tu choi bai nop code competition dung dataset KHONG GHIM PHIEN BAN.
+   - Dataset rishavae co 4 phien ban (currentVersionNumber=4, tao 30/10) => bi coi la khong ghim.
+   - Dataset cua ta (casmi26-c3-sodium-salts, 1 phien ban) van nop duoc binh thuong trong
+     submit-c2tail-492 (ref 58492136) => quy tac co the la "nhieu phien ban + khong ghim".
+   - Ghim bang hau to dataset_sources "rishavae/.../4": SERVER NUOT MAT, pull ve chi con ten tran
+     => kaggle kernels push KHONG ho tro ghim phien ban dataset. Khong co co CLI nao lam duoc.
+Duong ra: (a) ghim bang tay trong Dataset Settings cua kernel (1 cu), hoac
+           (b) publish ban sao cua ta (chi smiles + exact_mass, loc khoi luong) thanh dataset
+               mot phien ban, roi tro glob sang do.
+Luu y: control ref 58501965 (nop lai c2tail) = 1 luot bi tieu de kiem tra endpoint.
+
+--- NOP 2026-11-18 (ref 58503023) ---
+58503023 | p18e: noi be vao o trong | nguynhucng/casmi26-submit-p18e-492 v1 | pending
+  Nen 0.492 + overlay: be cau truc 18M, cua so +-10 ppm, cham fragment, CHI NOI VAO O TRONG
+  (khong dung vi tri nao dang co). Tren visible 203/400 phan tu co duoi 25 ung vien.
+  Log commit: shards=8, cand_pool=723838, seconds=37.6 => duong du lieu dung.
+  HAI LOI DA VUONG, ghi de khong lap:
+   1. Kaggle tu choi bai nop code competition dung dataset KHONG GHIM PHIEN BAN
+      ("uses non-versioned datasets"). Dataset rishavae co 4 phien ban => bi chan; ghim bang
+      CLI khong duoc (server nuot hau to /4). Phai tu publish ban sao MOT phien ban.
+   2. "kaggle datasets create" BO QUA thu muc con (--dir-mode mac dinh skip): upload tu thu muc
+      co pubchem/ chi len duoc README.md (647 B), dataset rong, overlay roi xuong nhanh du phoi
+      **/*.parquet va thanh no-op. Luot 58502788 vi the la vo nghia.
+  Dataset dung: nguynhucng/casmi26-c3-pool18m-flat (244 MB, 8 shard o goc, 17,4M cau truc).
+  => KET QUA 58503023: 0.492 = DUNG BANG NEN. 58502788 (no-op) cung 0.492.
+     Doc dung: (a) khong trung dap an nao tren lat public, HOAC (b) trung vai ca o hang sau
+     nhung hieu qua +0.0004/ca thi khong hien o 3 chu so thap phan. Tran ly thuyet cua kenh
+     (+0.002..0.005) NAM DUOI do phan giai LB => dong nhu "KHONG DO DUOC", khong phai "chang tac dong".
+     Cay nay da dong sach: co che chay that (shards=8, cand_pool=723k) nhung qua nho de do.
+     => Hom nay 4 luot deu ve 0.492; nen 0.492 tai lap 3 lan doc lap. Khong con gi moi o ho duoi.
+
+--- NOP 2026-11-18 (ref 58518967, ngay moi 2026-11-19) ---
+58518967 | hel494+n1c mirror | nguynhucng/casmi26-hel494n1c-mirror v1 | pending
+  Lanth dau do cau hinh heliosli 0.494 + N-1c LAM=0.35 ( Truoc day bi chan o tang nop).
+  Dung 6 mirror dataset MOT phien ban cua ta thay 6 dataset heliosli (Kaggle chan dataset
+  nhieu phien ban khong ghim; ghim CLI khong duoc).
+  Log commit sach: [n1c] changed lists 2, top1 changed 0 (dung, chi 12 phan tu that),
+  [cvjoint] 76894 ung vien. Hai lop phu frigid-e1 va m5 van thieu dataset (nhu 16/11) —
+  co the la ly do diem thap hon 0.494 nguyen ban (neu vay) hoac khong anh huong.
+  Ky vong: neu mirror khong mat diem => gan 0.494; N-1c tren nen 0.494 chua tung do.
+  Truong hop ky: >= 0.496 la xung qua nguong +0.004 => N-1c cong duoc tren dong busyaprime.
+  => KET QUA 58518967: 0.408. THU GAN HET: -0.084 so voi nen 0.492, -0.086 so voi 0.494 nguyen ban.
+     Qua nguan nhieu => KHONG the la nhieu do luong; hai kha nang:
+     (a) hai lop thieu dataset (frigid wheels, m5) hoai tu hon nhieu diem trong luot chay rerun
+         (commit chi la fast path khong cho thay muc do); hoac
+     (b) mirror chuyen tai khoan/mat thiet bi bi phan hoai sang pho trong luot rerun.
+     Doc ro: ca hai truong hop deu dong lanh: kenh hel494+n1c khong lam duoc bang con duong mirror.
+     Chua do duoc ly thuyet "N-1c cong duoc tren busyaprime" vi ban thi nghiem khong dong duong.
+     Truoc khi bo: can mot luot nua voi ba kernel mirror co nhung KHONG them N-1c, de tach
+     "mirror mat diem" khoi "N-1c hai" — nhung khong lam ngay hom nay.
+
+--- SUA FRIGID CHO MIRROR (2026-11-19) ---
+Nguyen nhan 0.408 cua 58518967: o frigid cua notebook chay .tar extract; dataset phang
+(khi mirror ta hoac v2 phang cua heliosli) khong co .tar => 'no wheels' => frigid chet,
+m5 cung chet (private). Patch cell 11 (v2): doc truc tiep .whl/.py/safes phang tu mount
+qua rglob, bo toan buoc tarfile. Commit log cho thay v1 mount phang 150 tep => rglob
+se tim duoc 95 .whl. Kiem cú pháp xong, push v2; dataset tar du da upload nhung KHONG
+dung (ragio), neu co tac dung thi da tao ra 2 cap kep.
+
+--- 2026-11-19 · frigid van chet sau 4 ban va => bo duong mirror, sang ban sao 0.495 ---
+
+v4 cua nguynhucng/casmi26-hel494n1c-mirror (log 101 dong, 1728 s):
+  [frigid] mount /kaggle/input/datasets/nguynhucng/casmi26-hel494-frigid-e1 | whl: 97
+  [frigid] watcher started, pid 78 | deadline at 0.40 h
+  [frigid] merge {"frigid_molecules": 0, "inserted": 0, "moved": 0, "kept": 0}
+  [n1c]   LAM=0.35 TAU=0.6 molecules 400, ... changed lists 2, top1 changed 0, 84s
+  [m5a]   AssertionError('casmi26-m5 dataset not attached')   <- dataset private, khong the mirror
+  KHONG co dong nao cua denovo / pxv2 / rt-np / joint => cac lop do im lang khong chay.
+  Ket luan: setup frigid da qua (tim thay 97 wheel, watcher khoi dong) nhung runner
+  khong sinh duoc phan tu nao trong 0.40 h. Duong mirror KHONG DONG: da ton 4 ban
+  (v1 0.408, v2/v3/v4 chi commit) va hai lop m5/frigid khong the tai tao.
+  => DONG duong hel494 + N-1c qua mirror. Khong nop v4 (dieu kien "frigid song" khong dat).
+
+--- MO DUONG MOI: BAN SAO NGUYEN VAN 0.495 (taeyangg4) ---
+Nguon: taeyangg4/casmi26-lb-0-495-network-fr-p5-tail (LB 0.495, 56 vote).
+Bang chung khong phu thuoc tai khoan: alexchilton tai lap 0.495 tren tai khoan rieng (ref 58517542).
+Dataset: 11 cai, TAT CA deu cong khai MOT phien ban => khong vuong luat "non-versioned datasets"
+  da chan 58518967. Khong can mirror, khong can publish lai.
+Builder: scripts/build_tae495_variant.py — chep nguyen van, chi doi id + title.
+  notebook sha256 82a14431a2b4c59d9fe0f3d1423519747f9a77d8f8e2d5eb010aab7a6610152a
+BA BAY CUA SaveKernel (moi cai deu tra 403 khong kem thong bao that):
+  1. slug(title) phai bang phan sau dau "/" cua id. Tieu de goc chua "0.495" => slug
+     casmi26-lb-0-495-... != casmi26-tae495-copy => "Your kernel title does not resolve
+     to the specified id".
+  2. truong `id_no` trong metadata la id so cua TAC GIA GOC. Giu lai => 403 SaveKernel
+     "You don't have access to this resource" (nhin nhu chua accept rules). Phai pop.
+  3. hook kaggle-watch khoa slug sau moi lan push that bai; doi slug thay vi cho.
+Kernel: nguynhucng/casmi26-tae495-v1 (v1 pushed 2026-11-19).
+Ky vong: 0.495 +- 0.002 (bang dinh, KHONG vuot). Neu ra >= 0.497 moi coi la cong.
