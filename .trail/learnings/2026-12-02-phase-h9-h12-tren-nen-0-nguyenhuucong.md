@@ -3,7 +3,7 @@ title: "Phase H9-H12 tren nen 0.515: khoa 100% Positive Ranks 1..3, chi phau thu
 author: Nguyenhuucong
 date: 2026-12-02
 branch: main
-cost: { minutes: 147, tokens: 550553 }
+cost: { minutes: 224, tokens: 1298261 }
 id: l-ead02568
 scope: repo
 status: active
@@ -54,6 +54,18 @@ Ngày 02/12/2026 đã xác định cách đọc tiến độ nghiên cứu do ph
 - Title/preview/status phiên nằm ở `~/.gemini/antigravity-cli/conversation_summaries.db` (bảng conversation_summaries, có cột workspace_uris để lọc theo repo, status CASCADE_RUN_STATUS_RUNNING/IDLE).
 - Kernel Antigravity build nằm thẳng trong kaggle/ của repo (ví dụ kaggle/phase-h13-0515-poslk3-negglacier4ens/) — đọc notebook + kernel-metadata.json là đủ biết thiết kế.
 - Antigravity được người dùng chỉ đạo ghi phase vào bộ nhớ chung .trail/learnings/ để phiên khác nối tiếp được.
+- **`Phase H12` (`59248356`, `scripts/phase_h12_overlay.py`) đạt LB `0.506`** (so với `H11 = 0.512` ở `alpha_neg = 0.30` và gốc `0.515`): nguyên nhân duy nhất là tăng `alpha_neg` gấp 5× lên `1.50`, làm `1.50 * z_score` xóa sạch `sub_inv_rk` (`1.0`) và đảo nhầm Rank 1 Negative của `0.515` ở các ca biên độ thấp (`Δs < 0.03`, Hit@1 thực chỉ `17%`).
+- **`Phase H13` v3 (`scripts/phase_h13_overlay.py`, `scripts/build_phase_h13_notebook.py`)**:
+  - Giữ **khóa 100% Positive Mode Ranks 1..3** (`pos_lock_k = 3`, `alpha_pos = 0.10`).
+  - Hạ **`alpha_neg = 0.35`** (đúng ngưỡng `0.30` đã thắng `+0.007` ở `H11`).
+  - Dùng **4-Model `Neg-GLACIER v1+v2+v3+v4` Ensemble** + **Margin Gate `neg_rk1_margin = 0.10`** trên Rank 1 Negative (chỉ cho phép đảo Rank 1 Negative khi `Δs ≥ 0.10`, nơi Tầng 5 Calibration đạt `81.8%` Hit@1!).
+- **`CopyEdit-v3-DeltaFormula`** (`scripts/train_c3_copyedit_v3_deltaformula.py`, `14.89M` params, `521,894` cặp analog thật từ `198,431` phân tử, Exact Atom-Count Delta `[ΔC, ΔH, ΔN, ΔO, ΔF, ΔCl, ΔBr, ΔS, ΔP]` với `15%` dropout, `clamp(min=1e-5)` + `clip_grad_norm=0.5` + `lr=3.0e-4` chống spike, `Best val_CE = 0.1373`, upload tại `nguynhucng/casmi26-c3-copyedit-v3-deltaformula-ckpt`) tạo đột phá lớn cho **Class 3**:
+- **Benchmark đơn lẻ 0% leak (`scripts/eval_c3_copyedit_gen_suite.py`, `N=128×5` trên 37 ca `c3_pure_denovo_not_in_pc` bị hụt)**:
+  - `CopyEdit-v2` đơn lẻ (`ΔMass-only`): `valid 87.4%`, `exact_mass_ok 4.95%`, `novel 96.8%`, **Recall = `11/37 (29.7%)`** (Easy `4/5 80%`, Medium `7/18 38.9%`, Hard `0/14 0%`).
+  - `CopyEdit-v3` đơn lẻ (`ΔMass-only`, `df=False`): `valid 90.2%`, `exact_mass_ok 6.17%`, **Recall = `11/37 (29.7%)`** (Medium `8/18 44.4%`).
+  - **`CopyEdit-v3` đơn lẻ (`with ΔFormula`, `df=True`)**: `valid 83.9%`, **`exact_mass_ok = 35.89%` (gấp 7.25× `v2`!)**, **`novel = 98.2%`**, **`Recall = 21/37 (56.8%!)`** (Easy **`4/5 80.0%`**, Medium **`15/18 83.3%`**, Hard **`2/14 14.3%`**) — nâng trần `pure de-novo C3` từ `40.3% → 74.2%`!
+  - **Paired Bootstrap `v3` vs `v2`**: **`ΔRecall = +27.0%`, `95% CI = [+10.8%, +43.2%]`, `p = 0.0000`, `W/T/L = 11/25/1`**!
+Ngày 02/12/2026, khi phân tích điểm yếu CopyEdit-v3: phân tích đầu tiên (của tôi) dựa trên benchmark oracle tier (Hard 2/14, mass_ok 35.9%) và đề xuất #1 là "mở rộng parent gallery bằng thư viện cấu trúc công khai (COCONUT/PubChemLite/LOTUS/ChEBI)". Đề xuất đó là NGÕ CỤT, đúng như người dùng đoán: repo đã đo sẵn timsTOF chỉ trùng 0.3% PubChemLite, edit-channel candidates 0.01% PubChemLite, 0% COCONUT — gallery mở rộng thêm cấu trúc mà gần như không phân tử nào gần về cấu trúc với truy vấn timsTOF, nên ceiling không nhích. Nguyên nhân sai phương pháp: đo trên tier đã được cấp parent tốt (oracle) nên thấy "generator là nút thắt", trong khi chuỗi thật (non-oracle: formula → parent retrieval → generation) có nút thắt ở khâu truy hồi parent (mean max_Tan=0.244, chỉ 2/37 đạt ≥0.55 — đo bởi eval_c3_copyedit_nonoracle.py của phiên Antigravity). Bài học: luôn tách chuỗi end-to-end thật thành từng khâu và đo từng khâu TRƯỚC khi chọn đòn bẩy; benchmark có điều kiện oracle chỉ chẩn đoán được khâu cuối.
 
 ## Tried and ruled out
 - `Phase H5 (0.454)`, `H6 (0.451)`, `H8 (0.453)`: mở khóa `mol_lib_max < 0.85` và thay Rank 1..3 bằng ML meta-ranker -> mất nặng `library_max` `[0.45, 0.85)` và `aprior` + Parent Spectrum Reranking.
@@ -66,6 +78,8 @@ Ngày 02/12/2026 đã xác định cách đọc tiến độ nghiên cứu do ph
 - Header "+0.03708 của H10": nhầm — đó là con số OOF của H8; H10 thật +0.01795.
 - **Hướng A1 (`scripts/bench_c3_analog_edit_gen.py`)**: Same-mass isomer edits từ Top-20 base candidates chỉ cứu `+2/37` vì Top-20 cùng khối lượng có `median Tanimoto = 0.278` (`0/37 ≥ 0.70`).
 - **Hướng A2 (`scripts/bench_c3_crossmass_edit_gen.py`)**: Cross-mass 1-step SMARTS edits chỉ cứu `+2/37` dù `25/37` (`68%`) ca bị hụt có analog khác khối lượng `Tanimoto ≥ 0.50` (`median = 0.586`) — vì phần lớn ca Class 3 là đổi nguyên cụm R-group / nhiều bước.
+- "Mở rộng gallery parent bằng thư viện cấu trúc công khai" — bác bằng số đo sẵn có (timsTOF ∩ PubChemLite 0.3%; COCONUT 0%). Gallery không cứu được query anchor kém.
+- "Train parent khó hơn vì train quá dễ" — bác bằng đo phân bố Tanimoto của NN trong train: NN1 median 0.557 (47% Hard), NN3 median 0.472 (80% Hard). Train đã khó sẵn.
 
 ## Watch out
 - Cache offline Clean 50/25/25 chạy trên nền `0.512` (chưa có Parent Spectrum Reranking của `0.515`), nên không được tin điểm tổng offline nếu điểm tăng đến từ việc đảo Rank 1 Positive Mode.
@@ -94,3 +108,10 @@ In the code: gnps_novel parquet ở artifacts/datasets/gnps_novel/; MANIFEST.md 
 3. sqlite3 có sẵn trên máy; python hệ thống bị cấm — dùng .venv/bin/python khi cần xử lý SQLite phức tạp.
 
 In the code: conversation id phiên đang chạy là e3b9d6e8-17d1-4312-9c48-f36f74845d27 (title "Giải Pháp Leo Top Prize", repo github.com/romkhonglun/CASMI-2026).
+- Trong `CopyEditV3.decode_step`, BẮT BUỘC dùng `.clamp(min=1e-5)` (không dùng `1e-7`) + `clip_grad_norm_(0.5)` + `lr <= 3.5e-4` để tránh gradient spike ở Pointer-Generator.
+- Bước tiếp theo để đưa `CopyEdit-v3` vào submission ngày mai (`Phase H14`): chạy kiểm chứng **Non-Oracle (Predicted-FP analogs + Predicted-Formula / Top-3 ΔFormula khớp ΔMass ± 15 ppm) + Forward-MS2 Rerank (`Neg-GLACIER v1–v4` / `Mol2Spec-v2`)** ở Ranks 4..25 trên đủ 400 phân tử Clean 50/25/25 (Tầng 3 & Tầng 5).
+1. Khi hai phân tích mâu thuẫn về đòn bẩy, bên nào có phép đo non-oracle thắng bên chỉ có oracle-tier.
+2. Dự đoán "2/37 → 12-18/37" của Neon cần cổng: trần oracle chỉ có 23/37 đạt Tan≥0.55 (mean max 0.538), và truy hồi phổ đã đo trước đây (DreaMS/adapter) chỉ ~0.185-0.29 — phải đo mean max_Tan của phương án truy hồi mới trước khi tin.
+3. Gate_Spec thật sự được implement ở train_c3_copyedit_v2.py:680 (Ep1 +0.0965 → Ep3 +0.0061); v3 train loop đánh rơi instrument này — đừng nói "gate chỉ là docstring".
+
+In the code: eval_c3_copyedit_nonoracle.py (mới, untracked) chứa phép tách chuỗi; kết quả: formula top-1 24/37 (64.9%), non-oracle analogs mean max_Tan 0.244, non-oracle end-to-end 2/37 vs oracle 21/37.
