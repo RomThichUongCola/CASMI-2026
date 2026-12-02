@@ -3,7 +3,7 @@ title: "Phase H9-H12 tren nen 0.515: khoa 100% Positive Ranks 1..3, chi phau thu
 author: Nguyenhuucong
 date: 2026-12-02
 branch: main
-cost: { minutes: 135, tokens: 365053 }
+cost: { minutes: 147, tokens: 550553 }
 id: l-ead02568
 scope: repo
 status: active
@@ -11,6 +11,7 @@ src: agent
 touches:
   - artifacts/h9h10_diagnosis/gemini_prompt.md
   - data/external/MANIFEST.md
+  - artifacts/datasets/gnps_novel/gnps_novel_spectra.parquet
 ---
 
 ## Decided
@@ -47,6 +48,12 @@ Ngày 02/12/2026 đã tải/phân tích/xoá 3 nguồn theo yêu cầu "hữu í
 - GNPS library (985.492 phổ CSV 1,1GB): 67.175 key, 96% trùng train; NOVEL = 2.642 key / 21.540 phổ (18.297 POS + 3.243 NEG, gồm 5.652 phổ [M+Na]+ novel). Đã tách novel ra artifacts/datasets/gnps_novel/gnps_novel_spectra.parquet (976KB) rồi xoá CSV gốc + 665MB parts MGF dở dang.
 - MassSpecGym (231.104 phổ TSV 262MB, tải từ HuggingFace): 28.929 key, 99,2% trùng train, chỉ 231 key novel. Đã xoá.
 - NPLIB1 (10.709 phổ pkl 112MB, md5 2b1d3c6f... xác thực trước khi xoá): 8.553 key, chỉ 39 key novel. NIST-quarantine (832 spectrum ID trùng GNPS-NIST14-MATCHES) vẫn đứng. Đã xoá.
+Ngày 02/12/2026 đã xác định cách đọc tiến độ nghiên cứu do phiên Antigravity (Gemini CLI "Giải Pháp Leo Top Prize", workspace CASMI-2026) ghi lại, phục vụ vai trò orchestrator giữa các coding agent:
+- Lệnh người dùng gõ trong phiên Antigravity nằm ở `~/.gemini/antigravity-cli/history.jsonl` — mỗi dòng JSON có timestamp, workspace, conversationId, display; đây là nguồn đọc được NGAY và đủ để dựng timeline chỉ đạo.
+- Hội thoại đầy đủ nằm ở `~/.gemini/antigravity-cli/conversations/<conv-id>.db` (SQLite, bảng `steps`, `step_payload` là protobuf nhị phân KHÔNG nén zlib/gzip/lzma — chỉ trích được bằng grep ASCII/UTF-8 regex, không decode trọn được).
+- Title/preview/status phiên nằm ở `~/.gemini/antigravity-cli/conversation_summaries.db` (bảng conversation_summaries, có cột workspace_uris để lọc theo repo, status CASCADE_RUN_STATUS_RUNNING/IDLE).
+- Kernel Antigravity build nằm thẳng trong kaggle/ của repo (ví dụ kaggle/phase-h13-0515-poslk3-negglacier4ens/) — đọc notebook + kernel-metadata.json là đủ biết thiết kế.
+- Antigravity được người dùng chỉ đạo ghi phase vào bộ nhớ chung .trail/learnings/ để phiên khác nối tiếp được.
 
 ## Tried and ruled out
 - `Phase H5 (0.454)`, `H6 (0.451)`, `H8 (0.453)`: mở khóa `mol_lib_max < 0.85` và thay Rank 1..3 bằng ML meta-ranker -> mất nặng `library_max` `[0.45, 0.85)` và `aprior` + Parent Spectrum Reranking.
@@ -82,3 +89,8 @@ In the code: phán quyết đầy đủ ở artifacts/h9h10_diagnosis/gemini_ver
 4. Công cụ: regex r'InChI=1S/(.{14})' BẮT SAI — InChI bắt đầu bằng formula, key nằm sau đoạn chem. Dùng cột InChIKey_smiles của GNPS CSV, không parse từ INCHI.
 
 In the code: gnps_novel parquet ở artifacts/datasets/gnps_novel/; MANIFEST.md đã ghi đủ md5/sha để tái tải khi cần.
+1. step_payload là protobuf: dùng grep -aoE '[ -~]{30,}' hoặc regex UTF-8 có dấu tiếng Việt để trích, đừng mất thời gian giải nén.
+2. Check API Kaggle trước khi tin "có điểm X": phiên Antigravity 02/12 nhận lệnh "có điểm H12 rồi submit H13" nhưng API vẫn trả H12 pending — xác nhận điểm bằng API, không tin lời nói trong phiên.
+3. sqlite3 có sẵn trên máy; python hệ thống bị cấm — dùng .venv/bin/python khi cần xử lý SQLite phức tạp.
+
+In the code: conversation id phiên đang chạy là e3b9d6e8-17d1-4312-9c48-f36f74845d27 (title "Giải Pháp Leo Top Prize", repo github.com/romkhonglun/CASMI-2026).
