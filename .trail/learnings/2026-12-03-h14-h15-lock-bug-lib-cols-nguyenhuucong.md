@@ -3,7 +3,7 @@ title: "H14/H15 lock bug: lib_cols filter read nonexistent columns — always ve
 author: Nguyenhuucong
 date: 2026-12-03
 branch: main
-cost: { minutes: 120, tokens: 602247 }
+cost: { minutes: 441, tokens: 12838956 }
 id: l-f3d47da9
 scope: repo
 status: active
@@ -66,3 +66,7 @@ In the code: /tmp/ff_test/gemini_session.js (launchPersistentContext + poll /tmp
 5. `.mount_cc_*` trong /tmp thuộc app cc-switch đang chạy — KHÔNG xoá khi dọn /tmp.
 
 In the code: /tmp/ff_test/ — chrome_profile (login nguyenhuucong410), ask_gemini_cdp.js, inspect_chat.js, click_send.js, google_cookies_chrome.json (145 cookies fixed), q1.txt (đã trả lời — đánh giá 3 hướng), q2.txt (đang retry). Launch: flatpak run --command=/app/extra/chrome com.google.Chrome --no-sandbox --remote-debugging-port=9222 --user-data-dir=/tmp/ff_test/chrome_profile. Node: ~/.pixi/envs/nodejs/bin/node.
+
+Trần 4/37 chỉ tính cho bucket ±0.5 Da quanh khối lượng GT. Bucket rộng hơn (±1 Da) có thể trần cao hơn nhưng vẫn cần cosine vượt 0.55 trong bucket, mà cosine test đã tệ (rank median 322). Nhánh chỉ đáng quay lại nếu có nguồn ứng viên mới (ví dụ: sinh cấu trúc từ công thức + phổ fingerprint predictor) — tức là quay về kênh retrieval-plus-edit hoặc formula-conditioned pretrained generator, không phải sửa MB-CMAR.
+
+In the code: scripts/train_c3_crossmass_blind.py (repo, có flag --tan-floor mới); Vast /workspace/mb_cmar_v1 (v4+corpus), /workspace/mb_cmar_v2, /workspace/mb_cmar_v3, /workspace/zero_check.py, /workspace/spearman_check.py, /workspace/bucket_eval.py, /workspace/bucket_diag.py; 37-ca benchmark: artifacts/c3_crossmass_bench/missed37.parquet.
