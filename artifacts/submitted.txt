@@ -487,3 +487,53 @@ BA BAY CUA SaveKernel (moi cai deu tra 403 khong kem thong bao that):
   3. hook kaggle-watch khoa slug sau moi lan push that bai; doi slug thay vi cho.
 Kernel: nguynhucng/casmi26-tae495-v1 (v1 pushed 2026-11-19).
 Ky vong: 0.495 +- 0.002 (bang dinh, KHONG vuot). Neu ra >= 0.497 moi coi la cong.
+
+--- NOP 2026-11-19 (ref 58542560) ---
+58542560 | ban sao nguyen van 0.495 | nguynhucng/casmi26-tae495-v1 v1 | pending
+  Chep nguyen van taeyangg4/casmi26-lb-0-495-network-fr-p5-tail; chi doi id + title
+  (va bo id_no). notebook sha256 82a14431...6610152a.
+  Commit run (367 s) la FAST COMMIT: "unique dummy SMILES written cleanly; scoring rerun
+  runs full pipeline" => commit chi kiem dinh dang; diem den tu luot cham.
+  Audit trong commit:
+    [n035net]  status "fast commit: original bytes kept"; L1-1.1.0 arm D lock1 lambda 0.35
+    [apex-extlib] 322741 pho tham chieu, 0 library matches tren 12 phan tu visible
+    [fr3to25]  dry run only, w=3.0 keep=2, 1 model 767942 params
+    [p5tail]   self-test passed, 12 molecules, 104 new rows, inserted 49 (13 vao hang 4-10)
+  CAU HOI DA DAT TRUOC: dinh cong khai 0.495 co tai lap duoc tren tai khoan nay khong.
+  Ky vong 0.495 +- 0.002. Day la GIU VI TRI o dinh, khong phai diem moi.
+  Nguong coi la CONG: >= 0.497.
+  => KET QUA 58542560: 0.495. TAI LAP DUNG DINH CONG KHAI, khong lech mot phan tram nghin.
+     +0.003 so voi nen 0.492 cua ta (58503023). NAM TRONG KHOANG +-0.002 => dung nguyen du doan.
+     Day la bang nhau voi dinh, KHONG phai vuot. Nguong +0.004 khong dat.
+     Y nghia that: (a) ta co mot ban 0.495 doc lap lam final submission thu 2;
+     (b) chep nguyen van la con duong TAI LAP dang tin — 1 luot, 0 ban va, dung so diem;
+     (c) moi thu ta them vao tu day phai la thu dinh cong khai CHUA co.
+
+--- NOP 2026-11-23 (ref 58783963) ---
+58783963 | 0.505 NIST-clean | nguynhucng/casmi26-0505-nistclean-v1 v2 | pending
+  Base: goodpjw2008/enveda-casmi-stack-npx-e180x-1-1-lb-0-505 (public 0.505).
+  Patch: index-preserving NIST provenance filter in Cell 26 (_apex_extlib_overlay).
+  Commit log verified: dropped 117 NIST-tagged rows, kept 198,464 rows (index aligned);
+  [npx] train=8000 auc=1.0 np_examples_median_p=1.0; [e180x] tier_a=209849 tier_b=26418.
+--- H16 v1 2026-12-03 (ref 59293714) ---
+59293714 | 0.511 | nguynhucng/casmi26-h16-0516-posglacier-negglacier-c3 v1 | 2026-12-04 COMPLETE
+  Base: Phase H13 v4 (LB 0.516, ref 59264101).
+  Stage 2: 3-Model Pos-GLACIER ensemble 0.40v1+0.30v2+0.30v3 (Tier-4 +0.0266,
+  Margin Gate 88.6% H@1) with FIXED library_max lock (H14/H15 lib_cols bug).
+  Stage 3: FormulaRerankerNet blend (Top-2 31/37) + H14 C3 CopyEdit-v3 tail.
+  Fast-commit self-test PASSED (n_err=0). Runtime dataset v18 (formula_reranker in casmi/).
+  2 submissions remaining today after this.
+  VERDICT 04/12: 0.511 = -0.005 vs nen H13 v4. Lock-fix chi tra lai ~0.003
+  (H15 no-lock -0.008 -> H16 locked -0.005); Pos surgery chua hang 1 van
+  MAT DIEM THUAN. FormulaRerankerNet blend khong the khac biet duong
+  (changed_leaders=0 trong audit). Ca H14/H15/H16 deu duoi nen -> CHON.
+
+--- H14 v1 2026-12-03 (ref 59282386) ---
+59282386 | 0.516 | nguynhucng/casmi26-0516-h14-c3tail v1 | 2026-12-04 COMPLETE
+  VERDICT: =0 nen. C3 CopyEdit-v3 tail (ranks 22-25) khong hai nhung khong
+  an. C3 tail thuần giữ nguyên thiết kế nếu tiện, không nhân rộng.
+
+--- H15 v1 2026-12-03 (ref 59285749) ---
+59285749 | 0.508 | nguynhucng/casmi26-0516-h15-possurg v1 | 2026-12-04 COMPLETE
+  VERDICT: -0.008. Pos surgery KHONG co lock (lib_cols bug) — rerank cả
+  Class-1 library hits. Xác nhận lại luật rank-1 của repo.
