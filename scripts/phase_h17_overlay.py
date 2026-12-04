@@ -301,6 +301,8 @@ def _rerank_same_formula(
         for slot, value in zip(sorted(movable), values, strict=True):
             result[slot] = value
 
+    if result and top and result[0] != top[0]:
+        raise AssertionError("H17-ICEGL moved rank 1")
     combined = result + tail
     if sorted(combined) != sorted(smiles):
         raise AssertionError("H17-ICEGL changed the candidate multiset")
