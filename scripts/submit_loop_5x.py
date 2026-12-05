@@ -14,7 +14,7 @@ ART = Path("artifacts")
 TARGETS = ART / "submit_targets.txt"
 DONE = ART / "submitted.txt"
 LOG = ART / "submit_loop5.log"
-TOKEN_PATH = Path(os.path.expanduser("~/.kaggle/access_token_289"))
+TOKEN_PATH = Path(os.path.expanduser("~/.kaggle/access_token"))
 
 SLOTS_HN = [7, 12, 17, 22, 3]
 
