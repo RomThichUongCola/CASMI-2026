@@ -3,7 +3,7 @@ title: "H14/H15 lock bug: lib_cols filter read nonexistent columns — always ve
 author: Nguyenhuucong
 date: 2026-12-03
 branch: main
-cost: { minutes: 441, tokens: 12838956 }
+cost: { minutes: 492, tokens: 12954706 }
 id: l-f3d47da9
 scope: repo
 status: active
@@ -30,6 +30,8 @@ Ngày 03/12/2026, để tự động hoá trình duyệt (mục tiêu: trò chuy
   - `attn[lock0]` (2-layer self-attention) +0.0235 — NOT better than linear with only ~200 queries.
   - Locking ranks 1..3 (`lock3`) shrinks every variant to ~+0.003.
 Ngày 03/12/2026, vòng "chat với Gemini web (model Neon, tk nguyenhuucong410) khi nghiên cứu" chạy tự động trên máy người dùng bằng: flatpak **Google Chrome 157** + `--remote-debugging-port=9222` + **playwright-core connectOverCDP** + **cookies Google chép từ Firefox** (schema `moz_cookies` khớp; bỏ dấu chấm đầu domain; cap expires ≤180 ngày — cookie Firefox có expiry năm 2078 khiến Chrome CDP từ chối). Người dùng quan sát cửa sổ (không headless).
+Quyết định H17 (04/12): nền H13 v4 (0.516) + ICEBERG/GLACIER same-formula isomer fusion (rank-1-locked FUSE_KEEP1, AS355 input, lambdas 0.5/0.5, min_covered=2, top_n=25) + AN2 analog rank-2 insert (cos<0.80, ranker score >= -0.5, max 1 structure/list, never rank 1, chèn SAU consensus). Offline paired gate trên holdout trước, sau đó 1 lượt nộp. Salt tail không nộp riêng (+3/31 proxy ≈ 0 trên LB).
+Nhớ khi so sánh mảng numpy |S14 (InChIKey14 strings) với key python str: always False, phải encode() sang bytes. Kernel Kaggle đã báo nhầm 0/42 vì lỗi này.
 
 ## Tried and ruled out
 - Monkeypatch/rewriting H14 tail trọn vẹn trong H16: quá rủi ro vì ~300 dòng đã đo đạc; thay vào đó thêm tham số `formula_override` tương thích ngược vào `run_phase_h14_c3_tail` (default None ⇒ H14/H15 không đổi).
@@ -42,6 +44,10 @@ Ngày 03/12/2026, vòng "chat với Gemini web (model Neon, tk nguyenhuucong410)
 - Firefox flatpak + geckodriver: geckodriver không có logic flatpak; binary flatpak là wrapper script 110 byte → "not a Firefox executable".
 - Playwright firefox riêng: chạy được nhưng Google chặn đăng nhập "This browser or app may not be secure" (UA + navigator.webdriver). Spoof bị classifier từ chối — đúng, tránh bypass anti-bot.
 - Cookies chép vào Firefox playwright profile: được (NEEDS_LOGIN=false) nhưng Enter-submit + UI lag gây kết quả đọc nhầm; Chrome CDP ngắn gọn hơn.
+- Formula-consensus overlay (evidence_order): DROP — giá trị quy lẫn với ICE+GL trong bước 0.517→0.520 của public; ta đã có formula-partition machinery đo tốt hơn (+0.0418 proxy).
+- AS355 như slot riêng: DROP — +0.001 dưới quantization 0.008; chỉ là sub-knob của ICEGL fusion.
+- APRIOR/NPX rank-1 unlock, FPNet retrain, SDR/FACS/NN tail rerankers, N-1c transductive, Enveda rank-1 promotion: đều có bằng chứng âm từ public (7/7 FPNet lost; APRIOR unlock 0.459; alexchilton 42/78 arms fell) khớp các bài học của ta.
+So sánh trực tiếp np.array(dtype |S14) == 'STR' — luôn empty.
 
 ## Watch out
 1. Trước khi tin một lock/gate nào đó "đã kích hoạt", PHẢI assert kích thước của nó (ví dụ `len(locked_mids) > 0` hoặc in ra và đọc log). Một gate rỗng luôn im lặng.
@@ -70,3 +76,9 @@ In the code: /tmp/ff_test/ — chrome_profile (login nguyenhuucong410), ask_gemi
 Trần 4/37 chỉ tính cho bucket ±0.5 Da quanh khối lượng GT. Bucket rộng hơn (±1 Da) có thể trần cao hơn nhưng vẫn cần cosine vượt 0.55 trong bucket, mà cosine test đã tệ (rank median 322). Nhánh chỉ đáng quay lại nếu có nguồn ứng viên mới (ví dụ: sinh cấu trúc từ công thức + phổ fingerprint predictor) — tức là quay về kênh retrieval-plus-edit hoặc formula-conditioned pretrained generator, không phải sửa MB-CMAR.
 
 In the code: scripts/train_c3_crossmass_blind.py (repo, có flag --tan-floor mới); Vast /workspace/mb_cmar_v1 (v4+corpus), /workspace/mb_cmar_v2, /workspace/mb_cmar_v3, /workspace/zero_check.py, /workspace/spearman_check.py, /workspace/bucket_eval.py, /workspace/bucket_diag.py; 37-ca benchmark: artifacts/c3_crossmass_bench/missed37.parquet.
+Công cụ workflow nhiều agent quét 98 notebook công khai đã cho bản tổng hợp có cấu trúc: trần của mọi one-knob arm là +0.006; rank 1 chiếm ~0.46 MRR còn ranks 3-25 chỉ ~0.01; hướng tăng trưởng duy nhất tương thích rank-1 protection là recall-at-rank-2 (AN2). Kết quả đầy đủ: artifacts/public_notebook_scan_2026-12-04.json.
+
+In the code: artifacts/public_notebook_scan_2026-12-04.json (scan 98 notebooks); /tmp/k522/notebooks (98 nguồn); Antigravity agent herdr: agy --model gemini-4-neon (slug chữ thường, KHÔNG nhận 'Gemini 4 Neon' có khoảng trắng — sẽ fallback Hydrogen); codex herdr: hc run codex -c 'features.plugins=false' (proxy DeepSeek 400 khi tool name >64 ký tự).
+Kaggle kernel logs nhỏ, đọc log: các cell chạy không in stdout vì papermill; phải grep "data" trong log JSON.
+
+In the code: /tmp/k522/c2_window_audit.py (local script), kaggle/funnel-c2-pubchem*/notebook.ipynb (kernel), pc_ik14.npy |S14 105,875,489 rows, pc_mass.npy sorted 105,875,489.
