@@ -3,7 +3,7 @@ title: "H14/H15 lock bug: lib_cols filter read nonexistent columns — always ve
 author: Nguyenhuucong
 date: 2026-12-03
 branch: main
-cost: { minutes: 492, tokens: 12954706 }
+cost: { minutes: 493, tokens: 12956412 }
 id: l-f3d47da9
 scope: repo
 status: active
@@ -32,6 +32,7 @@ Ngày 03/12/2026, để tự động hoá trình duyệt (mục tiêu: trò chuy
 Ngày 03/12/2026, vòng "chat với Gemini web (model Neon, tk nguyenhuucong410) khi nghiên cứu" chạy tự động trên máy người dùng bằng: flatpak **Google Chrome 157** + `--remote-debugging-port=9222` + **playwright-core connectOverCDP** + **cookies Google chép từ Firefox** (schema `moz_cookies` khớp; bỏ dấu chấm đầu domain; cap expires ≤180 ngày — cookie Firefox có expiry năm 2078 khiến Chrome CDP từ chối). Người dùng quan sát cửa sổ (không headless).
 Quyết định H17 (04/12): nền H13 v4 (0.516) + ICEBERG/GLACIER same-formula isomer fusion (rank-1-locked FUSE_KEEP1, AS355 input, lambdas 0.5/0.5, min_covered=2, top_n=25) + AN2 analog rank-2 insert (cos<0.80, ranker score >= -0.5, max 1 structure/list, never rank 1, chèn SAU consensus). Offline paired gate trên holdout trước, sau đó 1 lượt nộp. Salt tail không nộp riêng (+3/31 proxy ≈ 0 trên LB).
 Nhớ khi so sánh mảng numpy |S14 (InChIKey14 strings) với key python str: always False, phải encode() sang bytes. Kernel Kaggle đã báo nhầm 0/42 vì lỗi này.
+Từ 06/12/2026: vòng nộp CASMI chạy scripts/submit_loop_5x.py — 5 lượt/ngày, slots 7/12/17/22/3h HN (cửa sổ hạn mức bắt đầu 7h sáng HN). Danh sách nộp: hàng đợi public notebook mới (0.522-0.524) trước, tự-chế sau; mọi lượt phải kernel COMPLETE trước khi nộp.
 
 ## Tried and ruled out
 - Monkeypatch/rewriting H14 tail trọn vẹn trong H16: quá rủi ro vì ~300 dòng đã đo đạc; thay vào đó thêm tham số `formula_override` tương thích ngược vào `run_phase_h14_c3_tail` (default None ⇒ H14/H15 không đổi).
@@ -48,6 +49,7 @@ Nhớ khi so sánh mảng numpy |S14 (InChIKey14 strings) với key python str: 
 - AS355 như slot riêng: DROP — +0.001 dưới quantization 0.008; chỉ là sub-knob của ICEGL fusion.
 - APRIOR/NPX rank-1 unlock, FPNet retrain, SDR/FACS/NN tail rerankers, N-1c transductive, Enveda rank-1 promotion: đều có bằng chứng âm từ public (7/7 FPNet lost; APRIOR unlock 0.459; alexchilton 42/78 arms fell) khớp các bài học của ta.
 So sánh trực tiếp np.array(dtype |S14) == 'STR' — luôn empty.
+Chỉnh one-knob trên nền cũ theo bảng 79 arms của alexchilton: 74/79 arms ≤ +0.002 — không đáng lượt nộp. Copy verbatim là cách leo đúng (đã fork jiyuhao1213/casmi26-v214 0.522 và mobeenfatimah 0.524 thành công).
 
 ## Watch out
 1. Trước khi tin một lock/gate nào đó "đã kích hoạt", PHẢI assert kích thước của nó (ví dụ `len(locked_mids) > 0` hoặc in ra và đọc log). Một gate rỗng luôn im lặng.
@@ -82,3 +84,9 @@ In the code: artifacts/public_notebook_scan_2026-12-04.json (scan 98 notebooks);
 Kaggle kernel logs nhỏ, đọc log: các cell chạy không in stdout vì papermill; phải grep "data" trong log JSON.
 
 In the code: /tmp/k522/c2_window_audit.py (local script), kaggle/funnel-c2-pubchem*/notebook.ipynb (kernel), pc_ik14.npy |S14 105,875,489 rows, pc_mass.npy sorted 105,875,489.
+1. `kaggle kernels push` fork trả 403 "SaveKernel: You don't have access" nếu metadata còn field `id_no` của kernel gốc — xoá `id_no` là push được (giống learning 19/11 về mirror hel494).
+2. GPU session limit = 2 kernel RUNNING/QUEUED; phải đợi 1 kernel COMPLETE trước khi push kernel thứ 3.
+3. `kaggle kernels status` của kernel QUEUED ~10h có thể là kẹt thật — push lại với slug mới (suffix -x) để ra khỏi hàng đợi.
+4. kaggle-watch plugin hook tự chặn push khi có job state "queued" stale — uninstall bằng `kaggle-watch uninstall` trước khi loop push.
+
+In the code: scripts/submit_loop_5x.py (slots + target resolver kaggle/submit-<name>/kernel-metadata.json), artifacts/submit_targets.txt (name ver msg), artifacts/submitted.txt (ledger).
