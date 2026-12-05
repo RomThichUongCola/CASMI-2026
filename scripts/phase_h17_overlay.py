@@ -35,9 +35,7 @@ RDLogger.DisableLog("rdApp.*")
 
 _AUDIT_ICEGL = Path("/kaggle/working/h17_icegl_audit.json")
 _AUDIT_AN2 = Path("/kaggle/working/h17_an2_audit.json")
-_RUNTIME_REPORT = Path(
-    "/kaggle/working/c3_runtime_expanded/runtime_report.json"
-)
+_RUNTIME_REPORT = Path("/kaggle/working/c3_runtime_expanded/runtime_report.json")
 
 
 @lru_cache(maxsize=200_000)
@@ -50,9 +48,7 @@ def _metric_key(smiles: str) -> str | None:
             return None
         Chem.RemoveStereochemistry(molecule)
         try:
-            molecule = rdMolStandardize.TautomerEnumerator().Canonicalize(
-                molecule
-            )
+            molecule = rdMolStandardize.TautomerEnumerator().Canonicalize(molecule)
         except Exception:
             pass
         key = Chem.MolToInchiKey(molecule)
@@ -142,6 +138,16 @@ def _score_lookup(
     return None
 
 
+def _count_finite_scores(scores: Any) -> int:
+    if not isinstance(scores, Mapping):
+        return 0
+    total = 0
+    for per_molecule in scores.values():
+        if isinstance(per_molecule, Mapping):
+            total += sum(_finite(value) is not None for value in per_molecule.values())
+    return total
+
+
 def _find_package_file(
     package: Path | str,
     filename: str,
@@ -154,16 +160,78 @@ def _find_package_file(
         raise FileNotFoundError(f"{filename} not found under {path}")
     if not path.is_dir():
         raise FileNotFoundError(path)
+    direct = path / filename
+    if direct.is_file():
+        return direct
     hits = sorted(
         path.rglob(filename),
         key=lambda item: (len(str(item)), str(item)),
     )
     hits = [item for item in hits if needle in str(item).lower()]
     if not hits:
-        raise FileNotFoundError(
-            f"{filename} with {needle!r} not found under {path}"
-        )
+        raise FileNotFoundError(f"{filename} with {needle!r} not found under {path}")
     return hits[0]
+
+
+def _shim_packages(ice_pkg: Path, gl_pkg: Path, work: Path) -> tuple[Path, Path]:
+    """Build shim package dirs whose wheels dir excludes wheels pip cannot
+    install on the current interpreter (e.g. cp312 wheels on Kaggle's py3.13
+    image — the image ships rdkit itself, so dropping it is safe). Both
+    runners share one wheels dir via run_gl's wheels= parameter, so a single
+    shimmed iceberg package serves both.
+
+    Returns (ice_pkg_shim, gl_pkg_unshimmed) — gl needs no own shim because
+    its wheels come from the ice shim.
+    """
+    wheels = ice_pkg / "wheels"
+    if not wheels.is_dir():
+        return ice_pkg, gl_pkg  # nothing to shim
+    try:
+        current = (
+            "cp" if sys.implementation.name == "cpython" else sys.implementation.name
+        ) + f"{sys.version_info.major}{sys.version_info.minor}"
+    except Exception:
+        current = None
+    keep, dropped = [], []
+    for wheel in sorted(wheels.iterdir()):
+        name = wheel.name
+        if not (name.endswith(".whl") or name.endswith(".whl.ice")):
+            continue
+        if current and "cp" in name:
+            # e.g. rdkit-2025.3.6-cp312-cp312-... — only drop wheels whose
+            # interpreter tag does not match this python
+            if f"-{current}-" not in name and f"-{current}." not in name:
+                dropped.append(name)
+                continue
+        keep.append(wheel)
+    if not dropped:
+        return ice_pkg, gl_pkg
+    shim = work / "ice_pkg_shim"
+    if shim.exists():
+        import shutil as _shutil
+
+        _shutil.rmtree(shim)
+    shim.mkdir(parents=True, exist_ok=True)
+    import shutil as _shutil
+
+    # copy the package tree except wheels/, then write the filtered wheels
+    for item in ice_pkg.iterdir():
+        if item.name == "wheels":
+            continue
+        dest = shim / item.name
+        if item.is_dir():
+            _shutil.copytree(item, dest, dirs_exist_ok=True)
+        else:
+            _shutil.copy2(item, dest)
+    shim_wheels = shim / "wheels"
+    shim_wheels.mkdir(exist_ok=True)
+    for wheel in keep:
+        _shutil.copy2(wheel, shim_wheels / wheel.name)
+    print(
+        f"[H17-ICEGL] wheel shim: kept {len(keep)}, dropped {len(dropped)}: {dropped}",
+        flush=True,
+    )
+    return shim, gl_pkg
 
 
 def _load_forward_modules(
@@ -275,16 +343,12 @@ def _rerank_same_formula(
         # Match gl_fuse.rerank_multi: z-normalize the ranker score too.
         # FUSE_KEEP1 leaves slot 0 untouched; the remaining slots use the
         # exp355 base 1/(rank+1) with the explicit +1 offset.
-        movable = [
-            position for position in group_positions if position != 0
-        ]
+        movable = [position for position in group_positions if position != 0]
         if len(movable) < 2:
             continue
         z_ice = _z_scores(ice_values)
         z_gl = _z_scores(gl_values)
-        z_base = _z_scores(
-            [1.0 / (position + 2.0) for position in movable]
-        )
+        z_base = _z_scores([1.0 / (position + 2.0) for position in movable])
         fused = [
             z_base[index]
             + lambdas[0] * z_ice[group_positions.index(position)]
@@ -369,6 +433,13 @@ def run_phase_h17_overlay(
             for row in sub.itertuples(index=False)
         }
 
+        # Wheel shim: the shipped wheels include rdkit-2025.3.6-cp312, which pip
+        # cannot install on Kaggle's py3.13 image (both runners die inside
+        # setup_env). The image itself ships rdkit, so a shim package dir that
+        # excludes the incompatible cp312 wheels lets install_site succeed and
+        # ms_pred import the system rdkit. Both runners share this shim because
+        # run_gl re-uses ice_pkg's wheels dir.
+        ice_pkg, gl_pkg = _shim_packages(Path(ice_pkg), Path(gl_pkg), work)
         ice_module, gl_module, ice_dir, gl_dir = _load_forward_modules(
             ice_pkg,
             gl_pkg,
@@ -436,7 +507,10 @@ def run_phase_h17_overlay(
 
         revised_frame = sub.copy()
         revised_frame["smiles"] = revised_lists
-        if revised_frame.molecule_id.astype(str).tolist() != sub.molecule_id.astype(str).tolist():
+        if (
+            revised_frame.molecule_id.astype(str).tolist()
+            != sub.molecule_id.astype(str).tolist()
+        ):
             raise AssertionError("H17-ICEGL changed molecule order")
         for before, after in zip(
             sub.smiles.astype(str),
@@ -456,14 +530,13 @@ def run_phase_h17_overlay(
                 "groups": int(groups),
                 "r1_moved": 0,
                 "molecules": int(len(sub)),
-                "scored_ice": int(len(ice_scores)),
-                "scored_gl": int(len(gl_scores)),
+                "scored_ice": _count_finite_scores(ice_scores),
+                "scored_gl": _count_finite_scores(gl_scores),
             }
         )
         _write_json(audit_file, audit)
         print(
-            f"[H17-ICEGL] status={audit['status']} reranked={changed} "
-            f"groups={groups}",
+            f"[H17-ICEGL] status={audit['status']} reranked={changed} groups={groups}",
             flush=True,
         )
         return audit
@@ -518,9 +591,7 @@ def _library_maxima(work_dir: Path) -> dict[str, float]:
             "library_max": values,
         }
     )
-    usable = usable[
-        usable.library_max.notna() & np.isfinite(usable.library_max)
-    ]
+    usable = usable[usable.library_max.notna() & np.isfinite(usable.library_max)]
     grouped = usable.groupby("molecule_id", sort=False).library_max.max()
     return {str(key): float(value) for key, value in grouped.items()}
 
@@ -537,11 +608,7 @@ def run_phase_h17_an2(
     """Stage B: insert at most one weak-library analog at rank 2."""
     work = Path(work_dir)
     submission_path = Path(sub_csv)
-    report_file = (
-        Path(report_path)
-        if report_path is not None
-        else _RUNTIME_REPORT
-    )
+    report_file = Path(report_path) if report_path is not None else _RUNTIME_REPORT
     if not report_file.is_absolute():
         report_file = work / report_file
     audit_file = _default_audit_path(
@@ -649,7 +716,10 @@ def run_phase_h17_an2(
 
         revised_frame = sub.copy()
         revised_frame["smiles"] = revised_lists
-        if revised_frame.molecule_id.astype(str).tolist() != sub.molecule_id.astype(str).tolist():
+        if (
+            revised_frame.molecule_id.astype(str).tolist()
+            != sub.molecule_id.astype(str).tolist()
+        ):
             raise AssertionError("H17-AN2 changed molecule order")
         if inserted:
             _write_submission_atomic(revised_frame, submission_path)
