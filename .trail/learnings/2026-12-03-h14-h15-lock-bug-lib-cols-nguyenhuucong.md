@@ -3,7 +3,7 @@ title: "H14/H15 lock bug: lib_cols filter read nonexistent columns — always ve
 author: Nguyenhuucong
 date: 2026-12-03
 branch: main
-cost: { minutes: 493, tokens: 12956412 }
+cost: { minutes: 500, tokens: 13418350 }
 id: l-f3d47da9
 scope: repo
 status: active
@@ -33,6 +33,7 @@ Ngày 03/12/2026, vòng "chat với Gemini web (model Neon, tk nguyenhuucong410)
 Quyết định H17 (04/12): nền H13 v4 (0.516) + ICEBERG/GLACIER same-formula isomer fusion (rank-1-locked FUSE_KEEP1, AS355 input, lambdas 0.5/0.5, min_covered=2, top_n=25) + AN2 analog rank-2 insert (cos<0.80, ranker score >= -0.5, max 1 structure/list, never rank 1, chèn SAU consensus). Offline paired gate trên holdout trước, sau đó 1 lượt nộp. Salt tail không nộp riêng (+3/31 proxy ≈ 0 trên LB).
 Nhớ khi so sánh mảng numpy |S14 (InChIKey14 strings) với key python str: always False, phải encode() sang bytes. Kernel Kaggle đã báo nhầm 0/42 vì lỗi này.
 Từ 06/12/2026: vòng nộp CASMI chạy scripts/submit_loop_5x.py — 5 lượt/ngày, slots 7/12/17/22/3h HN (cửa sổ hạn mức bắt đầu 7h sáng HN). Danh sách nộp: hàng đợi public notebook mới (0.522-0.524) trước, tự-chế sau; mọi lượt phải kernel COMPLETE trước khi nộp.
+scripts/submit_loop_5x.py dùng KAGGLE_API_TOKEN=~/.kaggle/access_token (không phải access_token_289 — file không tồn tại, API trả "Authentication required").
 
 ## Tried and ruled out
 - Monkeypatch/rewriting H14 tail trọn vẹn trong H16: quá rủi ro vì ~300 dòng đã đo đạc; thay vào đó thêm tham số `formula_override` tương thích ngược vào `run_phase_h14_c3_tail` (default None ⇒ H14/H15 không đổi).
@@ -50,6 +51,7 @@ Từ 06/12/2026: vòng nộp CASMI chạy scripts/submit_loop_5x.py — 5 lượ
 - APRIOR/NPX rank-1 unlock, FPNet retrain, SDR/FACS/NN tail rerankers, N-1c transductive, Enveda rank-1 promotion: đều có bằng chứng âm từ public (7/7 FPNet lost; APRIOR unlock 0.459; alexchilton 42/78 arms fell) khớp các bài học của ta.
 So sánh trực tiếp np.array(dtype |S14) == 'STR' — luôn empty.
 Chỉnh one-knob trên nền cũ theo bảng 79 arms của alexchilton: 74/79 arms ≤ +0.002 — không đáng lượt nộp. Copy verbatim là cách leo đúng (đã fork jiyuhao1213/casmi26-v214 0.522 và mobeenfatimah 0.524 thành công).
+TOKEN_PATH cũ trỏ access_token_289 (memory cũ 'kaggle-account-289' đã lỗi thời).
 
 ## Watch out
 1. Trước khi tin một lock/gate nào đó "đã kích hoạt", PHẢI assert kích thước của nó (ví dụ `len(locked_mids) > 0` hoặc in ra và đọc log). Một gate rỗng luôn im lặng.
@@ -90,3 +92,8 @@ In the code: /tmp/k522/c2_window_audit.py (local script), kaggle/funnel-c2-pubch
 4. kaggle-watch plugin hook tự chặn push khi có job state "queued" stale — uninstall bằng `kaggle-watch uninstall` trước khi loop push.
 
 In the code: scripts/submit_loop_5x.py (slots + target resolver kaggle/submit-<name>/kernel-metadata.json), artifacts/submit_targets.txt (name ver msg), artifacts/submitted.txt (ledger).
+1. Slot 03:00 đã mất vì loop chết 1 lượt trước khi sửa — nộp thủ công bằng CLI cho lượt đầu, rồi restart loop.
+2. Đọc lại `kaggle config view` trước khi chạy vòng nộp; nếu token đổi, sửa TOKEN_PATH trong script.
+3. Loop nộp lỗi auth phải restart ngay — mỗi phút chờ là 1 lượt mất.
+
+In the code: scripts/submit_loop_5x.py:TOKEN_PATH.
