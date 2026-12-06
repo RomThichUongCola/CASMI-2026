@@ -24,3 +24,9 @@ Zmap chung (zi/8+zg/8+zn/4+zf/4) cho pos branch: cùng 19 swaps cùng rw +0.0129
 In the code:
 - OR-consensus measurement: inline script với gl_cons/ice_cons logic
 - Zmap chung variant: /tmp/k522/h19_plus_pos4.py
+
+**Bổ sung tick 09:05 (dual consensus reject):**
+- Dual-only triple-consensus (ΔNG>=0.10 + ΔFI>=0.10 + GL consensus + ng0<0.70): 0 swaps — quá chặt.
+- Nới thành dual dual-consensus (ΔFI>=0.08 + ΔNG>=0.08): vẫn 0 swaps.
+- Chỉ c3_0377 pass F3 đơn giản (ΔNG>=0.08 + ΔFI>=0.05, dFI=0.059 dưới 0.08) — dual chờ FIORA-ft thay đổi phân bố.
+- Brain-c2 RED-GREEN-YELLOW gate cho H20 5k: GREEN (RMSE giảm + Enveda top-1 ≥22-35%) mở 100k; RED (RMSE giảm nhưng MRR/C2/C3 tụt: C1<12%/C2<32%/C3<65%) dừng — sai chuẩn hóa hoặc LR quá cao; LR warmup 5e-5..1e-4.

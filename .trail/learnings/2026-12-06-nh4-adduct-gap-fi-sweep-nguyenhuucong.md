@@ -32,3 +32,7 @@ In the code:
 - GL leader<0.50 gate: cùng 14 swaps cùng rw như 0.70 — không ca nào ở dải GL 0.50-0.70 được swap; gate GL 0.70 giữ nguyên.
 - NH4 audit sâu: 12/23 NH4 mols có truth KHÔNG ranked (C2/C3 recall gap) — NH4 là vấn đề recall trước rank; GL chỉ 1/23, ICE 0. FIORA-proxy NH4 chỉ đáng làm nếu nó nâng recall (cần test mode [M]+ vì formate proxy đã cho 2/18).
 - FIORA-proxy NH4/Na/K/formate script sẵn sàng trên vast `/workspace/fiora_train/fiora_nh4_proxy.py` — chờ GPU probe H20 xong.
+
+**Bổ sung tick 09:15:**
+- FIORA NH4/Na/K/formate proxy script chạy trên vast (55 mols × 25 cands); kết quả cho biết proxy có nâng recall NH4 không.
+- Dual-only triple-consensus + dual dual-consensus: 0 swaps cả 2 — quá chặt (c3_0377 dFI=0.059 dưới 0.08). Dual chờ FIORA-ft thay đổi phân bố.

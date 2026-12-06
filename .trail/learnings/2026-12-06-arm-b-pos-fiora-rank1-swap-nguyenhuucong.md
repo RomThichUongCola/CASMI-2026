@@ -35,3 +35,8 @@ In the code:
 - FI_leader sweep mở rộng: 0.25 = 12 swaps rw +0.00441; 0.30-0.35 plateau = 14-15 swaps rw +0.00771; 0.45 = 18 swaps cùng rw. Chốt 0.30-0.35.
 - "sub_head" là tên Neg-GLACIER; FIORA dùng "precursor_module"/"graph"/"edge" modules — dmax check phải dùng tên đúng model.
 - 5k rows chạy trên vast (build ~35 phút, 0.4s/row đơn lõi); full 100k cần dedup canonical SMILES + ProcessPool.
+
+**Bổ sung tick 08:55 (F3 chi tiết + eval script):**
+- 5 ca F3: 4 [M-H]- + 1 dual c3_0377; dNG 0.10-0.35, dFI 0.06-0.20; 2 ca truth ranked (c2_0276 rank 14→1 +0.933, c3_0377 rank 2→1 +0.667); 3 ca truth không ranked (an toàn).
+- eval_h20_ft.py trên vast sẵn sàng: zero-shot baseline bằng fs.score_candidates + cands_h17.json + truth_h17.json (400 mols đã upload); sau 5k epoch 1 đo RMSE + Enveda timsTOF standalone top-1 (nền 14%) để gate mở 100k.
+- Gate đề xuất: RMSE giảm + top-1 tăng → 100k; chỉ RMSE giảm không đủ.
