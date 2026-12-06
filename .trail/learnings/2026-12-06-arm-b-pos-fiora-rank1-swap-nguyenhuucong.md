@@ -29,3 +29,9 @@ In the code:
 - Offline harness: /tmp/k522/h19_plus_pos.py (19-swap combined), /tmp/k522/arm_b_pos_g.py (gate sweep)
 - Cell H19: /tmp/k522/cell_h19_final.py — Arm B-Pos section sau arm_b_ok/f3_ok, gate `if 0.0 < ll < 0.80:` (không có `and ngd`)
 - H20 fine-tune script: vast `/workspace/fiora_train/finetune_h20.py`
+
+**Bổ sung tick 08:45 UTC (probe xanh + FI plateau):**
+- H20 PROBE XANH trên vast: 16 steps (500 rows / batch 32), 0.23 s/step, max|dW|=1.66e-04 tại precursor_module.dense_layers.1.weight, RMSE 1.73 — weights MOVE đúng nguyên tắc.
+- FI_leader sweep mở rộng: 0.25 = 12 swaps rw +0.00441; 0.30-0.35 plateau = 14-15 swaps rw +0.00771; 0.45 = 18 swaps cùng rw. Chốt 0.30-0.35.
+- "sub_head" là tên Neg-GLACIER; FIORA dùng "precursor_module"/"graph"/"edge" modules — dmax check phải dùng tên đúng model.
+- 5k rows chạy trên vast (build ~35 phút, 0.4s/row đơn lõi); full 100k cần dedup canonical SMILES + ProcessPool.
