@@ -40,3 +40,12 @@ In the code:
 - 5 ca F3: 4 [M-H]- + 1 dual c3_0377; dNG 0.10-0.35, dFI 0.06-0.20; 2 ca truth ranked (c2_0276 rank 14→1 +0.933, c3_0377 rank 2→1 +0.667); 3 ca truth không ranked (an toàn).
 - eval_h20_ft.py trên vast sẵn sàng: zero-shot baseline bằng fs.score_candidates + cands_h17.json + truth_h17.json (400 mols đã upload); sau 5k epoch 1 đo RMSE + Enveda timsTOF standalone top-1 (nền 14%) để gate mở 100k.
 - Gate đề xuất: RMSE giảm + top-1 tăng → 100k; chỉ RMSE giảm không đủ.
+
+**Bổ sung tick 09:30 (FI>0 gate):**
+- FI_leader > 0 gate thêm vào pos_ok: chặn 1 ca FI=0 (c2_0275, truth None — neutral); cùng 13 swaps cùng rw +0.00771 bad=[] — an toàn hơn trên hidden test (FI=0 = FIORA không score; thêm "0.0 < _fi0v < 0.30").
+- Cell H19 đã patch FI>0 + not is_pn, notebook synced; push v3 bị block 2-slot — push khi slot trống.
+- H19 v2 hiện trên Kaggle (pushed 07:45) không có 2 guards này — offline chênh 1 ca neutral, rủi ro thấp.
+
+**Bổ sung tick 10:05 (bp sweep + eval chạy):**
+- bp<=10 variant: 12 swaps cùng rw +0.00771 — 2 ca bp 11-15 đều neutral (c2_0275 FI=0, c2_0264). bp<=15 giữ nguyên.
+- eval_ft_top1 restarted trên vast sau fix params file copy (FioraModel.load_from_state_dict cần params JSON cạnh checkpoint) — ft model loaded vào fs._S["model"], đo 300 mids C1+C3.

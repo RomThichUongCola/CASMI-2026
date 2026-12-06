@@ -30,3 +30,7 @@ In the code:
 **Bổ sung tick 08:35:**
 - Cell H19 pos_ok thiếu `not is_pn` (redundant vì GL leader<0.70 + GL>0 loại pure_neg nhưng nên thêm cho chắc) — đã patch + sync notebook 08:35; push H19 v3 bị block 2-slot (sẽ push khi slot trống).
 - Đo pair-fix mode chi tiết: 19 swaps rw +0.01102 bad=[] (dFI=0.10); dFI=0.08 → 20 swaps bad=[c2_0272 -0.667]. Rest-reorder cell vẫn tối ưu.
+
+**Bổ sung tick 09:45 (c2_0272 đã bị chặn):**
+- c2_0272 (truth ở leader, dFI=0.096) KHÔNG vào 14 pos swaps vì FI_leader=0.484 > 0.30 chặn — trap đã được phòng bởi chính gate FI_leader<0.30. Không cần gate thêm.
+- H19 v3 (not is_pn + FI>0) vẫn chờ push — H19 v2 trên Kaggle thiếu 2 guards redundant; offline chênh 0 ca trong 14 swaps chính thức.

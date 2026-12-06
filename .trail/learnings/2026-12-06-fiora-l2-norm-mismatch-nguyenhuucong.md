@@ -24,3 +24,8 @@ Không đổi gì ngoài chuẩn hóa — probe 500 rows với max=1.0 cho RMSE 
 In the code:
 - Vast script: /workspace/fiora_train/finetune_h20.py (peaks_dict L2 fix ở khối "FIORA native dùng L2 norm")
 - FIORA source: /workspace/fiora/source/fiora/MS/ms_utility.py:39 (normalize_spectrum type="norm")
+
+**Bổ sung tick 09:55 (5k L2 GREEN):**
+- 5k rows với L2 norm: PROBE 50 steps, max|dW|=5.98e-04 (3.6× so 500 rows), RMSE **1.0147** (giảm từ 1.73 → 1.01). L2 fix hiệu quả, weights MOVE mạnh hơn.
+- eval_ft_top1.py trên vast: load ft checkpoint vào fs._S["model"], đo C1+C3 top-1 (228 mols) — đang chạy.
+- Checkpoint: vast /workspace/fiora_train/out/fiora_h20_state.pt + report.json.
