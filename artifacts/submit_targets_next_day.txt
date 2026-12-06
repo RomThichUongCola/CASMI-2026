@@ -1,0 +1,4 @@
+chebi98b 15 Doi dataset ChEBI/LMSD 63k -> 98k (CC BY)
+pop015 16 POP_LAM 0.25 -> 0.15
+chebi98 13 Doi dataset ChEBI/LMSD 63k -> 98k thu lai
+stack3 20 GOP cong doi + depth 7 + POP_LAM 0.15

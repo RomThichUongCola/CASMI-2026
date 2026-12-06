@@ -1,0 +1,44 @@
+{
+  "proxy": "artifacts/class3_proxy.parquet",
+  "evidence": "artifacts/c3export_out/frozen_candidate_evidence.parquet",
+  "checkpoint": "artifacts/spectrum_fp_massbank_splitAB_v1/best.pt",
+  "embeddings": "artifacts/class3_proxy_dreams.npy",
+  "ppm": 10.0,
+  "formula_depth": 5,
+  "external_candidates_added": 867,
+  "queries_with_external_candidates": 24,
+  "baseline_identity_hits": 5,
+  "raw_external_identity_hits": 5,
+  "new_external_identity_hits": 0,
+  "baseline": {
+    "molecules": 31,
+    "covered": 5,
+    "coverage": 0.16129032258064516,
+    "top1": 0.03225806451612903,
+    "mrr": 0.057942623307648766
+  },
+  "variants": {
+    "0.3": {
+      "molecules": 31,
+      "covered": 3,
+      "coverage": 0.0967741935483871,
+      "top1": 0.06451612903225806,
+      "mrr": 0.06666666666666667
+    },
+    "0.4": {
+      "molecules": 31,
+      "covered": 4,
+      "coverage": 0.12903225806451613,
+      "top1": 0.06451612903225806,
+      "mrr": 0.06793478260869566
+    },
+    "0.5": {
+      "molecules": 31,
+      "covered": 4,
+      "coverage": 0.12903225806451613,
+      "top1": 0.06451612903225806,
+      "mrr": 0.06793478260869566
+    }
+  },
+  "decision": "reject candidate-only pool integration for this fingerprint checkpoint; it did not preserve proxy coverage"
+}

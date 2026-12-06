@@ -1,0 +1,59 @@
+{
+  "same_instrument": {
+    "n_refs": 582,
+    "matched_subset": {
+      "n_queries": 446,
+      "n_molecules": 146,
+      "top1_accuracy": 0.5964,
+      "cosine_best_median": 0.4801,
+      "best_wrong_cosine_median": 0.2636,
+      "frac_wrong_ge_0.7": 0.0
+    },
+    "top1_correct": 266,
+    "top1_accuracy": 0.3844,
+    "cosine_best_median": 0.3554,
+    "best_wrong_cosine_median": 0.2566,
+    "frac_wrong_ge_0.7": 0.0,
+    "frac_wrong_ge_0.85": 0.0
+  },
+  "cross_instrument": {
+    "n_refs": 3915,
+    "matched_subset": {
+      "n_queries": 446,
+      "n_molecules": 146,
+      "top1_accuracy": 0.9283,
+      "cosine_best_median": 0.5445,
+      "best_wrong_cosine_median": 0.2711,
+      "frac_wrong_ge_0.7": 0.0
+    },
+    "top1_correct": 631,
+    "top1_accuracy": 0.9118,
+    "cosine_best_median": 0.5407,
+    "best_wrong_cosine_median": 0.2688,
+    "frac_wrong_ge_0.7": 0.0,
+    "frac_wrong_ge_0.85": 0.0
+  },
+  "count_balanced": {
+    "same_instrument": {
+      "n_refs": 571,
+      "refs_per_molecule_median": 4,
+      "n_queries": 446,
+      "top1_accuracy": 0.5964,
+      "cosine_best_median": 0.4801
+    },
+    "cross_instrument": {
+      "n_refs": 571,
+      "refs_per_molecule_median": 4,
+      "n_queries": 446,
+      "top1_accuracy": 0.8027,
+      "cosine_best_median": 0.4759
+    }
+  },
+  "direct_same_molecule": {
+    "n_queries_with_both": 446,
+    "own_same_instrument_median": 0.4267,
+    "own_cross_instrument_median": 0.5445,
+    "paired_median_diff": 0.0614,
+    "frac_cross_stronger": 0.5471
+  }
+}

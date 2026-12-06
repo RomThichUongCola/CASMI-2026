@@ -1,0 +1,194 @@
+{
+  "train_domain": {
+    "queries": 248,
+    "candidate_rows": 15695,
+    "features": 58,
+    "repeats": 2,
+    "folds": 5,
+    "median_best_iteration": 47,
+    "metrics": {
+      "base": {
+        "molecules": 248,
+        "covered": 180,
+        "coverage": 0.7258064516129032,
+        "top1": 0.34274193548387094,
+        "mrr": 0.4509199593498429
+      },
+      "ltr_full": {
+        "molecules": 248,
+        "covered": 193,
+        "coverage": 0.7782258064516129,
+        "top1": 0.4959677419354839,
+        "mrr": 0.5880389883414077
+      },
+      "ltr_tail_safe": {
+        "molecules": 248,
+        "covered": 193,
+        "coverage": 0.7782258064516129,
+        "top1": 0.34274193548387094,
+        "mrr": 0.5080658700618378
+      }
+    },
+    "paired_vs_base": {
+      "ltr_full": {
+        "delta": 0.13711902899156475,
+        "lo": 0.10401910783770081,
+        "hi": 0.1710828262741492,
+        "p_better": 1.0
+      },
+      "ltr_tail_safe": {
+        "delta": 0.057145910711994874,
+        "lo": 0.04379111207017882,
+        "hi": 0.07141906068603879,
+        "p_better": 1.0
+      }
+    }
+  },
+  "holdout_domain": {
+    "queries": 400,
+    "candidate_rows": 38480,
+    "metrics": {
+      "base": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.6675,
+          "mrr": 0.8052113095238096
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.5,
+          "mrr": 0.7016726190476191
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.835,
+          "mrr": 0.90875
+        }
+      },
+      "ltr_full": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.6175,
+          "mrr": 0.7588464105339106
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.48,
+          "mrr": 0.6678434343434344
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.755,
+          "mrr": 0.8498493867243867
+        }
+      },
+      "ltr_full_base_only": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.66,
+          "mrr": 0.7984325396825398
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.515,
+          "mrr": 0.7111031746031746
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.805,
+          "mrr": 0.8857619047619048
+        }
+      },
+      "ltr_tail_safe": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.6675,
+          "mrr": 0.7866459235209236
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.5,
+          "mrr": 0.6770220057720059
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.835,
+          "mrr": 0.8962698412698412
+        }
+      },
+      "ltr_tail_safe_base_only": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.6675,
+          "mrr": 0.8022420634920635
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.5,
+          "mrr": 0.7015198412698413
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.835,
+          "mrr": 0.9029642857142858
+        }
+      }
+    },
+    "paired_vs_base": {
+      "ltr_full": {
+        "delta": -0.04636489898989904,
+        "lo": -0.06802298205266953,
+        "hi": -0.025130075306637766,
+        "p_better": 0.0
+      },
+      "ltr_full_base_only": {
+        "delta": -0.006778769841269794,
+        "lo": -0.02597256944444437,
+        "hi": 0.012329265873015926,
+        "p_better": 0.25575
+      },
+      "ltr_tail_safe": {
+        "delta": -0.018565386002886042,
+        "lo": -0.02787765151515142,
+        "hi": -0.009552527507215006,
+        "p_better": 0.0
+      },
+      "ltr_tail_safe_base_only": {
+        "delta": -0.0029692460317460867,
+        "lo": -0.010810540674603256,
+        "hi": 0.004797767857143024,
+        "p_better": 0.22275
+      }
+    }
+  }
+}

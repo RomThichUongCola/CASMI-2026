@@ -1,0 +1,20 @@
+{
+  "source": "artifacts/msbuddy_formula/test_qtof_5ppm_halogen/per_query.csv",
+  "top_k": 5,
+  "molecules": 400,
+  "rows": 1993,
+  "checks": {
+    "unique_molecule_formula": true,
+    "ranks_within_top_k": true
+  },
+  "files": {
+    "source": {
+      "path": "artifacts/msbuddy_formula/test_qtof_5ppm_halogen/per_query.csv",
+      "sha256": "4627fd7ad0253d0efe491b22214d0bd937d6c49b83df870d538d16ba8bfbf9c3"
+    },
+    "partition": {
+      "path": "artifacts/c3_test_formula_partition_qtof/formula_partition.parquet",
+      "sha256": "60327efeeb6c07b47f41687a53b7366e59f43096af9bf06453d25427fc6f9b05"
+    }
+  }
+}

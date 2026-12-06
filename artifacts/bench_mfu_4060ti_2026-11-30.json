@@ -1,0 +1,42 @@
+{
+  "instance": {
+    "vast_id": 63341987,
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "vram_gb": 7.62,
+    "sm": "8.9",
+    "sm_count": 34,
+    "max_sm_clock_ghz": 3.105,
+    "torch": "2.5.1+cu124",
+    "flash_attn": false,
+    "c_compiler": false,
+    "price_usd_per_hour": 0.0522,
+    "image": "pytorch/pytorch:2.5.1-cuda12.4-cudnn9-runtime"
+  },
+  "measured_2026_11_30": {
+    "gemm_bf16_8192": [44.29, 46.7, 45.8, 45.7],
+    "spec2mol_gen_v3_step": [
+      {"batch": 128, "seq": 48, "steps": 20, "tflops": 15.04, "mol_per_s": 1556, "tok_per_s": 73125, "mfu_vs_gemm_pct": 33.9, "vram_gb": 2.14},
+      {"batch": 128, "seq": 48, "steps": 30, "tflops": 16.38, "mol_per_s": 1695, "tok_per_s": 79600, "mfu_vs_gemm_pct": 35.9, "vram_gb": 2.14},
+      {"batch": 192, "seq": 48, "steps": 20, "tflops": 15.66, "mol_per_s": 1620, "tok_per_s": 76200, "mfu_vs_gemm_pct": 34.2, "vram_gb": 2.83},
+      {"batch": 128, "seq": 96, "steps": 15, "tflops": 15.30, "mol_per_s": 774, "tok_per_s": 73556, "mfu_vs_gemm_pct": 32.8, "vram_gb": 3.43}
+    ],
+    "failures": {
+      "torch_compile": "BackendCompilerFailed: Failed to find C compiler (runtime image has no gcc)",
+      "batch_256_seq_96": "CUDA OOM on 8 GB, reduced to batch 128"
+    },
+    "notes": [
+      "peak_tflops from src/casmi/nvidia_kernels.py detect_nvidia_caps is 100.0 on this card: the table has no 4060 Ti entry, so MFU printed by the trainer would be meaningless",
+      "the same table mixes sparse and dense vendor numbers (4090 330 is 2:4-sparse, L4 121 is dense), so MFU vs table is 2x off on consumer cards",
+      "model throughput is compute-bound: tokens/s is flat at 73-80K from seq 48 to 96"
+    ]
+  },
+  "comparison_4070_ti_super_2026_11_29": {
+    "price_usd_per_hour": 0.2089,
+    "spec2mol_gen_v3_tflops": 33.14,
+    "mol_per_s": 3355,
+    "mfu_vs_table_176_pct": 18.8,
+    "mfu_vs_dense_88_pct": 37.7,
+    "usd_per_tflop_hour": 0.00630,
+    "note": "4060 Ti: 0.0522/15.04 = 0.00347 USD per TFLOP-hour, 1.8x cheaper per unit of model work, at 2.2x the wall clock"
+  }
+}

@@ -1,0 +1,19 @@
+[05:20:58] Tautomer enumeration stopped at 605 tautomers: max transforms reached
+[05:20:59] Tautomer enumeration stopped at 241 tautomers: max transforms reached
+[05:21:00] Can't kekulize mol.  Unkekulized atoms: 2 3 4
+[05:21:00] Can't kekulize mol.  Unkekulized atoms: 2 3 4
+[05:21:01] Can't kekulize mol.  Unkekulized atoms: 3 5 6 22
+[05:21:01] Can't kekulize mol.  Unkekulized atoms: 3 5 6 22
+[05:21:01] Can't kekulize mol.  Unkekulized atoms: 3 4 5 22
+[05:21:01] Can't kekulize mol.  Unkekulized atoms: 3 4 5 22
+[05:21:01] Can't kekulize mol.  Unkekulized atoms: 3 5 6 22
+[05:21:01] Can't kekulize mol.  Unkekulized atoms: 3 4 5 22
+[05:21:02] Tautomer enumeration stopped at 219 tautomers: max transforms reached
+[05:21:02] Tautomer enumeration stopped at 174 tautomers: max transforms reached
+[05:21:02] Tautomer enumeration stopped at 226 tautomers: max transforms reached
+[05:21:02] Tautomer enumeration stopped at 225 tautomers: max transforms reached
+[05:21:03] Tautomer enumeration stopped at 157 tautomers: max transforms reached
+[05:21:03] Tautomer enumeration stopped at 210 tautomers: max transforms reached
+[05:21:03] Tautomer enumeration stopped at 199 tautomers: max transforms reached
+NEURAL input failures kept at baseline: 0
+NEURAL FEATURES (688, 20) final_model.pt

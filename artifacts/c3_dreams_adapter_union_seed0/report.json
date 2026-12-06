@@ -1,0 +1,46 @@
+{
+  "base": {
+    "queries": 192,
+    "covered": 26,
+    "coverage": 0.13541666666666666,
+    "top1": 0.057291666666666664,
+    "mrr": 0.07737078672280878
+  },
+  "expanded": {
+    "queries": 192,
+    "covered": 31,
+    "coverage": 0.16145833333333334,
+    "top1": 0.041666666666666664,
+    "mrr": 0.08067349788647343
+  },
+  "union": {
+    "queries": 192,
+    "covered": 31,
+    "coverage": 0.16145833333333334,
+    "top1": 0.052083333333333336,
+    "mrr": 0.08551604135243841
+  },
+  "mixed_union": {
+    "queries": 192,
+    "covered": 31,
+    "coverage": 0.16145833333333334,
+    "top1": 0.036458333333333336,
+    "mrr": 0.07390889849529556
+  },
+  "paired_union_vs_base": {
+    "delta": 0.008145254629629629,
+    "lo": -0.0020688657407407405,
+    "hi": 0.019734157986111077,
+    "p_better": 0.93595,
+    "queries": 192
+  },
+  "inputs": {
+    "base": "artifacts/timstof_fragment_editing_spectral025_pool256.json",
+    "expanded": "artifacts/timstof_fragment_editing_adapter_seed0.json"
+  },
+  "fusion": {
+    "kind": "score",
+    "base_weight": 0.7,
+    "rank_constant": 2.0
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "base": {
+    "queries": 192,
+    "covered": 15,
+    "coverage": 0.078125,
+    "top1": 0.03125,
+    "mrr": 0.04605654761904762
+  },
+  "expanded": {
+    "queries": 192,
+    "covered": 15,
+    "coverage": 0.078125,
+    "top1": 0.03125,
+    "mrr": 0.043692939005439003
+  },
+  "union": {
+    "queries": 192,
+    "covered": 15,
+    "coverage": 0.078125,
+    "top1": 0.03125,
+    "mrr": 0.04605654761904762
+  },
+  "mixed_union": {
+    "queries": 192,
+    "covered": 15,
+    "coverage": 0.078125,
+    "top1": 0.026041666666666668,
+    "mrr": 0.04129050925925926
+  },
+  "paired_union_vs_base": {
+    "delta": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_better": 0.0,
+    "queries": 192
+  },
+  "inputs": {
+    "base": "artifacts/timstof_fragment_editing_allgallery_adapter_seed1.json",
+    "expanded": "artifacts/timstof_fragment_editing_allgallery_adapter_p16_seed1.json"
+  },
+  "fusion": {
+    "kind": "rrf",
+    "base_weight": 0.7,
+    "rank_constant": 2.0
+  }
+}

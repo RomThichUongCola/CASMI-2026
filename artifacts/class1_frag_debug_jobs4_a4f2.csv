@@ -1,0 +1,4 @@
+molecule,truth_key,truth_formula,rank,base_rank,covered,supported_candidates,top_key,base_top_key,top_formula,top_score,fragment_used,fragment_group_size,tanimoto_top_truth,error_type,rr,base_rr
+0,NJIGYRAHJSULEO,C17H20FN3O,1,1,True,6,NJIGYRAHJSULEO,NJIGYRAHJSULEO,C17H20FN3O,0.9154207755499202,False,0,,correct,1.0,1.0
+1,QKGXMTYFCFQMMX,C18H22N2O2S,2,2,True,131,YXHDNBIBCOBQCK,YXHDNBIBCOBQCK,C18H22N2O2S,0.8239453458826118,False,0,0.5409836065573771,same_formula,0.5,0.5
+2,WIDVFZGTBOKWML,C14H13N5O2,1,1,True,9,WIDVFZGTBOKWML,WIDVFZGTBOKWML,C14H13N5O2,0.9629258205665902,False,0,,correct,1.0,1.0

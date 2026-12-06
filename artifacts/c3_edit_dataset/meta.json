@@ -1,0 +1,19 @@
+{
+  "n_classes": 1982,
+  "n_keys": 124420,
+  "n_pairs": 233584,
+  "n_positive_pairs": 6932,
+  "n_queries": 29372,
+  "n_parents": 94387,
+  "legal_per_pair": {
+    "mean": 653.7084132474827,
+    "median": 600.0,
+    "p90": 998.0
+  },
+  "dropped_pairs": 1392,
+  "unknown_class_ids": 0,
+  "query_parent_overlap": 0,
+  "elapsed_seconds": 1639.6,
+  "labels_dir": "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/artifacts/c3_edit_labels",
+  "vocabulary": "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/artifacts/timstof_union_fragment_vocabulary_top200.json"
+}

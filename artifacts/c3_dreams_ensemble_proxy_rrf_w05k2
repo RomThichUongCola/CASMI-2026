@@ -1,0 +1,71 @@
+{
+ "config": {
+  "fusion": "rrf",
+  "base_weight": 0.5,
+  "rank_constant": 2.0,
+  "n_boot": 50000,
+  "seed": 2026
+ },
+ "datasets": {
+  "proxy": {
+   "base": {
+    "queries": 31,
+    "covered": 0,
+    "coverage": 0.0,
+    "top1": 0.0,
+    "mrr": 0.0
+   },
+   "expanded": {
+    "queries": 31,
+    "covered": 0,
+    "coverage": 0.0,
+    "top1": 0.0,
+    "mrr": 0.0
+   },
+   "union": {
+    "queries": 31,
+    "covered": 0,
+    "coverage": 0.0,
+    "top1": 0.0,
+    "mrr": 0.0
+   },
+   "mixed_union": {
+    "queries": 31,
+    "covered": 0,
+    "coverage": 0.0,
+    "top1": 0.0,
+    "mrr": 0.0
+   },
+   "paired_union_vs_base": {
+    "delta": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_better": 0.0,
+    "queries": 31
+   },
+   "inputs": {
+    "base": "artifacts/class3_proxy_fragment_editing_spectral025_pool256.json",
+    "expanded": "artifacts/class3_proxy_fragment_editing_adapter.json"
+   },
+   "fusion": {
+    "kind": "rrf",
+    "base_weight": 0.5,
+    "rank_constant": 2.0
+   }
+  }
+ },
+ "aggregate": {
+  "unique_keys": 31,
+  "appearances": 31,
+  "base_mrr": 0.0,
+  "ensemble_mrr": 0.0,
+  "paired": {
+   "delta": 0.0,
+   "lo": 0.0,
+   "hi": 0.0,
+   "p_better": 0.0
+  },
+  "keys_better": 0,
+  "keys_worse": 0
+ }
+}

@@ -1,0 +1,2 @@
+spectrum_id	rank	smiles	formula	mass_err_ppm	tanimoto_to_predicted_fp
+ABSFLQMONTZLPG	1	CC(COCC(=O)Nc1nc2ccccc2[nH]1)c1nc2ccccc2[nH]1	C19H19N5O2	3.01	0.5098

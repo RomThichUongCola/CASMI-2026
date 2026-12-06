@@ -1,0 +1,24 @@
+{
+ "split": "B_clean41_no_A_key_overlap",
+ "threshold": 0.3,
+ "protect_leader": false,
+ "baseline": {
+  "molecules": 41,
+  "covered": 8,
+  "coverage": 0.1951219512195122,
+  "top1": 0.07317073170731707,
+  "mrr": 0.1138211382113821
+ },
+ "variant": {
+  "molecules": 41,
+  "covered": 8,
+  "coverage": 0.1951219512195122,
+  "top1": 0.0975609756097561,
+  "mrr": 0.12238675958188153
+ },
+ "paired": {
+  "better": 2,
+  "worse": 4,
+  "equal": 35
+ }
+}

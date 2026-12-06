@@ -1,0 +1,20 @@
+{
+ "read": 2333495,
+ "kept_spectra": 14471,
+ "structures": 3719,
+ "adducts": {
+  "[M-H2O+H]+": 2820,
+  "[M+H]+": 1408,
+  "[M-NH3+H]+": 1114,
+  "[M+NH4]+": 988,
+  "[M-H4O2+H]+": 922,
+  "[M-CH3OH+H]+": 700,
+  "[M-H2+H]+": 663,
+  "[M+H2+H]+": 632,
+  "[M-H2O-H]-": 567,
+  "[M+O+H]+": 540,
+  "[M+2H2+H]+": 465,
+  "[M-2H2+H]+": 424
+ },
+ "source": "Zenodo 20436851 (md5 a405415d649e5b62ba64beede7f483c9) + 21346580 (md5 87405d690cb99f462c24e6bd38809248) enveda-180.jsonl.gz, duplicate spectra dropped"
+}

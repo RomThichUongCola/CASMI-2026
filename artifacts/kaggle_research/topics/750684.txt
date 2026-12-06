@@ -1,0 +1,30 @@
+Topic #750684: Database versions and snapshot dates used in CASMI 2026
+  Author: Chybgyz
+  Posted: 2026-10-19 13:59:18.322000
+  Votes: 0  Comments: 1
+
+Hi CASMI 2026 organizers,
+
+Could you please clarify the database versions and reference dates used for this competition?
+
+Training spectral libraries: Which release/version and download date were used for each of the 11 sources listed under ingest_lib in train.parquet? Is there a source manifest with this information?
+
+The three molecule groups: Which database snapshots or cutoff dates were used to distinguish:
+
+structures with publicly available reference MS/MS spectra;
+
+known structures in PubChem or COCONUT without public reference spectra;
+
+novel structures absent from PubChem?
+
+Subsequent updates: Are these categories fixed according to those snapshots, even if a structure or its reference spectra become publicly available later?
+
+I found publication dates for some public releases, but could not identify the exact versions used to prepare the competition data or the reference date for defining these groups.
+
+A table with source name, version, and snapshot/download date would help us make database comparisons reproducible and design appropriate validation sets.
+
+Thank you!
+
+Comments:
+├─ Marie Killian (2026-10-27 21:48:34.377000) [+0]
+│  We will not release the information about class categories. Note that these categories were used to describe the test set and in no way impact scores. You are welcome to use more recent updates of ...

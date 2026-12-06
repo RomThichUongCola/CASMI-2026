@@ -1,0 +1,45 @@
+{
+  "method": "b160w_b80s_tail_rerank",
+  "candidate_set_preserved": true,
+  "rank1_protected": true,
+  "checkpoint_sha256": {
+    "b160w": "724ef22c0844d48d035c71642f1b34a19a4f242f6c4f6d42cd064019f54c3c45",
+    "b80s": "9a38c95ae15951a24fdb39dae013e9a3f0bb1f58e5a24f1a75c1e3a8817fad87"
+  },
+  "device": "cpu",
+  "config": {
+    "max_queries": 0,
+    "n_boot": 10000,
+    "seed": 2026
+  },
+  "domains": {
+    "validation": {
+      "queries": 248,
+      "base": {
+        "queries": 248,
+        "covered": 180,
+        "coverage": 0.7258064516129032,
+        "top1": 0.34274193548387094,
+        "mrr": 0.4509199593498429
+      },
+      "treatment": {
+        "queries": 248,
+        "covered": 180,
+        "coverage": 0.7258064516129032,
+        "top1": 0.34274193548387094,
+        "mrr": 0.40823232944809135
+      },
+      "paired": {
+        "delta": -0.04268762990175154,
+        "lo": -0.060339323623904206,
+        "hi": -0.025544379738232082,
+        "p_better": 0.0,
+        "queries": 248
+      }
+    }
+  },
+  "runtime": {
+    "wall_seconds": 1571.133,
+    "peak_rss_bytes": 798269440
+  }
+}

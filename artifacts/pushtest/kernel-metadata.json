@@ -1,0 +1,14 @@
+{
+  "id": "nguynhucng/casmi26-pushtest",
+  "title": "casmi26 pushtest",
+  "code_file": "pushtest.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

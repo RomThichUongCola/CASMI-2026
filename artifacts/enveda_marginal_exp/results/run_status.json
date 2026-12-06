@@ -1,0 +1,23 @@
+{
+  "state": "complete",
+  "runs": {
+    "baseline": {
+      "state": "complete",
+      "checkpoint": "/workspace/enveda_remote_exp/run_baseline/epoch10.pt",
+      "holdout_eval_seconds": 711.8,
+      "proxy_eval_seconds": 58.5,
+      "holdout_eval": "/workspace/enveda_remote_exp/run_baseline/enveda_holdout_eval.json",
+      "class3_eval": "/workspace/enveda_remote_exp/run_baseline/class3_proxy_eval.json"
+    },
+    "external": {
+      "state": "complete",
+      "train": "/workspace/enveda_remote_exp/baseline_plus_external.parquet",
+      "train_seconds": 582.3,
+      "checkpoint": "/workspace/enveda_remote_exp/run_external/epoch10.pt",
+      "holdout_eval_seconds": 563.0,
+      "proxy_eval_seconds": 52.8,
+      "holdout_eval": "/workspace/enveda_remote_exp/run_external/enveda_holdout_eval.json",
+      "class3_eval": "/workspace/enveda_remote_exp/run_external/class3_proxy_eval.json"
+    }
+  }
+}

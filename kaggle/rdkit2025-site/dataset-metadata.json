@@ -1,0 +1,9 @@
+{
+  "title": "CASMI26 RDKit 2025.3.6 runtime site",
+  "id": "nguynhucng/casmi26-rdkit-2025-site",
+  "licenses": [
+    {
+      "name": "BSD-3-Clause"
+    }
+  ]
+}

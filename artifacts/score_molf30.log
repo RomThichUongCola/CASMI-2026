@@ -1,0 +1,27 @@
+1,330 phổ truy vấn | lớp 1: 415 phổ (31.2%) | lớp 2: 457 phổ (34.4%) | lớp 3: 458 phổ (34.4%)
+thưa theo PHÂN TỬ 0.3: 1,968,779 -> 600,198 dòng (giữ đủ 136 phân tử Class 1)
+tham chiếu 80,275 cấu trúc | CSDL 268,059 | giấu 132
+hàng xóm khả dụng: 821,804/823,134
+  25/400 phân tử  (82s)
+  50/400 phân tử  (102s)
+  75/400 phân tử  (120s)
+  100/400 phân tử  (139s)
+  125/400 phân tử  (156s)
+  150/400 phân tử  (176s)
+  175/400 phân tử  (191s)
+  200/400 phân tử  (205s)
+  225/400 phân tử  (225s)
+  250/400 phân tử  (245s)
+  275/400 phân tử  (262s)
+  300/400 phân tử  (280s)
+  325/400 phân tử  (299s)
+  350/400 phân tử  (316s)
+  375/400 phân tử  (341s)
+  400/400 phân tử  (361s)
+-> artifacts/channel_scores_molf30.pkl  (362s)
+
+TỰ KIỂM hình dạng truy vấn (so với placeholder):
+  số đỉnh TRÊN TỪNG PHỔ: trung vị 210 (placeholder 230, nền timsTOF 140)
+  phổ/phân tử: trung vị 3 (placeholder 3), max 9 (placeholder 9)
+  tỉ lệ phổ vượt trần 200 đỉnh: 51.4% (placeholder 55,3%)
+  lớp: 1=136 2=132 3=132

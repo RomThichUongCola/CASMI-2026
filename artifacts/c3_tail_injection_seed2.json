@@ -1,0 +1,1776 @@
+{
+  "name": "timstof-seed2",
+  "config": {
+    "preserve_top": 19,
+    "tail_size": 6,
+    "ppm": 10.0,
+    "donor_weight": 0.8,
+    "base_weight": 0.5,
+    "rank_constant": 2.0,
+    "n_boot": 50000,
+    "seed": 2026
+  },
+  "baseline": {
+    "queries": 192,
+    "covered": 21,
+    "coverage": 0.109375,
+    "top1": 0.041666666666666664,
+    "mrr": 0.06128678902116402
+  },
+  "treatment": {
+    "queries": 192,
+    "covered": 21,
+    "coverage": 0.109375,
+    "top1": 0.041666666666666664,
+    "mrr": 0.06128678902116402
+  },
+  "paired": {
+    "delta": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "p_better": 0.0,
+    "queries": 192
+  },
+  "audit": {
+    "frozen": 2229,
+    "injected": 21,
+    "base_tail": 406,
+    "rejected_invalid": 0,
+    "rejected_mass": 0,
+    "deduplicated": 1888,
+    "queries": 192,
+    "prefix_changed": 0,
+    "new_hits": 0,
+    "lost_hits": 0
+  },
+  "rows": [
+    {
+      "key": "AAEGJRRBDAHHHB",
+      "target": "AAEGJRRBDAHHHB",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AAFOHBZROUWSPX",
+      "target": "AAFOHBZROUWSPX",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AAGFPRIRJRPWAH",
+      "target": "AAGFPRIRJRPWAH",
+      "rank_baseline": 4,
+      "rank_treatment": 4,
+      "n_baseline": 17,
+      "n_treatment": 17,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AAICTHSGRPHVLL",
+      "target": "AAICTHSGRPHVLL",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 9,
+      "n_treatment": 9,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AAJKKRYJJBOOKF",
+      "target": "AAJKKRYJJBOOKF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AAMYHNUXYNLQJB",
+      "target": "AAMYHNUXYNLQJB",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 13,
+      "n_treatment": 13,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AANLQFHDKCSBTC",
+      "target": "AANLQFHDKCSBTC",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 11,
+      "n_treatment": 11,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AAOIECSLKOYJDM",
+      "target": "AAOIECSLKOYJDM",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AAPHSDMFUZYGQE",
+      "target": "AAPHSDMFUZYGQE",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 11,
+      "n_treatment": 11,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AAQOYVVMZSCEJL",
+      "target": "AAQOYVVMZSCEJL",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 10,
+      "n_treatment": 10,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AASPWBDADOFHKF",
+      "target": "AASPWBDADOFHKF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AATBQUUGWKGGFG",
+      "target": "AATBQUUGWKGGFG",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 22,
+      "n_treatment": 22,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AATRANWNKAJBJW",
+      "target": "AATRANWNKAJBJW",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 10,
+      "n_treatment": 10,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AAYZLUAMQPDGBQ",
+      "target": "AAYZLUAMQPDGBQ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABAJATVIYFGMAK",
+      "target": "ABAJATVIYFGMAK",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 12,
+      "n_treatment": 12,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABALMFKGESAKAW",
+      "target": "ABALMFKGESAKAW",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 2,
+      "n_treatment": 2,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABAPKHZBFOLIAK",
+      "target": "ABAPKHZBFOLIAK",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 4,
+      "n_treatment": 4,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABCAFAIQGWRGLF",
+      "target": "ABCAFAIQGWRGLF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABCUQPUBNFWBIP",
+      "target": "ABCUQPUBNFWBIP",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 7,
+      "n_treatment": 7,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABDITLNKEXYCCK",
+      "target": "ABDITLNKEXYCCK",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABDQMBBLWJNPEZ",
+      "target": "ABDQMBBLWJNPEZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 4,
+      "n_treatment": 4,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABDUPQBHNFZJHM",
+      "target": "ABDUPQBHNFZJHM",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 23,
+      "n_treatment": 23,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABFIKWDFDSRLKA",
+      "target": "ABFIKWDFDSRLKA",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABHJMSSXFWMJTH",
+      "target": "ABHJMSSXFWMJTH",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABHKWZGLOHQANM",
+      "target": "ABHKWZGLOHQANM",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 9,
+      "n_treatment": 9,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABJGQAQOPQPVOR",
+      "target": "ABJGQAQOPQPVOR",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 3,
+      "n_treatment": 3,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABJKBOUXYQQKHF",
+      "target": "ABJKBOUXYQQKHF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABKWKBDTVXRGBT",
+      "target": "ABKWKBDTVXRGBT",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 11,
+      "n_treatment": 11,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABMTUMFKIGRNES",
+      "target": "ABMTUMFKIGRNES",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABQSJXKWPRXANR",
+      "target": "ABQSJXKWPRXANR",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 5,
+      "n_treatment": 5,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABRYTQLPFUBFSO",
+      "target": "ABRYTQLPFUBFSO",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABSAUQBLGSRKOT",
+      "target": "ABSAUQBLGSRKOT",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABULKKHXGXJWQZ",
+      "target": "ABULKKHXGXJWQZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABVWBNHAKXCVBZ",
+      "target": "ABVWBNHAKXCVBZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABVWHEXUSIAYPV",
+      "target": "ABVWHEXUSIAYPV",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 12,
+      "n_treatment": 12,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABWYYIATSVEJRJ",
+      "target": "ABWYYIATSVEJRJ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABXDQTOCCBEBNU",
+      "target": "ABXDQTOCCBEBNU",
+      "rank_baseline": 6,
+      "rank_treatment": 6,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABXSOVZQGXSQFJ",
+      "target": "ABXSOVZQGXSQFJ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 4,
+      "n_treatment": 4,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABZNDAWUUUUUMX",
+      "target": "ABZNDAWUUUUUMX",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 8,
+      "n_treatment": 8,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ABZZLPUCKQPYBY",
+      "target": "ABZZLPUCKQPYBY",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 20,
+      "n_treatment": 20,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACAVXXOUDOEDJQ",
+      "target": "ACAVXXOUDOEDJQ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 19,
+      "n_treatment": 19,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACBPVQXUOJKIHZ",
+      "target": "ACBPVQXUOJKIHZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 12,
+      "n_treatment": 12,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACCYVPOSZYCNET",
+      "target": "ACCYVPOSZYCNET",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 24,
+      "n_treatment": 24,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACEAQDCJIZDSRL",
+      "target": "ACEAQDCJIZDSRL",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 8,
+      "n_treatment": 8,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACEGWKNVLBNOEM",
+      "target": "ACEGWKNVLBNOEM",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 2,
+      "n_treatment": 2,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACEWOICWVXVACE",
+      "target": "ACEWOICWVXVACE",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 14,
+      "n_treatment": 14,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACFZQNPHNFTPQM",
+      "target": "ACFZQNPHNFTPQM",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACJHPNOOLCGJAD",
+      "target": "ACJHPNOOLCGJAD",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 6,
+      "n_treatment": 6,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACJSJEGLHCNBIH",
+      "target": "ACJSJEGLHCNBIH",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 10,
+      "n_treatment": 10,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACLWUURNIPPVAS",
+      "target": "ACLWUURNIPPVAS",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 13,
+      "n_treatment": 13,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACNUJHIRUDICFI",
+      "target": "ACNUJHIRUDICFI",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 20,
+      "n_treatment": 20,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACPOWNGBCVWMAQ",
+      "target": "ACPOWNGBCVWMAQ",
+      "rank_baseline": 2,
+      "rank_treatment": 2,
+      "n_baseline": 2,
+      "n_treatment": 2,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACQSXPPBEWXQJM",
+      "target": "ACQSXPPBEWXQJM",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 14,
+      "n_treatment": 14,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACRZPNIAFDYRJM",
+      "target": "ACRZPNIAFDYRJM",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACSJTVOTTYKMPV",
+      "target": "ACSJTVOTTYKMPV",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACUAAMJOWQMKGE",
+      "target": "ACUAAMJOWQMKGE",
+      "rank_baseline": 1,
+      "rank_treatment": 1,
+      "n_baseline": 1,
+      "n_treatment": 1,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACUVQJFHKBIEKJ",
+      "target": "ACUVQJFHKBIEKJ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACVQVJFTDGRFAO",
+      "target": "ACVQVJFTDGRFAO",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 5,
+      "n_treatment": 5,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACWNOVULGJNLDX",
+      "target": "ACWNOVULGJNLDX",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ACWZHUZUILECPO",
+      "target": "ACWZHUZUILECPO",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 5,
+      "n_treatment": 5,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ADFFXAWJNROOSG",
+      "target": "ADFFXAWJNROOSG",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 9,
+      "n_treatment": 9,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ADFVKMSSALOKMJ",
+      "target": "ADFVKMSSALOKMJ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 13,
+      "n_treatment": 13,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ADFWNXRHVJRHFL",
+      "target": "ADFWNXRHVJRHFL",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ADGUJIPJRXOWSH",
+      "target": "ADGUJIPJRXOWSH",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 5,
+      "n_treatment": 5,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ADPRDFGJFUPSOG",
+      "target": "ADPRDFGJFUPSOG",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 4,
+      "n_treatment": 4,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ADRCNAKURNRRHI",
+      "target": "ADRCNAKURNRRHI",
+      "rank_baseline": 1,
+      "rank_treatment": 1,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ADRXZBITYJISAP",
+      "target": "ADRXZBITYJISAP",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 1,
+      "n_treatment": 1,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ADSFSOKZXNAVPN",
+      "target": "ADSFSOKZXNAVPN",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 3,
+      "n_treatment": 3,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ADYIREOEJVYIKV",
+      "target": "ADYIREOEJVYIKV",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 8,
+      "n_treatment": 8,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEALVOJACUBNDV",
+      "target": "AEALVOJACUBNDV",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AECHUCUPLPKJKL",
+      "target": "AECHUCUPLPKJKL",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 17,
+      "n_treatment": 17,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEEPWMGHQLWTAW",
+      "target": "AEEPWMGHQLWTAW",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEHWTFIUOAJAAP",
+      "target": "AEHWTFIUOAJAAP",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 9,
+      "n_treatment": 9,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEKBXZVMMRIDTN",
+      "target": "AEKBXZVMMRIDTN",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AELZHTSSZYOPFJ",
+      "target": "AELZHTSSZYOPFJ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 4,
+      "n_treatment": 4,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AENQPOBXVUKJJY",
+      "target": "AENQPOBXVUKJJY",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 8,
+      "n_treatment": 8,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AERIAOVIQZQVNF",
+      "target": "AERIAOVIQZQVNF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AERVEPZASZQDFA",
+      "target": "AERVEPZASZQDFA",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEUDERUKJSPYNO",
+      "target": "AEUDERUKJSPYNO",
+      "rank_baseline": 1,
+      "rank_treatment": 1,
+      "n_baseline": 13,
+      "n_treatment": 13,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEUOVGOTIRILLC",
+      "target": "AEUOVGOTIRILLC",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEWWUJGTNOBGTN",
+      "target": "AEWWUJGTNOBGTN",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 20,
+      "n_treatment": 20,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEXXLDZFOXPZKI",
+      "target": "AEXXLDZFOXPZKI",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEYALHUPZAHWHR",
+      "target": "AEYALHUPZAHWHR",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 12,
+      "n_treatment": 12,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEYLWGVNKBOTFL",
+      "target": "AEYLWGVNKBOTFL",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 11,
+      "n_treatment": 11,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEZNUGNDGPGPLZ",
+      "target": "AEZNUGNDGPGPLZ",
+      "rank_baseline": 1,
+      "rank_treatment": 1,
+      "n_baseline": 18,
+      "n_treatment": 18,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AEZPRBLDGZSIPQ",
+      "target": "AEZPRBLDGZSIPQ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFAVRRFTOWRUAR",
+      "target": "AFAVRRFTOWRUAR",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFCFRQPILRCKEW",
+      "target": "AFCFRQPILRCKEW",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 1,
+      "n_treatment": 1,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFGRGBGQLDLDMX",
+      "target": "AFGRGBGQLDLDMX",
+      "rank_baseline": 8,
+      "rank_treatment": 8,
+      "n_baseline": 17,
+      "n_treatment": 17,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFHXSXFTDVOXNZ",
+      "target": "AFHXSXFTDVOXNZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFINTUXGBWXXKP",
+      "target": "AFINTUXGBWXXKP",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 2,
+      "n_treatment": 2,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFKNROCYTUISPW",
+      "target": "AFKNROCYTUISPW",
+      "rank_baseline": 2,
+      "rank_treatment": 2,
+      "n_baseline": 18,
+      "n_treatment": 18,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFKUHWQYIAXJJC",
+      "target": "AFKUHWQYIAXJJC",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFLRPVGGASYYKB",
+      "target": "AFLRPVGGASYYKB",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 4,
+      "n_treatment": 4,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFMAHMIMRCIIAE",
+      "target": "AFMAHMIMRCIIAE",
+      "rank_baseline": 1,
+      "rank_treatment": 1,
+      "n_baseline": 9,
+      "n_treatment": 9,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFMGCHVSDQPSKZ",
+      "target": "AFMGCHVSDQPSKZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 1,
+      "n_treatment": 1,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFNXNMJOPHUYPO",
+      "target": "AFNXNMJOPHUYPO",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 15,
+      "n_treatment": 15,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFSVWACRRCJRSI",
+      "target": "AFSVWACRRCJRSI",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFTICKVCWXPXMK",
+      "target": "AFTICKVCWXPXMK",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFVDEDODJNWCNG",
+      "target": "AFVDEDODJNWCNG",
+      "rank_baseline": 1,
+      "rank_treatment": 1,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFWIVOZTQWOBCE",
+      "target": "AFWIVOZTQWOBCE",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 16,
+      "n_treatment": 16,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFWJTQXSNXFEGD",
+      "target": "AFWJTQXSNXFEGD",
+      "rank_baseline": 2,
+      "rank_treatment": 2,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFWWTSCZHUWELN",
+      "target": "AFWWTSCZHUWELN",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 23,
+      "n_treatment": 23,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFYNSAQOXAVOBO",
+      "target": "AFYNSAQOXAVOBO",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 9,
+      "n_treatment": 9,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AFZGQLXPSUAOQQ",
+      "target": "AFZGQLXPSUAOQQ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGHXBUVNVIOTNI",
+      "target": "AGHXBUVNVIOTNI",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGJZEOXYBJYSPJ",
+      "target": "AGJZEOXYBJYSPJ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGKGGIBEBLXXGR",
+      "target": "AGKGGIBEBLXXGR",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGLBVHFARUXVPN",
+      "target": "AGLBVHFARUXVPN",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGNSLZSBZWAAMF",
+      "target": "AGNSLZSBZWAAMF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 2,
+      "n_treatment": 2,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGTVHBAWFXFLLU",
+      "target": "MGIWYNIMEOBDAZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGTWETRPWPLCDN",
+      "target": "AGTWETRPWPLCDN",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGVIERSQOLUJFW",
+      "target": "AGVIERSQOLUJFW",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 1,
+      "n_treatment": 1,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGXQVCFBYYQANF",
+      "target": "AGXQVCFBYYQANF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGZNIOCRFMPTBA",
+      "target": "AGZNIOCRFMPTBA",
+      "rank_baseline": 4,
+      "rank_treatment": 4,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AGZRIDQPJQEBAF",
+      "target": "AGZRIDQPJQEBAF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 16,
+      "n_treatment": 16,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHAFGSSGRIWLDN",
+      "target": "AHAFGSSGRIWLDN",
+      "rank_baseline": 2,
+      "rank_treatment": 2,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHFDXUKKCJBUBH",
+      "target": "AHFDXUKKCJBUBH",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 22,
+      "n_treatment": 22,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHGOJNNOUPESSX",
+      "target": "AHGOJNNOUPESSX",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 12,
+      "n_treatment": 12,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHGXMCDMDHLGPP",
+      "target": "AHGXMCDMDHLGPP",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 11,
+      "n_treatment": 11,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHHWELQNUKZDOH",
+      "target": "AHHWELQNUKZDOH",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 15,
+      "n_treatment": 15,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHKXTCYGHZPTFY",
+      "target": "AHKXTCYGHZPTFY",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHLANHSBJXNSDS",
+      "target": "AHLANHSBJXNSDS",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHPVWZSRAVVKHT",
+      "target": "AHPVWZSRAVVKHT",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHRAIESGUQPYSV",
+      "target": "AHRAIESGUQPYSV",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHRZXMFTXVXKDI",
+      "target": "AHRZXMFTXVXKDI",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 10,
+      "n_treatment": 10,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHZPQAINWVTANA",
+      "target": "AHZPQAINWVTANA",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AHZWDUPSKKJCOD",
+      "target": "AHZWDUPSKKJCOD",
+      "rank_baseline": 15,
+      "rank_treatment": 15,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AIBRWMIDHXEICP",
+      "target": "AIBRWMIDHXEICP",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AICRMJWZYQWHOV",
+      "target": "AICRMJWZYQWHOV",
+      "rank_baseline": 2,
+      "rank_treatment": 2,
+      "n_baseline": 22,
+      "n_treatment": 22,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AICXONQPUVQYLN",
+      "target": "AICXONQPUVQYLN",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AIJHKANIDKCNOS",
+      "target": "AIJHKANIDKCNOS",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 17,
+      "n_treatment": 17,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AIJZSQVEWINWIG",
+      "target": "AIJZSQVEWINWIG",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AILDDGXOZZHOBE",
+      "target": "AILDDGXOZZHOBE",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AILFQRIEXJLBPJ",
+      "target": "AILFQRIEXJLBPJ",
+      "rank_baseline": 4,
+      "rank_treatment": 4,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AINUZUUEXRSFGA",
+      "target": "AINUZUUEXRSFGA",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AINZPCQMUUMVRZ",
+      "target": "AINZPCQMUUMVRZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AIOKRSWKYOOUQZ",
+      "target": "AIOKRSWKYOOUQZ",
+      "rank_baseline": 9,
+      "rank_treatment": 9,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AIRUIZCQLQIVPK",
+      "target": "AIRUIZCQLQIVPK",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AIVHPEJBXFFRQJ",
+      "target": "AIVHPEJBXFFRQJ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 9,
+      "n_treatment": 9,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AIXTWSOXLKDTMR",
+      "target": "AIXTWSOXLKDTMR",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJAZEVRCQQFUKI",
+      "target": "AJAZEVRCQQFUKI",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 7,
+      "n_treatment": 7,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJAZTLRJZVVQDX",
+      "target": "AJAZTLRJZVVQDX",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 10,
+      "n_treatment": 10,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJDRQJRCNVUVQF",
+      "target": "AJDRQJRCNVUVQF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 11,
+      "n_treatment": 11,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJDZOQIZWKWFJV",
+      "target": "AJDZOQIZWKWFJV",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 21,
+      "n_treatment": 21,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJGNLWFVCQZJTJ",
+      "target": "AJGNLWFVCQZJTJ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJJHFYCIKKXFMP",
+      "target": "AJJHFYCIKKXFMP",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 2,
+      "n_treatment": 2,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJJRDLFLPRQIHN",
+      "target": "AJJRDLFLPRQIHN",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJPYTWOHVSHQQH",
+      "target": "AJPYTWOHVSHQQH",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 9,
+      "n_treatment": 9,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJQOCXDJWVVJES",
+      "target": "AJQOCXDJWVVJES",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJRXSBIESHKCDA",
+      "target": "AJRXSBIESHKCDA",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 14,
+      "n_treatment": 14,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJSLQQCSYNVCNX",
+      "target": "AJSLQQCSYNVCNX",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 3,
+      "n_treatment": 3,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJSXJNCXABVPBK",
+      "target": "AJSXJNCXABVPBK",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 17,
+      "n_treatment": 17,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJUIZMSFPOGBCM",
+      "target": "AJUIZMSFPOGBCM",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 5,
+      "n_treatment": 5,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJWWGDJZGGPMBZ",
+      "target": "AJWWGDJZGGPMBZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 17,
+      "n_treatment": 17,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AJZXMSTVSVHCHD",
+      "target": "AJZXMSTVSVHCHD",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 15,
+      "n_treatment": 15,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKABMWUQUYXQQH",
+      "target": "AKABMWUQUYXQQH",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 2,
+      "n_treatment": 2,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKBAUXQCBJCMPU",
+      "target": "AKBAUXQCBJCMPU",
+      "rank_baseline": 21,
+      "rank_treatment": 21,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKFKXJNPUNNKEX",
+      "target": "AKFKXJNPUNNKEX",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 5,
+      "n_treatment": 5,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKFPVMYLZCAQJR",
+      "target": "AIZOLHLBTHFRQE",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKGKRIOCWJJDNP",
+      "target": "AKGKRIOCWJJDNP",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKGYFXKNEJLRNW",
+      "target": "AKGYFXKNEJLRNW",
+      "rank_baseline": 1,
+      "rank_treatment": 1,
+      "n_baseline": 20,
+      "n_treatment": 20,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKHLXSABQRSLGM",
+      "target": "AKHLXSABQRSLGM",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKNDWVGJURPPQZ",
+      "target": "AKNDWVGJURPPQZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKPVFGDBVOAGTN",
+      "target": "AKPVFGDBVOAGTN",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 10,
+      "n_treatment": 10,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKQAGDVXVPNRCI",
+      "target": "AKQAGDVXVPNRCI",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 3,
+      "n_treatment": 3,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKQZWYMLKONICI",
+      "target": "AKQZWYMLKONICI",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 1,
+      "n_treatment": 1,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKRIGRCZHOPJNN",
+      "target": "AKRIGRCZHOPJNN",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKTCUCRZHCCCCQ",
+      "target": "AKTCUCRZHCCCCQ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKUIGOZANPAVSG",
+      "target": "AKUIGOZANPAVSG",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 24,
+      "n_treatment": 24,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AKXKFMSBBPFNDL",
+      "target": "AKXKFMSBBPFNDL",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 8,
+      "n_treatment": 8,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ALESFESXAHERDH",
+      "target": "ALESFESXAHERDH",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 5,
+      "n_treatment": 5,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ALGDTRILMVRFSZ",
+      "target": "ALGDTRILMVRFSZ",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 2,
+      "n_treatment": 2,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ALIDOWZFNPPGCC",
+      "target": "ALIDOWZFNPPGCC",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ALQYGVWETJTSJT",
+      "target": "ALQYGVWETJTSJT",
+      "rank_baseline": 1,
+      "rank_treatment": 1,
+      "n_baseline": 4,
+      "n_treatment": 4,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ALWQIRFEGADZFL",
+      "target": "ALWQIRFEGADZFL",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ALXQRUNVPUOGJF",
+      "target": "ALXQRUNVPUOGJF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ALYQJZDRABWYPF",
+      "target": "ALYQJZDRABWYPF",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMAKHEKGUATMKY",
+      "target": "AMAKHEKGUATMKY",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 23,
+      "n_treatment": 23,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMEAJRDUXDTACD",
+      "target": "AMEAJRDUXDTACD",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 12,
+      "n_treatment": 12,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMENMAUMSFEAII",
+      "target": "AMENMAUMSFEAII",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 17,
+      "n_treatment": 17,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMEZBEZPYKVDIY",
+      "target": "AMEZBEZPYKVDIY",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMFQDKVVZVASQS",
+      "target": "AMFQDKVVZVASQS",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMFWPDKSRVIOHC",
+      "target": "AMFWPDKSRVIOHC",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 22,
+      "n_treatment": 22,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMHVXUFGFQASLL",
+      "target": "AMHVXUFGFQASLL",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMLZRXSPQKRPNA",
+      "target": "AMLZRXSPQKRPNA",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 12,
+      "n_treatment": 12,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMNXCPPKLIZOIS",
+      "target": "AMNXCPPKLIZOIS",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 9,
+      "n_treatment": 9,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMTPVVYUWRQZRU",
+      "target": "AMTPVVYUWRQZRU",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 1,
+      "n_treatment": 1,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMVXLFKYWXMRIH",
+      "target": "AMVXLFKYWXMRIH",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMXZSIYUTFOYBI",
+      "target": "AMXZSIYUTFOYBI",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 10,
+      "n_treatment": 10,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "AMYHZQOZTRWIEP",
+      "target": "AMYHZQOZTRWIEP",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 0,
+      "n_treatment": 0,
+      "prefix_unchanged": true
+    },
+    {
+      "key": "ANDLQSVBQQOWOR",
+      "target": "ANDLQSVBQQOWOR",
+      "rank_baseline": null,
+      "rank_treatment": null,
+      "n_baseline": 25,
+      "n_treatment": 25,
+      "prefix_unchanged": true
+    }
+  ]
+}

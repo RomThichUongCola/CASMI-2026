@@ -1,0 +1,54 @@
+{
+  "status": "rejected",
+  "reason": "Self-supervised validation improved, but downstream timsTOF coverage and MRR regressed on both key splits.",
+  "comparison": {
+    "seed0": {
+      "base": {
+        "covered": 26,
+        "queries": 192,
+        "generated_mrr": 0.07737078672280878
+      },
+      "adapter_v1": {
+        "covered": 31,
+        "queries": 192,
+        "generated_mrr": 0.08067349788647342,
+        "report": "artifacts/timstof_fragment_editing_adapter_seed0.json"
+      },
+      "adapter_v2": {
+        "covered": 29,
+        "queries": 192,
+        "generated_mrr": 0.07770346696127947,
+        "report": "artifacts/timstof_fragment_editing_adapter_v2_seed0.json"
+      },
+      "v2_unique_exact_hits_vs_v1": 0,
+      "v2_lost_exact_hits_vs_v1": [
+        "AHYMEEBQRSOGSG",
+        "ANCXUIJFZDQHMS"
+      ]
+    },
+    "seed1": {
+      "base": {
+        "covered": 12,
+        "queries": 192,
+        "generated_mrr": 0.04058779761904762
+      },
+      "adapter_v1": {
+        "covered": 13,
+        "queries": 192,
+        "generated_mrr": 0.03928571428571429,
+        "report": "artifacts/timstof_fragment_editing_adapter_seed1.json"
+      },
+      "adapter_v2": {
+        "covered": 11,
+        "queries": 192,
+        "generated_mrr": 0.03824404761904762,
+        "report": "artifacts/timstof_fragment_editing_adapter_v2_seed1.json"
+      }
+    }
+  },
+  "validation": {
+    "adapter_v1_topk_delta_tanimoto": 0.010056995399296303,
+    "adapter_v2_topk_delta_tanimoto": 0.0107245
+  },
+  "decision": "Keep adapter v1 for the submitted DreaMS channel. Do not regenerate the full-test channel with adapter v2."
+}

@@ -1,0 +1,23 @@
+{"spectrum_id": "AABJLRPAAQWXLM", "precursor_mz": 341.15270996, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 340.145433508, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AABRLRGFSRSXTN", "precursor_mz": 302.16210938, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 301.154832928, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AACYZNDHSVBBLA", "precursor_mz": 276.13519287, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 275.12791641800004, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AAHKQFVTBYBKGL", "precursor_mz": 326.05810547, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 325.050829018, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AAJLRBLLHFWWCR", "precursor_mz": 277.12741089, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 276.12013443800004, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AAJZDQXKJKUROX", "precursor_mz": 257.18670654, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 256.179430088, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AAMNDZRMNJHJTL", "precursor_mz": 411.12020874, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 410.112932288, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AANWLHMGGKNKMI", "precursor_mz": 365.23419189, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 364.226915438, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AARKPNPGYLAZNA", "precursor_mz": 325.99649048, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 324.989214028, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AATBQUUGWKGGFG", "precursor_mz": 289.16668701, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 288.159410558, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AAXFMUCWWBWMPM", "precursor_mz": 369.16549683, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 368.158220378, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ABENSIWCBBCHIQ", "precursor_mz": 384.22860718, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 383.221330728, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ABFIKWDFDSRLKA", "precursor_mz": 346.1368103, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 345.129533848, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ABFIXUINMJTVFA", "precursor_mz": 296.11990356, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 295.112627108, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ABHBPHQGBFVIJA", "precursor_mz": 379.07629395, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 378.069017498, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ABHTVVZKOLCZCZ", "precursor_mz": 263.08569336, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 262.078416908, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ABLXFIQNRYOHNT", "precursor_mz": 353.16378784, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 352.156511388, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ABNMVYYBOAAMMX", "precursor_mz": 335.24520874, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 334.237932288, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ABNVHVKLRCQXOW", "precursor_mz": 290.1388855, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 289.13160904800003, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ABSFLQMONTZLPG", "precursor_mz": 350.16220093, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 349.154924478, "n_accepted": 1, "candidates": [{"rank": 1, "smiles": "CC(COCC(=O)Nc1nc2ccccc2[nH]1)c1nc2ccccc2[nH]1", "formula": "C19H19N5O2", "mass_pred": 349.15387484800004, "mass_err_ppm": 3.0062013346188414, "tanimoto_to_predicted_fp": 0.5098039507865906}]}
+{"spectrum_id": "ABZVYCWXIOAQAX", "precursor_mz": 343.08099365, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 342.073717198, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ACBCAWYTGPBZSS", "precursor_mz": 287.1986084, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 286.191331948, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ACCCIDXDGHMJQY", "precursor_mz": 308.10040283, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 307.093126378, "n_accepted": 0, "candidates": []}

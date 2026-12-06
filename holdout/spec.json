@@ -1,0 +1,15 @@
+{
+  "seed": 20261017,
+  "n_molecules": 400,
+  "n_full_class2": 200,
+  "n_part_class1": 200,
+  "n_query_spectra": 1341,
+  "n_rows_in_domain": 1866,
+  "neutral_mass_window": [
+    246.0,
+    439.5
+  ],
+  "peak_weight": 0.25,
+  "spectra_cap": 9,
+  "note": "FULL = b\u1ecf m\u1ecdi d\u00f2ng c\u1ee7a ph\u00e2n t\u1eed kh\u1ecfi train (Class 2). PART = ch\u1ec9 b\u1ecf ph\u1ed5 truy v\u1ea5n (Class 1)."
+}

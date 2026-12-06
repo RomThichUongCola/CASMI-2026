@@ -1,0 +1,33 @@
+[chờ] cngnguynhuuz/casmi26-psim8 ...
+[xong] cngnguynhuuz/casmi26-psim8 has status "KernelWorkerStatus.COMPLETE"  lúc 05:59:50
+[tải xong] 06:00:12
+baseline_submission.csv
+candidate_audit.csv
+candidate_audit.json
+casmi26-psim8.log
+download.log
+e004_candidate_inputs.json
+e004_verification.json
+eng_lists.json
+experiment_audit.csv
+experiment_audit_factorial.csv
+experiment_audit_factorial.json
+experiment_audit.json
+experiment_verification.json
+holdout_groups.json
+pc_lists.json
+run_manifest.json
+submission.csv
+submission_e004_control.csv
+submission_reference.csv
+đáp án: 400 phân tử | nộp: 400 hàng
+
+=== MRR@25 đầu-cuối trên holdout ===
+  tổng            : 0.8095  (400 phân tử)
+  Class 1 (PART)  : 0.9046  top1=0.820  độ phủ=1.000  n=200
+  Class 2 (FULL)  : 0.7144  top1=0.505  độ phủ=1.000  n=200
+  hạng trung vị khi trúng: 1.0
+  SE = 0.0137 | khoảng tin cậy 95%: [0.7822, 0.8373]
+
+-> artifacts/holdout_e2e_casmi26_psim8_.csv
+[kết thúc] 06:00:17

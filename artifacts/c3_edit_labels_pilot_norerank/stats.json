@@ -1,0 +1,170 @@
+{
+  "elapsed_seconds": 325.6,
+  "config": {
+    "queries": "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/artifacts/gen_train_timstof_30k_meta.parquet",
+    "gallery": "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/kaggle/c3-runtime-expanded-v1/assets/gallery.parquet",
+    "gallery_embeddings": "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/kaggle/c3-runtime-expanded-v1/assets/gallery_adapted.npy",
+    "vocabulary": "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/artifacts/timstof_union_fragment_vocabulary_top200.json",
+    "gallery_instrument": "all",
+    "rerank": false,
+    "parents": 8,
+    "parent_pool": 8,
+    "spectral_weight": 0.25,
+    "limit": 2000,
+    "query_seed": 17,
+    "n_corpus": 268033,
+    "n_usable_queries": 1995
+  },
+  "n_queries": 1995,
+  "n_positive_queries": 282,
+  "positive_rate": 0.14135338345864662,
+  "n_capped100_queries": 219,
+  "capped100_rate": 0.10977443609022557,
+  "n_labels": 491,
+  "labels_per_positive_query": {
+    "median": 1.0,
+    "mean": 1.7411347517730495,
+    "max": 11
+  },
+  "positive_parents_per_query": {
+    "mean": 1.4113475177304964,
+    "counts": {
+      "1": 212,
+      "2": 42,
+      "3": 20,
+      "4": 4,
+      "5": 1,
+      "8": 1,
+      "6": 1,
+      "7": 1
+    }
+  },
+  "best_parent_rank_histogram": {
+    "2": 39,
+    "1": 161,
+    "7": 12,
+    "5": 9,
+    "4": 22,
+    "3": 22,
+    "8": 7,
+    "6": 10
+  },
+  "n_classes_possible": 1982,
+  "n_classes_touched": 300,
+  "classes_ge2": 111,
+  "classes_ge5": 7,
+  "classes_ge10": 0,
+  "classes_ge20": 0,
+  "top_class_share": 0.18737270875763748,
+  "n_contexts_touched": 10,
+  "per_context": {
+    "C|0|1.0|2|0": 118,
+    "C|0|1.0|3|0": 86,
+    "C|1|1.0|3|0": 70,
+    "N|0|1.0|2|0": 68,
+    "S|0|1.0|4|0": 47,
+    "N|0|1.0|3|0": 39,
+    "O|0|1.0|2|0": 27,
+    "C|0|1.0|4|0": 15,
+    "N|1|1.0|3|0": 13,
+    "S|0|1.0|2|0": 8
+  },
+  "per_context_classes": {
+    "C|0|1.0|2|0": {
+      "vocabulary": 200,
+      "touched": 71,
+      "ge2": 25,
+      "ge5": 2,
+      "ge10": 0,
+      "samples": 118
+    },
+    "C|0|1.0|3|0": {
+      "vocabulary": 200,
+      "touched": 59,
+      "ge2": 20,
+      "ge5": 0,
+      "ge10": 0,
+      "samples": 86
+    },
+    "C|0|1.0|4|0": {
+      "vocabulary": 200,
+      "touched": 11,
+      "ge2": 2,
+      "ge5": 0,
+      "ge10": 0,
+      "samples": 15
+    },
+    "C|1|1.0|3|0": {
+      "vocabulary": 200,
+      "touched": 37,
+      "ge2": 18,
+      "ge5": 3,
+      "ge10": 0,
+      "samples": 70
+    },
+    "N|0|1.0|2|0": {
+      "vocabulary": 200,
+      "touched": 40,
+      "ge2": 15,
+      "ge5": 1,
+      "ge10": 0,
+      "samples": 68
+    },
+    "N|0|1.0|3|0": {
+      "vocabulary": 200,
+      "touched": 27,
+      "ge2": 9,
+      "ge5": 0,
+      "ge10": 0,
+      "samples": 39
+    },
+    "N|1|1.0|3|0": {
+      "vocabulary": 198,
+      "touched": 10,
+      "ge2": 3,
+      "ge5": 0,
+      "ge10": 0,
+      "samples": 13
+    },
+    "O|0|1.0|2|0": {
+      "vocabulary": 200,
+      "touched": 16,
+      "ge2": 6,
+      "ge5": 0,
+      "ge10": 0,
+      "samples": 27
+    },
+    "S|0|1.0|2|0": {
+      "vocabulary": 155,
+      "touched": 4,
+      "ge2": 3,
+      "ge5": 0,
+      "ge10": 0,
+      "samples": 8
+    },
+    "S|0|1.0|3|1": {
+      "vocabulary": 29,
+      "touched": 0,
+      "ge2": 0,
+      "ge5": 0,
+      "ge10": 0,
+      "samples": 0
+    },
+    "S|0|1.0|4|0": {
+      "vocabulary": 200,
+      "touched": 25,
+      "ge2": 10,
+      "ge5": 1,
+      "ge10": 0,
+      "samples": 47
+    }
+  },
+  "mass_ppm": {
+    "n": 1995,
+    "median_abs": 0.023069386594251118,
+    "p95_abs": 0.045639306119768526,
+    "max_abs": 0.05546588720350754,
+    "over_10ppm": 0
+  },
+  "zip_key_mismatches": 0
+}

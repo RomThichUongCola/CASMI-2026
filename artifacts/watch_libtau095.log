@@ -1,0 +1,20 @@
+[chờ] cngnguynhuuz/casmi26-libtau095 ...
+[xong] cngnguynhuuz/casmi26-libtau095 has status "KernelWorkerStatus.COMPLETE"  lúc 00:55:53
+[tải xong] 00:58:21
+baseline_submission.csv
+candidate_audit.csv
+candidate_audit.json
+download.log
+e004_candidate_inputs.json
+e004_verification.json
+eng_lists.json
+experiment_audit.csv
+experiment_audit_factorial.csv
+experiment_audit_factorial.json
+experiment_audit.json
+experiment_verification.json
+gl_work
+holdout_groups.json
+ice_site
+[chấm] KHÔNG có submission.csv — kernel chết trước khi ghi bài nộp.
+[kết thúc] 00:58:21

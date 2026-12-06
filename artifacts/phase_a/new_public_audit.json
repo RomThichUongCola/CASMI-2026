@@ -1,0 +1,552 @@
+{
+  "oz_gold": {
+    "id": "ozertuu/casmi26-gold-baseline-analog-ranker",
+    "title": "CASMI26 Gold Baseline Analog Ranker",
+    "nb_bytes": 930723,
+    "n_cells": 51,
+    "dataset_sources": [
+      "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+      "sanpier/casmi-spectrum-model-v1",
+      "taeyangg4/casmi26-extlib-gnps-full",
+      "dmitriigluzdov/casmi26-fold-safe-fpnet",
+      "taeyangg4/casmi26-fr3to25-clean",
+      "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+      "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+      "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+      "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+      "bgunshui/casmi26-scorer-v2-model",
+      "ishankarnick/casmi-scorer-x1full",
+      "ishankarnick/casmi26-vt0",
+      "ishankarnick/casmi26-vtlp",
+      "sanpier/catalogue-experiment-saner",
+      "qwertykeypadapple/casmi26-lotus-candidates",
+      "ozertuu/quantum-sim-linalg-cache",
+      "metric/rdkit-2026-3-3-wheel"
+    ],
+    "kernel_sources": [
+      "popwenman/casmi26-scorer-train-v80"
+    ],
+    "nist_mentions": [
+      [
+        0,
+        true,
+        "# \ud83c\udfc6 CASMI26 Gold Baseline Analog Ranker (SOTA 0.515+ Sovereign Apex)  **Target Public LB 0.515+ (MRR@25)** \u2014 State-of-the-Art Dual-Neural Ensemble, Dual-Mode Mass Synchronization, "
+      ],
+      [
+        1,
+        true,
+        "# \u2500\u2500 Configuration \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 V28_PARITY_ROLLBACK = False   # Set True to disable v29/v30 additions and restore e"
+      ],
+      [
+        7,
+        false,
+        "## 3. End-to-End 7-Stage Dual-Neural (`v1 + v80`), Network & `ExtLib2` Pipeline Architecture  The diagram below maps the 7-stage flow from raw timsTOF MS/MS peak lists and referenc"
+      ],
+      [
+        10,
+        true,
+        "# \u2500\u2500 Pinned sources (generated; hidden in the viewer) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 # MODULES: the six helper modules of the public 0.466 notebooks, unchanged, plus thi"
+      ],
+      [
+        11,
+        false,
+        "# \u2500\u2500 Stage machinery: process runner, compact trace, and the four stage functions \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 import contextlib, importlib  STAGES = []           # (stage, seconds, status) for"
+      ],
+      [
+        24,
+        true,
+        "## 7. Stage 7: Adduct-Aware External Library Overlay (`ExtLib GNPS-Full`, NIST-Clean, Tier-2 Hedge), CES-FSE & TAP-SV  After Stage 6c (`D-L1` and Dual-Mode Mass Sync) finishes, Sta"
+      ],
+      [
+        25,
+        true,
+        "# \u2500\u2500 Stage 7: Dual-Band External Spectral Library Promotion (Adduct-Aware ExtLib2 TAU=0.78, K=3), CES-FSE & TAP-SV \u2500\u2500\u2500\u2500\u2500 import collections import glob import json import math impo"
+      ],
+      [
+        29,
+        true,
+        "# \u2500\u2500 Stage 7b: FR 3-25 Learned Fragment Graph Re-Ranker (Ranks 3-25, Ranks 1-2 Locked) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 import csv as _f3_csv, glob as _f3_glob, hashlib as _f3_hashlib, importlib.util a"
+      ],
+      [
+        31,
+        false,
+        "# \u2500\u2500 Stage 8a: APRIOR Empirical Adduct-Pattern Prior (goodpjw2008 / omerfarukmerey 0.500 LB, Ranks 2-25) \u2500\u2500 _AP_ON = bool(globals().get('ENABLE_APRIOR', True)) _AP_LAM = float(glob"
+      ],
+      [
+        38,
+        false,
+        "## 9. Post-Run Layer Audit, Timeline & Re-Ranking Diagnostics  In interactive and commit runs (`SHOW = True`), the cells below summarize candidate list movements across each layer "
+      ],
+      [
+        39,
+        false,
+        "# What each layer did in this run, read from the files the stages wrote. if SHOW:     rep = {}     for name in (         'spectral_parallax_report.json', 'provenance_tournament_rep"
+      ],
+      [
+        47,
+        false,
+        "## 12. Adduct-aware neutral-mass library overlay: why precursor search misses cross-adduct hits  Matching query and external reference spectra strictly by raw `precursor_mz` breaks"
+      ],
+      [
+        48,
+        false,
+        "# \u2500\u2500 Figure 10 \u00b7 adduct-aware neutral-mass ExtLib2 overlay simulation (Tufte Style #FFFFF8) \u2500\u2500 def _sim_extlib_adduct(n_queries=1200, seed=42):     rng = np.random.default_rng(seed"
+      ],
+      [
+        49,
+        true,
+        "## \ud83d\udc51 Section 10: Virtual Natural-Product Tier (47.7M Biosynthetic Derivative Graph)  **State-of-the-Art Integration (0.509 $\\rightarrow$ 0.512+ MRR@25 Apex)**  This final stage syn"
+      ],
+      [
+        50,
+        true,
+        "# ===== VIRTUAL NATURAL-PRODUCT TIER (casmi26-vt0 | 47.7M 1-Step Derivatives) ===== # Every single-step derivative of the candidate-pool structures, scored against the predicted fi"
+      ]
+    ],
+    "vt_cfg": [
+      [
+        50,
+        "VT_RULE = {'mode': 'score', 'c': 1.0, 'c1': 1.5, 'pmin': 1, 'kmax': 10, 'strat': 'notrestpos', 'fill': [3, 8], 'cmp1': True}"
+      ],
+      [
+        50,
+        "VT_CFG = {'BUDGET_S': 6000, 'NEURAL': [['casmi26-scorer-v2-model/**/final_model.pt', 0.125], ['casmi-scorer-x1full/**/final_model.pt', 0.375]], 'W_TF': 0, 'W_NP': 0, 'W_LP': 0.25, 'LP': 'vt_lp_e1.npy'}"
+      ]
+    ],
+    "stage_tags": [
+      [
+        0,
+        "# \ud83c\udfc6 CASMI26 Gold Baseline Analog Ranker (SOTA 0.515+ Sovereign Apex)"
+      ],
+      [
+        1,
+        "# \u2500\u2500 Configuration \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"
+      ],
+      [
+        19,
+        "## 6b. Omni-Adduct N-1c: Within-Test Molecular Network & timsTOF Mass Guard"
+      ],
+      [
+        20,
+        "# \u2500\u2500 Omni-Adduct N-1c: Within-Test Molecular Network Analogue Re-ranking + timsTOF Mass Guard \u2500\u2500\u2500\u2500\u2500\u2500"
+      ],
+      [
+        21,
+        "## 6c. N-1c D-L1: Competition `train.parquet` Consensus Anchors, Edit-Mass Plausibility & 2-Step Propagation"
+      ],
+      [
+        23,
+        "# \u2500\u2500 Stage 6c: Dual-Mode Consensus Neutral Mass Synchronization (Ranks 2-25, Rank-1 Protected) \u2500\u2500"
+      ],
+      [
+        24,
+        "## 7. Stage 7: Adduct-Aware External Library Overlay (`ExtLib GNPS-Full`, NIST-Clean, Tier-2 Hedge), CES-FSE & TAP-SV"
+      ],
+      [
+        28,
+        "## 7c. Stage 7c: `FR 3-25` Learned Fragment Graph Re-Ranker AFTER `P5 Tail` (Ranks 3-25, Ranks 1-2 Locked)"
+      ],
+      [
+        30,
+        "## 8a. Stage 8a: `APRIOR` Empirical Adduct-Pattern Prior (`enveda-180`, Ranks 2-25)"
+      ],
+      [
+        31,
+        "# \u2500\u2500 Stage 8a: APRIOR Empirical Adduct-Pattern Prior (goodpjw2008 / omerfarukmerey 0.500 LB, Ranks 2-25) \u2500\u2500"
+      ],
+      [
+        32,
+        "## 8b. Stage 8b: `UNIQ 1.1` Test-Set Structure Uniqueness Constraint"
+      ],
+      [
+        33,
+        "# \u2500\u2500 Stage 8b: UNIQ 1.1 Test-Set Structure Uniqueness Constraint (goodpjw2008 / omerfarukmerey 0.500 LB) \u2500\u2500"
+      ],
+      [
+        34,
+        "## 8c. Stage 8c: `NPX` Learned Natural-Product Likeness"
+      ],
+      [
+        35,
+        "# \u2500\u2500 Stage 8c: NPX Learned Natural-Product Likeness (kozykappa 0.505 LB) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"
+      ],
+      [
+        36,
+        "## 8d. Stage 8d: `E180X` Synthetic-Library Non-Natural-Product Demotion"
+      ],
+      [
+        37,
+        "# \u2500\u2500 Stage 8d: E180X Synthetic-Library Non-Natural-Product Demotion (goodpjw2008 0.499 LB) \u2500\u2500"
+      ],
+      [
+        38,
+        "## 9. Post-Run Layer Audit, Timeline & Re-Ranking Diagnostics"
+      ],
+      [
+        39,
+        "# What each layer did in this run, read from the files the stages wrote."
+      ],
+      [
+        46,
+        "# \u2500\u2500 Figure 9 \u00b7 Omni-Adduct N-1c network & timsTOF Mass Guard simulation (Tufte Style #FFFFF8) \u2500\u2500\u2500\u2500"
+      ],
+      [
+        49,
+        "## \ud83d\udc51 Section 10: Virtual Natural-Product Tier (47.7M Biosynthetic Derivative Graph)"
+      ],
+      [
+        50,
+        "# ===== VIRTUAL NATURAL-PRODUCT TIER (casmi26-vt0 | 47.7M 1-Step Derivatives) ====="
+      ]
+    ]
+  },
+  "pablo": {
+    "id": "pablodiegoo/enveda-casmi26-starter-notebook",
+    "title": "Enveda CASMI26 Starter Notebook",
+    "nb_bytes": 941846,
+    "n_cells": 51,
+    "dataset_sources": [
+      "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+      "sanpier/casmi-spectrum-model-v1",
+      "taeyangg4/casmi26-extlib-gnps-full",
+      "dmitriigluzdov/casmi26-fold-safe-fpnet",
+      "taeyangg4/casmi26-fr3to25-clean",
+      "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+      "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+      "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+      "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+      "bgunshui/casmi26-scorer-v2-model",
+      "prvsiyan/casmi26-self-trained-scorer-seeds",
+      "ishankarnick/casmi-scorer-x1full",
+      "ishankarnick/casmi26-vt0",
+      "ishankarnick/casmi26-vtlp",
+      "nakhun/casmi26-extlib2",
+      "sanpier/catalogue-experiment-saner",
+      "qwertykeypadapple/casmi26-lotus-candidates",
+      "metric/rdkit-2026-3-3-wheel"
+    ],
+    "kernel_sources": [
+      "alexchilton/casmi26-scorer-train-v80"
+    ],
+    "nist_mentions": [
+      [
+        0,
+        true,
+        "# Enveda CASMI 2026 (`v31`): Dual-Neural Ensemble (`v1 + v80`), `Omni-Adduct N-1c`, `D-L1`, `ExtLib GNPS-Full`, `P5 Tail -> FR 3-25`, `APRIOR`, `UNIQ 1.1`, `NPX`, `E180X` & `VT`  T"
+      ],
+      [
+        1,
+        true,
+        "# \u2500\u2500 Configuration \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 V28_PARITY_ROLLBACK = False   # Set True to disable v29/v30/v31 additions and resto"
+      ],
+      [
+        7,
+        false,
+        "## 3. End-to-End 7-Stage Dual-Neural (`v1 + v80`), Network & `ExtLib2` Pipeline Architecture  The diagram below maps the 7-stage flow from raw timsTOF MS/MS peak lists and referenc"
+      ],
+      [
+        10,
+        true,
+        "# \u2500\u2500 Pinned sources (generated; hidden in the viewer) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 # MODULES: the six helper modules of the public 0.466 notebooks, unchanged, plus thi"
+      ],
+      [
+        11,
+        false,
+        "# \u2500\u2500 Stage machinery: process runner, compact trace, and the four stage functions \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 import contextlib, importlib  STAGES = []           # (stage, seconds, status) for"
+      ],
+      [
+        24,
+        true,
+        "## 7. Stage 7: Adduct-Aware External Library Overlay (`ExtLib GNPS-Full`, NIST-Clean, Tier-2 Hedge), CES-FSE & TAP-SV  After Stage 6c (`D-L1` and Dual-Mode Mass Sync) finishes, Sta"
+      ],
+      [
+        25,
+        true,
+        "# \u2500\u2500 Stage 7: Dual-Band External Spectral Library Promotion (Adduct-Aware ExtLib2 TAU=0.78, K=3), CES-FSE & TAP-SV \u2500\u2500\u2500\u2500\u2500 import collections import glob import json import math impo"
+      ],
+      [
+        29,
+        true,
+        "# \u2500\u2500 Stage 7b: FR 3-25 Learned Fragment Graph Re-Ranker (Ranks 3-25, Ranks 1-2 Locked) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 import csv as _f3_csv, glob as _f3_glob, hashlib as _f3_hashlib, importlib.util a"
+      ],
+      [
+        31,
+        false,
+        "# \u2500\u2500 Stage 8a: APRIOR Empirical Adduct-Pattern Prior (goodpjw2008 / omerfarukmerey 0.500 LB, Ranks 2-25) \u2500\u2500 _AP_ON = bool(globals().get('ENABLE_APRIOR', True)) _AP_LAM = float(glob"
+      ],
+      [
+        38,
+        false,
+        "## 8e. Stage 8e: Virtual Natural-Product Tier (`casmi26-vt0`)  Most of the pipeline searches structures already catalogued in spectral libraries, `PubChem`, `COCONUT`, or `LOTUS`, "
+      ],
+      [
+        39,
+        false,
+        "# \u2500\u2500 Stage 8e: Virtual Natural-Product Tier (ishankarnick 0.509 LB, casmi26-vt0) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500 _VT_ON = bool(globals().get('ENABLE_VT', True)) _VT_RULE = dict(globals().get('VT_"
+      ],
+      [
+        40,
+        false,
+        "## 9. Post-Run Layer Audit, Timeline & Re-Ranking Diagnostics  In interactive and commit runs (`SHOW = True`), the cells below summarize candidate list movements across each layer "
+      ],
+      [
+        41,
+        false,
+        "# What each layer did in this run, read from the files the stages wrote. if SHOW:     rep = {}     for name in (         'spectral_parallax_report.json', 'provenance_tournament_rep"
+      ],
+      [
+        49,
+        false,
+        "## 12. Adduct-aware neutral-mass library overlay: why precursor search misses cross-adduct hits  Matching query and external reference spectra strictly by raw `precursor_mz` breaks"
+      ],
+      [
+        50,
+        false,
+        "# \u2500\u2500 Figure 10 \u00b7 adduct-aware neutral-mass ExtLib2 overlay simulation (Tufte Style #FFFFF8) \u2500\u2500 def _sim_extlib_adduct(n_queries=1200, seed=42):     rng = np.random.default_rng(seed"
+      ]
+    ],
+    "vt_cfg": [
+      [
+        1,
+        "VT_RULE = {"
+      ],
+      [
+        1,
+        "VT_CFG = {"
+      ]
+    ],
+    "stage_tags": [
+      [
+        0,
+        "# Enveda CASMI 2026 (`v31`): Dual-Neural Ensemble (`v1 + v80`), `Omni-Adduct N-1c`, `D-L1`, `ExtLib GNPS-Full`, `P5 Tail"
+      ],
+      [
+        1,
+        "# \u2500\u2500 Configuration \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"
+      ],
+      [
+        19,
+        "## 6b. Omni-Adduct N-1c: Within-Test Molecular Network & timsTOF Mass Guard"
+      ],
+      [
+        20,
+        "# \u2500\u2500 Omni-Adduct N-1c: Within-Test Molecular Network Analogue Re-ranking + timsTOF Mass Guard \u2500\u2500\u2500\u2500\u2500\u2500"
+      ],
+      [
+        21,
+        "## 6c. N-1c D-L1: Competition `train.parquet` Consensus Anchors, Edit-Mass Plausibility & 2-Step Propagation"
+      ],
+      [
+        23,
+        "# \u2500\u2500 Stage 6c: Dual-Mode Consensus Neutral Mass Synchronization (Ranks 2-25, Rank-1 Protected) \u2500\u2500"
+      ],
+      [
+        24,
+        "## 7. Stage 7: Adduct-Aware External Library Overlay (`ExtLib GNPS-Full`, NIST-Clean, Tier-2 Hedge), CES-FSE & TAP-SV"
+      ],
+      [
+        28,
+        "## 7c. Stage 7c: `FR 3-25` Learned Fragment Graph Re-Ranker AFTER `P5 Tail` (Ranks 3-25, Ranks 1-2 Locked)"
+      ],
+      [
+        30,
+        "## 8a. Stage 8a: `APRIOR` Empirical Adduct-Pattern Prior (`enveda-180`, Ranks 2-25)"
+      ],
+      [
+        31,
+        "# \u2500\u2500 Stage 8a: APRIOR Empirical Adduct-Pattern Prior (goodpjw2008 / omerfarukmerey 0.500 LB, Ranks 2-25) \u2500\u2500"
+      ],
+      [
+        32,
+        "## 8b. Stage 8b: `UNIQ 1.1` Test-Set Structure Uniqueness Constraint"
+      ],
+      [
+        33,
+        "# \u2500\u2500 Stage 8b: UNIQ 1.1 Test-Set Structure Uniqueness Constraint (goodpjw2008 / omerfarukmerey 0.500 LB) \u2500\u2500"
+      ],
+      [
+        34,
+        "## 8c. Stage 8c: `NPX` Learned Natural-Product Likeness"
+      ],
+      [
+        35,
+        "# \u2500\u2500 Stage 8c: NPX Learned Natural-Product Likeness (kozykappa 0.505 LB) \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500"
+      ],
+      [
+        36,
+        "## 8d. Stage 8d: `E180X` Synthetic-Library Non-Natural-Product Demotion"
+      ],
+      [
+        37,
+        "# \u2500\u2500 Stage 8d: E180X Synthetic-Library Non-Natural-Product Demotion (goodpjw2008 0.499 LB) \u2500\u2500"
+      ],
+      [
+        38,
+        "## 8e. Stage 8e: Virtual Natural-Product Tier (`casmi26-vt0`)"
+      ],
+      [
+        40,
+        "## 9. Post-Run Layer Audit, Timeline & Re-Ranking Diagnostics"
+      ],
+      [
+        41,
+        "# What each layer did in this run, read from the files the stages wrote."
+      ],
+      [
+        48,
+        "# \u2500\u2500 Figure 9 \u00b7 Omni-Adduct N-1c network & timsTOF Mass Guard simulation (Tufte Style #FFFFF8) \u2500\u2500\u2500\u2500"
+      ]
+    ]
+  },
+  "sach": {
+    "id": "sachchidanandadaki/casmi26",
+    "title": "Casmi26",
+    "nb_bytes": 871996,
+    "n_cells": 60,
+    "dataset_sources": [
+      "samartalwar/casmi-2026-spectral-library-massbankharmonized",
+      "sanpier/casmi-spectrum-model-v1",
+      "taeyangg4/casmi26-extlib-gnps-full",
+      "dmitriigluzdov/casmi26-fold-safe-fpnet",
+      "taeyangg4/casmi26-fr3to25-clean",
+      "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+      "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+      "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+      "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+      "bgunshui/casmi26-scorer-v2-model",
+      "ishankarnick/casmi-scorer-x1full",
+      "ishankarnick/casmi26-vt0",
+      "ishankarnick/casmi26-vtlp",
+      "sanpier/catalogue-experiment-saner",
+      "metric/rdkit-2026-3-3-wheel"
+    ],
+    "kernel_sources": [
+      "popwenman/casmi26-scorer-train-v80"
+    ],
+    "nist_mentions": [
+      [
+        1,
+        true,
+        "# CASMI26 | LB 0.509 | 47.7M virtual natural products  **Public LB 0.509 (MRR@25).** On 2026-11-24 that is the highest score of any public notebook in this competition; the next on"
+      ],
+      [
+        2,
+        false,
+        "# CASMI26 0.500 | APRIOR Stack + FR after P5 Tail  **Public LB 0.500 (MRR@25).** Two public improvements of taeyangg4's 0.495 pipeline, stacked: goodpjw2008's **APRIOR + UNIQ** sta"
+      ],
+      [
+        4,
+        true,
+        "# CASMI26 \u00b7 LB 0.495 \u00b7 neighbour network + learned fragment re-ranker + P5 tail  **Public LB 0.495 (MRR@25)** is the score of our submission of exactly this code on 2026-11-17. Eve"
+      ],
+      [
+        5,
+        false,
+        "# CASMI26 LB 0.484 | Peaks to Structures + ExtLib  **This version runs [ozertuu's *[0.485+ SOTA] CASMI26: From Peaks to Structures*](https://www.kaggle.com/code/ozertuu/0-485-sota-"
+      ],
+      [
+        6,
+        false,
+        "## What we tried that did not work  Every row below is a single knob changed against one scored base. Board scores come straight from `kaggle competitions submissions` on this comp"
+      ],
+      [
+        17,
+        false,
+        "# \u0432\u201d\u0402\u0432\u201d\u0402 Stage machinery: process runner, compact trace, and the four stage functions \u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402\u0432\u201d\u0402 import contextlib, importlib  STAGES = []       "
+      ],
+      [
+        31,
+        true,
+        "# ===== 0.500 APEX OVERLAY: DUAL-BAND EXTERNAL SPECTRAL LIBRARY RANK-1 PROMOTION ===== # Integrates external measured MS/MS reference libraries (Takumu Hata extlib CC0 & MassBank h"
+      ],
+      [
+        43,
+        false,
+        "# ===== Ours: APRIOR - adduct-pattern prior (which adducts each molecule was observed with) ===== # The test molecules were measured in the same timsTOF campaign as the ~180k \"enve"
+      ],
+      [
+        47,
+        false,
+        "## Credits  | what | author | used for | licence | |---|---|---|---| | [CASMI26 LB 0.495 Network + FR + P5 Tail](https://www.kaggle.com/code/taeyangg4/casmi26-lb-0-495-network-fr-p"
+      ],
+      [
+        50,
+        true,
+        "## Mine: the virtual natural-product tier  The next cell is the only pipeline code I added. `VT_RULE` holds the merge margins: `c` for ranks 2 and lower, `c1` for rank 1, `kmax` fo"
+      ],
+      [
+        51,
+        false,
+        "# ===== VIRTUAL NATURAL-PRODUCT TIER (casmi26-vt0) ===== # Every single-step derivative of the candidate-pool structures, scored against the predicted fingerprint and merged into t"
+      ]
+    ],
+    "vt_cfg": [
+      [
+        51,
+        "VT_RULE = {'mode': 'score', 'c': 1.0, 'c1': 1.5, 'pmin': 1, 'kmax': 10, 'strat': 'notrestpos', 'fill': [3, 8], 'cmp1': True}"
+      ],
+      [
+        51,
+        "VT_CFG = {'BUDGET_S': 6000, 'NEURAL': [['casmi26-scorer-v2-model/**/final_model.pt', 0.125], ['casmi-scorer-x1full/**/final_model.pt', 0.375]], 'W_TF': 0, 'W_NP': 0, 'W_LP': 0.25, 'LP': 'vt_lp_e1.npy'}"
+      ]
+    ],
+    "stage_tags": [
+      [
+        1,
+        "# CASMI26 | LB 0.509 | 47.7M virtual natural products"
+      ],
+      [
+        2,
+        "# CASMI26 0.500 | APRIOR Stack + FR after P5 Tail"
+      ],
+      [
+        3,
+        "# Enveda CASMI | Stack + APRIOR + UNIQ | LB 0.498"
+      ],
+      [
+        16,
+        "# Pinned sources (MODULES + FROZEN_B64): the 0.509 notebook's cell, stored compressed to fit Kaggle's 1 MB source limit."
+      ],
+      [
+        42,
+        "## Ours: APRIOR, which adducts a molecule was observed with"
+      ],
+      [
+        43,
+        "# ===== Ours: APRIOR - adduct-pattern prior (which adducts each molecule was observed with) ====="
+      ],
+      [
+        44,
+        "## Ours: UNIQ, one structure for one molecule"
+      ],
+      [
+        45,
+        "_UNIQ_NOTEBOOK = True"
+      ],
+      [
+        46,
+        "## Ours: what we measured"
+      ],
+      [
+        47,
+        "## Credits"
+      ],
+      [
+        48,
+        "# ===== ours: NPX - learned natural-product likeness for candidates that no table knows ====="
+      ],
+      [
+        49,
+        "# ===== Ours: E180X - synthetic-library structures are not the answers of a natural-product test ====="
+      ],
+      [
+        50,
+        "## Mine: the virtual natural-product tier"
+      ],
+      [
+        51,
+        "# ===== VIRTUAL NATURAL-PRODUCT TIER (casmi26-vt0) ====="
+      ]
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "n_molecules": 200,
+  "coverage": 1.0,
+  "top1": 0.84,
+  "mrr_at_25": 0.9030625000000001,
+  "rank_distribution": {
+    "1.0": 168,
+    "2.0": 21,
+    "3.0": 1,
+    "4.0": 5,
+    "5.0": 1,
+    "6.0": 1,
+    "10.0": 1,
+    "16.0": 1
+  },
+  "rank1_errors": 32,
+  "same_formula_errors": 30,
+  "different_formula_errors": 2,
+  "same_formula_fraction_of_errors": 0.9375,
+  "close_isomer_errors_tanimoto_ge_0_7": 5,
+  "close_isomer_fraction_of_errors": 0.15625,
+  "not_covered_errors": 0,
+  "unknown_errors": 0,
+  "elapsed_seconds": 303.7
+}

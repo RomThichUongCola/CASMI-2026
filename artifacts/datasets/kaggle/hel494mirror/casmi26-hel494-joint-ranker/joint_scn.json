@@ -1,0 +1,29 @@
+{
+  "features": [
+    "fzz",
+    "fz_gap",
+    "lfz_rank",
+    "fzz_g1",
+    "rt",
+    "rt_gap",
+    "lrt_rank",
+    "rt_g1",
+    "ln",
+    "chan",
+    "chan_gap",
+    "lchan_rank",
+    "chan_g1",
+    "isnp",
+    "in_table",
+    "in_tier",
+    "np_coconut",
+    "np_lotus",
+    "np_npatlas"
+  ],
+  "k1": 120,
+  "best_iteration": null,
+  "trained_best_iteration": 16,
+  "artifact_kind": "public_demo_synthetic_fit",
+  "seed": 20261116,
+  "competition_weights": false
+}

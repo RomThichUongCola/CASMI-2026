@@ -1,0 +1,41 @@
+{
+ "item": "H-A-111 s2c follow-up FR 3-25 rerank (own weights, ranks 1-2 locked)",
+ "cell_version": "1.0.0",
+ "w": 3.0,
+ "keep": 2,
+ "n_models": 1,
+ "status": "fast commit: dry run only, submission.csv unchanged",
+ "model": {
+  "models": [
+   {
+    "file": "fr_model.pt",
+    "seed": 20261113,
+    "epoch": 9,
+    "params": 767942
+   }
+  ],
+  "n_models": 1,
+  "code_dir": "/tmp/fr3to25_code_1zdsmxyu"
+ },
+ "assets": "/kaggle/input/datasets/taeyangg4/casmi26-fr3to25-clean",
+ "selftest": {
+  "lock_checks": "passed",
+  "blend_checks": "passed",
+  "max_w": 3.0,
+  "keep": 2,
+  "toy_scores": [
+   [
+    -2.7604,
+    -1.5291,
+    -5.9145
+   ]
+  ]
+ },
+ "load_s": 6.9,
+ "dry_counts": {
+  "feature_errors": 0,
+  "scored": 20,
+  "seconds": 0.8
+ },
+ "total_s": 7.7
+}

@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "scanned": 421671,
+    "key_old_or_train": 415618,
+    "exclude": 0,
+    "license": 70,
+    "adduct": 0,
+    "smiles": 0,
+    "formula": 11,
+    "peaks": 751,
+    "written": 5221
+  },
+  "rows": 5221,
+  "keys": 1663,
+  "out": "artifacts/gen_train_open_msms_novel.parquet",
+  "bytes": 1389435,
+  "balanced_rows": 3353,
+  "balanced_bytes": 1138012,
+  "balance_note": "The current parquet was capped to 3353 rows while retaining all 1663 keys; the original builder emitted 5221 rows."
+}

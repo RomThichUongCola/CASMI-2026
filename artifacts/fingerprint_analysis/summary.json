@@ -1,0 +1,232 @@
+{
+ "primary_bottleneck": "candidate_generation_coverage",
+ "coverage": {
+  "MassBank A generated": {
+   "coverage": 0.234375,
+   "baseline_top1": 0.078125,
+   "predicted_top1": 0.09375,
+   "top1_given_covered_baseline": 0.3333333333333333,
+   "top1_given_covered_predicted": 0.4
+  },
+  "MassBank B generated": {
+   "coverage": 0.203125,
+   "baseline_top1": 0.0625,
+   "predicted_top1": 0.078125,
+   "top1_given_covered_baseline": 0.3076923076923077,
+   "top1_given_covered_predicted": 0.38461538461538464
+  },
+  "Class3 proxy": {
+   "coverage": 0.16129032258064516,
+   "baseline_top1": 0.03225806451612903,
+   "predicted_top1": 0.06451612903225806,
+   "top1_given_covered_baseline": 0.2,
+   "top1_given_covered_predicted": 0.4
+  },
+  "timsTOF generated": {
+   "coverage": 0.16145833333333334,
+   "baseline_top1": 0.041666666666666664,
+   "predicted_top1": 0.03125,
+   "top1_given_covered_baseline": 0.25806451612903225,
+   "top1_given_covered_predicted": 0.1935483870967742
+  },
+  "timsTOF mixed": {
+   "coverage": 0.16145833333333334,
+   "baseline_top1": 0.026041666666666668,
+   "predicted_top1": 0.005208333333333333,
+   "top1_given_covered_baseline": 0.16129032258064516,
+   "top1_given_covered_predicted": 0.03225806451612903
+  }
+ },
+ "fingerprint_quality": {
+  "massbank_A": {
+   "soft_tanimoto_mean": 0.17878904225106457,
+   "soft_tanimoto_median": 0.1649924252164774,
+   "binary_tanimoto_t030_median": 0.1846989966555184
+  },
+  "massbank_B": {
+   "soft_tanimoto_mean": 0.1888753417619758,
+   "soft_tanimoto_median": 0.17307801177026547,
+   "binary_tanimoto_t030_median": 0.19803921568627453
+  },
+  "class3_proxy": {
+   "soft_tanimoto_mean": 0.21891201116638828,
+   "soft_tanimoto_median": 0.18374470153126424,
+   "binary_tanimoto_t030_median": 0.20833333333333334
+  },
+  "timstof_seed0": {
+   "soft_tanimoto_mean": 0.10452740920141146,
+   "soft_tanimoto_median": 0.10280325944590141,
+   "binary_tanimoto_t030_median": 0.11687311683963844
+  }
+ },
+ "coverage_by_parent_tanimoto": {
+  "massbank_A": {
+   "<=0.3": {
+    "n": 26,
+    "covered": 0,
+    "coverage": 0.0
+   },
+   "0.3-0.5": {
+    "n": 9,
+    "covered": 0,
+    "coverage": 0.0
+   },
+   "0.5-0.6": {
+    "n": 9,
+    "covered": 2,
+    "coverage": 0.2222222222222222
+   },
+   "0.6-0.7": {
+    "n": 11,
+    "covered": 5,
+    "coverage": 0.45454545454545453
+   },
+   ">0.7": {
+    "n": 9,
+    "covered": 8,
+    "coverage": 0.8888888888888888
+   }
+  },
+  "massbank_B": {
+   "<=0.3": {
+    "n": 26,
+    "covered": 0,
+    "coverage": 0.0
+   },
+   "0.3-0.5": {
+    "n": 10,
+    "covered": 0,
+    "coverage": 0.0
+   },
+   "0.5-0.6": {
+    "n": 10,
+    "covered": 1,
+    "coverage": 0.1
+   },
+   "0.6-0.7": {
+    "n": 10,
+    "covered": 6,
+    "coverage": 0.6
+   },
+   ">0.7": {
+    "n": 8,
+    "covered": 6,
+    "coverage": 0.75
+   }
+  },
+  "timstof_seed0": {
+   "<=0.3": {
+    "n": 38,
+    "covered": 0,
+    "coverage": 0.0
+   },
+   "0.3-0.5": {
+    "n": 60,
+    "covered": 1,
+    "coverage": 0.016666666666666666
+   },
+   "0.5-0.6": {
+    "n": 28,
+    "covered": 2,
+    "coverage": 0.07142857142857142
+   },
+   "0.6-0.7": {
+    "n": 34,
+    "covered": 11,
+    "coverage": 0.3235294117647059
+   },
+   ">0.7": {
+    "n": 32,
+    "covered": 17,
+    "coverage": 0.53125
+   }
+  }
+ },
+ "proxy_multicomponent": {
+  "False": {
+   "n": 21,
+   "soft_tanimoto_mean": 0.1601441728067459,
+   "soft_tanimoto_median": 0.16223033182848431,
+   "binary_tanimoto_t030_mean": 0.17971661052381424,
+   "baseline_coverage": 0.23809523809523808,
+   "baseline_top1_given_all": 0.047619047619047616,
+   "baseline_top1_given_covered": 0.2
+  },
+  "True": {
+   "n": 10,
+   "soft_tanimoto_mean": 0.34232448778750224,
+   "soft_tanimoto_median": 0.35236043475147594,
+   "binary_tanimoto_t030_mean": 0.3951780276458209,
+   "baseline_coverage": 0.0,
+   "baseline_top1_given_all": 0.0,
+   "baseline_top1_given_covered": 0.0
+  }
+ },
+ "timstof_adduct_groups": {
+  "[M+H]+": {
+   "n": 142,
+   "soft_tanimoto_mean": 0.10386724124173731,
+   "soft_tanimoto_median": 0.10190640213627924,
+   "binary_tanimoto_t030_mean": 0.12083847545574912,
+   "baseline_coverage": 0.16901408450704225,
+   "baseline_top1_given_all": 0.04225352112676056,
+   "baseline_top1_given_covered": 0.25
+  },
+  "[M-H]-": {
+   "n": 21,
+   "soft_tanimoto_mean": 0.11785556743146924,
+   "soft_tanimoto_median": 0.11517523917422733,
+   "binary_tanimoto_t030_mean": 0.13132995783183077,
+   "baseline_coverage": 0.19047619047619047,
+   "baseline_top1_given_all": 0.047619047619047616,
+   "baseline_top1_given_covered": 0.25
+  },
+  "dimer/metal/other": {
+   "n": 29,
+   "soft_tanimoto_mean": 0.09810852964003912,
+   "soft_tanimoto_median": 0.0982921820342243,
+   "binary_tanimoto_t030_mean": 0.10735278576718511,
+   "baseline_coverage": 0.10344827586206896,
+   "baseline_top1_given_all": 0.034482758620689655,
+   "baseline_top1_given_covered": 0.3333333333333333
+  }
+ },
+ "instrument_ablation": {
+  "timsTOF": {
+   "soft_mean": 0.10452740902056608,
+   "soft_median": 0.10280326614324427,
+   "binary_t030_mean": 0.11994908029392286,
+   "binary_t030_median": 0.11687311683963844
+  },
+  "LC-ESI-QTOF": {
+   "soft_mean": 0.11893395755504206,
+   "soft_median": 0.11821839357374286,
+   "binary_t030_mean": 0.13575301131896458,
+   "binary_t030_median": 0.13454006562930032
+  },
+  "LC-ESI-QFT": {
+   "soft_mean": 0.12327969806140517,
+   "soft_median": 0.1224880818598074,
+   "binary_t030_mean": 0.13968638923631188,
+   "binary_t030_median": 0.13636363636363635
+  },
+  "Orbitrap": {
+   "soft_mean": 0.1131094889081689,
+   "soft_median": 0.11244267379420611,
+   "binary_t030_mean": 0.1295320449706777,
+   "binary_t030_median": 0.12732185072610602
+  },
+  "Other": {
+   "soft_mean": 0.12327969806140517,
+   "soft_median": 0.1224880818598074,
+   "binary_t030_mean": 0.13968638923631188,
+   "binary_t030_median": 0.13636363636363635
+  }
+ },
+ "interpretation": {
+  "coverage_ceiling": "Perfect reranking can only reach candidate coverage.",
+  "model_issue": "Predicted fingerprint similarity is low in-domain and falls further on timsTOF.",
+  "data_issue": "Exact candidates concentrate in queries with parent Tanimoto > 0.5; multi-component proxy queries have zero candidate coverage.",
+  "not_just_scale": "A 250k-row timsTOF fingerprint run also failed downstream MRR, so more rows with the bit-reconstruction objective are insufficient."
+ }
+}

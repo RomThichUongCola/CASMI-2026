@@ -1,0 +1,290 @@
+{
+  "domain": {
+    "queries": 400,
+    "candidate_rows": 38480,
+    "repeats": 2,
+    "folds": 5,
+    "note": "diagnostic holdout CV; labels used only inside grouped folds"
+  },
+  "base": {
+    "ALL": {
+      "molecules": 400,
+      "covered": 400,
+      "coverage": 1.0,
+      "top1": 0.6675,
+      "mrr": 0.8052113095238096
+    },
+    "FULL": {
+      "molecules": 200,
+      "covered": 200,
+      "coverage": 1.0,
+      "top1": 0.5,
+      "mrr": 0.7016726190476191
+    },
+    "PART": {
+      "molecules": 200,
+      "covered": 200,
+      "coverage": 1.0,
+      "top1": 0.835,
+      "mrr": 0.90875
+    }
+  },
+  "variants": {
+    "all": {
+      "features": 58,
+      "median_best_iteration": 40,
+      "full": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.9625,
+          "mrr": 0.9802083333333335
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.995,
+          "mrr": 0.99625
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.93,
+          "mrr": 0.9641666666666667
+        }
+      },
+      "tail_safe": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.6675,
+          "mrr": 0.8327083333333334
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.5,
+          "mrr": 0.74875
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.835,
+          "mrr": 0.9166666666666667
+        }
+      },
+      "paired_vs_base": {
+        "full": {
+          "delta": 0.17499702380952387,
+          "lo": 0.14591212797619052,
+          "hi": 0.20361971726190473,
+          "p_better": 1.0
+        },
+        "tail_safe": {
+          "delta": 0.02749702380952379,
+          "lo": 0.020666666666666722,
+          "hi": 0.0350988095238097,
+          "p_better": 1.0
+        }
+      }
+    },
+    "physical": {
+      "features": 34,
+      "median_best_iteration": 58,
+      "full": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.9225,
+          "mrr": 0.954037134502924
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.945,
+          "mrr": 0.9626298245614034
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.9,
+          "mrr": 0.9454444444444445
+        }
+      },
+      "tail_safe": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.6675,
+          "mrr": 0.826537134502924
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.5,
+          "mrr": 0.7401298245614035
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.835,
+          "mrr": 0.9129444444444446
+        }
+      },
+      "paired_vs_base": {
+        "full": {
+          "delta": 0.14882582497911445,
+          "lo": 0.12044266107978287,
+          "hi": 0.17750083907685885,
+          "p_better": 1.0
+        },
+        "tail_safe": {
+          "delta": 0.021325824979114394,
+          "lo": 0.014873337249373498,
+          "hi": 0.028291102756892287,
+          "p_better": 1.0
+        }
+      }
+    },
+    "lists": {
+      "features": 24,
+      "median_best_iteration": 40,
+      "full": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.9625,
+          "mrr": 0.9802083333333335
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.995,
+          "mrr": 0.99625
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.93,
+          "mrr": 0.9641666666666667
+        }
+      },
+      "tail_safe": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.6675,
+          "mrr": 0.8327083333333334
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.5,
+          "mrr": 0.74875
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.835,
+          "mrr": 0.9166666666666667
+        }
+      },
+      "paired_vs_base": {
+        "full": {
+          "delta": 0.17499702380952387,
+          "lo": 0.14591212797619052,
+          "hi": 0.20361971726190473,
+          "p_better": 1.0
+        },
+        "tail_safe": {
+          "delta": 0.02749702380952379,
+          "lo": 0.020666666666666722,
+          "hi": 0.0350988095238097,
+          "p_better": 1.0
+        }
+      }
+    },
+    "compact": {
+      "features": 11,
+      "median_best_iteration": 40,
+      "full": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.67,
+          "mrr": 0.8100029761904761
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.505,
+          "mrr": 0.7112559523809523
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.835,
+          "mrr": 0.90875
+        }
+      },
+      "tail_safe": {
+        "ALL": {
+          "molecules": 400,
+          "covered": 400,
+          "coverage": 1.0,
+          "top1": 0.6675,
+          "mrr": 0.8087529761904761
+        },
+        "FULL": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.5,
+          "mrr": 0.7087559523809523
+        },
+        "PART": {
+          "molecules": 200,
+          "covered": 200,
+          "coverage": 1.0,
+          "top1": 0.835,
+          "mrr": 0.90875
+        }
+      },
+      "paired_vs_base": {
+        "full": {
+          "delta": 0.0047916666666665275,
+          "lo": -0.0036666666666665985,
+          "hi": 0.01358437500000017,
+          "p_better": 0.854
+        },
+        "tail_safe": {
+          "delta": 0.003541666666666554,
+          "lo": 0.0003333333333332966,
+          "hi": 0.006959375000000063,
+          "p_better": 0.985
+        }
+      }
+    }
+  }
+}

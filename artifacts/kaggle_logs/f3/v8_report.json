@@ -1,0 +1,11 @@
+{
+  "mass": {
+    "status": "off: no pipeline answer in this run"
+  },
+  "mass_lead": {
+    "status": "off: no mass table"
+  },
+  "rr": {
+    "status": "off in this preset"
+  }
+}

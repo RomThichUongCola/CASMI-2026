@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/scripts/train_gen_bf16.py", line 1463, in <module>
+    main()
+  File "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/scripts/train_gen_bf16.py", line 1458, in main
+    report = train(parse_args())
+             ^^^^^^^^^^^^^^^^^^^
+  File "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/scripts/train_gen_bf16.py", line 982, in train
+    raise RuntimeError("CUDA is required for this training run")
+RuntimeError: CUDA is required for this training run

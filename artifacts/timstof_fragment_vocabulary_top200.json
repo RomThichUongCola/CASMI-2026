@@ -1,0 +1,7933 @@
+{
+ "contexts": {
+  "C|0|1.0|2|0": [
+   {
+    "smiles": "C[*:1]",
+    "support": 20697
+   },
+   {
+    "smiles": "O[*:1]",
+    "support": 5143
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 3951
+   },
+   {
+    "smiles": "CO[*:1]",
+    "support": 3935
+   },
+   {
+    "smiles": "O=C(O)[*:1]",
+    "support": 3645
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 2885
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 1973
+   },
+   {
+    "smiles": "FC(F)(F)[*:1]",
+    "support": 1893
+   },
+   {
+    "smiles": "C1CC1[*:1]",
+    "support": 1243
+   },
+   {
+    "smiles": "OC[*:1]",
+    "support": 1229
+   },
+   {
+    "smiles": "NC(=O)[*:1]",
+    "support": 1177
+   },
+   {
+    "smiles": "COC[*:1]",
+    "support": 1164
+   },
+   {
+    "smiles": "O=C(O)C[*:1]",
+    "support": 1110
+   },
+   {
+    "smiles": "C1COC([*:1])C1",
+    "support": 1086
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1",
+    "support": 879
+   },
+   {
+    "smiles": "N[*:1]",
+    "support": 819
+   },
+   {
+    "smiles": "C1CN([*:1])CCO1",
+    "support": 789
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 772
+   },
+   {
+    "smiles": "c1cncc([*:1])c1",
+    "support": 752
+   },
+   {
+    "smiles": "c1ccc([*:1])nc1",
+    "support": 748
+   },
+   {
+    "smiles": "CN(C)[*:1]",
+    "support": 703
+   },
+   {
+    "smiles": "c1cnn([*:1])c1",
+    "support": 699
+   },
+   {
+    "smiles": "c1cc([*:1])ccn1",
+    "support": 656
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1",
+    "support": 643
+   },
+   {
+    "smiles": "Fc1ccccc1[*:1]",
+    "support": 612
+   },
+   {
+    "smiles": "c1coc([*:1])c1",
+    "support": 591
+   },
+   {
+    "smiles": "C=C[*:1]",
+    "support": 583
+   },
+   {
+    "smiles": "FC(F)[*:1]",
+    "support": 581
+   },
+   {
+    "smiles": "c1csc([*:1])c1",
+    "support": 563
+   },
+   {
+    "smiles": "CS(=O)(=O)[*:1]",
+    "support": 560
+   },
+   {
+    "smiles": "N#C[*:1]",
+    "support": 535
+   },
+   {
+    "smiles": "CNC(=O)[*:1]",
+    "support": 528
+   },
+   {
+    "smiles": "Cn1cc([*:1])cn1",
+    "support": 520
+   },
+   {
+    "smiles": "Cc1noc(C)c1[*:1]",
+    "support": 488
+   },
+   {
+    "smiles": "COc1ccccc1[*:1]",
+    "support": 487
+   },
+   {
+    "smiles": "c1cn([*:1])nn1",
+    "support": 482
+   },
+   {
+    "smiles": "COc1ccc([*:1])cc1",
+    "support": 480
+   },
+   {
+    "smiles": "COC(=O)[*:1]",
+    "support": 446
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1",
+    "support": 445
+   },
+   {
+    "smiles": "CN(C)C(=O)[*:1]",
+    "support": 424
+   },
+   {
+    "smiles": "c1ncn([*:1])n1",
+    "support": 415
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 412
+   },
+   {
+    "smiles": "Cc1ccccc1[*:1]",
+    "support": 411
+   },
+   {
+    "smiles": "Clc1ccccc1[*:1]",
+    "support": 400
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1",
+    "support": 381
+   },
+   {
+    "smiles": "CC(=O)N[*:1]",
+    "support": 380
+   },
+   {
+    "smiles": "c1cn([*:1])cn1",
+    "support": 365
+   },
+   {
+    "smiles": "CCC[*:1]",
+    "support": 360
+   },
+   {
+    "smiles": "C1CC([*:1])CO1",
+    "support": 358
+   },
+   {
+    "smiles": "O=C1CCCN1[*:1]",
+    "support": 358
+   },
+   {
+    "smiles": "c1ccc(O[*:1])cc1",
+    "support": 354
+   },
+   {
+    "smiles": "N#CC[*:1]",
+    "support": 343
+   },
+   {
+    "smiles": "C1CCC([*:1])C1",
+    "support": 342
+   },
+   {
+    "smiles": "COc1cccc([*:1])c1",
+    "support": 322
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1",
+    "support": 310
+   },
+   {
+    "smiles": "Cc1noc([*:1])n1",
+    "support": 303
+   },
+   {
+    "smiles": "CC(C)(C)[*:1]",
+    "support": 299
+   },
+   {
+    "smiles": "Cc1cc([*:1])no1",
+    "support": 295
+   },
+   {
+    "smiles": "Cc1cc(C)n([*:1])n1",
+    "support": 280
+   },
+   {
+    "smiles": "Cc1cnn([*:1])c1",
+    "support": 273
+   },
+   {
+    "smiles": "c1cc([*:1])cs1",
+    "support": 269
+   },
+   {
+    "smiles": "C1CN(C[*:1])CCO1",
+    "support": 268
+   },
+   {
+    "smiles": "C1CCC([*:1])OC1",
+    "support": 267
+   },
+   {
+    "smiles": "C1CCN([*:1])C1",
+    "support": 267
+   },
+   {
+    "smiles": "CN[*:1]",
+    "support": 263
+   },
+   {
+    "smiles": "Cc1nn(C)c(C)c1[*:1]",
+    "support": 257
+   },
+   {
+    "smiles": "CC(O)[*:1]",
+    "support": 244
+   },
+   {
+    "smiles": "C1CC([*:1])C1",
+    "support": 243
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1",
+    "support": 240
+   },
+   {
+    "smiles": "C#C[*:1]",
+    "support": 234
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 233
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])cc1",
+    "support": 233
+   },
+   {
+    "smiles": "Cc1nc([*:1])cs1",
+    "support": 230
+   },
+   {
+    "smiles": "Cn1nccc1[*:1]",
+    "support": 230
+   },
+   {
+    "smiles": "CCO[*:1]",
+    "support": 226
+   },
+   {
+    "smiles": "O=C(N1CCOCC1)[*:1]",
+    "support": 225
+   },
+   {
+    "smiles": "CS(=O)(=O)C[*:1]",
+    "support": 224
+   },
+   {
+    "smiles": "Cn1ccnc1[*:1]",
+    "support": 220
+   },
+   {
+    "smiles": "Cc1nc([*:1])no1",
+    "support": 215
+   },
+   {
+    "smiles": "CN(C)C[*:1]",
+    "support": 212
+   },
+   {
+    "smiles": "Cc1cc([*:1])on1",
+    "support": 192
+   },
+   {
+    "smiles": "c1ccc(C[*:1])nc1",
+    "support": 184
+   },
+   {
+    "smiles": "CS[*:1]",
+    "support": 182
+   },
+   {
+    "smiles": "c1cnn(C[*:1])c1",
+    "support": 182
+   },
+   {
+    "smiles": "Oc1ccc([*:1])cc1",
+    "support": 181
+   },
+   {
+    "smiles": "c1cc([*:1])no1",
+    "support": 178
+   },
+   {
+    "smiles": "C1COC(C[*:1])C1",
+    "support": 176
+   },
+   {
+    "smiles": "c1csc([*:1])n1",
+    "support": 174
+   },
+   {
+    "smiles": "C1CCN([*:1])CC1",
+    "support": 172
+   },
+   {
+    "smiles": "c1cc(C[*:1])ccn1",
+    "support": 169
+   },
+   {
+    "smiles": "Fc1ccc(F)c([*:1])c1",
+    "support": 168
+   },
+   {
+    "smiles": "CS(=O)(=O)N[*:1]",
+    "support": 167
+   },
+   {
+    "smiles": "Fc1ccc(O[*:1])cc1",
+    "support": 167
+   },
+   {
+    "smiles": "O=C(N1CCCC1)[*:1]",
+    "support": 167
+   },
+   {
+    "smiles": "CC(C)(O)[*:1]",
+    "support": 165
+   },
+   {
+    "smiles": "F[*:1]",
+    "support": 164
+   },
+   {
+    "smiles": "N#Cc1cccc([*:1])c1",
+    "support": 164
+   },
+   {
+    "smiles": "c1cn(C[*:1])cn1",
+    "support": 163
+   },
+   {
+    "smiles": "Cc1n[nH]c(C)c1[*:1]",
+    "support": 162
+   },
+   {
+    "smiles": "Fc1cccc(Cl)c1[*:1]",
+    "support": 161
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1F",
+    "support": 159
+   },
+   {
+    "smiles": "OCC[*:1]",
+    "support": 159
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(F)c1",
+    "support": 158
+   },
+   {
+    "smiles": "CC(C)NC(=O)[*:1]",
+    "support": 157
+   },
+   {
+    "smiles": "CC(C)C[*:1]",
+    "support": 153
+   },
+   {
+    "smiles": "Cc1nnc([*:1])o1",
+    "support": 152
+   },
+   {
+    "smiles": "Fc1ccccc1O[*:1]",
+    "support": 152
+   },
+   {
+    "smiles": "Cn1cnnc1[*:1]",
+    "support": 150
+   },
+   {
+    "smiles": "Fc1cccc(F)c1[*:1]",
+    "support": 149
+   },
+   {
+    "smiles": "CCNC(=O)[*:1]",
+    "support": 145
+   },
+   {
+    "smiles": "O=C(O)CC[*:1]",
+    "support": 145
+   },
+   {
+    "smiles": "c1nc([*:1])cs1",
+    "support": 145
+   },
+   {
+    "smiles": "O=C(NC1CC1)[*:1]",
+    "support": 142
+   },
+   {
+    "smiles": "c1ncn(C[*:1])n1",
+    "support": 142
+   },
+   {
+    "smiles": "C=C(C)[*:1]",
+    "support": 141
+   },
+   {
+    "smiles": "C1CC1c1noc([*:1])n1",
+    "support": 140
+   },
+   {
+    "smiles": "NC(=O)C[*:1]",
+    "support": 137
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cn1",
+    "support": 136
+   },
+   {
+    "smiles": "c1csc(C[*:1])c1",
+    "support": 136
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1F",
+    "support": 134
+   },
+   {
+    "smiles": "Oc1cccc([*:1])c1",
+    "support": 134
+   },
+   {
+    "smiles": "CN1CCN([*:1])CC1",
+    "support": 131
+   },
+   {
+    "smiles": "FC(F)(F)C[*:1]",
+    "support": 129
+   },
+   {
+    "smiles": "CC(C(=O)O)[*:1]",
+    "support": 127
+   },
+   {
+    "smiles": "CC1CN([*:1])CC(C)O1",
+    "support": 127
+   },
+   {
+    "smiles": "Cc1ncsc1[*:1]",
+    "support": 125
+   },
+   {
+    "smiles": "Cn1cc(C[*:1])cn1",
+    "support": 125
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])cc1",
+    "support": 125
+   },
+   {
+    "smiles": "NS(=O)(=O)[*:1]",
+    "support": 124
+   },
+   {
+    "smiles": "COC(=O)C[*:1]",
+    "support": 122
+   },
+   {
+    "smiles": "Cc1csc([*:1])n1",
+    "support": 119
+   },
+   {
+    "smiles": "NC[*:1]",
+    "support": 114
+   },
+   {
+    "smiles": "C1=C([*:1])CCCC1",
+    "support": 112
+   },
+   {
+    "smiles": "c1ccc(OC[*:1])cc1",
+    "support": 112
+   },
+   {
+    "smiles": "CC1CCN([*:1])CC1",
+    "support": 111
+   },
+   {
+    "smiles": "c1cc([*:1])co1",
+    "support": 111
+   },
+   {
+    "smiles": "FC[*:1]",
+    "support": 110
+   },
+   {
+    "smiles": "Clc1ccc(O[*:1])cc1",
+    "support": 109
+   },
+   {
+    "smiles": "O=S1(=O)CCCN1[*:1]",
+    "support": 109
+   },
+   {
+    "smiles": "Brc1ccccc1[*:1]",
+    "support": 106
+   },
+   {
+    "smiles": "CCOC(=O)[*:1]",
+    "support": 106
+   },
+   {
+    "smiles": "CCc1nc([*:1])cs1",
+    "support": 106
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 106
+   },
+   {
+    "smiles": "O=C(N1CCCCC1)[*:1]",
+    "support": 106
+   },
+   {
+    "smiles": "O=C1CCC(=O)N1[*:1]",
+    "support": 106
+   },
+   {
+    "smiles": "Cc1ccc([*:1])s1",
+    "support": 105
+   },
+   {
+    "smiles": "C1CC1c1nc([*:1])no1",
+    "support": 104
+   },
+   {
+    "smiles": "O=C(O)c1csc([*:1])n1",
+    "support": 104
+   },
+   {
+    "smiles": "O=C1CCCN1C[*:1]",
+    "support": 104
+   },
+   {
+    "smiles": "CC(C)(C)NC(=O)[*:1]",
+    "support": 101
+   },
+   {
+    "smiles": "COC1CC([*:1])N(C)C1",
+    "support": 101
+   },
+   {
+    "smiles": "Fc1cccc(C[*:1])c1",
+    "support": 101
+   },
+   {
+    "smiles": "c1nnnn1[*:1]",
+    "support": 101
+   },
+   {
+    "smiles": "Cc1c([*:1])cnn1C",
+    "support": 100
+   },
+   {
+    "smiles": "Clc1ccccc1O[*:1]",
+    "support": 100
+   },
+   {
+    "smiles": "OC1([*:1])CCCCC1",
+    "support": 100
+   },
+   {
+    "smiles": "c1nnc([*:1])[nH]1",
+    "support": 100
+   },
+   {
+    "smiles": "C1Cc2nnc([*:1])n2C1",
+    "support": 99
+   },
+   {
+    "smiles": "CC(=O)NC[*:1]",
+    "support": 99
+   },
+   {
+    "smiles": "FC(F)(F)CO[*:1]",
+    "support": 99
+   },
+   {
+    "smiles": "N#CCC[*:1]",
+    "support": 99
+   },
+   {
+    "smiles": "Cc1noc(C[*:1])n1",
+    "support": 98
+   },
+   {
+    "smiles": "Cn1ncnc1[*:1]",
+    "support": 98
+   },
+   {
+    "smiles": "O=C1CCCCCN1[*:1]",
+    "support": 98
+   },
+   {
+    "smiles": "Brc1ccc([*:1])cc1",
+    "support": 96
+   },
+   {
+    "smiles": "CC(C)(C)C(=O)N[*:1]",
+    "support": 96
+   },
+   {
+    "smiles": "C1CC1CO[*:1]",
+    "support": 94
+   },
+   {
+    "smiles": "Clc1ccc([*:1])s1",
+    "support": 94
+   },
+   {
+    "smiles": "c1c[nH]c([*:1])n1",
+    "support": 94
+   },
+   {
+    "smiles": "C1CC2CC1CC2[*:1]",
+    "support": 92
+   },
+   {
+    "smiles": "CCn1cc([*:1])cn1",
+    "support": 92
+   },
+   {
+    "smiles": "Cc1n[nH]cc1[*:1]",
+    "support": 92
+   },
+   {
+    "smiles": "Fc1cccc(O[*:1])c1",
+    "support": 92
+   },
+   {
+    "smiles": "Cc1cccc(O[*:1])c1",
+    "support": 91
+   },
+   {
+    "smiles": "OC1([*:1])CCOCC1",
+    "support": 91
+   },
+   {
+    "smiles": "CCS(=O)(=O)[*:1]",
+    "support": 90
+   },
+   {
+    "smiles": "O=C(N[*:1])C1CC1",
+    "support": 90
+   },
+   {
+    "smiles": "c1cc(C[*:1])cs1",
+    "support": 90
+   },
+   {
+    "smiles": "c1cc([*:1])n[nH]1",
+    "support": 90
+   },
+   {
+    "smiles": "C1=CC([*:1])CC1",
+    "support": 88
+   },
+   {
+    "smiles": "COc1cccc([*:1])n1",
+    "support": 88
+   },
+   {
+    "smiles": "Cc1ccc(O[*:1])cc1",
+    "support": 88
+   },
+   {
+    "smiles": "O=C(NC1CCCC1)[*:1]",
+    "support": 88
+   },
+   {
+    "smiles": "c1ncc([*:1])cn1",
+    "support": 88
+   },
+   {
+    "smiles": "CC(C)O[*:1]",
+    "support": 86
+   },
+   {
+    "smiles": "CCCNC(=O)[*:1]",
+    "support": 86
+   },
+   {
+    "smiles": "CN1CCOC([*:1])C1",
+    "support": 86
+   },
+   {
+    "smiles": "OC1([*:1])CCC1",
+    "support": 86
+   },
+   {
+    "smiles": "CCN(CC)[*:1]",
+    "support": 85
+   },
+   {
+    "smiles": "O=C(O)C1CCCN1[*:1]",
+    "support": 85
+   },
+   {
+    "smiles": "O=c1ccccn1[*:1]",
+    "support": 84
+   },
+   {
+    "smiles": "C#CC[*:1]",
+    "support": 83
+   },
+   {
+    "smiles": "Cc1ncc([*:1])s1",
+    "support": 83
+   },
+   {
+    "smiles": "Cn1cncc1[*:1]",
+    "support": 83
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(Cl)c1",
+    "support": 83
+   },
+   {
+    "smiles": "O=C1CCC(=O)N1C[*:1]",
+    "support": 83
+   },
+   {
+    "smiles": "c1cn(CC[*:1])cn1",
+    "support": 83
+   },
+   {
+    "smiles": "Brc1cccc([*:1])c1",
+    "support": 82
+   },
+   {
+    "smiles": "Cc1ccc(C)c([*:1])c1",
+    "support": 82
+   },
+   {
+    "smiles": "Cc1ccc([*:1])o1",
+    "support": 81
+   }
+  ],
+  "C|0|1.0|3|0": [
+   {
+    "smiles": "C[*:1]",
+    "support": 30763
+   },
+   {
+    "smiles": "O=C(O)[*:1]",
+    "support": 5735
+   },
+   {
+    "smiles": "O[*:1]",
+    "support": 5095
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 3714
+   },
+   {
+    "smiles": "F[*:1]",
+    "support": 2994
+   },
+   {
+    "smiles": "CO[*:1]",
+    "support": 2976
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 2742
+   },
+   {
+    "smiles": "OC[*:1]",
+    "support": 2394
+   },
+   {
+    "smiles": "C1CC1[*:1]",
+    "support": 1989
+   },
+   {
+    "smiles": "NC(=O)[*:1]",
+    "support": 1932
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 1717
+   },
+   {
+    "smiles": "N[*:1]",
+    "support": 1274
+   },
+   {
+    "smiles": "FC(F)(F)[*:1]",
+    "support": 1149
+   },
+   {
+    "smiles": "Cn1cc([*:1])cn1",
+    "support": 1129
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 1021
+   },
+   {
+    "smiles": "COC[*:1]",
+    "support": 953
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1",
+    "support": 865
+   },
+   {
+    "smiles": "Cc1noc([*:1])n1",
+    "support": 849
+   },
+   {
+    "smiles": "c1cncc([*:1])c1",
+    "support": 802
+   },
+   {
+    "smiles": "CC(C)(C)[*:1]",
+    "support": 784
+   },
+   {
+    "smiles": "O=C(O)C[*:1]",
+    "support": 782
+   },
+   {
+    "smiles": "Cn1nccc1[*:1]",
+    "support": 737
+   },
+   {
+    "smiles": "Cn1ccnc1[*:1]",
+    "support": 686
+   },
+   {
+    "smiles": "COC(=O)[*:1]",
+    "support": 684
+   },
+   {
+    "smiles": "c1cc([*:1])ccn1",
+    "support": 675
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1",
+    "support": 616
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 593
+   },
+   {
+    "smiles": "c1coc([*:1])c1",
+    "support": 565
+   },
+   {
+    "smiles": "NC[*:1]",
+    "support": 527
+   },
+   {
+    "smiles": "CCO[*:1]",
+    "support": 522
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1",
+    "support": 522
+   },
+   {
+    "smiles": "c1csc([*:1])c1",
+    "support": 514
+   },
+   {
+    "smiles": "CC(C)C[*:1]",
+    "support": 469
+   },
+   {
+    "smiles": "CNC(=O)[*:1]",
+    "support": 462
+   },
+   {
+    "smiles": "C1COC([*:1])C1",
+    "support": 441
+   },
+   {
+    "smiles": "CC(=O)N[*:1]",
+    "support": 433
+   },
+   {
+    "smiles": "Fc1ccccc1[*:1]",
+    "support": 423
+   },
+   {
+    "smiles": "c1cnn(C[*:1])c1",
+    "support": 411
+   },
+   {
+    "smiles": "c1ccc([*:1])nc1",
+    "support": 410
+   },
+   {
+    "smiles": "C1CCC([*:1])C1",
+    "support": 406
+   },
+   {
+    "smiles": "CN(C)[*:1]",
+    "support": 405
+   },
+   {
+    "smiles": "COc1ccc([*:1])cc1",
+    "support": 403
+   },
+   {
+    "smiles": "Cc1ccccc1[*:1]",
+    "support": 398
+   },
+   {
+    "smiles": "Cc1nn(C)c(C)c1[*:1]",
+    "support": 380
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1",
+    "support": 374
+   },
+   {
+    "smiles": "CCC[*:1]",
+    "support": 373
+   },
+   {
+    "smiles": "Clc1ccccc1[*:1]",
+    "support": 371
+   },
+   {
+    "smiles": "c1c[nH]c([*:1])n1",
+    "support": 370
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 369
+   },
+   {
+    "smiles": "Cn1cnnc1[*:1]",
+    "support": 368
+   },
+   {
+    "smiles": "O=C(O)CC[*:1]",
+    "support": 367
+   },
+   {
+    "smiles": "C1CN(C[*:1])CCO1",
+    "support": 363
+   },
+   {
+    "smiles": "CCn1cc([*:1])cn1",
+    "support": 347
+   },
+   {
+    "smiles": "COc1cccc([*:1])c1",
+    "support": 346
+   },
+   {
+    "smiles": "C1CC([*:1])C1",
+    "support": 332
+   },
+   {
+    "smiles": "c1n[nH]c([*:1])n1",
+    "support": 318
+   },
+   {
+    "smiles": "C1CN([*:1])CCO1",
+    "support": 312
+   },
+   {
+    "smiles": "Cc1c([*:1])cnn1C",
+    "support": 307
+   },
+   {
+    "smiles": "Cc1nnc([*:1])o1",
+    "support": 298
+   },
+   {
+    "smiles": "c1cc([*:1])cs1",
+    "support": 273
+   },
+   {
+    "smiles": "COc1ccccc1[*:1]",
+    "support": 265
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1F",
+    "support": 264
+   },
+   {
+    "smiles": "NC(=O)C[*:1]",
+    "support": 253
+   },
+   {
+    "smiles": "CNC[*:1]",
+    "support": 252
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(F)c1",
+    "support": 243
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1",
+    "support": 233
+   },
+   {
+    "smiles": "CN(C)C(=O)[*:1]",
+    "support": 222
+   },
+   {
+    "smiles": "CN(C)C[*:1]",
+    "support": 215
+   },
+   {
+    "smiles": "O=C(N1CCOCC1)[*:1]",
+    "support": 211
+   },
+   {
+    "smiles": "c1[nH]nnc1[*:1]",
+    "support": 209
+   },
+   {
+    "smiles": "OCC[*:1]",
+    "support": 207
+   },
+   {
+    "smiles": "Cc1ccc([*:1])o1",
+    "support": 206
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])cc1",
+    "support": 206
+   },
+   {
+    "smiles": "CCOC(=O)[*:1]",
+    "support": 205
+   },
+   {
+    "smiles": "c1cc([*:1])co1",
+    "support": 205
+   },
+   {
+    "smiles": "CS(=O)(=O)[*:1]",
+    "support": 204
+   },
+   {
+    "smiles": "c1csc([*:1])n1",
+    "support": 201
+   },
+   {
+    "smiles": "c1cnn([*:1])c1",
+    "support": 200
+   },
+   {
+    "smiles": "C1CC([*:1])CO1",
+    "support": 199
+   },
+   {
+    "smiles": "Fc1cccc(C[*:1])c1",
+    "support": 196
+   },
+   {
+    "smiles": "C1CCN([*:1])C1",
+    "support": 195
+   },
+   {
+    "smiles": "C1CC1c1noc([*:1])n1",
+    "support": 193
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1",
+    "support": 191
+   },
+   {
+    "smiles": "c1ncn(C[*:1])n1",
+    "support": 190
+   },
+   {
+    "smiles": "c1ncn([*:1])n1",
+    "support": 189
+   },
+   {
+    "smiles": "Cc1cc([*:1])on1",
+    "support": 188
+   },
+   {
+    "smiles": "O=C(N1CCCC1)[*:1]",
+    "support": 186
+   },
+   {
+    "smiles": "O=C(NC1CC1)[*:1]",
+    "support": 185
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 184
+   },
+   {
+    "smiles": "Cc1cnn(C[*:1])c1",
+    "support": 183
+   },
+   {
+    "smiles": "Cc1csc([*:1])n1",
+    "support": 183
+   },
+   {
+    "smiles": "Cn1cncc1[*:1]",
+    "support": 178
+   },
+   {
+    "smiles": "CCn1ccnc1[*:1]",
+    "support": 177
+   },
+   {
+    "smiles": "Cc1noc(C)c1[*:1]",
+    "support": 171
+   },
+   {
+    "smiles": "c1ccc(OC[*:1])cc1",
+    "support": 171
+   },
+   {
+    "smiles": "c1n[nH]cc1[*:1]",
+    "support": 171
+   },
+   {
+    "smiles": "c1cc([*:1])[nH]n1",
+    "support": 170
+   },
+   {
+    "smiles": "Cc1cc(C)n(C[*:1])n1",
+    "support": 168
+   },
+   {
+    "smiles": "C1CC1c1n[nH]c([*:1])n1",
+    "support": 167
+   },
+   {
+    "smiles": "Fc1ccc(F)c([*:1])c1",
+    "support": 167
+   },
+   {
+    "smiles": "Cn1cc(O[*:1])cn1",
+    "support": 164
+   },
+   {
+    "smiles": "CC(N)[*:1]",
+    "support": 163
+   },
+   {
+    "smiles": "CCOC[*:1]",
+    "support": 163
+   },
+   {
+    "smiles": "Cc1n[nH]c([*:1])n1",
+    "support": 160
+   },
+   {
+    "smiles": "c1cn(C[*:1])nn1",
+    "support": 157
+   },
+   {
+    "smiles": "O=C1CCCN1[*:1]",
+    "support": 154
+   },
+   {
+    "smiles": "Cc1n[nH]c(C)c1[*:1]",
+    "support": 153
+   },
+   {
+    "smiles": "Cc1occc1[*:1]",
+    "support": 151
+   },
+   {
+    "smiles": "c1cc([*:1])n[nH]1",
+    "support": 151
+   },
+   {
+    "smiles": "O=C1NCCN1[*:1]",
+    "support": 149
+   },
+   {
+    "smiles": "O=C1CCCN1C[*:1]",
+    "support": 147
+   },
+   {
+    "smiles": "CC(O)[*:1]",
+    "support": 146
+   },
+   {
+    "smiles": "CC(C)(C)C[*:1]",
+    "support": 145
+   },
+   {
+    "smiles": "Brc1ccc([*:1])cc1",
+    "support": 144
+   },
+   {
+    "smiles": "CN[*:1]",
+    "support": 144
+   },
+   {
+    "smiles": "Cc1nc([*:1])no1",
+    "support": 144
+   },
+   {
+    "smiles": "CS(=O)(=O)N[*:1]",
+    "support": 143
+   },
+   {
+    "smiles": "Fc1ccccc1C[*:1]",
+    "support": 143
+   },
+   {
+    "smiles": "COCC[*:1]",
+    "support": 142
+   },
+   {
+    "smiles": "Cc1ccoc1[*:1]",
+    "support": 142
+   },
+   {
+    "smiles": "NC(=O)N[*:1]",
+    "support": 140
+   },
+   {
+    "smiles": "Cn1cccc1[*:1]",
+    "support": 139
+   },
+   {
+    "smiles": "Oc1cccc([*:1])c1",
+    "support": 138
+   },
+   {
+    "smiles": "Nc1nccnc1[*:1]",
+    "support": 137
+   },
+   {
+    "smiles": "c1cn([*:1])nn1",
+    "support": 135
+   },
+   {
+    "smiles": "Cc1ccc(C[*:1])cc1",
+    "support": 134
+   },
+   {
+    "smiles": "CCC(C)[*:1]",
+    "support": 132
+   },
+   {
+    "smiles": "CS(=O)(=O)C[*:1]",
+    "support": 131
+   },
+   {
+    "smiles": "c1cnc([*:1])cn1",
+    "support": 131
+   },
+   {
+    "smiles": "c1nc([*:1])n[nH]1",
+    "support": 131
+   },
+   {
+    "smiles": "Cc1cnc([*:1])cn1",
+    "support": 129
+   },
+   {
+    "smiles": "O=C(O)C1([*:1])CC1",
+    "support": 129
+   },
+   {
+    "smiles": "O=C(O)C1CC1[*:1]",
+    "support": 129
+   },
+   {
+    "smiles": "c1nnc([*:1])[nH]1",
+    "support": 129
+   },
+   {
+    "smiles": "C1CCC(C[*:1])CC1",
+    "support": 127
+   },
+   {
+    "smiles": "CC1CC1[*:1]",
+    "support": 127
+   },
+   {
+    "smiles": "Cc1nn(C)cc1[*:1]",
+    "support": 127
+   },
+   {
+    "smiles": "Cc1ccc([*:1])s1",
+    "support": 126
+   },
+   {
+    "smiles": "C1CCN(C[*:1])C1",
+    "support": 123
+   },
+   {
+    "smiles": "CC(=O)NC[*:1]",
+    "support": 123
+   },
+   {
+    "smiles": "FC(F)[*:1]",
+    "support": 123
+   },
+   {
+    "smiles": "N#Cc1cccc([*:1])c1",
+    "support": 122
+   },
+   {
+    "smiles": "c1cn(C[*:1])cn1",
+    "support": 122
+   },
+   {
+    "smiles": "Cc1cc([*:1])c(C)o1",
+    "support": 121
+   },
+   {
+    "smiles": "c1ccc(O[*:1])cc1",
+    "support": 120
+   },
+   {
+    "smiles": "C1CCC(C[*:1])C1",
+    "support": 118
+   },
+   {
+    "smiles": "Cc1nc([*:1])n[nH]1",
+    "support": 117
+   },
+   {
+    "smiles": "Cc1noc(C)c1C[*:1]",
+    "support": 115
+   },
+   {
+    "smiles": "CC(C)(O)[*:1]",
+    "support": 114
+   },
+   {
+    "smiles": "O=C1CCC([*:1])N1",
+    "support": 114
+   },
+   {
+    "smiles": "Cn1cc(Cl)cc1[*:1]",
+    "support": 113
+   },
+   {
+    "smiles": "Cc1cc(C)cc([*:1])c1",
+    "support": 111
+   },
+   {
+    "smiles": "Cc1ncsc1[*:1]",
+    "support": 111
+   },
+   {
+    "smiles": "Cn1cc(C[*:1])cn1",
+    "support": 111
+   },
+   {
+    "smiles": "Fc1cccc(F)c1[*:1]",
+    "support": 111
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])cc1",
+    "support": 111
+   },
+   {
+    "smiles": "COC1CC([*:1])N(C)C1",
+    "support": 110
+   },
+   {
+    "smiles": "COCc1n[nH]c([*:1])n1",
+    "support": 110
+   },
+   {
+    "smiles": "Cn1ccc([*:1])cc1=O",
+    "support": 110
+   },
+   {
+    "smiles": "Cc1cc([*:1])no1",
+    "support": 109
+   },
+   {
+    "smiles": "c1c[nH]c([*:1])c1",
+    "support": 109
+   },
+   {
+    "smiles": "Cc1ccccc1C[*:1]",
+    "support": 108
+   },
+   {
+    "smiles": "Clc1ccccc1C[*:1]",
+    "support": 108
+   },
+   {
+    "smiles": "Brc1ccccc1[*:1]",
+    "support": 106
+   },
+   {
+    "smiles": "FC(F)(F)C[*:1]",
+    "support": 106
+   },
+   {
+    "smiles": "c1cn([*:1])cn1",
+    "support": 105
+   },
+   {
+    "smiles": "CCc1ccc([*:1])o1",
+    "support": 104
+   },
+   {
+    "smiles": "Cc1n[nH]c(C)c1C[*:1]",
+    "support": 104
+   },
+   {
+    "smiles": "Clc1cnccc1[*:1]",
+    "support": 104
+   },
+   {
+    "smiles": "C1Cc2nnc([*:1])n2C1",
+    "support": 103
+   },
+   {
+    "smiles": "CCc1ccc([*:1])cc1",
+    "support": 103
+   },
+   {
+    "smiles": "Cc1cc([*:1])n(C)n1",
+    "support": 103
+   },
+   {
+    "smiles": "N#C[*:1]",
+    "support": 103
+   },
+   {
+    "smiles": "Cc1cc([*:1])[nH]n1",
+    "support": 102
+   },
+   {
+    "smiles": "Cn1cc([*:1])nn1",
+    "support": 101
+   },
+   {
+    "smiles": "Fc1cnccc1[*:1]",
+    "support": 101
+   },
+   {
+    "smiles": "c1nnnn1C[*:1]",
+    "support": 100
+   },
+   {
+    "smiles": "COC(=O)C[*:1]",
+    "support": 98
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cn1",
+    "support": 98
+   },
+   {
+    "smiles": "C1COC(CC[*:1])C1",
+    "support": 97
+   },
+   {
+    "smiles": "C1COCC([*:1])C1",
+    "support": 97
+   },
+   {
+    "smiles": "Cc1cccc([*:1])n1",
+    "support": 96
+   },
+   {
+    "smiles": "Cc1cnc([*:1])s1",
+    "support": 96
+   },
+   {
+    "smiles": "CCn1nccc1[*:1]",
+    "support": 95
+   },
+   {
+    "smiles": "c1cncc(C[*:1])c1",
+    "support": 95
+   },
+   {
+    "smiles": "OC1CNC([*:1])C1",
+    "support": 94
+   },
+   {
+    "smiles": "c1csc(C[*:1])c1",
+    "support": 94
+   },
+   {
+    "smiles": "c1nc([*:1])cs1",
+    "support": 94
+   },
+   {
+    "smiles": "CS[*:1]",
+    "support": 93
+   },
+   {
+    "smiles": "Cc1[nH]ncc1[*:1]",
+    "support": 92
+   },
+   {
+    "smiles": "O=c1nc([*:1])[nH][nH]1",
+    "support": 92
+   },
+   {
+    "smiles": "CC(C)n1cc([*:1])cn1",
+    "support": 90
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(Cl)c1",
+    "support": 90
+   },
+   {
+    "smiles": "CCn1cc(O[*:1])cn1",
+    "support": 89
+   },
+   {
+    "smiles": "Fc1cc([*:1])ccc1Cl",
+    "support": 89
+   },
+   {
+    "smiles": "O=C1CCCCN1[*:1]",
+    "support": 89
+   },
+   {
+    "smiles": "c1nc([*:1])no1",
+    "support": 89
+   },
+   {
+    "smiles": "C1COC([*:1])CO1",
+    "support": 88
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1C",
+    "support": 88
+   },
+   {
+    "smiles": "CCn1cnnc1[*:1]",
+    "support": 87
+   }
+  ],
+  "C|0|1.0|4|0": [
+   {
+    "smiles": "C[*:1]",
+    "support": 12085
+   },
+   {
+    "smiles": "F[*:1]",
+    "support": 9255
+   },
+   {
+    "smiles": "O[*:1]",
+    "support": 3289
+   },
+   {
+    "smiles": "O=C(O)[*:1]",
+    "support": 1946
+   },
+   {
+    "smiles": "OC[*:1]",
+    "support": 1000
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 970
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 812
+   },
+   {
+    "smiles": "COC[*:1]",
+    "support": 723
+   },
+   {
+    "smiles": "NC(=O)[*:1]",
+    "support": 708
+   },
+   {
+    "smiles": "CO[*:1]",
+    "support": 612
+   },
+   {
+    "smiles": "FC(F)(F)[*:1]",
+    "support": 414
+   },
+   {
+    "smiles": "N#C[*:1]",
+    "support": 281
+   },
+   {
+    "smiles": "CNC(=O)[*:1]",
+    "support": 270
+   },
+   {
+    "smiles": "c1cn(C[*:1])nn1",
+    "support": 268
+   },
+   {
+    "smiles": "COC(=O)[*:1]",
+    "support": 261
+   },
+   {
+    "smiles": "C1CC1[*:1]",
+    "support": 248
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1",
+    "support": 233
+   },
+   {
+    "smiles": "O=C(O)C[*:1]",
+    "support": 220
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1",
+    "support": 205
+   },
+   {
+    "smiles": "NC(=O)C[*:1]",
+    "support": 201
+   },
+   {
+    "smiles": "C1CN([*:1])CCO1",
+    "support": 196
+   },
+   {
+    "smiles": "N[*:1]",
+    "support": 183
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1",
+    "support": 177
+   },
+   {
+    "smiles": "CCC[*:1]",
+    "support": 168
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 165
+   },
+   {
+    "smiles": "CNC(=O)C[*:1]",
+    "support": 152
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1",
+    "support": 148
+   },
+   {
+    "smiles": "Cc1ccccc1[*:1]",
+    "support": 139
+   },
+   {
+    "smiles": "CC(=O)N[*:1]",
+    "support": 136
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 132
+   },
+   {
+    "smiles": "OCC[*:1]",
+    "support": 117
+   },
+   {
+    "smiles": "Fc1ccccc1[*:1]",
+    "support": 116
+   },
+   {
+    "smiles": "COCC[*:1]",
+    "support": 110
+   },
+   {
+    "smiles": "COc1ccc([*:1])cc1",
+    "support": 107
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1",
+    "support": 104
+   },
+   {
+    "smiles": "CN(C)[*:1]",
+    "support": 102
+   },
+   {
+    "smiles": "CN(C)C(=O)C[*:1]",
+    "support": 97
+   },
+   {
+    "smiles": "CS(=O)(=O)[*:1]",
+    "support": 94
+   },
+   {
+    "smiles": "Cc1csc([*:1])n1",
+    "support": 91
+   },
+   {
+    "smiles": "Clc1ccccc1[*:1]",
+    "support": 88
+   },
+   {
+    "smiles": "NC[*:1]",
+    "support": 88
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(F)c1",
+    "support": 87
+   },
+   {
+    "smiles": "FC(F)[*:1]",
+    "support": 86
+   },
+   {
+    "smiles": "c1csc([*:1])n1",
+    "support": 82
+   },
+   {
+    "smiles": "Cc1noc([*:1])n1",
+    "support": 81
+   },
+   {
+    "smiles": "Cn1cnnc1C[*:1]",
+    "support": 77
+   },
+   {
+    "smiles": "Cc1nc([*:1])no1",
+    "support": 76
+   },
+   {
+    "smiles": "CCO[*:1]",
+    "support": 72
+   },
+   {
+    "smiles": "COc1ccccc1[*:1]",
+    "support": 70
+   },
+   {
+    "smiles": "CCOC(=O)[*:1]",
+    "support": 67
+   },
+   {
+    "smiles": "C1CCN([*:1])CC1",
+    "support": 64
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1",
+    "support": 61
+   },
+   {
+    "smiles": "Cc1nnc([*:1])o1",
+    "support": 61
+   },
+   {
+    "smiles": "CS(=O)(=O)C[*:1]",
+    "support": 60
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 59
+   },
+   {
+    "smiles": "COc1cccc([*:1])c1",
+    "support": 58
+   },
+   {
+    "smiles": "C#CCC[*:1]",
+    "support": 52
+   },
+   {
+    "smiles": "C1CC([*:1])C1",
+    "support": 51
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 51
+   },
+   {
+    "smiles": "CC(C)C[*:1]",
+    "support": 49
+   },
+   {
+    "smiles": "Brc1cccc([*:1])c1",
+    "support": 48
+   },
+   {
+    "smiles": "Cc1noc(C[*:1])n1",
+    "support": 48
+   },
+   {
+    "smiles": "c1csc([*:1])c1",
+    "support": 45
+   },
+   {
+    "smiles": "C1CN(C[*:1])CCO1",
+    "support": 43
+   },
+   {
+    "smiles": "CS[*:1]",
+    "support": 42
+   },
+   {
+    "smiles": "Fc1cccc(C[*:1])c1",
+    "support": 42
+   },
+   {
+    "smiles": "Brc1ccc([*:1])cc1",
+    "support": 39
+   },
+   {
+    "smiles": "CCc1nnc([*:1])o1",
+    "support": 38
+   },
+   {
+    "smiles": "O=C(N1CCCC1)[*:1]",
+    "support": 38
+   },
+   {
+    "smiles": "Fc1cccc(F)c1[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "Cc1cnc([*:1])s1",
+    "support": 35
+   },
+   {
+    "smiles": "C1CC1c1nnc([*:1])o1",
+    "support": 34
+   },
+   {
+    "smiles": "CN(C)C[*:1]",
+    "support": 34
+   },
+   {
+    "smiles": "Cn1cc([*:1])cn1",
+    "support": 34
+   },
+   {
+    "smiles": "CCNC(=O)[*:1]",
+    "support": 32
+   },
+   {
+    "smiles": "c1nnc([*:1])[nH]1",
+    "support": 32
+   },
+   {
+    "smiles": "COC(=O)C[*:1]",
+    "support": 30
+   },
+   {
+    "smiles": "c1cncc([*:1])c1",
+    "support": 30
+   },
+   {
+    "smiles": "Clc1cccc(C[*:1])c1",
+    "support": 28
+   },
+   {
+    "smiles": "c1ccc([*:1])nc1",
+    "support": 27
+   },
+   {
+    "smiles": "CN(C)C(=O)[*:1]",
+    "support": 24
+   },
+   {
+    "smiles": "FC[*:1]",
+    "support": 23
+   },
+   {
+    "smiles": "Fc1ccccc1C[*:1]",
+    "support": 23
+   },
+   {
+    "smiles": "N#CC[*:1]",
+    "support": 23
+   },
+   {
+    "smiles": "c1cc([*:1])ccn1",
+    "support": 23
+   },
+   {
+    "smiles": "C1CC1c1noc([*:1])n1",
+    "support": 21
+   },
+   {
+    "smiles": "OC1([*:1])CCC1",
+    "support": 21
+   },
+   {
+    "smiles": "Brc1ccccc1[*:1]",
+    "support": 20
+   },
+   {
+    "smiles": "N#Cc1cccc([*:1])c1",
+    "support": 20
+   },
+   {
+    "smiles": "O=C(NCC1CC1)[*:1]",
+    "support": 20
+   },
+   {
+    "smiles": "Cc1noc(C)c1[*:1]",
+    "support": 19
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])cc1",
+    "support": 19
+   },
+   {
+    "smiles": "c1c[nH]c([*:1])n1",
+    "support": 19
+   },
+   {
+    "smiles": "CC(C)c1noc([*:1])n1",
+    "support": 18
+   },
+   {
+    "smiles": "Cc1cc(C)cc([*:1])c1",
+    "support": 18
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1Cl",
+    "support": 18
+   },
+   {
+    "smiles": "NC(=O)N[*:1]",
+    "support": 18
+   },
+   {
+    "smiles": "C=CC[*:1]",
+    "support": 17
+   },
+   {
+    "smiles": "CC(C)(C(=O)O)[*:1]",
+    "support": 17
+   },
+   {
+    "smiles": "CS(=O)(=O)N[*:1]",
+    "support": 17
+   },
+   {
+    "smiles": "OC1([*:1])CCCC1",
+    "support": 17
+   },
+   {
+    "smiles": "c1cc(C[*:1])ccn1",
+    "support": 17
+   },
+   {
+    "smiles": "CC1CN([*:1])CC(C)O1",
+    "support": 16
+   },
+   {
+    "smiles": "Fc1c(Cl)cccc1[*:1]",
+    "support": 16
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(Cl)c1",
+    "support": 16
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 15
+   },
+   {
+    "smiles": "C1CC1c1nc([*:1])no1",
+    "support": 15
+   },
+   {
+    "smiles": "Cc1nc([*:1])sc1C",
+    "support": 15
+   },
+   {
+    "smiles": "CC(C)(C)OC(=O)[*:1]",
+    "support": 14
+   },
+   {
+    "smiles": "CC(C)C(O)[*:1]",
+    "support": 14
+   },
+   {
+    "smiles": "Cc1c[nH]c([*:1])n1",
+    "support": 14
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])cc1",
+    "support": 14
+   },
+   {
+    "smiles": "C#C[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "C=C[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "Cc1cc([*:1])on1",
+    "support": 13
+   },
+   {
+    "smiles": "Clc1ccccc1C[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "Fc1cc(F)cc([*:1])c1",
+    "support": 13
+   },
+   {
+    "smiles": "Nc1nnc([*:1])o1",
+    "support": 13
+   },
+   {
+    "smiles": "O=C(O)CN[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "FC(F)(F)C[*:1]",
+    "support": 12
+   },
+   {
+    "smiles": "Fc1cc(Cl)ccc1[*:1]",
+    "support": 12
+   },
+   {
+    "smiles": "NC1CCN(C(=O)[*:1])C1",
+    "support": 12
+   },
+   {
+    "smiles": "[O-][S+]1CCN([*:1])CC1",
+    "support": 12
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])cc1",
+    "support": 12
+   },
+   {
+    "smiles": "c1nc([*:1])no1",
+    "support": 12
+   },
+   {
+    "smiles": "C1CCN([*:1])C1",
+    "support": 11
+   },
+   {
+    "smiles": "CC(C)O[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "CC(C)c1nc([*:1])no1",
+    "support": 11
+   },
+   {
+    "smiles": "CC(F)(F)[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "CC(O)[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "O=S(=O)(C1CC1)[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "OC1([*:1])CCOCC1",
+    "support": 11
+   },
+   {
+    "smiles": "C1CCC([*:1])C1",
+    "support": 10
+   },
+   {
+    "smiles": "C1CN([*:1])CCS1",
+    "support": 10
+   },
+   {
+    "smiles": "CC(C)c1nnc([*:1])o1",
+    "support": 10
+   },
+   {
+    "smiles": "C[S+]([O-])[*:1]",
+    "support": 10
+   },
+   {
+    "smiles": "Cc1cccc(C[*:1])c1",
+    "support": 10
+   },
+   {
+    "smiles": "Fc1ccc(O[*:1])cc1",
+    "support": 10
+   },
+   {
+    "smiles": "O=C(O)CC[*:1]",
+    "support": 10
+   },
+   {
+    "smiles": "OCCO[*:1]",
+    "support": 10
+   },
+   {
+    "smiles": "n1n[nH]c([*:1])n1",
+    "support": 10
+   },
+   {
+    "smiles": "CCCNC(=O)[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "COC(=O)N[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "CSC[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "OC1([*:1])CCCCC1",
+    "support": 9
+   },
+   {
+    "smiles": "c1ccc(C[*:1])nc1",
+    "support": 9
+   },
+   {
+    "smiles": "c1ccc(O[*:1])cc1",
+    "support": 9
+   },
+   {
+    "smiles": "C1CCC([*:1])OC1",
+    "support": 8
+   },
+   {
+    "smiles": "C=CCNC(=O)[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "CC1CCCN([*:1])C1",
+    "support": 8
+   },
+   {
+    "smiles": "CCc1ccc([*:1])cc1",
+    "support": 8
+   },
+   {
+    "smiles": "Clc1ccc(O[*:1])cc1",
+    "support": 8
+   },
+   {
+    "smiles": "Fc1ccc(F)c([*:1])c1",
+    "support": 8
+   },
+   {
+    "smiles": "c1cnc([*:1])nc1",
+    "support": 8
+   },
+   {
+    "smiles": "c1cnn([*:1])c1",
+    "support": 8
+   },
+   {
+    "smiles": "c1nnnn1[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "C1CCN(C[*:1])CC1",
+    "support": 7
+   },
+   {
+    "smiles": "CC(C)(C)OC(=O)N[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "CC(C)(O)[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "CC(C)n1nccc1[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "CCc1nc([*:1])no1",
+    "support": 7
+   },
+   {
+    "smiles": "Cc1ccc([*:1])c(C)c1",
+    "support": 7
+   },
+   {
+    "smiles": "Oc1ccc(C[*:1])cc1",
+    "support": 7
+   },
+   {
+    "smiles": "C=C(C)[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CC(=O)NC[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CC(C)CNC(=O)[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CC1(C)CN([*:1])CCO1",
+    "support": 6
+   },
+   {
+    "smiles": "CCC1CCCN([*:1])C1",
+    "support": 6
+   },
+   {
+    "smiles": "CCOC(=O)C[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CCOC[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CN1CCN(C[*:1])CC1",
+    "support": 6
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cn1",
+    "support": 6
+   },
+   {
+    "smiles": "FC(F)C[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "O=C(NC1CC1)[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "c1cnn(C[*:1])c1",
+    "support": 6
+   },
+   {
+    "smiles": "Brc1cnn([*:1])c1",
+    "support": 5
+   },
+   {
+    "smiles": "C1CC(C[*:1])CCO1",
+    "support": 5
+   },
+   {
+    "smiles": "C1CCN(C[*:1])C1",
+    "support": 5
+   },
+   {
+    "smiles": "C1CN([*:1])CCN1",
+    "support": 5
+   },
+   {
+    "smiles": "CC(C)N[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "CC(CCO)[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "CCN(CC)C(=O)[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "CCc1noc([*:1])n1",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1ccc(F)cc1[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1C",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1ccccc1C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Clc1ccc([*:1])c(Cl)c1",
+    "support": 5
+   },
+   {
+    "smiles": "Clc1cccc(Cl)c1[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Cn1nccc1[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "O=C(N[*:1])C(F)(F)F",
+    "support": 5
+   },
+   {
+    "smiles": "OC1CCC([*:1])CC1",
+    "support": 5
+   },
+   {
+    "smiles": "OCCC[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Brc1cncc([*:1])c1",
+    "support": 4
+   },
+   {
+    "smiles": "CC(C)(C)NC(=O)C[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CC(NC(=O)[*:1])C(=O)O",
+    "support": 4
+   },
+   {
+    "smiles": "CC(c1ccccc1)[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CN(CCO)[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "COCc1noc([*:1])n1",
+    "support": 4
+   },
+   {
+    "smiles": "Cc1csc(C[*:1])n1",
+    "support": 4
+   },
+   {
+    "smiles": "FC(F)c1nc([*:1])no1",
+    "support": 4
+   }
+  ],
+  "C|1|1.0|3|0": [
+   {
+    "smiles": "C[*:1]",
+    "support": 41207
+   },
+   {
+    "smiles": "F[*:1]",
+    "support": 20877
+   },
+   {
+    "smiles": "Cl[*:1]",
+    "support": 16566
+   },
+   {
+    "smiles": "CO[*:1]",
+    "support": 13111
+   },
+   {
+    "smiles": "N#C[*:1]",
+    "support": 5035
+   },
+   {
+    "smiles": "Br[*:1]",
+    "support": 4828
+   },
+   {
+    "smiles": "FC(F)(F)[*:1]",
+    "support": 4539
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 4423
+   },
+   {
+    "smiles": "O=C(O)[*:1]",
+    "support": 3803
+   },
+   {
+    "smiles": "O[*:1]",
+    "support": 3284
+   },
+   {
+    "smiles": "C1CC1[*:1]",
+    "support": 3094
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 2830
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 2463
+   },
+   {
+    "smiles": "CCO[*:1]",
+    "support": 1963
+   },
+   {
+    "smiles": "NC(=O)[*:1]",
+    "support": 1776
+   },
+   {
+    "smiles": "CC(C)(C)[*:1]",
+    "support": 1540
+   },
+   {
+    "smiles": "CN(C)[*:1]",
+    "support": 1360
+   },
+   {
+    "smiles": "N[*:1]",
+    "support": 1148
+   },
+   {
+    "smiles": "COC[*:1]",
+    "support": 1103
+   },
+   {
+    "smiles": "COC(=O)[*:1]",
+    "support": 1039
+   },
+   {
+    "smiles": "CC(=O)N[*:1]",
+    "support": 828
+   },
+   {
+    "smiles": "FC(F)O[*:1]",
+    "support": 761
+   },
+   {
+    "smiles": "CS(=O)(=O)[*:1]",
+    "support": 715
+   },
+   {
+    "smiles": "C1CCN([*:1])C1",
+    "support": 668
+   },
+   {
+    "smiles": "NS(=O)(=O)[*:1]",
+    "support": 648
+   },
+   {
+    "smiles": "CNC(=O)[*:1]",
+    "support": 600
+   },
+   {
+    "smiles": "C1CN([*:1])CCO1",
+    "support": 568
+   },
+   {
+    "smiles": "CC(C)O[*:1]",
+    "support": 564
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1",
+    "support": 555
+   },
+   {
+    "smiles": "CCC[*:1]",
+    "support": 544
+   },
+   {
+    "smiles": "OC[*:1]",
+    "support": 533
+   },
+   {
+    "smiles": "c1cnn([*:1])c1",
+    "support": 465
+   },
+   {
+    "smiles": "O=C1CCCN1[*:1]",
+    "support": 428
+   },
+   {
+    "smiles": "c1csc([*:1])c1",
+    "support": 419
+   },
+   {
+    "smiles": "c1coc([*:1])c1",
+    "support": 415
+   },
+   {
+    "smiles": "FC(F)[*:1]",
+    "support": 414
+   },
+   {
+    "smiles": "CN(C)C(=O)[*:1]",
+    "support": 399
+   },
+   {
+    "smiles": "c1ccc([*:1])nc1",
+    "support": 392
+   },
+   {
+    "smiles": "FC(F)(F)O[*:1]",
+    "support": 383
+   },
+   {
+    "smiles": "CCOC(=O)[*:1]",
+    "support": 377
+   },
+   {
+    "smiles": "COc1ccc([*:1])cc1",
+    "support": 365
+   },
+   {
+    "smiles": "c1cncc([*:1])c1",
+    "support": 330
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1",
+    "support": 329
+   },
+   {
+    "smiles": "c1cc([*:1])ccn1",
+    "support": 316
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1",
+    "support": 311
+   },
+   {
+    "smiles": "c1ncn([*:1])n1",
+    "support": 308
+   },
+   {
+    "smiles": "FC(F)(F)CO[*:1]",
+    "support": 295
+   },
+   {
+    "smiles": "C1CC([*:1])C1",
+    "support": 292
+   },
+   {
+    "smiles": "Cn1cc([*:1])cn1",
+    "support": 284
+   },
+   {
+    "smiles": "CS[*:1]",
+    "support": 276
+   },
+   {
+    "smiles": "Fc1ccccc1[*:1]",
+    "support": 273
+   },
+   {
+    "smiles": "CCCO[*:1]",
+    "support": 269
+   },
+   {
+    "smiles": "CC(C)C[*:1]",
+    "support": 262
+   },
+   {
+    "smiles": "CN(C)S(=O)(=O)[*:1]",
+    "support": 262
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 255
+   },
+   {
+    "smiles": "CNS(=O)(=O)[*:1]",
+    "support": 248
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 247
+   },
+   {
+    "smiles": "Clc1ccccc1[*:1]",
+    "support": 244
+   },
+   {
+    "smiles": "CN(C)C[*:1]",
+    "support": 242
+   },
+   {
+    "smiles": "c1ccc(O[*:1])cc1",
+    "support": 236
+   },
+   {
+    "smiles": "O=[N+]([O-])[*:1]",
+    "support": 225
+   },
+   {
+    "smiles": "CN[*:1]",
+    "support": 222
+   },
+   {
+    "smiles": "O=C(O)CO[*:1]",
+    "support": 222
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1",
+    "support": 221
+   },
+   {
+    "smiles": "c1nnnn1[*:1]",
+    "support": 219
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 218
+   },
+   {
+    "smiles": "C1CC1CO[*:1]",
+    "support": 212
+   },
+   {
+    "smiles": "O=C(O)C[*:1]",
+    "support": 209
+   },
+   {
+    "smiles": "Cc1cc(C)n([*:1])n1",
+    "support": 205
+   },
+   {
+    "smiles": "C1CCC([*:1])C1",
+    "support": 198
+   },
+   {
+    "smiles": "O=C(NC1CC1)[*:1]",
+    "support": 188
+   },
+   {
+    "smiles": "C1CCN([*:1])CC1",
+    "support": 183
+   },
+   {
+    "smiles": "C1CCC(O[*:1])C1",
+    "support": 181
+   },
+   {
+    "smiles": "COc1ccccc1[*:1]",
+    "support": 181
+   },
+   {
+    "smiles": "c1cn([*:1])cn1",
+    "support": 180
+   },
+   {
+    "smiles": "CCS(=O)(=O)[*:1]",
+    "support": 179
+   },
+   {
+    "smiles": "CS(=O)(=O)N[*:1]",
+    "support": 172
+   },
+   {
+    "smiles": "c1cc([*:1])cs1",
+    "support": 166
+   },
+   {
+    "smiles": "FC(F)CO[*:1]",
+    "support": 161
+   },
+   {
+    "smiles": "C1COC([*:1])C1",
+    "support": 158
+   },
+   {
+    "smiles": "CCNC(=O)[*:1]",
+    "support": 157
+   },
+   {
+    "smiles": "CN1CCN([*:1])CC1",
+    "support": 153
+   },
+   {
+    "smiles": "CC(=O)NC[*:1]",
+    "support": 152
+   },
+   {
+    "smiles": "O=C(N1CCOCC1)[*:1]",
+    "support": 152
+   },
+   {
+    "smiles": "O=C(N[*:1])C1CC1",
+    "support": 150
+   },
+   {
+    "smiles": "CS(=O)(=O)C[*:1]",
+    "support": 145
+   },
+   {
+    "smiles": "O=C(N1CCCC1)[*:1]",
+    "support": 145
+   },
+   {
+    "smiles": "c1cc([*:1])co1",
+    "support": 134
+   },
+   {
+    "smiles": "COc1cccc([*:1])c1",
+    "support": 130
+   },
+   {
+    "smiles": "CC(C)CO[*:1]",
+    "support": 117
+   },
+   {
+    "smiles": "C1CN(C[*:1])CCO1",
+    "support": 115
+   },
+   {
+    "smiles": "NC(=O)CO[*:1]",
+    "support": 113
+   },
+   {
+    "smiles": "Cc1ccccc1[*:1]",
+    "support": 110
+   },
+   {
+    "smiles": "O=C1CCCN1C[*:1]",
+    "support": 107
+   },
+   {
+    "smiles": "c1cn([*:1])nn1",
+    "support": 107
+   },
+   {
+    "smiles": "c1cnc([*:1])nc1",
+    "support": 105
+   },
+   {
+    "smiles": "c1cnn(C[*:1])c1",
+    "support": 102
+   },
+   {
+    "smiles": "c1nnc([*:1])[nH]1",
+    "support": 101
+   },
+   {
+    "smiles": "O=C(O)CC[*:1]",
+    "support": 100
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1",
+    "support": 99
+   },
+   {
+    "smiles": "CCN[*:1]",
+    "support": 98
+   },
+   {
+    "smiles": "O=C(N[*:1])C1CCCO1",
+    "support": 98
+   },
+   {
+    "smiles": "C1COC(CO[*:1])C1",
+    "support": 96
+   },
+   {
+    "smiles": "CCCC[*:1]",
+    "support": 95
+   },
+   {
+    "smiles": "O=S1(=O)CCCN1[*:1]",
+    "support": 95
+   },
+   {
+    "smiles": "c1ccc(CO[*:1])cc1",
+    "support": 93
+   },
+   {
+    "smiles": "O=C(N1CCCCC1)[*:1]",
+    "support": 92
+   },
+   {
+    "smiles": "N#CC[*:1]",
+    "support": 91
+   },
+   {
+    "smiles": "O=C1OCCN1[*:1]",
+    "support": 91
+   },
+   {
+    "smiles": "NC[*:1]",
+    "support": 90
+   },
+   {
+    "smiles": "CCN(CC)S(=O)(=O)[*:1]",
+    "support": 87
+   },
+   {
+    "smiles": "CCC(=O)N[*:1]",
+    "support": 86
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 86
+   },
+   {
+    "smiles": "O=C(N[*:1])c1ccco1",
+    "support": 85
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1",
+    "support": 84
+   },
+   {
+    "smiles": "Cc1nc([*:1])cs1",
+    "support": 83
+   },
+   {
+    "smiles": "O=S(=O)(N1CCCC1)[*:1]",
+    "support": 83
+   },
+   {
+    "smiles": "c1ncn(C[*:1])n1",
+    "support": 83
+   },
+   {
+    "smiles": "c1cnc([*:1])cn1",
+    "support": 82
+   },
+   {
+    "smiles": "C1CCN(C[*:1])C1",
+    "support": 81
+   },
+   {
+    "smiles": "c1cn(C[*:1])cn1",
+    "support": 80
+   },
+   {
+    "smiles": "C1CC(O[*:1])C1",
+    "support": 79
+   },
+   {
+    "smiles": "CC(C)C(=O)N[*:1]",
+    "support": 78
+   },
+   {
+    "smiles": "COCC[*:1]",
+    "support": 78
+   },
+   {
+    "smiles": "NC1CCN(C(=O)[*:1])C1",
+    "support": 75
+   },
+   {
+    "smiles": "C[S+]([O-])[*:1]",
+    "support": 73
+   },
+   {
+    "smiles": "CC(C)N[*:1]",
+    "support": 69
+   },
+   {
+    "smiles": "FC(F)(F)C[*:1]",
+    "support": 69
+   },
+   {
+    "smiles": "c1ccc(OC[*:1])cc1",
+    "support": 68
+   },
+   {
+    "smiles": "c1cncc(O[*:1])c1",
+    "support": 67
+   },
+   {
+    "smiles": "C1CC([*:1])CO1",
+    "support": 65
+   },
+   {
+    "smiles": "Cc1ccc([*:1])o1",
+    "support": 65
+   },
+   {
+    "smiles": "C1CC1C[*:1]",
+    "support": 64
+   },
+   {
+    "smiles": "Cc1cc(C)n(C[*:1])n1",
+    "support": 64
+   },
+   {
+    "smiles": "C1CCC(O[*:1])CC1",
+    "support": 63
+   },
+   {
+    "smiles": "CC(C)NC(=O)[*:1]",
+    "support": 63
+   },
+   {
+    "smiles": "NC(=O)N[*:1]",
+    "support": 63
+   },
+   {
+    "smiles": "c1nncn1[*:1]",
+    "support": 63
+   },
+   {
+    "smiles": "C1CCCN([*:1])CC1",
+    "support": 61
+   },
+   {
+    "smiles": "Cc1nccn1[*:1]",
+    "support": 61
+   },
+   {
+    "smiles": "CSC[*:1]",
+    "support": 60
+   },
+   {
+    "smiles": "c1ccn([*:1])c1",
+    "support": 60
+   },
+   {
+    "smiles": "CCC(C)[*:1]",
+    "support": 59
+   },
+   {
+    "smiles": "COCC(=O)N[*:1]",
+    "support": 59
+   },
+   {
+    "smiles": "Cc1nc([*:1])n[nH]1",
+    "support": 59
+   },
+   {
+    "smiles": "Cc1nnnn1[*:1]",
+    "support": 59
+   },
+   {
+    "smiles": "Clc1ccc([*:1])s1",
+    "support": 59
+   },
+   {
+    "smiles": "O=C(NCC(F)(F)F)[*:1]",
+    "support": 59
+   },
+   {
+    "smiles": "c1cncc(CO[*:1])c1",
+    "support": 59
+   },
+   {
+    "smiles": "NC(=O)C[*:1]",
+    "support": 58
+   },
+   {
+    "smiles": "CCN(CC)C(=O)[*:1]",
+    "support": 57
+   },
+   {
+    "smiles": "CCOC[*:1]",
+    "support": 57
+   },
+   {
+    "smiles": "Cn1cnc([*:1])n1",
+    "support": 57
+   },
+   {
+    "smiles": "C1CC1N[*:1]",
+    "support": 56
+   },
+   {
+    "smiles": "O=C(N[*:1])c1cccs1",
+    "support": 56
+   },
+   {
+    "smiles": "CC(C)(C)C(=O)N[*:1]",
+    "support": 55
+   },
+   {
+    "smiles": "C=CCO[*:1]",
+    "support": 54
+   },
+   {
+    "smiles": "CCc1ccc([*:1])cc1",
+    "support": 54
+   },
+   {
+    "smiles": "Cc1cnn([*:1])c1",
+    "support": 54
+   },
+   {
+    "smiles": "O=S(=O)(NC1CC1)[*:1]",
+    "support": 54
+   },
+   {
+    "smiles": "CCS[*:1]",
+    "support": 53
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])cc1",
+    "support": 53
+   },
+   {
+    "smiles": "OC1CCN([*:1])CC1",
+    "support": 51
+   },
+   {
+    "smiles": "CCN1CCN([*:1])CC1",
+    "support": 49
+   },
+   {
+    "smiles": "Cc1nnc([*:1])o1",
+    "support": 49
+   },
+   {
+    "smiles": "OCC[*:1]",
+    "support": 49
+   },
+   {
+    "smiles": "c1ncc([*:1])o1",
+    "support": 49
+   },
+   {
+    "smiles": "C1CC1CN[*:1]",
+    "support": 48
+   },
+   {
+    "smiles": "C1COCC([*:1])C1",
+    "support": 47
+   },
+   {
+    "smiles": "CCNS(=O)(=O)[*:1]",
+    "support": 45
+   },
+   {
+    "smiles": "COC(C)[*:1]",
+    "support": 45
+   },
+   {
+    "smiles": "Fc1cccc(F)c1[*:1]",
+    "support": 45
+   },
+   {
+    "smiles": "Brc1ccc([*:1])cc1",
+    "support": 44
+   },
+   {
+    "smiles": "Cc1ccn([*:1])n1",
+    "support": 44
+   },
+   {
+    "smiles": "Cc1noc([*:1])n1",
+    "support": 44
+   },
+   {
+    "smiles": "C#C[*:1]",
+    "support": 41
+   },
+   {
+    "smiles": "CC(C)(C)C[*:1]",
+    "support": 41
+   },
+   {
+    "smiles": "O=C(N1CCNCC1)[*:1]",
+    "support": 41
+   },
+   {
+    "smiles": "OC1CCN(C[*:1])CC1",
+    "support": 41
+   },
+   {
+    "smiles": "c1nnc([*:1])o1",
+    "support": 41
+   },
+   {
+    "smiles": "O=C(N[*:1])C1CCC1",
+    "support": 40
+   },
+   {
+    "smiles": "O=C(O)CNC(=O)[*:1]",
+    "support": 40
+   },
+   {
+    "smiles": "OCCO[*:1]",
+    "support": 40
+   },
+   {
+    "smiles": "n1n[nH]c([*:1])n1",
+    "support": 40
+   },
+   {
+    "smiles": "CC(C)OC[*:1]",
+    "support": 39
+   },
+   {
+    "smiles": "c1cnc(O[*:1])cn1",
+    "support": 39
+   },
+   {
+    "smiles": "CC(C)(C(=O)O)[*:1]",
+    "support": 38
+   },
+   {
+    "smiles": "CC(C)CC(=O)N[*:1]",
+    "support": 38
+   },
+   {
+    "smiles": "CCN(CC)[*:1]",
+    "support": 38
+   },
+   {
+    "smiles": "Fc1ccc(O[*:1])cc1",
+    "support": 38
+   },
+   {
+    "smiles": "O=C(NC1CCCC1)[*:1]",
+    "support": 38
+   },
+   {
+    "smiles": "c1cc(O[*:1])ccn1",
+    "support": 38
+   },
+   {
+    "smiles": "c1ccc(N[*:1])cc1",
+    "support": 38
+   },
+   {
+    "smiles": "C1CC(O[*:1])CO1",
+    "support": 37
+   },
+   {
+    "smiles": "CC(=O)NC(C)(C)[*:1]",
+    "support": 37
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1F",
+    "support": 37
+   },
+   {
+    "smiles": "c1n[nH]c([*:1])n1",
+    "support": 37
+   },
+   {
+    "smiles": "CC1CC1C(=O)N[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "COC(=O)C[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "Cc1cc([*:1])ccc1F",
+    "support": 36
+   }
+  ],
+  "N|0|1.0|2|0": [
+   {
+    "smiles": "C[*:1]",
+    "support": 3055
+   },
+   {
+    "smiles": "C1CC1[*:1]",
+    "support": 763
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 753
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 516
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 461
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 305
+   },
+   {
+    "smiles": "C1CCC([*:1])C1",
+    "support": 295
+   },
+   {
+    "smiles": "CC(C)(C)[*:1]",
+    "support": 281
+   },
+   {
+    "smiles": "FC(F)(F)C[*:1]",
+    "support": 255
+   },
+   {
+    "smiles": "C1COC(C[*:1])C1",
+    "support": 243
+   },
+   {
+    "smiles": "CCC[*:1]",
+    "support": 237
+   },
+   {
+    "smiles": "C1CC1C[*:1]",
+    "support": 236
+   },
+   {
+    "smiles": "c1coc(C[*:1])c1",
+    "support": 219
+   },
+   {
+    "smiles": "c1cncc(C[*:1])c1",
+    "support": 199
+   },
+   {
+    "smiles": "c1cc([*:1])ccn1",
+    "support": 182
+   },
+   {
+    "smiles": "c1cncc([*:1])c1",
+    "support": 174
+   },
+   {
+    "smiles": "c1ccc(C[*:1])nc1",
+    "support": 160
+   },
+   {
+    "smiles": "CC(C)C[*:1]",
+    "support": 150
+   },
+   {
+    "smiles": "OC1CCC([*:1])CC1",
+    "support": 143
+   },
+   {
+    "smiles": "C=CC[*:1]",
+    "support": 141
+   },
+   {
+    "smiles": "Cc1cc([*:1])no1",
+    "support": 141
+   },
+   {
+    "smiles": "Cc1cccc([*:1])n1",
+    "support": 137
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 134
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1",
+    "support": 132
+   },
+   {
+    "smiles": "O=C1NCCCCC1[*:1]",
+    "support": 121
+   },
+   {
+    "smiles": "c1cc(C[*:1])ccn1",
+    "support": 121
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 119
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 115
+   },
+   {
+    "smiles": "Cn1cc([*:1])cn1",
+    "support": 115
+   },
+   {
+    "smiles": "c1ccc([*:1])nc1",
+    "support": 112
+   },
+   {
+    "smiles": "Cc1cc([*:1])n(C)n1",
+    "support": 111
+   },
+   {
+    "smiles": "c1csc([*:1])n1",
+    "support": 109
+   },
+   {
+    "smiles": "Fc1ccccc1[*:1]",
+    "support": 108
+   },
+   {
+    "smiles": "COc1ccccc1[*:1]",
+    "support": 107
+   },
+   {
+    "smiles": "c1cnc([*:1])nc1",
+    "support": 104
+   },
+   {
+    "smiles": "O=C(O)C[*:1]",
+    "support": 103
+   },
+   {
+    "smiles": "CCC(C)[*:1]",
+    "support": 102
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1",
+    "support": 102
+   },
+   {
+    "smiles": "Cn1ccc([*:1])n1",
+    "support": 101
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1",
+    "support": 100
+   },
+   {
+    "smiles": "Fc1cnccc1[*:1]",
+    "support": 100
+   },
+   {
+    "smiles": "O=S1(=O)CCC([*:1])C1",
+    "support": 100
+   },
+   {
+    "smiles": "c1cnnc([*:1])c1",
+    "support": 97
+   },
+   {
+    "smiles": "CC(c1ccccc1)[*:1]",
+    "support": 96
+   },
+   {
+    "smiles": "COc1ccc([*:1])cc1",
+    "support": 96
+   },
+   {
+    "smiles": "Cc1noc(C)c1C[*:1]",
+    "support": 89
+   },
+   {
+    "smiles": "c1csc(C[*:1])c1",
+    "support": 88
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])cc1",
+    "support": 86
+   },
+   {
+    "smiles": "COc1cccc([*:1])c1",
+    "support": 85
+   },
+   {
+    "smiles": "C1CN(CC[*:1])CCO1",
+    "support": 83
+   },
+   {
+    "smiles": "c1cnc([*:1])cn1",
+    "support": 82
+   },
+   {
+    "smiles": "Cc1csc(C[*:1])n1",
+    "support": 81
+   },
+   {
+    "smiles": "Cn1cc(C[*:1])cn1",
+    "support": 81
+   },
+   {
+    "smiles": "OCC[*:1]",
+    "support": 81
+   },
+   {
+    "smiles": "C1COCC([*:1])C1",
+    "support": 80
+   },
+   {
+    "smiles": "c1nnc([*:1])s1",
+    "support": 80
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])cc1",
+    "support": 79
+   },
+   {
+    "smiles": "Cc1noc(C)c1[*:1]",
+    "support": 77
+   },
+   {
+    "smiles": "CN1CCC([*:1])CC1",
+    "support": 76
+   },
+   {
+    "smiles": "Cn1nccc1C[*:1]",
+    "support": 76
+   },
+   {
+    "smiles": "CCn1cc([*:1])cn1",
+    "support": 75
+   },
+   {
+    "smiles": "Cc1ccc([*:1])nc1",
+    "support": 74
+   },
+   {
+    "smiles": "Fc1ccccc1C[*:1]",
+    "support": 72
+   },
+   {
+    "smiles": "CC(C(=O)O)[*:1]",
+    "support": 70
+   },
+   {
+    "smiles": "Cc1n[nH]cc1C[*:1]",
+    "support": 70
+   },
+   {
+    "smiles": "CC(C)C(C(=O)O)[*:1]",
+    "support": 69
+   },
+   {
+    "smiles": "CC(C1CCCO1)[*:1]",
+    "support": 69
+   },
+   {
+    "smiles": "Cc1ccnc([*:1])c1",
+    "support": 69
+   },
+   {
+    "smiles": "O=C(O)C1CC([*:1])C1",
+    "support": 69
+   },
+   {
+    "smiles": "c1n[nH]cc1[*:1]",
+    "support": 69
+   },
+   {
+    "smiles": "CC(c1ccccn1)[*:1]",
+    "support": 67
+   },
+   {
+    "smiles": "Cc1nn(C)c(C)c1[*:1]",
+    "support": 67
+   },
+   {
+    "smiles": "O=C(O)C1([*:1])CCSC1",
+    "support": 67
+   },
+   {
+    "smiles": "O=C(O)CC[*:1]",
+    "support": 67
+   },
+   {
+    "smiles": "c1cn(CCC[*:1])cn1",
+    "support": 67
+   },
+   {
+    "smiles": "C#CC[*:1]",
+    "support": 66
+   },
+   {
+    "smiles": "C1CC2OC1CC2[*:1]",
+    "support": 66
+   },
+   {
+    "smiles": "CC(O)C[*:1]",
+    "support": 66
+   },
+   {
+    "smiles": "Cc1cc(C[*:1])on1",
+    "support": 65
+   },
+   {
+    "smiles": "C1CC(C[*:1])CO1",
+    "support": 64
+   },
+   {
+    "smiles": "CC1CCC([*:1])CC1",
+    "support": 64
+   },
+   {
+    "smiles": "Cc1ccccc1[*:1]",
+    "support": 64
+   },
+   {
+    "smiles": "Cc1ccccc1C[*:1]",
+    "support": 63
+   },
+   {
+    "smiles": "Cc1nnc([*:1])s1",
+    "support": 63
+   },
+   {
+    "smiles": "O=C(O)C1([*:1])CC1",
+    "support": 63
+   },
+   {
+    "smiles": "Cc1nccc([*:1])n1",
+    "support": 62
+   },
+   {
+    "smiles": "Cc1ccc(C[*:1])cc1",
+    "support": 61
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])nc1",
+    "support": 61
+   },
+   {
+    "smiles": "c1cc([*:1])ncn1",
+    "support": 61
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])nc1",
+    "support": 61
+   },
+   {
+    "smiles": "COC(=O)C[*:1]",
+    "support": 60
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1",
+    "support": 60
+   },
+   {
+    "smiles": "C1CCCC([*:1])CC1",
+    "support": 59
+   },
+   {
+    "smiles": "Clc1ccccc1C[*:1]",
+    "support": 59
+   },
+   {
+    "smiles": "O=C(O)C1([*:1])CCCC1",
+    "support": 59
+   },
+   {
+    "smiles": "CCn1cnnc1C[*:1]",
+    "support": 58
+   },
+   {
+    "smiles": "Cc1cc(C[*:1])no1",
+    "support": 58
+   },
+   {
+    "smiles": "Cc1cccc(C)c1[*:1]",
+    "support": 58
+   },
+   {
+    "smiles": "C1CC(C[*:1])C1",
+    "support": 57
+   },
+   {
+    "smiles": "CC(c1cccnc1)[*:1]",
+    "support": 56
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])cc1",
+    "support": 56
+   },
+   {
+    "smiles": "OC1CCCCC1[*:1]",
+    "support": 56
+   },
+   {
+    "smiles": "c1cc(C[*:1])n[nH]1",
+    "support": 56
+   },
+   {
+    "smiles": "CC(C)n1nccc1[*:1]",
+    "support": 55
+   },
+   {
+    "smiles": "CC(c1ccncc1)[*:1]",
+    "support": 55
+   },
+   {
+    "smiles": "CCc1nnc([*:1])s1",
+    "support": 54
+   },
+   {
+    "smiles": "Cc1ccc([*:1])nn1",
+    "support": 54
+   },
+   {
+    "smiles": "Cc1cccc(C[*:1])c1",
+    "support": 54
+   },
+   {
+    "smiles": "Clc1ccc([*:1])nc1",
+    "support": 54
+   },
+   {
+    "smiles": "OC1(C[*:1])CCOCC1",
+    "support": 54
+   },
+   {
+    "smiles": "CN1CC([*:1])CCC1=O",
+    "support": 53
+   },
+   {
+    "smiles": "Cc1cc([*:1])on1",
+    "support": 52
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1C",
+    "support": 52
+   },
+   {
+    "smiles": "Cc1ncsc1C[*:1]",
+    "support": 52
+   },
+   {
+    "smiles": "Clc1ccccc1[*:1]",
+    "support": 52
+   },
+   {
+    "smiles": "c1csc(CC[*:1])c1",
+    "support": 52
+   },
+   {
+    "smiles": "CCc1ccccc1[*:1]",
+    "support": 51
+   },
+   {
+    "smiles": "CN1CCOC(C[*:1])C1",
+    "support": 51
+   },
+   {
+    "smiles": "Cc1cnccc1[*:1]",
+    "support": 51
+   },
+   {
+    "smiles": "Cc1n[nH]c(C)c1[*:1]",
+    "support": 51
+   },
+   {
+    "smiles": "OC1CCCC1C[*:1]",
+    "support": 51
+   },
+   {
+    "smiles": "CC(C)C(C)[*:1]",
+    "support": 50
+   },
+   {
+    "smiles": "CN1CCC([*:1])C1=O",
+    "support": 49
+   },
+   {
+    "smiles": "Cc1ccc(C[*:1])cn1",
+    "support": 49
+   },
+   {
+    "smiles": "O=C(O)C1([*:1])CCC1",
+    "support": 49
+   },
+   {
+    "smiles": "c1cn(CC[*:1])cn1",
+    "support": 49
+   },
+   {
+    "smiles": "CCC(CO)[*:1]",
+    "support": 48
+   },
+   {
+    "smiles": "OCC1C=CC([*:1])C1",
+    "support": 48
+   },
+   {
+    "smiles": "Cc1ccc([*:1])c(C)c1",
+    "support": 47
+   },
+   {
+    "smiles": "O=C(C[*:1])N1CCCC1",
+    "support": 47
+   },
+   {
+    "smiles": "CC(O)(C[*:1])C(=O)O",
+    "support": 46
+   },
+   {
+    "smiles": "CC(c1cnn(C)c1)[*:1]",
+    "support": 46
+   },
+   {
+    "smiles": "Cc1c(C[*:1])cnn1C",
+    "support": 46
+   },
+   {
+    "smiles": "N#Cc1cccnc1[*:1]",
+    "support": 46
+   },
+   {
+    "smiles": "c1nnc([*:1])[nH]1",
+    "support": 46
+   },
+   {
+    "smiles": "C1CC1C(C1CC1)[*:1]",
+    "support": 45
+   },
+   {
+    "smiles": "CC(=O)NCC[*:1]",
+    "support": 45
+   },
+   {
+    "smiles": "CC1NC(=O)CCC1[*:1]",
+    "support": 45
+   },
+   {
+    "smiles": "Cc1cc([*:1])ccn1",
+    "support": 45
+   },
+   {
+    "smiles": "C1CCC(C[*:1])CC1",
+    "support": 44
+   },
+   {
+    "smiles": "C1CCCC([*:1])CCC1",
+    "support": 44
+   },
+   {
+    "smiles": "C1COCC(C[*:1])C1",
+    "support": 44
+   },
+   {
+    "smiles": "CC(c1nncn1C)[*:1]",
+    "support": 44
+   },
+   {
+    "smiles": "CC1(C)CC([*:1])CCO1",
+    "support": 44
+   },
+   {
+    "smiles": "CC(C)(C[*:1])C(N)=O",
+    "support": 43
+   },
+   {
+    "smiles": "COc1ccc([*:1])cn1",
+    "support": 43
+   },
+   {
+    "smiles": "Cc1cccnc1[*:1]",
+    "support": 43
+   },
+   {
+    "smiles": "C1COC(CC[*:1])C1",
+    "support": 42
+   },
+   {
+    "smiles": "CC(C[*:1])C(=O)O",
+    "support": 42
+   },
+   {
+    "smiles": "C1=C(CC[*:1])CCCC1",
+    "support": 41
+   },
+   {
+    "smiles": "CN1CC([*:1])CC1=O",
+    "support": 41
+   },
+   {
+    "smiles": "O=C(O)C1CCC([*:1])C1",
+    "support": 41
+   },
+   {
+    "smiles": "CC(CO)[*:1]",
+    "support": 40
+   },
+   {
+    "smiles": "COc1ncccc1[*:1]",
+    "support": 40
+   },
+   {
+    "smiles": "CS(=O)(=O)CC[*:1]",
+    "support": 40
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1",
+    "support": 40
+   },
+   {
+    "smiles": "Cn1ccnc([*:1])c1=O",
+    "support": 40
+   },
+   {
+    "smiles": "Fc1cccc(C[*:1])c1",
+    "support": 40
+   },
+   {
+    "smiles": "OCCC[*:1]",
+    "support": 40
+   },
+   {
+    "smiles": "Oc1cccnc1[*:1]",
+    "support": 40
+   },
+   {
+    "smiles": "O=C1NCCCC1[*:1]",
+    "support": 39
+   },
+   {
+    "smiles": "O=S1(=O)CCC(C[*:1])C1",
+    "support": 39
+   },
+   {
+    "smiles": "OC1(C[*:1])CCOC1",
+    "support": 39
+   },
+   {
+    "smiles": "c1c[nH]c(C[*:1])n1",
+    "support": 39
+   },
+   {
+    "smiles": "C1CC([*:1])CO1",
+    "support": 38
+   },
+   {
+    "smiles": "C1CNCC([*:1])C1",
+    "support": 38
+   },
+   {
+    "smiles": "CC(C)CC(C(=O)O)[*:1]",
+    "support": 38
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1",
+    "support": 38
+   },
+   {
+    "smiles": "Cn1ncnc1C[*:1]",
+    "support": 38
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1F",
+    "support": 38
+   },
+   {
+    "smiles": "OCC1CCC([*:1])CC1",
+    "support": 38
+   },
+   {
+    "smiles": "CC(Cn1cccn1)[*:1]",
+    "support": 37
+   },
+   {
+    "smiles": "CC(c1nccs1)[*:1]",
+    "support": 37
+   },
+   {
+    "smiles": "CC1([*:1])CCS(=O)(=O)C1",
+    "support": 37
+   },
+   {
+    "smiles": "Cc1csc([*:1])n1",
+    "support": 37
+   },
+   {
+    "smiles": "c1cc(C[*:1])cs1",
+    "support": 37
+   },
+   {
+    "smiles": "CCC(C)(C)[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "CCc1onc(C)c1[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1F",
+    "support": 36
+   },
+   {
+    "smiles": "Cc1noc(CC[*:1])n1",
+    "support": 36
+   },
+   {
+    "smiles": "Cc1noc(C[*:1])n1",
+    "support": 36
+   },
+   {
+    "smiles": "Clc1cccc(C[*:1])c1",
+    "support": 36
+   },
+   {
+    "smiles": "Fc1cc(F)cc([*:1])c1",
+    "support": 36
+   },
+   {
+    "smiles": "c1cc(C[*:1])co1",
+    "support": 36
+   },
+   {
+    "smiles": "CC1CCCCC1[*:1]",
+    "support": 35
+   },
+   {
+    "smiles": "CCc1cc([*:1])n(C)n1",
+    "support": 35
+   },
+   {
+    "smiles": "CCc1cccc([*:1])c1",
+    "support": 35
+   },
+   {
+    "smiles": "COC(=O)C(C)(C)[*:1]",
+    "support": 35
+   },
+   {
+    "smiles": "Cc1ccc(C)c([*:1])c1",
+    "support": 35
+   },
+   {
+    "smiles": "Cc1cccnc1C[*:1]",
+    "support": 35
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])sc1C",
+    "support": 35
+   },
+   {
+    "smiles": "FC(F)C[*:1]",
+    "support": 35
+   },
+   {
+    "smiles": "N#Cc1cccc([*:1])c1",
+    "support": 35
+   },
+   {
+    "smiles": "O=S1(=O)CCCC([*:1])C1",
+    "support": 35
+   },
+   {
+    "smiles": "c1nc(C[*:1])cs1",
+    "support": 35
+   },
+   {
+    "smiles": "C1COCCC([*:1])C1",
+    "support": 34
+   },
+   {
+    "smiles": "Cc1ccsc1C[*:1]",
+    "support": 34
+   },
+   {
+    "smiles": "Cc1ncc(C[*:1])s1",
+    "support": 34
+   },
+   {
+    "smiles": "Cn1cncc1C[*:1]",
+    "support": 34
+   },
+   {
+    "smiles": "Cn1nccc1[*:1]",
+    "support": 34
+   }
+  ],
+  "N|0|1.0|3|0": [
+   {
+    "smiles": "C[*:1]",
+    "support": 16627
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 2842
+   },
+   {
+    "smiles": "C1CC1[*:1]",
+    "support": 1720
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 902
+   },
+   {
+    "smiles": "O=C(O)C[*:1]",
+    "support": 857
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 849
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 795
+   },
+   {
+    "smiles": "FC(F)(F)C[*:1]",
+    "support": 583
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 438
+   },
+   {
+    "smiles": "COCC[*:1]",
+    "support": 433
+   },
+   {
+    "smiles": "CCC[*:1]",
+    "support": 420
+   },
+   {
+    "smiles": "O=C(O)CC[*:1]",
+    "support": 410
+   },
+   {
+    "smiles": "OCC[*:1]",
+    "support": 394
+   },
+   {
+    "smiles": "C1CCC([*:1])C1",
+    "support": 384
+   },
+   {
+    "smiles": "C1CC1C[*:1]",
+    "support": 307
+   },
+   {
+    "smiles": "c1ccc([*:1])nc1",
+    "support": 293
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 291
+   },
+   {
+    "smiles": "NC(=O)C[*:1]",
+    "support": 283
+   },
+   {
+    "smiles": "c1cnnc([*:1])c1",
+    "support": 276
+   },
+   {
+    "smiles": "c1cncc(C[*:1])c1",
+    "support": 274
+   },
+   {
+    "smiles": "c1ccc(C[*:1])nc1",
+    "support": 273
+   },
+   {
+    "smiles": "Fc1ccccc1[*:1]",
+    "support": 268
+   },
+   {
+    "smiles": "CC(C)C[*:1]",
+    "support": 251
+   },
+   {
+    "smiles": "c1cnc([*:1])nc1",
+    "support": 247
+   },
+   {
+    "smiles": "C1COC(C[*:1])C1",
+    "support": 242
+   },
+   {
+    "smiles": "c1coc(C[*:1])c1",
+    "support": 239
+   },
+   {
+    "smiles": "O=S1(=O)CCC([*:1])C1",
+    "support": 217
+   },
+   {
+    "smiles": "COc1ccccc1[*:1]",
+    "support": 215
+   },
+   {
+    "smiles": "Cn1cc([*:1])cn1",
+    "support": 215
+   },
+   {
+    "smiles": "Clc1ccccc1[*:1]",
+    "support": 212
+   },
+   {
+    "smiles": "Cn1cc(C[*:1])cn1",
+    "support": 191
+   },
+   {
+    "smiles": "c1cnc([*:1])cn1",
+    "support": 191
+   },
+   {
+    "smiles": "FC(F)C[*:1]",
+    "support": 188
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 187
+   },
+   {
+    "smiles": "c1csc(C[*:1])c1",
+    "support": 184
+   },
+   {
+    "smiles": "c1cc(C[*:1])ccn1",
+    "support": 174
+   },
+   {
+    "smiles": "C=CC[*:1]",
+    "support": 167
+   },
+   {
+    "smiles": "c1csc([*:1])n1",
+    "support": 161
+   },
+   {
+    "smiles": "N#CCC[*:1]",
+    "support": 158
+   },
+   {
+    "smiles": "Cc1noc(C)c1C[*:1]",
+    "support": 155
+   },
+   {
+    "smiles": "C1CC(C[*:1])CO1",
+    "support": 154
+   },
+   {
+    "smiles": "CC(C(=O)O)[*:1]",
+    "support": 152
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1",
+    "support": 151
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])cc1",
+    "support": 151
+   },
+   {
+    "smiles": "COc1ccnc([*:1])n1",
+    "support": 147
+   },
+   {
+    "smiles": "Fc1ccccc1C[*:1]",
+    "support": 142
+   },
+   {
+    "smiles": "CC(O)C[*:1]",
+    "support": 141
+   },
+   {
+    "smiles": "CNC(=O)C[*:1]",
+    "support": 131
+   },
+   {
+    "smiles": "CN(C)CC[*:1]",
+    "support": 128
+   },
+   {
+    "smiles": "CC(C)(O)C[*:1]",
+    "support": 125
+   },
+   {
+    "smiles": "Cc1cc(C[*:1])no1",
+    "support": 121
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])cc1",
+    "support": 120
+   },
+   {
+    "smiles": "CC(C)(C)[*:1]",
+    "support": 119
+   },
+   {
+    "smiles": "Cn1ccnc1C[*:1]",
+    "support": 118
+   },
+   {
+    "smiles": "Fc1cccc(C[*:1])c1",
+    "support": 117
+   },
+   {
+    "smiles": "c1cc([*:1])ccn1",
+    "support": 117
+   },
+   {
+    "smiles": "C1CC([*:1])C1",
+    "support": 114
+   },
+   {
+    "smiles": "c1cc([*:1])ncn1",
+    "support": 114
+   },
+   {
+    "smiles": "Cc1ccccc1C[*:1]",
+    "support": 108
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])nc1",
+    "support": 108
+   },
+   {
+    "smiles": "Cc1ccc(C[*:1])cc1",
+    "support": 106
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1",
+    "support": 102
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1",
+    "support": 101
+   },
+   {
+    "smiles": "c1cc(C[*:1])cs1",
+    "support": 94
+   },
+   {
+    "smiles": "Cc1cc([*:1])nc(C)n1",
+    "support": 93
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])cs1",
+    "support": 89
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1",
+    "support": 88
+   },
+   {
+    "smiles": "C1CC(C[*:1])C1",
+    "support": 86
+   },
+   {
+    "smiles": "Cc1cc(C[*:1])on1",
+    "support": 85
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])no1",
+    "support": 85
+   },
+   {
+    "smiles": "Cc1ccc([*:1])nn1",
+    "support": 83
+   },
+   {
+    "smiles": "Clc1ccccc1C[*:1]",
+    "support": 83
+   },
+   {
+    "smiles": "C1CCC(C[*:1])CC1",
+    "support": 82
+   },
+   {
+    "smiles": "c1csc(C[*:1])n1",
+    "support": 82
+   },
+   {
+    "smiles": "Fc1cccnc1[*:1]",
+    "support": 81
+   },
+   {
+    "smiles": "C1CC([*:1])CN1",
+    "support": 76
+   },
+   {
+    "smiles": "c1cncc([*:1])c1",
+    "support": 76
+   },
+   {
+    "smiles": "C1CN(CC[*:1])CCO1",
+    "support": 75
+   },
+   {
+    "smiles": "CN1CCC([*:1])CC1",
+    "support": 75
+   },
+   {
+    "smiles": "Cc1csc([*:1])n1",
+    "support": 74
+   },
+   {
+    "smiles": "C=C(C)C[*:1]",
+    "support": 73
+   },
+   {
+    "smiles": "Cc1ccccc1[*:1]",
+    "support": 73
+   },
+   {
+    "smiles": "Cc1cc([*:1])n(C)n1",
+    "support": 72
+   },
+   {
+    "smiles": "CC(c1cccnc1)[*:1]",
+    "support": 71
+   },
+   {
+    "smiles": "CCCC[*:1]",
+    "support": 71
+   },
+   {
+    "smiles": "CN(C)C(=O)C[*:1]",
+    "support": 71
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1",
+    "support": 70
+   },
+   {
+    "smiles": "CCc1nsc([*:1])n1",
+    "support": 69
+   },
+   {
+    "smiles": "CC(C1CC1)[*:1]",
+    "support": 68
+   },
+   {
+    "smiles": "O=C(C[*:1])NC1CC1",
+    "support": 68
+   },
+   {
+    "smiles": "CC(C)NC(=O)C[*:1]",
+    "support": 67
+   },
+   {
+    "smiles": "COc1cccc([*:1])c1",
+    "support": 67
+   },
+   {
+    "smiles": "Clc1cccnc1[*:1]",
+    "support": 67
+   },
+   {
+    "smiles": "N#Cc1cccnc1[*:1]",
+    "support": 67
+   },
+   {
+    "smiles": "O=C(O)CCC[*:1]",
+    "support": 67
+   },
+   {
+    "smiles": "CC(c1ccccc1)[*:1]",
+    "support": 66
+   },
+   {
+    "smiles": "Clc1ccc([*:1])nc1",
+    "support": 66
+   },
+   {
+    "smiles": "Fc1cccc(F)c1[*:1]",
+    "support": 66
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1",
+    "support": 66
+   },
+   {
+    "smiles": "c1ncc(C[*:1])cn1",
+    "support": 66
+   },
+   {
+    "smiles": "CS(=O)(=O)CC[*:1]",
+    "support": 65
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1C",
+    "support": 65
+   },
+   {
+    "smiles": "Cn1nccc1C[*:1]",
+    "support": 65
+   },
+   {
+    "smiles": "Cc1nccc([*:1])n1",
+    "support": 62
+   },
+   {
+    "smiles": "C1CC([*:1])CCN1",
+    "support": 61
+   },
+   {
+    "smiles": "C1CC2(CCN1)CC2[*:1]",
+    "support": 60
+   },
+   {
+    "smiles": "CCC(C(=O)O)[*:1]",
+    "support": 59
+   },
+   {
+    "smiles": "Cc1cc([*:1])ncn1",
+    "support": 59
+   },
+   {
+    "smiles": "Cc1ncsc1C[*:1]",
+    "support": 59
+   },
+   {
+    "smiles": "COC(=O)C[*:1]",
+    "support": 58
+   },
+   {
+    "smiles": "C1CC([*:1])CO1",
+    "support": 57
+   },
+   {
+    "smiles": "Clc1cccc(C[*:1])c1",
+    "support": 57
+   },
+   {
+    "smiles": "Cn1ccnc([*:1])c1=O",
+    "support": 56
+   },
+   {
+    "smiles": "Oc1cccc(C[*:1])c1",
+    "support": 56
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])cc1",
+    "support": 55
+   },
+   {
+    "smiles": "c1cc(CC[*:1])ccn1",
+    "support": 55
+   },
+   {
+    "smiles": "c1nc(C[*:1])cs1",
+    "support": 55
+   },
+   {
+    "smiles": "OCCC[*:1]",
+    "support": 53
+   },
+   {
+    "smiles": "CC(C[*:1])C(=O)O",
+    "support": 52
+   },
+   {
+    "smiles": "Cc1ccc(C[*:1])o1",
+    "support": 52
+   },
+   {
+    "smiles": "N#Cc1ccnc([*:1])c1",
+    "support": 52
+   },
+   {
+    "smiles": "C1CC(C[*:1])CCO1",
+    "support": 51
+   },
+   {
+    "smiles": "CCn1cc(C[*:1])cn1",
+    "support": 51
+   },
+   {
+    "smiles": "N#Cc1ccccc1[*:1]",
+    "support": 51
+   },
+   {
+    "smiles": "Oc1ccccc1[*:1]",
+    "support": 51
+   },
+   {
+    "smiles": "CC(C)(C)NC(=O)C[*:1]",
+    "support": 50
+   },
+   {
+    "smiles": "Cc1cccc(C[*:1])c1",
+    "support": 49
+   },
+   {
+    "smiles": "OC1CCCC1[*:1]",
+    "support": 49
+   },
+   {
+    "smiles": "CCNC(=O)C[*:1]",
+    "support": 48
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(F)c1",
+    "support": 48
+   },
+   {
+    "smiles": "COc1ccnc([*:1])c1",
+    "support": 47
+   },
+   {
+    "smiles": "Cc1nsc([*:1])n1",
+    "support": 47
+   },
+   {
+    "smiles": "Cn1ccc([*:1])n1",
+    "support": 47
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1F",
+    "support": 47
+   },
+   {
+    "smiles": "Nc1ncnc([*:1])c1Cl",
+    "support": 47
+   },
+   {
+    "smiles": "O=C(C[*:1])N1CCCC1",
+    "support": 47
+   },
+   {
+    "smiles": "Cc1ncc(C[*:1])s1",
+    "support": 46
+   },
+   {
+    "smiles": "c1cc(C[*:1])no1",
+    "support": 46
+   },
+   {
+    "smiles": "CC(C)(C)C[*:1]",
+    "support": 45
+   },
+   {
+    "smiles": "CC1CCC([*:1])CC1",
+    "support": 45
+   },
+   {
+    "smiles": "CCn1ccnc1C[*:1]",
+    "support": 45
+   },
+   {
+    "smiles": "CCc1cc([*:1])ncn1",
+    "support": 44
+   },
+   {
+    "smiles": "Cc1cccc([*:1])n1",
+    "support": 44
+   },
+   {
+    "smiles": "Cc1noc(C[*:1])n1",
+    "support": 44
+   },
+   {
+    "smiles": "c1cnc(C[*:1])nc1",
+    "support": 44
+   },
+   {
+    "smiles": "Cc1ccnc([*:1])n1",
+    "support": 43
+   },
+   {
+    "smiles": "CC(CS(C)(=O)=O)[*:1]",
+    "support": 41
+   },
+   {
+    "smiles": "CC(c1ccccn1)[*:1]",
+    "support": 41
+   },
+   {
+    "smiles": "CNc1cc([*:1])ncn1",
+    "support": 41
+   },
+   {
+    "smiles": "Cc1ccc([*:1])nc1",
+    "support": 41
+   },
+   {
+    "smiles": "Nc1ccnc(C[*:1])n1",
+    "support": 41
+   },
+   {
+    "smiles": "CC(CO)[*:1]",
+    "support": 40
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])oc1C",
+    "support": 40
+   },
+   {
+    "smiles": "c1nnc(C[*:1])[nH]1",
+    "support": 40
+   },
+   {
+    "smiles": "FC(F)(F)CC[*:1]",
+    "support": 38
+   },
+   {
+    "smiles": "Oc1cccc([*:1])c1",
+    "support": 38
+   },
+   {
+    "smiles": "Brc1ccccc1C[*:1]",
+    "support": 37
+   },
+   {
+    "smiles": "COCC(O)C[*:1]",
+    "support": 37
+   },
+   {
+    "smiles": "COc1ccc([*:1])cc1",
+    "support": 37
+   },
+   {
+    "smiles": "Clc1ccc([*:1])c(Cl)c1",
+    "support": 37
+   },
+   {
+    "smiles": "Clc1cnccc1[*:1]",
+    "support": 37
+   },
+   {
+    "smiles": "NC(=O)CC[*:1]",
+    "support": 37
+   },
+   {
+    "smiles": "CCC(O)C[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "CCc1nc(C[*:1])cs1",
+    "support": 36
+   },
+   {
+    "smiles": "CN1CCC([*:1])C1=O",
+    "support": 36
+   },
+   {
+    "smiles": "Cc1nnc(C[*:1])o1",
+    "support": 36
+   },
+   {
+    "smiles": "Clc1cnc([*:1])nc1",
+    "support": 36
+   },
+   {
+    "smiles": "N#Cc1nccnc1[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "C1CCC(C[*:1])C1",
+    "support": 35
+   },
+   {
+    "smiles": "CC(C)(C)C(O)C[*:1]",
+    "support": 35
+   },
+   {
+    "smiles": "CN1CCOC(C[*:1])C1",
+    "support": 35
+   },
+   {
+    "smiles": "Cn1ncnc1C[*:1]",
+    "support": 35
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])nc1",
+    "support": 35
+   },
+   {
+    "smiles": "c1cnn(CC[*:1])c1",
+    "support": 34
+   },
+   {
+    "smiles": "CCC(C)[*:1]",
+    "support": 33
+   },
+   {
+    "smiles": "CCOC(=O)C[*:1]",
+    "support": 33
+   },
+   {
+    "smiles": "Cc1cnc(C)c([*:1])n1",
+    "support": 33
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])s1",
+    "support": 33
+   },
+   {
+    "smiles": "Fc1ccc(F)c([*:1])c1",
+    "support": 33
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])cn1",
+    "support": 33
+   },
+   {
+    "smiles": "O=C1CC([*:1])C(=O)N1",
+    "support": 33
+   },
+   {
+    "smiles": "C1CCC(C[*:1])OC1",
+    "support": 32
+   },
+   {
+    "smiles": "Cc1ccnc([*:1])c1",
+    "support": 32
+   },
+   {
+    "smiles": "Oc1ccc(C[*:1])cc1",
+    "support": 32
+   },
+   {
+    "smiles": "C#CC[*:1]",
+    "support": 31
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1Cl",
+    "support": 31
+   },
+   {
+    "smiles": "Fc1ccc([*:1])nc1",
+    "support": 31
+   },
+   {
+    "smiles": "O=c1[nH]ccnc1[*:1]",
+    "support": 31
+   },
+   {
+    "smiles": "c1cc(C[*:1])co1",
+    "support": 31
+   },
+   {
+    "smiles": "CC(c1ccncc1)[*:1]",
+    "support": 30
+   },
+   {
+    "smiles": "Cc1cnc([*:1])nc1C",
+    "support": 30
+   },
+   {
+    "smiles": "c1cc(C[*:1])n[nH]1",
+    "support": 30
+   },
+   {
+    "smiles": "C1CCCC([*:1])CC1",
+    "support": 29
+   },
+   {
+    "smiles": "COC(=O)CC[*:1]",
+    "support": 29
+   },
+   {
+    "smiles": "Cc1ccc(C)c([*:1])c1",
+    "support": 29
+   },
+   {
+    "smiles": "Cc1noc(C)c1[*:1]",
+    "support": 29
+   },
+   {
+    "smiles": "Cn1nccc1[*:1]",
+    "support": 29
+   },
+   {
+    "smiles": "N#Cc1cnc([*:1])cn1",
+    "support": 29
+   },
+   {
+    "smiles": "OC1CC(C[*:1])C1",
+    "support": 29
+   },
+   {
+    "smiles": "Oc1ccc([*:1])cc1",
+    "support": 29
+   }
+  ],
+  "N|1|1.0|3|0": [
+   {
+    "smiles": "C[*:1]",
+    "support": 14986
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 2722
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 1650
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 1273
+   },
+   {
+    "smiles": "CC(C)(C)[*:1]",
+    "support": 671
+   },
+   {
+    "smiles": "C1CC1[*:1]",
+    "support": 560
+   },
+   {
+    "smiles": "CC(C)C[*:1]",
+    "support": 401
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 378
+   },
+   {
+    "smiles": "CCC[*:1]",
+    "support": 364
+   },
+   {
+    "smiles": "COCC[*:1]",
+    "support": 347
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1",
+    "support": 322
+   },
+   {
+    "smiles": "FC(F)(F)C[*:1]",
+    "support": 314
+   },
+   {
+    "smiles": "C1CCC([*:1])C1",
+    "support": 287
+   },
+   {
+    "smiles": "Clc1ccccc1[*:1]",
+    "support": 194
+   },
+   {
+    "smiles": "Fc1ccccc1[*:1]",
+    "support": 188
+   },
+   {
+    "smiles": "Cc1ccccc1[*:1]",
+    "support": 150
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1",
+    "support": 147
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1",
+    "support": 139
+   },
+   {
+    "smiles": "FC(F)C[*:1]",
+    "support": 138
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 132
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1",
+    "support": 132
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 123
+   },
+   {
+    "smiles": "FC(F)[*:1]",
+    "support": 113
+   },
+   {
+    "smiles": "C1CC1C[*:1]",
+    "support": 106
+   },
+   {
+    "smiles": "c1ccc([*:1])nc1",
+    "support": 104
+   },
+   {
+    "smiles": "O=C(O)C[*:1]",
+    "support": 101
+   },
+   {
+    "smiles": "CCC(CC)[*:1]",
+    "support": 97
+   },
+   {
+    "smiles": "C1CC([*:1])CCN1",
+    "support": 96
+   },
+   {
+    "smiles": "OCC[*:1]",
+    "support": 96
+   },
+   {
+    "smiles": "C1COC(C[*:1])C1",
+    "support": 90
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1",
+    "support": 83
+   },
+   {
+    "smiles": "C=CC[*:1]",
+    "support": 79
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1",
+    "support": 75
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])cc1",
+    "support": 72
+   },
+   {
+    "smiles": "COc1ccc([*:1])cc1",
+    "support": 70
+   },
+   {
+    "smiles": "CCC(C)[*:1]",
+    "support": 69
+   },
+   {
+    "smiles": "CCCC[*:1]",
+    "support": 62
+   },
+   {
+    "smiles": "N#CCC[*:1]",
+    "support": 61
+   },
+   {
+    "smiles": "NC(=O)C[*:1]",
+    "support": 56
+   },
+   {
+    "smiles": "C1CC([*:1])C1",
+    "support": 55
+   },
+   {
+    "smiles": "c1ccc(C[*:1])nc1",
+    "support": 55
+   },
+   {
+    "smiles": "CN(C)CC[*:1]",
+    "support": 54
+   },
+   {
+    "smiles": "CC(C1CC1)[*:1]",
+    "support": 51
+   },
+   {
+    "smiles": "CC(C)CC[*:1]",
+    "support": 48
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(F)c1",
+    "support": 47
+   },
+   {
+    "smiles": "O=S1(=O)CCC([*:1])C1",
+    "support": 47
+   },
+   {
+    "smiles": "c1cc(C[*:1])ccn1",
+    "support": 47
+   },
+   {
+    "smiles": "CN(C)C(=O)C[*:1]",
+    "support": 45
+   },
+   {
+    "smiles": "Cc1ccc(C)c([*:1])c1",
+    "support": 42
+   },
+   {
+    "smiles": "Clc1ccccc1C[*:1]",
+    "support": 40
+   },
+   {
+    "smiles": "c1csc(C[*:1])c1",
+    "support": 40
+   },
+   {
+    "smiles": "Cc1cc(C)cc([*:1])c1",
+    "support": 39
+   },
+   {
+    "smiles": "Cc1cc(C)nc([*:1])n1",
+    "support": 39
+   },
+   {
+    "smiles": "c1coc(C[*:1])c1",
+    "support": 39
+   },
+   {
+    "smiles": "Brc1ccc([*:1])cc1",
+    "support": 37
+   },
+   {
+    "smiles": "CC(C)(C(=O)O)[*:1]",
+    "support": 37
+   },
+   {
+    "smiles": "CNC(=O)C[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "Fc1cccc(F)c1[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "Clc1ccc([*:1])c(Cl)c1",
+    "support": 35
+   },
+   {
+    "smiles": "C1CC([*:1])CO1",
+    "support": 34
+   },
+   {
+    "smiles": "Cc1ccc([*:1])c(C)c1",
+    "support": 32
+   },
+   {
+    "smiles": "Brc1cccc([*:1])c1",
+    "support": 31
+   },
+   {
+    "smiles": "COc1cccc([*:1])c1",
+    "support": 31
+   },
+   {
+    "smiles": "COc1ccccc1[*:1]",
+    "support": 31
+   },
+   {
+    "smiles": "c1cncc(C[*:1])c1",
+    "support": 31
+   },
+   {
+    "smiles": "CS(=O)(=O)CC[*:1]",
+    "support": 30
+   },
+   {
+    "smiles": "Fc1cccc(C[*:1])c1",
+    "support": 30
+   },
+   {
+    "smiles": "FCC[*:1]",
+    "support": 29
+   },
+   {
+    "smiles": "c1cnc([*:1])nc1",
+    "support": 29
+   },
+   {
+    "smiles": "Cc1ccc(C[*:1])cc1",
+    "support": 28
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])cc1",
+    "support": 28
+   },
+   {
+    "smiles": "Cc1cc(F)ccc1[*:1]",
+    "support": 26
+   },
+   {
+    "smiles": "Fc1ccccc1C[*:1]",
+    "support": 26
+   },
+   {
+    "smiles": "C1CN(CC[*:1])CCO1",
+    "support": 25
+   },
+   {
+    "smiles": "CC1(C[*:1])COC1",
+    "support": 25
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 24
+   },
+   {
+    "smiles": "c1cc([*:1])ccn1",
+    "support": 24
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])no1",
+    "support": 22
+   },
+   {
+    "smiles": "OC1COCC1[*:1]",
+    "support": 22
+   },
+   {
+    "smiles": "c1cc(CC[*:1])ccn1",
+    "support": 22
+   },
+   {
+    "smiles": "COC(=O)C[*:1]",
+    "support": 21
+   },
+   {
+    "smiles": "NCC[*:1]",
+    "support": 21
+   },
+   {
+    "smiles": "C1CC(C[*:1])CO1",
+    "support": 19
+   },
+   {
+    "smiles": "Cc1ccc([*:1])nn1",
+    "support": 19
+   },
+   {
+    "smiles": "Cc1cccc(C[*:1])c1",
+    "support": 18
+   },
+   {
+    "smiles": "O=c1ccc([*:1])n[nH]1",
+    "support": 18
+   },
+   {
+    "smiles": "C1CNCC([*:1])C1",
+    "support": 17
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1Cl",
+    "support": 17
+   },
+   {
+    "smiles": "N#CC[*:1]",
+    "support": 17
+   },
+   {
+    "smiles": "C1CCC(C[*:1])C1",
+    "support": 16
+   },
+   {
+    "smiles": "N#CCCC[*:1]",
+    "support": 16
+   },
+   {
+    "smiles": "Cc1cccc(C)c1[*:1]",
+    "support": 15
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1Cl",
+    "support": 15
+   },
+   {
+    "smiles": "Clc1cccnc1[*:1]",
+    "support": 14
+   },
+   {
+    "smiles": "NC(=O)CC[*:1]",
+    "support": 14
+   },
+   {
+    "smiles": "O=C(C[*:1])NC1CC1",
+    "support": 14
+   },
+   {
+    "smiles": "c1cncc([*:1])c1",
+    "support": 14
+   },
+   {
+    "smiles": "Brc1ccccc1[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "C1CC(C[*:1])CCO1",
+    "support": 13
+   },
+   {
+    "smiles": "CCS(=O)(=O)CC[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1Cl",
+    "support": 13
+   },
+   {
+    "smiles": "C1CC(C[*:1])C1",
+    "support": 12
+   },
+   {
+    "smiles": "CCc1ccccc1[*:1]",
+    "support": 12
+   },
+   {
+    "smiles": "COc1ccc([*:1])nn1",
+    "support": 12
+   },
+   {
+    "smiles": "Cc1cc(C[*:1])on1",
+    "support": 11
+   },
+   {
+    "smiles": "Cc1ccc(F)c([*:1])c1",
+    "support": 11
+   },
+   {
+    "smiles": "Cn1cc([*:1])cn1",
+    "support": 11
+   },
+   {
+    "smiles": "FC(F)(F)CC[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "Fc1c(Cl)cccc1[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "Fc1cc(Cl)ccc1[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "OC1(C[*:1])CCCOC1",
+    "support": 11
+   },
+   {
+    "smiles": "C1CC([*:1])CN1",
+    "support": 10
+   },
+   {
+    "smiles": "Cn1ccc([*:1])n1",
+    "support": 10
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1F",
+    "support": 10
+   },
+   {
+    "smiles": "c1csc([*:1])n1",
+    "support": 10
+   },
+   {
+    "smiles": "CCc1nc(C[*:1])no1",
+    "support": 9
+   },
+   {
+    "smiles": "COc1ccc([*:1])cn1",
+    "support": 9
+   },
+   {
+    "smiles": "Cc1ccnc([*:1])c1",
+    "support": 9
+   },
+   {
+    "smiles": "C1CCN(CC[*:1])CC1",
+    "support": 8
+   },
+   {
+    "smiles": "CC(c1ccccc1)[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "CCC1(C[*:1])COC1",
+    "support": 8
+   },
+   {
+    "smiles": "Clc1cccc(Cl)c1[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])cc1",
+    "support": 8
+   },
+   {
+    "smiles": "N#Cc1cccc([*:1])c1",
+    "support": 8
+   },
+   {
+    "smiles": "Brc1cccc(C[*:1])c1",
+    "support": 7
+   },
+   {
+    "smiles": "C1COCC([*:1])C1",
+    "support": 7
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1C",
+    "support": 7
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1C",
+    "support": 7
+   },
+   {
+    "smiles": "Clc1cnc([*:1])c(Cl)c1",
+    "support": 7
+   },
+   {
+    "smiles": "Fc1cccnc1[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "c1csc(CC[*:1])c1",
+    "support": 7
+   },
+   {
+    "smiles": "CC(C)NC(=O)C[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CCNC(=O)C[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "COC(=O)CC[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])s1",
+    "support": 6
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1Cl",
+    "support": 6
+   },
+   {
+    "smiles": "OCC(CO)[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])nc1",
+    "support": 6
+   },
+   {
+    "smiles": "c1nnc([*:1])[nH]1",
+    "support": 6
+   },
+   {
+    "smiles": "Brc1ccccc1C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "C=C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "CC(CO)(CO)C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "CC1CC([*:1])C1",
+    "support": 5
+   },
+   {
+    "smiles": "CCC(C)NC(=O)C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "CCC(O)C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "COC[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1ccc(C[*:1])o1",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1ccccc1C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])sc1C",
+    "support": 5
+   },
+   {
+    "smiles": "Clc1cccc(C[*:1])c1",
+    "support": 5
+   },
+   {
+    "smiles": "O=C(O)CNC(=O)C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "OCC1(C[*:1])COC1",
+    "support": 5
+   },
+   {
+    "smiles": "c1cc(C[*:1])cs1",
+    "support": 5
+   },
+   {
+    "smiles": "C#CC[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "C1CCC(C[*:1])OC1",
+    "support": 4
+   },
+   {
+    "smiles": "CC=CC[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CCCNC(=O)C[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CCOCC(O)C[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CCc1csc([*:1])n1",
+    "support": 4
+   },
+   {
+    "smiles": "CN(C)C(=O)CCC[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CN1CCC([*:1])CC1",
+    "support": 4
+   },
+   {
+    "smiles": "COC(C)C[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "Cc1csc(C[*:1])n1",
+    "support": 4
+   },
+   {
+    "smiles": "Cc1nnc(C[*:1])o1",
+    "support": 4
+   },
+   {
+    "smiles": "OC(C[*:1])C(F)(F)F",
+    "support": 4
+   },
+   {
+    "smiles": "OC1(C[*:1])CCCCC1",
+    "support": 4
+   },
+   {
+    "smiles": "C1CNC(C[*:1])C1",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)(C)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)(C)NC(=O)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)(O)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CCN(CC)C(=O)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CCN(CC)CC[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CCN1CCC([*:1])CC1",
+    "support": 3
+   },
+   {
+    "smiles": "CCc1cnc(C[*:1])o1",
+    "support": 3
+   },
+   {
+    "smiles": "CCc1noc(C[*:1])n1",
+    "support": 3
+   },
+   {
+    "smiles": "COC1COCC1[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "COCC(C)=CC[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1cc([*:1])nc(C)n1",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1nc(C)c(C[*:1])s1",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])oc1C",
+    "support": 3
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])nc1",
+    "support": 3
+   },
+   {
+    "smiles": "Cn1cc(C[*:1])cn1",
+    "support": 3
+   },
+   {
+    "smiles": "Cn1ccnc1C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "Cn1nccc1CC[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "Fc1cc(F)cc([*:1])c1",
+    "support": 3
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1F",
+    "support": 3
+   },
+   {
+    "smiles": "N#Cc1cccnc1[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "O=C(C[*:1])N1CCCC1",
+    "support": 3
+   },
+   {
+    "smiles": "O=C(C[*:1])NCC1CC1",
+    "support": 3
+   },
+   {
+    "smiles": "OC(C[*:1])C1(O)CCC1",
+    "support": 3
+   },
+   {
+    "smiles": "OC1(C[*:1])CCCC1",
+    "support": 3
+   },
+   {
+    "smiles": "OCC(F)(F)[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "OCc1ccccc1[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "Oc1ccc([*:1])cc1",
+    "support": 3
+   },
+   {
+    "smiles": "c1cnc([*:1])cn1",
+    "support": 3
+   }
+  ],
+  "O|0|1.0|2|0": [
+   {
+    "smiles": "C[*:1]",
+    "support": 22512
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 3658
+   },
+   {
+    "smiles": "FC(F)[*:1]",
+    "support": 805
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 791
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 738
+   },
+   {
+    "smiles": "FC(F)(F)C[*:1]",
+    "support": 424
+   },
+   {
+    "smiles": "C1CC1C[*:1]",
+    "support": 390
+   },
+   {
+    "smiles": "FC(F)(F)[*:1]",
+    "support": 384
+   },
+   {
+    "smiles": "CCC[*:1]",
+    "support": 313
+   },
+   {
+    "smiles": "C1CCC([*:1])C1",
+    "support": 278
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1",
+    "support": 271
+   },
+   {
+    "smiles": "O=C(O)C[*:1]",
+    "support": 230
+   },
+   {
+    "smiles": "Fc1ccccc1[*:1]",
+    "support": 222
+   },
+   {
+    "smiles": "C1COC(C[*:1])C1",
+    "support": 218
+   },
+   {
+    "smiles": "c1cncc([*:1])c1",
+    "support": 218
+   },
+   {
+    "smiles": "Clc1ccccc1[*:1]",
+    "support": 217
+   },
+   {
+    "smiles": "CC(C)(C)[*:1]",
+    "support": 212
+   },
+   {
+    "smiles": "CC(C)C[*:1]",
+    "support": 186
+   },
+   {
+    "smiles": "FC(F)C[*:1]",
+    "support": 182
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1",
+    "support": 175
+   },
+   {
+    "smiles": "Cn1cc([*:1])cn1",
+    "support": 174
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 159
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1",
+    "support": 146
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])cc1",
+    "support": 137
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1",
+    "support": 134
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1",
+    "support": 133
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 130
+   },
+   {
+    "smiles": "NC(=O)C[*:1]",
+    "support": 125
+   },
+   {
+    "smiles": "C1CC([*:1])C1",
+    "support": 108
+   },
+   {
+    "smiles": "OCC[*:1]",
+    "support": 99
+   },
+   {
+    "smiles": "CCn1cc([*:1])cn1",
+    "support": 98
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(F)c1",
+    "support": 95
+   },
+   {
+    "smiles": "N#Cc1ccccc1[*:1]",
+    "support": 94
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 91
+   },
+   {
+    "smiles": "Cc1ccccc1[*:1]",
+    "support": 88
+   },
+   {
+    "smiles": "c1n[nH]cc1[*:1]",
+    "support": 87
+   },
+   {
+    "smiles": "COc1ccc([*:1])cc1",
+    "support": 85
+   },
+   {
+    "smiles": "COc1ccccc1[*:1]",
+    "support": 85
+   },
+   {
+    "smiles": "Cc1ccc(C)c([*:1])c1",
+    "support": 83
+   },
+   {
+    "smiles": "Cc1cccc(C)c1[*:1]",
+    "support": 75
+   },
+   {
+    "smiles": "N#Cc1cccc([*:1])c1",
+    "support": 74
+   },
+   {
+    "smiles": "C=CC[*:1]",
+    "support": 68
+   },
+   {
+    "smiles": "CN(C)C(=O)C[*:1]",
+    "support": 68
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1",
+    "support": 68
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1C",
+    "support": 66
+   },
+   {
+    "smiles": "Cc1noc(C[*:1])n1",
+    "support": 62
+   },
+   {
+    "smiles": "C1CCC(C[*:1])OC1",
+    "support": 61
+   },
+   {
+    "smiles": "Cc1cc(C)cc([*:1])c1",
+    "support": 60
+   },
+   {
+    "smiles": "c1cncc(C[*:1])c1",
+    "support": 60
+   },
+   {
+    "smiles": "c1cc([*:1])ccn1",
+    "support": 57
+   },
+   {
+    "smiles": "C1CC([*:1])CO1",
+    "support": 56
+   },
+   {
+    "smiles": "c1ccc([*:1])nc1",
+    "support": 54
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(Cl)c1",
+    "support": 49
+   },
+   {
+    "smiles": "c1cc(C[*:1])ccn1",
+    "support": 48
+   },
+   {
+    "smiles": "c1cnc([*:1])cn1",
+    "support": 48
+   },
+   {
+    "smiles": "CC1CCCCC1[*:1]",
+    "support": 45
+   },
+   {
+    "smiles": "C1CC(C[*:1])CO1",
+    "support": 44
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1F",
+    "support": 42
+   },
+   {
+    "smiles": "Clc1ccc([*:1])c(Cl)c1",
+    "support": 41
+   },
+   {
+    "smiles": "c1ccc(C[*:1])nc1",
+    "support": 41
+   },
+   {
+    "smiles": "Brc1cccc([*:1])c1",
+    "support": 40
+   },
+   {
+    "smiles": "COc1cccc([*:1])c1",
+    "support": 40
+   },
+   {
+    "smiles": "Fc1ccccc1C[*:1]",
+    "support": 40
+   },
+   {
+    "smiles": "Cc1cc(Cl)ccc1[*:1]",
+    "support": 39
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])cc1",
+    "support": 39
+   },
+   {
+    "smiles": "Brc1ccc([*:1])cc1",
+    "support": 35
+   },
+   {
+    "smiles": "C1CC1[*:1]",
+    "support": 35
+   },
+   {
+    "smiles": "Cc1ccc([*:1])c(C)c1",
+    "support": 35
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1C",
+    "support": 34
+   },
+   {
+    "smiles": "CNC(=O)C[*:1]",
+    "support": 33
+   },
+   {
+    "smiles": "Cc1nn(C)c(C)c1[*:1]",
+    "support": 33
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1Cl",
+    "support": 33
+   },
+   {
+    "smiles": "Brc1ccccc1[*:1]",
+    "support": 32
+   },
+   {
+    "smiles": "Cc1ccc(F)c([*:1])c1",
+    "support": 32
+   },
+   {
+    "smiles": "Cc1noc(C)c1C[*:1]",
+    "support": 32
+   },
+   {
+    "smiles": "C#CC[*:1]",
+    "support": 31
+   },
+   {
+    "smiles": "CC1CCCC([*:1])C1",
+    "support": 30
+   },
+   {
+    "smiles": "N#CCCC[*:1]",
+    "support": 29
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])no1",
+    "support": 28
+   },
+   {
+    "smiles": "C1CCCC([*:1])CC1",
+    "support": 27
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cn1",
+    "support": 26
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1Cl",
+    "support": 26
+   },
+   {
+    "smiles": "Fc1cc(Br)ccc1[*:1]",
+    "support": 26
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 26
+   },
+   {
+    "smiles": "O=C(C[*:1])N1CCCC1",
+    "support": 26
+   },
+   {
+    "smiles": "c1cnc([*:1])nc1",
+    "support": 26
+   },
+   {
+    "smiles": "CCNC(=O)C[*:1]",
+    "support": 25
+   },
+   {
+    "smiles": "Cc1cnccc1[*:1]",
+    "support": 25
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1Cl",
+    "support": 24
+   },
+   {
+    "smiles": "Clc1ccc(Cl)c([*:1])c1",
+    "support": 23
+   },
+   {
+    "smiles": "Cc1cc([*:1])ccc1Cl",
+    "support": 22
+   },
+   {
+    "smiles": "CCc1ccc([*:1])cc1",
+    "support": 21
+   },
+   {
+    "smiles": "CCc1ccccc1[*:1]",
+    "support": 21
+   },
+   {
+    "smiles": "Cc1ccc([*:1])nc1",
+    "support": 21
+   },
+   {
+    "smiles": "Clc1ccccc1C[*:1]",
+    "support": 21
+   },
+   {
+    "smiles": "C1CCC(C[*:1])C1",
+    "support": 20
+   },
+   {
+    "smiles": "C1CCC(C[*:1])CC1",
+    "support": 20
+   },
+   {
+    "smiles": "Cc1ccc(Cl)c([*:1])c1",
+    "support": 20
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])cs1",
+    "support": 18
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(Br)c1",
+    "support": 17
+   },
+   {
+    "smiles": "CCC(C)[*:1]",
+    "support": 16
+   },
+   {
+    "smiles": "CCc1noc(C[*:1])n1",
+    "support": 16
+   },
+   {
+    "smiles": "CN1CCC([*:1])CC1",
+    "support": 16
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])nc1",
+    "support": 16
+   },
+   {
+    "smiles": "O=C(C[*:1])NC1CC1",
+    "support": 16
+   },
+   {
+    "smiles": "C1CC(C[*:1])C1",
+    "support": 15
+   },
+   {
+    "smiles": "Fc1cccnc1[*:1]",
+    "support": 15
+   },
+   {
+    "smiles": "Clc1cc(Cl)cc([*:1])c1",
+    "support": 14
+   },
+   {
+    "smiles": "C1CCN(CC[*:1])C1",
+    "support": 13
+   },
+   {
+    "smiles": "Cc1ccc([*:1])c(Br)c1",
+    "support": 13
+   },
+   {
+    "smiles": "Fc1cc(F)cc([*:1])c1",
+    "support": 13
+   },
+   {
+    "smiles": "c1ncn(CC[*:1])n1",
+    "support": 13
+   },
+   {
+    "smiles": "CSc1ccc([*:1])cc1",
+    "support": 12
+   },
+   {
+    "smiles": "Cc1c(Cl)cccc1[*:1]",
+    "support": 12
+   },
+   {
+    "smiles": "Cc1nnc(C[*:1])o1",
+    "support": 12
+   },
+   {
+    "smiles": "CC1CCC([*:1])CC1",
+    "support": 11
+   },
+   {
+    "smiles": "Cc1cccc([*:1])n1",
+    "support": 11
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])cc1",
+    "support": 11
+   },
+   {
+    "smiles": "Cn1ncnc1C[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "NCCC[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "COC(=O)C[*:1]",
+    "support": 10
+   },
+   {
+    "smiles": "Cc1cccc(C[*:1])c1",
+    "support": 10
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])oc1C",
+    "support": 10
+   },
+   {
+    "smiles": "Cc1ncccc1[*:1]",
+    "support": 10
+   },
+   {
+    "smiles": "FCC[*:1]",
+    "support": 10
+   },
+   {
+    "smiles": "c1nc(C[*:1])cs1",
+    "support": 10
+   },
+   {
+    "smiles": "C1CC([*:1])CCN1",
+    "support": 9
+   },
+   {
+    "smiles": "C1CCN(CC[*:1])CC1",
+    "support": 9
+   },
+   {
+    "smiles": "C1CN(CC[*:1])CCO1",
+    "support": 9
+   },
+   {
+    "smiles": "CC(C(F)(F)F)[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "CC(C(N)=O)[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "CCc1cccc([*:1])c1",
+    "support": 9
+   },
+   {
+    "smiles": "Cc1ccccc1C[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "Cn1ccnc1C[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "FC(F)C(F)(F)C[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "Fc1cccc(C[*:1])c1",
+    "support": 9
+   },
+   {
+    "smiles": "C1CC1C1([*:1])CC1",
+    "support": 8
+   },
+   {
+    "smiles": "C1CCC([*:1])OC1",
+    "support": 8
+   },
+   {
+    "smiles": "CC(C(=O)O)[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "CC(C)(C)NC(=O)C[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "CC(C)=CC[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "CC(c1ccccc1)[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "Cc1cc(C[*:1])no1",
+    "support": 8
+   },
+   {
+    "smiles": "O=C(O)CCC[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "OCc1cccc([*:1])c1",
+    "support": 8
+   },
+   {
+    "smiles": "c1csc(C[*:1])c1",
+    "support": 8
+   },
+   {
+    "smiles": "C1CC([*:1])CN1",
+    "support": 7
+   },
+   {
+    "smiles": "CC(=O)N1CC([*:1])C1",
+    "support": 7
+   },
+   {
+    "smiles": "CC(C)(C(=O)O)[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "CCc1nc(C[*:1])no1",
+    "support": 7
+   },
+   {
+    "smiles": "Clc1ccc([*:1])nc1",
+    "support": 7
+   },
+   {
+    "smiles": "Cn1nccc1C[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "Fc1ccc(F)c([*:1])c1",
+    "support": 7
+   },
+   {
+    "smiles": "C1CC(C[*:1])CCO1",
+    "support": 6
+   },
+   {
+    "smiles": "CC1(C[*:1])COC1",
+    "support": 6
+   },
+   {
+    "smiles": "Cc1cc([*:1])no1",
+    "support": 6
+   },
+   {
+    "smiles": "Cc1cccnc1[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "Cc1ccnc([*:1])c1",
+    "support": 6
+   },
+   {
+    "smiles": "Cc1cnc(C[*:1])o1",
+    "support": 6
+   },
+   {
+    "smiles": "Clc1cccc(C[*:1])c1",
+    "support": 6
+   },
+   {
+    "smiles": "Clc1cncc([*:1])c1",
+    "support": 6
+   },
+   {
+    "smiles": "Fc1cc([*:1])ccc1Cl",
+    "support": 6
+   },
+   {
+    "smiles": "OCCC[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "OCc1ccc([*:1])cc1",
+    "support": 6
+   },
+   {
+    "smiles": "Oc1ccccc1[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "C1CC1CC[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "C=CC(C)[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "CC(C)NC(=O)C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "COC1CCCCC1[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1nnc(C[*:1])s1",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1occc(=O)c1[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Clc1cccnc1[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "FC1(F)CC1[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Fc1cc(Br)cc([*:1])c1",
+    "support": 5
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1F",
+    "support": 5
+   },
+   {
+    "smiles": "Brc1cnc([*:1])nc1",
+    "support": 4
+   },
+   {
+    "smiles": "Brc1cncc([*:1])c1",
+    "support": 4
+   },
+   {
+    "smiles": "C=CCC[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CC(=O)N1CCC([*:1])C1",
+    "support": 4
+   },
+   {
+    "smiles": "CC(C)CNC(=O)C[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CCC1CCCCC1[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CCCNC(=O)C[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "Cc1nnc(C[*:1])n1C",
+    "support": 4
+   },
+   {
+    "smiles": "Clc1cnc([*:1])c(Cl)c1",
+    "support": 4
+   },
+   {
+    "smiles": "O=C(C[*:1])NCC1CC1",
+    "support": 4
+   },
+   {
+    "smiles": "c1cn(CC[*:1])cn1",
+    "support": 4
+   },
+   {
+    "smiles": "c1coc(C[*:1])c1",
+    "support": 4
+   },
+   {
+    "smiles": "C1COCC(C[*:1])C1",
+    "support": 3
+   },
+   {
+    "smiles": "C1OCC1[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "C=C(C)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "C=CCNC(=O)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)(C)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)OCC(O)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C1CC1)[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CCOC(=O)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "COC1CCCC([*:1])C1",
+    "support": 3
+   },
+   {
+    "smiles": "COC[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1ccc(Cl)cc1[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1F",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1ccc([*:1])nn1",
+    "support": 3
+   }
+  ],
+  "S|0|1.0|2|0": [
+   {
+    "smiles": "C[*:1]",
+    "support": 593
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 101
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 65
+   },
+   {
+    "smiles": "Cn1ccnc1[*:1]",
+    "support": 42
+   },
+   {
+    "smiles": "NC(=O)C[*:1]",
+    "support": 41
+   },
+   {
+    "smiles": "FC(F)(F)[*:1]",
+    "support": 32
+   },
+   {
+    "smiles": "c1nnc([*:1])[nH]1",
+    "support": 29
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 28
+   },
+   {
+    "smiles": "FC(F)[*:1]",
+    "support": 27
+   },
+   {
+    "smiles": "Cn1cnnc1[*:1]",
+    "support": 26
+   },
+   {
+    "smiles": "C1CCC([*:1])C1",
+    "support": 25
+   },
+   {
+    "smiles": "O=C(O)C[*:1]",
+    "support": 25
+   },
+   {
+    "smiles": "c1ccc([*:1])nc1",
+    "support": 25
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 23
+   },
+   {
+    "smiles": "c1cnc([*:1])nc1",
+    "support": 21
+   },
+   {
+    "smiles": "Cc1cc(N)nc([*:1])n1",
+    "support": 20
+   },
+   {
+    "smiles": "c1nnc([*:1])s1",
+    "support": 20
+   },
+   {
+    "smiles": "Cn1nnnc1[*:1]",
+    "support": 17
+   },
+   {
+    "smiles": "CC(C(=O)NC1CC1)[*:1]",
+    "support": 16
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1",
+    "support": 15
+   },
+   {
+    "smiles": "N#CCC[*:1]",
+    "support": 15
+   },
+   {
+    "smiles": "O=C1NCCCCC1[*:1]",
+    "support": 15
+   },
+   {
+    "smiles": "CC(C)n1cnnc1[*:1]",
+    "support": 14
+   },
+   {
+    "smiles": "CC(C)NC(=O)C[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "Cc1cc(C[*:1])no1",
+    "support": 13
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1",
+    "support": 13
+   },
+   {
+    "smiles": "Cc1nnc([*:1])s1",
+    "support": 13
+   },
+   {
+    "smiles": "C1COC(C[*:1])C1",
+    "support": 12
+   },
+   {
+    "smiles": "C=CC[*:1]",
+    "support": 12
+   },
+   {
+    "smiles": "CNC(=O)C[*:1]",
+    "support": 12
+   },
+   {
+    "smiles": "Cc1nnc(C[*:1])o1",
+    "support": 12
+   },
+   {
+    "smiles": "CC(C(=O)N(C)C)[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "CC(C(N)=O)[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "COC(=O)C[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "COc1ccc([*:1])cc1",
+    "support": 11
+   },
+   {
+    "smiles": "Cc1noc(C)c1C[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "Cn1c([*:1])n[nH]c1=O",
+    "support": 11
+   },
+   {
+    "smiles": "Nc1cc(N)nc([*:1])n1",
+    "support": 11
+   },
+   {
+    "smiles": "O=C1OCCC1[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "c1nnc([*:1])n1C1CC1",
+    "support": 11
+   },
+   {
+    "smiles": "C1CC1c1nnc([*:1])[nH]1",
+    "support": 10
+   },
+   {
+    "smiles": "CN(C)C(=O)CCC[*:1]",
+    "support": 10
+   },
+   {
+    "smiles": "N#CCCC[*:1]",
+    "support": 10
+   },
+   {
+    "smiles": "Nc1nnc([*:1])[nH]1",
+    "support": 10
+   },
+   {
+    "smiles": "O=C(C[*:1])NC1CC1",
+    "support": 10
+   },
+   {
+    "smiles": "CC(C)(C)[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "CN(C)c1nnc([*:1])s1",
+    "support": 9
+   },
+   {
+    "smiles": "Cc1cc(C[*:1])on1",
+    "support": 9
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1",
+    "support": 9
+   },
+   {
+    "smiles": "Fc1ccccc1[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "OCC[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "C1CC1n1nnnc1[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "C1CCC(C[*:1])OC1",
+    "support": 8
+   },
+   {
+    "smiles": "CN1CCCC(C[*:1])C1",
+    "support": 8
+   },
+   {
+    "smiles": "CNC(=O)NC(=O)C[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "Cc1noc(C[*:1])n1",
+    "support": 8
+   },
+   {
+    "smiles": "c1cncc(C[*:1])c1",
+    "support": 8
+   },
+   {
+    "smiles": "C1CC(C[*:1])CCO1",
+    "support": 7
+   },
+   {
+    "smiles": "CCCNC(=O)C[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "CCC[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "CCc1nnc([*:1])[nH]1",
+    "support": 7
+   },
+   {
+    "smiles": "CN1CCC([*:1])C1=O",
+    "support": 7
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])no1",
+    "support": 7
+   },
+   {
+    "smiles": "N#Cc1ccccc1[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "Oc1ccc([*:1])cc1",
+    "support": 7
+   },
+   {
+    "smiles": "Oc1ccccc1[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "CC(C(=O)NC(N)=O)[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CC1CC([*:1])C(=O)O1",
+    "support": 6
+   },
+   {
+    "smiles": "CCN(CC)C(=O)C[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CCc1nnc([*:1])n1C",
+    "support": 6
+   },
+   {
+    "smiles": "CN(C)C(=O)C[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "Cc1cc(C)nc([*:1])n1",
+    "support": 6
+   },
+   {
+    "smiles": "Cc1ccc(C)c([*:1])c1",
+    "support": 6
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1C",
+    "support": 6
+   },
+   {
+    "smiles": "Cc1cccc(C[*:1])c1",
+    "support": 6
+   },
+   {
+    "smiles": "Cn1ccnc1C[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "NC(=O)CC[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "NC(=O)NC(=O)CC[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "Nc1nnc([*:1])s1",
+    "support": 6
+   },
+   {
+    "smiles": "O=C(C[*:1])N1CCCC1",
+    "support": 6
+   },
+   {
+    "smiles": "OC(C[*:1])C(F)(F)F",
+    "support": 6
+   },
+   {
+    "smiles": "OCC(O)C[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "c1cc(C[*:1])ccn1",
+    "support": 6
+   },
+   {
+    "smiles": "c1cn(C2CC2)c([*:1])n1",
+    "support": 6
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 5
+   },
+   {
+    "smiles": "C1CC1c1nnc([*:1])s1",
+    "support": 5
+   },
+   {
+    "smiles": "C1CN(CC[*:1])CCO1",
+    "support": 5
+   },
+   {
+    "smiles": "C=C(C)C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "C=CCNC(=O)C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "C=CCn1nnnc1[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "CC(C)(C)NC(=O)C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "CCNc1nnc([*:1])s1",
+    "support": 5
+   },
+   {
+    "smiles": "CCn1ccnc1C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "COC(=O)C(C)[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "COc1cccc([*:1])c1",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1ccc(C[*:1])cc1",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1csc([*:1])n1",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1occc1[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])cc1",
+    "support": 5
+   },
+   {
+    "smiles": "Clc1ccccc1[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Cn1ncnc1C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "O=C1OCCN1CC[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "c1ccc(C[*:1])nc1",
+    "support": 5
+   },
+   {
+    "smiles": "Brc1ccc([*:1])cc1",
+    "support": 4
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 4
+   },
+   {
+    "smiles": "C=CCNC(=O)C(C)[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CCC(C)[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CCCc1nnc([*:1])[nH]1",
+    "support": 4
+   },
+   {
+    "smiles": "CCNC(=O)C[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CCOC(=O)C[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "CCn1c(C)nnc1[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "Cc1ccc([*:1])c(C)c1",
+    "support": 4
+   },
+   {
+    "smiles": "Cc1ccccc1[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "Cc1nc([*:1])oc1C",
+    "support": 4
+   },
+   {
+    "smiles": "Cc1nnc([*:1])[nH]1",
+    "support": 4
+   },
+   {
+    "smiles": "Cn1c(N)nnc1[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "Cn1ncnc1[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 4
+   },
+   {
+    "smiles": "Fc1cccc(C[*:1])c1",
+    "support": 4
+   },
+   {
+    "smiles": "Nc1cccc(C[*:1])n1",
+    "support": 4
+   },
+   {
+    "smiles": "c1c[nH]c([*:1])n1",
+    "support": 4
+   },
+   {
+    "smiles": "c1cc(CC[*:1])ccn1",
+    "support": 4
+   },
+   {
+    "smiles": "C#CC[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "C1CC([*:1])CO1",
+    "support": 3
+   },
+   {
+    "smiles": "C1CCC(C[*:1])C1",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C(=O)O)[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)(O)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)=CC[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)CNC(=O)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)N(C)C(=O)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)n1nnnc1[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CC(CO)(CO)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CCC(C(N)=O)[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CCn1cnnc1[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CNC(=O)C(C)[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1cc([*:1])nc(C)n1",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1nnc(C(C)[*:1])o1",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1nnc([*:1])n1C",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1nocc1C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "FC(F)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "Fc1ccc(F)c([*:1])c1",
+    "support": 3
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1F",
+    "support": 3
+   },
+   {
+    "smiles": "Fc1ccccc1C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "O=C(C[*:1])NCC1CC1",
+    "support": 3
+   },
+   {
+    "smiles": "O=C(O)CC[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "c1cc(C[*:1])no1",
+    "support": 3
+   },
+   {
+    "smiles": "c1cc([*:1])ccn1",
+    "support": 3
+   },
+   {
+    "smiles": "c1cnn(CC[*:1])c1",
+    "support": 3
+   },
+   {
+    "smiles": "c1csc([*:1])c1",
+    "support": 3
+   },
+   {
+    "smiles": "c1nn[nH]c1[*:1]",
+    "support": 3
+   }
+  ],
+  "S|0|1.0|3|1": [
+   {
+    "smiles": "C[*:1]",
+    "support": 165
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 21
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 14
+   },
+   {
+    "smiles": "CC(C)(C)[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 12
+   },
+   {
+    "smiles": "Cc1occc1[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "Cc1cc(C[*:1])no1",
+    "support": 7
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])oc1C",
+    "support": 7
+   },
+   {
+    "smiles": "CCCNC(=O)C(C)[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CC(C)CNC(=O)C[*:1]",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1cccc(C[*:1])c1",
+    "support": 5
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])cs1",
+    "support": 4
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])cc1",
+    "support": 4
+   },
+   {
+    "smiles": "Clc1ccccc1C[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "FC(F)(F)[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "Fc1ccccc1C[*:1]",
+    "support": 4
+   },
+   {
+    "smiles": "Brc1ccc([*:1])cc1",
+    "support": 3
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 3
+   },
+   {
+    "smiles": "C1CCC(C[*:1])CC1",
+    "support": 3
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 3
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "CCCNC(=O)C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "COCC[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1ccc([*:1])nc1",
+    "support": 3
+   },
+   {
+    "smiles": "Cc1ccccc1C[*:1]",
+    "support": 3
+   },
+   {
+    "smiles": "Clc1cccc(C[*:1])c1",
+    "support": 3
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 3
+   },
+   {
+    "smiles": "Fc1cccc(C[*:1])c1",
+    "support": 3
+   }
+  ],
+  "S|0|1.0|4|0": [
+   {
+    "smiles": "C[*:1]",
+    "support": 2770
+   },
+   {
+    "smiles": "CC[*:1]",
+    "support": 530
+   },
+   {
+    "smiles": "c1ccc([*:1])cc1",
+    "support": 302
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1",
+    "support": 134
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1",
+    "support": 126
+   },
+   {
+    "smiles": "c1ccc(C[*:1])cc1",
+    "support": 125
+   },
+   {
+    "smiles": "c1csc([*:1])c1",
+    "support": 116
+   },
+   {
+    "smiles": "Cn1cc([*:1])cn1",
+    "support": 113
+   },
+   {
+    "smiles": "CCC[*:1]",
+    "support": 110
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1",
+    "support": 109
+   },
+   {
+    "smiles": "Cc1nc([*:1])cn1C",
+    "support": 98
+   },
+   {
+    "smiles": "c1cncc([*:1])c1",
+    "support": 97
+   },
+   {
+    "smiles": "Fc1ccccc1[*:1]",
+    "support": 95
+   },
+   {
+    "smiles": "C1CC1[*:1]",
+    "support": 94
+   },
+   {
+    "smiles": "CC(C)n1cnc([*:1])c1",
+    "support": 87
+   },
+   {
+    "smiles": "C1CCC([*:1])C1",
+    "support": 85
+   },
+   {
+    "smiles": "CC(C)[*:1]",
+    "support": 84
+   },
+   {
+    "smiles": "COc1ccc([*:1])cc1",
+    "support": 83
+   },
+   {
+    "smiles": "Cc1ccc(C)c([*:1])c1",
+    "support": 81
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1C",
+    "support": 77
+   },
+   {
+    "smiles": "Clc1ccccc1[*:1]",
+    "support": 72
+   },
+   {
+    "smiles": "Cc1ccc([*:1])c(C)c1",
+    "support": 67
+   },
+   {
+    "smiles": "Cn1nccc1[*:1]",
+    "support": 67
+   },
+   {
+    "smiles": "Fc1cccc(C[*:1])c1",
+    "support": 66
+   },
+   {
+    "smiles": "CC(C)n1cc([*:1])cn1",
+    "support": 60
+   },
+   {
+    "smiles": "Cn1cnc([*:1])c1",
+    "support": 60
+   },
+   {
+    "smiles": "CC(C)(C)[*:1]",
+    "support": 59
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1",
+    "support": 59
+   },
+   {
+    "smiles": "COc1ccccc1[*:1]",
+    "support": 58
+   },
+   {
+    "smiles": "Cc1cnn(C)c1[*:1]",
+    "support": 57
+   },
+   {
+    "smiles": "CCn1cc([*:1])cn1",
+    "support": 56
+   },
+   {
+    "smiles": "N#Cc1cccc([*:1])c1",
+    "support": 56
+   },
+   {
+    "smiles": "CCc1ccccc1[*:1]",
+    "support": 55
+   },
+   {
+    "smiles": "Cc1nn(C)c(C)c1[*:1]",
+    "support": 55
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1",
+    "support": 55
+   },
+   {
+    "smiles": "CCCC[*:1]",
+    "support": 51
+   },
+   {
+    "smiles": "Fc1ccc(C[*:1])cc1",
+    "support": 50
+   },
+   {
+    "smiles": "COCC[*:1]",
+    "support": 49
+   },
+   {
+    "smiles": "Brc1ccc([*:1])cc1",
+    "support": 47
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1F",
+    "support": 46
+   },
+   {
+    "smiles": "Cc1cc(F)cc([*:1])c1",
+    "support": 45
+   },
+   {
+    "smiles": "Cc1noc(C)c1[*:1]",
+    "support": 44
+   },
+   {
+    "smiles": "N#Cc1ccc([*:1])cc1",
+    "support": 44
+   },
+   {
+    "smiles": "CC(C)C[*:1]",
+    "support": 43
+   },
+   {
+    "smiles": "Clc1ccc([*:1])s1",
+    "support": 43
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1F",
+    "support": 41
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1",
+    "support": 41
+   },
+   {
+    "smiles": "Cc1n[nH]c(C)c1[*:1]",
+    "support": 41
+   },
+   {
+    "smiles": "Cc1cc([*:1])c(C)o1",
+    "support": 40
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(F)c1",
+    "support": 40
+   },
+   {
+    "smiles": "Cc1cc([*:1])ccc1F",
+    "support": 39
+   },
+   {
+    "smiles": "C1CCC(C[*:1])OC1",
+    "support": 38
+   },
+   {
+    "smiles": "Fc1ccc(Cl)c([*:1])c1",
+    "support": 38
+   },
+   {
+    "smiles": "c1cc(C[*:1])no1",
+    "support": 38
+   },
+   {
+    "smiles": "FC(F)[*:1]",
+    "support": 37
+   },
+   {
+    "smiles": "Cc1onc(N)c1[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "Fc1ccccc1C[*:1]",
+    "support": 36
+   },
+   {
+    "smiles": "Cc1ccc([*:1])s1",
+    "support": 35
+   },
+   {
+    "smiles": "Cc1cccc(C[*:1])c1",
+    "support": 34
+   },
+   {
+    "smiles": "Fc1c(Cl)cccc1[*:1]",
+    "support": 34
+   },
+   {
+    "smiles": "Fc1ccc([*:1])cc1Cl",
+    "support": 34
+   },
+   {
+    "smiles": "Cc1ccc(F)cc1[*:1]",
+    "support": 33
+   },
+   {
+    "smiles": "Cc1ccc([*:1])c(Cl)c1",
+    "support": 33
+   },
+   {
+    "smiles": "Cc1c(F)cccc1[*:1]",
+    "support": 32
+   },
+   {
+    "smiles": "Cc1cc([*:1])sc1C",
+    "support": 32
+   },
+   {
+    "smiles": "Cc1nc(C)c([*:1])s1",
+    "support": 32
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(Cl)c1",
+    "support": 32
+   },
+   {
+    "smiles": "Fc1cccc(F)c1[*:1]",
+    "support": 32
+   },
+   {
+    "smiles": "c1ccc(CC[*:1])cc1",
+    "support": 32
+   },
+   {
+    "smiles": "C1CCC(C[*:1])CC1",
+    "support": 31
+   },
+   {
+    "smiles": "FC(F)(F)[*:1]",
+    "support": 31
+   },
+   {
+    "smiles": "Brc1cccc([*:1])c1",
+    "support": 30
+   },
+   {
+    "smiles": "CCn1cc([*:1])nc1C",
+    "support": 30
+   },
+   {
+    "smiles": "Cc1cccc(F)c1[*:1]",
+    "support": 30
+   },
+   {
+    "smiles": "Fc1cc(F)cc([*:1])c1",
+    "support": 30
+   },
+   {
+    "smiles": "N#Cc1ccccc1[*:1]",
+    "support": 30
+   },
+   {
+    "smiles": "C1COC(C[*:1])C1",
+    "support": 29
+   },
+   {
+    "smiles": "Fc1ccc(F)c([*:1])c1",
+    "support": 29
+   },
+   {
+    "smiles": "Brc1ccccc1[*:1]",
+    "support": 28
+   },
+   {
+    "smiles": "Cc1ccc(F)c([*:1])c1",
+    "support": 28
+   },
+   {
+    "smiles": "Cc1ccc([*:1])c(F)c1",
+    "support": 28
+   },
+   {
+    "smiles": "Cc1cccc(Cl)c1[*:1]",
+    "support": 28
+   },
+   {
+    "smiles": "Cn1nncc1[*:1]",
+    "support": 28
+   },
+   {
+    "smiles": "Cc1ccccc1C[*:1]",
+    "support": 27
+   },
+   {
+    "smiles": "Fc1cc(Cl)cc([*:1])c1",
+    "support": 26
+   },
+   {
+    "smiles": "Fc1cc(Cl)ccc1[*:1]",
+    "support": 26
+   },
+   {
+    "smiles": "Fc1cccc([*:1])c1F",
+    "support": 26
+   },
+   {
+    "smiles": "Cc1c([*:1])cnn1C",
+    "support": 25
+   },
+   {
+    "smiles": "N#CCCC[*:1]",
+    "support": 25
+   },
+   {
+    "smiles": "c1cc([*:1])cs1",
+    "support": 25
+   },
+   {
+    "smiles": "Cc1cc(Cl)ccc1[*:1]",
+    "support": 24
+   },
+   {
+    "smiles": "c1coc([*:1])c1",
+    "support": 24
+   },
+   {
+    "smiles": "C1CC(C[*:1])CCO1",
+    "support": 23
+   },
+   {
+    "smiles": "CC(C)c1nc([*:1])c[nH]1",
+    "support": 23
+   },
+   {
+    "smiles": "CCc1cccc([*:1])c1",
+    "support": 23
+   },
+   {
+    "smiles": "Cc1cc(C[*:1])no1",
+    "support": 23
+   },
+   {
+    "smiles": "Cc1cc(F)ccc1[*:1]",
+    "support": 23
+   },
+   {
+    "smiles": "Fc1cncc([*:1])c1",
+    "support": 23
+   },
+   {
+    "smiles": "Clc1ccc([*:1])cc1Cl",
+    "support": 22
+   },
+   {
+    "smiles": "O=C(O)c1csc([*:1])c1",
+    "support": 22
+   },
+   {
+    "smiles": "CCc1ccc([*:1])cc1",
+    "support": 21
+   },
+   {
+    "smiles": "Cc1c(Cl)cccc1[*:1]",
+    "support": 21
+   },
+   {
+    "smiles": "Cc1cc([*:1])sc1Cl",
+    "support": 21
+   },
+   {
+    "smiles": "Cc1ccc(Br)cc1[*:1]",
+    "support": 21
+   },
+   {
+    "smiles": "Cc1ccccc1[*:1]",
+    "support": 21
+   },
+   {
+    "smiles": "Cn1ncc(Cl)c1[*:1]",
+    "support": 21
+   },
+   {
+    "smiles": "CC1([*:1])CC1",
+    "support": 20
+   },
+   {
+    "smiles": "COc1cccc([*:1])c1",
+    "support": 20
+   },
+   {
+    "smiles": "Clc1cccc(Cl)c1[*:1]",
+    "support": 20
+   },
+   {
+    "smiles": "c1n[nH]cc1[*:1]",
+    "support": 20
+   },
+   {
+    "smiles": "C1COC(CC[*:1])C1",
+    "support": 19
+   },
+   {
+    "smiles": "Cc1cc([*:1])c(C)s1",
+    "support": 19
+   },
+   {
+    "smiles": "Cc1ccc(Cl)cc1[*:1]",
+    "support": 19
+   },
+   {
+    "smiles": "Fc1ccc([*:1])c(Br)c1",
+    "support": 19
+   },
+   {
+    "smiles": "CCn1nccc1[*:1]",
+    "support": 18
+   },
+   {
+    "smiles": "Cc1cc(Br)ccc1[*:1]",
+    "support": 18
+   },
+   {
+    "smiles": "Cc1ccc(Cl)c([*:1])c1",
+    "support": 18
+   },
+   {
+    "smiles": "Clc1ccccc1C[*:1]",
+    "support": 18
+   },
+   {
+    "smiles": "Nc1ncc(Cl)cc1[*:1]",
+    "support": 18
+   },
+   {
+    "smiles": "c1nc([*:1])c[nH]1",
+    "support": 18
+   },
+   {
+    "smiles": "C1CCC(C[*:1])C1",
+    "support": 17
+   },
+   {
+    "smiles": "CCc1ccc([*:1])s1",
+    "support": 17
+   },
+   {
+    "smiles": "COc1cncc([*:1])c1",
+    "support": 17
+   },
+   {
+    "smiles": "COC(C)C[*:1]",
+    "support": 16
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1F",
+    "support": 16
+   },
+   {
+    "smiles": "Fc1cccc(Cl)c1[*:1]",
+    "support": 16
+   },
+   {
+    "smiles": "c1nc2n(c1[*:1])CCC2",
+    "support": 16
+   },
+   {
+    "smiles": "C1OCC1[*:1]",
+    "support": 15
+   },
+   {
+    "smiles": "Clc1ccsc1[*:1]",
+    "support": 15
+   },
+   {
+    "smiles": "C1CC(C[*:1])C1",
+    "support": 14
+   },
+   {
+    "smiles": "C1CC([*:1])CCO1",
+    "support": 14
+   },
+   {
+    "smiles": "Cc1cc(C)c([*:1])s1",
+    "support": 14
+   },
+   {
+    "smiles": "Cc1ccc([*:1])c(Br)c1",
+    "support": 14
+   },
+   {
+    "smiles": "Clc1cc(Cl)cc([*:1])c1",
+    "support": 14
+   },
+   {
+    "smiles": "N#CC1(C[*:1])CC1",
+    "support": 14
+   },
+   {
+    "smiles": "OCC[*:1]",
+    "support": 14
+   },
+   {
+    "smiles": "C1CC(C[*:1])CO1",
+    "support": 13
+   },
+   {
+    "smiles": "C1CC1CC[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "COc1ccc([*:1])cn1",
+    "support": 13
+   },
+   {
+    "smiles": "Cc1[nH]ncc1[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "Cc1ccc([*:1])o1",
+    "support": 13
+   },
+   {
+    "smiles": "Cc1nc(C[*:1])no1",
+    "support": 13
+   },
+   {
+    "smiles": "Cc1nn(C)cc1[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "O=C(O)c1cc([*:1])c[nH]1",
+    "support": 13
+   },
+   {
+    "smiles": "Oc1c(Cl)cccc1[*:1]",
+    "support": 13
+   },
+   {
+    "smiles": "CC(C)(C)CC[*:1]",
+    "support": 12
+   },
+   {
+    "smiles": "CCc1ncc([*:1])s1",
+    "support": 12
+   },
+   {
+    "smiles": "Cc1cc(Br)cc([*:1])c1",
+    "support": 12
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cc1Cl",
+    "support": 12
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1Cl",
+    "support": 12
+   },
+   {
+    "smiles": "Clc1ccc(Cl)c([*:1])c1",
+    "support": 12
+   },
+   {
+    "smiles": "Clc1cncc([*:1])c1",
+    "support": 12
+   },
+   {
+    "smiles": "NC(=O)c1ccc([*:1])o1",
+    "support": 12
+   },
+   {
+    "smiles": "O=C(O)c1cc([*:1])cs1",
+    "support": 12
+   },
+   {
+    "smiles": "Brc1cccc(C[*:1])c1",
+    "support": 11
+   },
+   {
+    "smiles": "Cc1cc([*:1])ccc1Br",
+    "support": 11
+   },
+   {
+    "smiles": "Cc1ccc([*:1])cn1",
+    "support": 11
+   },
+   {
+    "smiles": "Cc1ccsc1[*:1]",
+    "support": 11
+   },
+   {
+    "smiles": "Cc1ccc(Br)c([*:1])c1",
+    "support": 10
+   },
+   {
+    "smiles": "Cc1csc([*:1])c1",
+    "support": 10
+   },
+   {
+    "smiles": "Clc1cc([*:1])c(Cl)s1",
+    "support": 10
+   },
+   {
+    "smiles": "Cn1ccc([*:1])n1",
+    "support": 10
+   },
+   {
+    "smiles": "FCCC[*:1]",
+    "support": 10
+   },
+   {
+    "smiles": "c1c[nH]c([*:1])n1",
+    "support": 10
+   },
+   {
+    "smiles": "c1ccc([*:1])nc1",
+    "support": 10
+   },
+   {
+    "smiles": "Brc1ccc(C[*:1])cc1",
+    "support": 9
+   },
+   {
+    "smiles": "Brc1ccc([*:1])s1",
+    "support": 9
+   },
+   {
+    "smiles": "C1CCC([*:1])CC1",
+    "support": 9
+   },
+   {
+    "smiles": "CC(C(=O)N(C)C)[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "CC(C)(C)C[*:1]",
+    "support": 9
+   },
+   {
+    "smiles": "Cc1ccc(C[*:1])cc1",
+    "support": 9
+   },
+   {
+    "smiles": "Cc1cccc([*:1])c1Br",
+    "support": 9
+   },
+   {
+    "smiles": "Clc1cccc([*:1])c1Cl",
+    "support": 9
+   },
+   {
+    "smiles": "C1CC1C[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "CC(C(N)=O)[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "CN(C)C(=O)C[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "COc1ccsc1[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "Cc1c(Br)cccc1[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "Cc1cc([*:1])ccc1Cl",
+    "support": 8
+   },
+   {
+    "smiles": "Cn1cnnc1[*:1]",
+    "support": 8
+   },
+   {
+    "smiles": "C1CC([*:1])CO1",
+    "support": 7
+   },
+   {
+    "smiles": "C1CC2(C[*:1])CCC1C2",
+    "support": 7
+   },
+   {
+    "smiles": "C1CCC(CC[*:1])C1",
+    "support": 7
+   },
+   {
+    "smiles": "C1CCC(CC[*:1])CC1",
+    "support": 7
+   },
+   {
+    "smiles": "C=Cc1ccc([*:1])cc1",
+    "support": 7
+   },
+   {
+    "smiles": "CNC(=O)C[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "COCC1([*:1])CC1",
+    "support": 7
+   },
+   {
+    "smiles": "Clc1ccc([*:1])c(Cl)c1",
+    "support": 7
+   },
+   {
+    "smiles": "Fc1ccc(Br)cc1[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "Fc1ccc(Cl)cc1[*:1]",
+    "support": 7
+   },
+   {
+    "smiles": "Brc1ccsc1[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "C1CC(CC[*:1])CCO1",
+    "support": 6
+   },
+   {
+    "smiles": "C=CCC[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CC(C)C1([*:1])CC1",
+    "support": 6
+   },
+   {
+    "smiles": "CC(C)CC[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "CC1OCCC1[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "Clc1ccc(C[*:1])cc1",
+    "support": 6
+   },
+   {
+    "smiles": "N#CC1(C[*:1])CCCC1",
+    "support": 6
+   },
+   {
+    "smiles": "O=C(O)C[*:1]",
+    "support": 6
+   },
+   {
+    "smiles": "c1cc([*:1])co1",
+    "support": 6
+   }
+  ]
+ },
+ "metadata": {
+  "train_path": "artifacts/gen_train_combined_50k_v5.parquet",
+  "coverage_path": "artifacts/timstof_candidate_coverage.json",
+  "gallery_available": 140319,
+  "query_excluded": 192,
+  "gallery_mined": 140319,
+  "gallery_limit": 0,
+  "min_support": 3,
+  "top_k_per_context": 200,
+  "min_core_heavy_atoms": 5,
+  "max_substituent_heavy_atoms": 8,
+  "workers": 8,
+  "chunk_size": 500,
+  "key_column": "key"
+ }
+}

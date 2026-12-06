@@ -1,0 +1,4 @@
+h18crosspol 1 f524 + crosspol Arm B (offline reweighted +0.00473 CI>0 P=0.981 C1=0)
+h17b 1 h17v2 + PG rerank (GL+PG gate offline +0.00276) — fallback nếu h18 chưa COMPLETE
+h18barma 1 f524 + crosspol Arm A rank1-locked (bảo hiểm +0.00289)
+f524salt 1 f524 + salt-tail piggyback (dự phòng)

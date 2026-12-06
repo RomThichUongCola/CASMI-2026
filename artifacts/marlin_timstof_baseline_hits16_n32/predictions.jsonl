@@ -1,0 +1,13 @@
+{"spectrum_id": "AAHKQFVTBYBKGL", "precursor_mz": 326.05810547, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 325.050829018, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ABENSIWCBBCHIQ", "precursor_mz": 384.22860718, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 383.221330728, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ACJVBPRYZRAOKB", "precursor_mz": 288.16738892, "adduct": "[M+Na]+", "charge": 1, "neutral_mass": 265.17816822000003, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "ACZDJWAIZVGQMW", "precursor_mz": 304.14620972, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 303.138933268, "n_accepted": 1, "candidates": [{"rank": 1, "smiles": "Cc1nc(C)c(=O)n(C)c1C(=O)NCCc1ccc(F)cc1", "formula": "C16H18FN3O2", "mass_pred": 303.13830503599996, "mass_err_ppm": 2.0724226785421727, "tanimoto_to_predicted_fp": 0.41999998688697815}]}
+{"spectrum_id": "ADEWQNNSIBRYNJ", "precursor_mz": 345.20889282, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 344.20161636800003, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AEIPVHZIXORSHX", "precursor_mz": 332.1723938, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 331.165117348, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AGTGFGVPTZFQGY", "precursor_mz": 343.13299561, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 342.12571915800004, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AHAWVYXONQZCIN", "precursor_mz": 261.13531494, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 260.128038488, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AHNHEYIBDMOFDI", "precursor_mz": 316.14801025, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 315.14073379800004, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AIGZCYYBBLPZQG", "precursor_mz": 344.17199707, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 343.164720618, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AIMMSTIQRDLJKH", "precursor_mz": 340.1137085, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 339.106432048, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AIOKRSWKYOOUQZ", "precursor_mz": 339.21899414, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 338.211717688, "n_accepted": 0, "candidates": []}
+{"spectrum_id": "AJGRDTPMYUHBIS", "precursor_mz": 329.23471069, "adduct": "[M+H]+", "charge": 1, "neutral_mass": 328.227434238, "n_accepted": 0, "candidates": []}

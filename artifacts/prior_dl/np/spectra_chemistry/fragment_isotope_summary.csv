@@ -1,0 +1,5 @@
+adduct,instrument_group,eligible_ions,spectra,companion_found,companion_share,ratio_within50pct
+[M+H]+,other,574,70,37,0.06445993031358885,20
+[M+H]+,timsTOF,358,37,188,0.5251396648044693,55
+[M-H]-,other,167,45,7,0.041916167664670656,3
+[M-H]-,timsTOF,338,61,49,0.14497041420118342,3

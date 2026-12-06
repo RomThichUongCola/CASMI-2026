@@ -1,0 +1,16 @@
+{
+ "status": "applied",
+ "inserted": 340,
+ "processed": 400,
+ "gen_nonempty": 344,
+ "already_present": 50,
+ "errors": 0,
+ "budget_hit": 0,
+ "seconds": 785.9,
+ "gate_blocked": 1,
+ "pos": 2,
+ "k": 20,
+ "cap": 150,
+ "gate": "formula",
+ "engine_seconds": 83.3
+}

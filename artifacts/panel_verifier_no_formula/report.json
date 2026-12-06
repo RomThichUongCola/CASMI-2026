@@ -1,0 +1,63 @@
+{
+  "scenario": "structure_removed_from_pool",
+  "rows": 28455,
+  "molecules": 250,
+  "truth_in_candidates": 250,
+  "baseline": {
+    "molecules": 250,
+    "covered": 99,
+    "coverage": 0.396,
+    "top1": 0.34,
+    "mrr": 0.3605333333333333
+  },
+  "verifier": {
+    "molecules": 250,
+    "covered": 99,
+    "coverage": 0.396,
+    "top1": 0.388,
+    "mrr": 0.391
+  },
+  "paired_vs_ranker": {
+    "delta": 0.030466666666666697,
+    "lo": 0.014931666666666689,
+    "hi": 0.04726666666666668,
+    "p_better": 1.0
+  },
+  "best_iterations": [
+    20,
+    52,
+    20,
+    20,
+    20
+  ],
+  "features": [
+    "rank",
+    "ranker_score",
+    "score_z",
+    "score_gap",
+    "log_popularity",
+    "popularity",
+    "in_pool",
+    "is_generated",
+    "source_2",
+    "source_3",
+    "lib_max",
+    "lib_high",
+    "fold0_full",
+    "fold0_partial",
+    "fpnet_ab",
+    "log_substances",
+    "log_pubmed",
+    "log_patents",
+    "np_flags"
+  ],
+  "fold_source": "data/external/casmi26_panel/casmi26-identity-disjoint-validation-folds/structures.parquet",
+  "fold_column": "fold_identity",
+  "fold_counts": {
+    "0": 54,
+    "1": 51,
+    "2": 51,
+    "3": 48,
+    "4": 46
+  }
+}

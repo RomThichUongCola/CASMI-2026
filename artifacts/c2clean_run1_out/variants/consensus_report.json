@@ -1,0 +1,80 @@
+{
+  "V0": {
+    "w_top": 0.0,
+    "w_mid": 0.0,
+    "rescue": 0,
+    "label": "Baseline 0.465 - no neural term",
+    "offset": 3.0,
+    "file": "submission_V0.csv",
+    "sha256": "1a329efa23e758afcdd33be4a2801c70de0e9aedf450f01897dd465d75dcea3b",
+    "active_rows": 12,
+    "changed_rows": 0,
+    "changed_top1": 0,
+    "rescued": 0
+  },
+  "V1": {
+    "w_top": 0.25,
+    "w_mid": 0.25,
+    "rescue": 0,
+    "label": "Neural RRF 0.25 - public 0.466 recipe",
+    "offset": 3.0,
+    "file": "submission_V1.csv",
+    "sha256": "0069938dadc8686f49a481244604ea551603a902034d2c3c9f537751bd77b878",
+    "active_rows": 12,
+    "changed_rows": 12,
+    "changed_top1": 0,
+    "rescued": 0
+  },
+  "V2": {
+    "w_top": 0.25,
+    "w_mid": 0.5,
+    "rescue": 0,
+    "label": "Leader-safe consensus 0.25 / 0.50",
+    "offset": 3.0,
+    "file": "submission_V2.csv",
+    "sha256": "d5754cb0630276418814d834a02a39d1c47009c0248b0a9182fdb4134661b7ab",
+    "active_rows": 12,
+    "changed_rows": 12,
+    "changed_top1": 0,
+    "rescued": 0
+  },
+  "V3": {
+    "w_top": 0.25,
+    "w_mid": 0.5,
+    "rescue": 3,
+    "label": "Leader-safe consensus + 3-slot tail rescue",
+    "offset": 3.0,
+    "file": "submission_V3.csv",
+    "sha256": "b4b6604ab16c4f13f3f15f8421e6d19ecb5f8449580e272cc2e9b2318fb02998",
+    "active_rows": 12,
+    "changed_rows": 12,
+    "changed_top1": 0,
+    "rescued": 36
+  },
+  "V4": {
+    "w_top": 0.25,
+    "w_mid": 1.0,
+    "rescue": 0,
+    "label": "Bold consensus 0.25 / 1.00",
+    "offset": 3.0,
+    "file": "submission_V4.csv",
+    "sha256": "09c157c7674917a35add64435d622b7a1e21147717027b455177323426b46d97",
+    "active_rows": 12,
+    "changed_rows": 12,
+    "changed_top1": 0,
+    "rescued": 0
+  },
+  "CUSTOM": {
+    "w_top": 0.25,
+    "w_mid": 0.75,
+    "rescue": 0,
+    "label": "Custom weights",
+    "offset": 3.0,
+    "file": "submission_CUSTOM.csv",
+    "sha256": "d70577d4c045f90a73d6221f60105995d3a0cfb516853f4f05baf0ac98111964",
+    "active_rows": 12,
+    "changed_rows": 12,
+    "changed_top1": 0,
+    "rescued": 0
+  }
+}

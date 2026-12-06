@@ -1,0 +1,20 @@
+{
+  "id": "cngnguynhuuz/casmi26-inspect-libs",
+  "title": "casmi26 inspect libs",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "sergiomalv/casmi-open-msms-spectra",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "docker_image": "gcr.io/kaggle-private-byod/python@sha256:37c64f7dd9c54116ecd1bcc88817c5469b88387388fade02bfa8bf3fc647d461"
+}

@@ -1,0 +1,70 @@
+{
+  "f": {
+    "tier_a2_unseen_scaffold_sim60p": {
+      "n": 20,
+      "gen_rec": 0.2,
+      "ed_rec": 0.05,
+      "union_rec": 0.2,
+      "mrr_xr": 0.10217,
+      "mrr_xr_frag": 0.10217
+    },
+    "tier_a_hard_unseen_scaffold": {
+      "n": 20,
+      "gen_rec": 0.05,
+      "ed_rec": 0.0,
+      "union_rec": 0.05,
+      "mrr_xr": 0.00455,
+      "mrr_xr_frag": 0.01
+    },
+    "tier_b_analog_known_scaffold": {
+      "n": 20,
+      "gen_rec": 0.25,
+      "ed_rec": 0.05,
+      "union_rec": 0.25,
+      "mrr_xr": 0.12917,
+      "mrr_xr_frag": 0.2
+    },
+    "overall": {
+      "n": 60,
+      "gen_rec": 0.1667,
+      "ed_rec": 0.0333,
+      "union_rec": 0.1667,
+      "mrr_xr": 0.07863,
+      "mrr_xr_frag": 0.10406
+    }
+  },
+  "m": {
+    "tier_a2_unseen_scaffold_sim60p": {
+      "n": 20,
+      "gen_rec": 0.1,
+      "ed_rec": 0.05,
+      "union_rec": 0.1,
+      "mrr_xr": 0.05455,
+      "mrr_xr_frag": 0.05455
+    },
+    "tier_a_hard_unseen_scaffold": {
+      "n": 20,
+      "gen_rec": 0.0,
+      "ed_rec": 0.0,
+      "union_rec": 0.0,
+      "mrr_xr": 0.0,
+      "mrr_xr_frag": 0.0
+    },
+    "tier_b_analog_known_scaffold": {
+      "n": 20,
+      "gen_rec": 0.15,
+      "ed_rec": 0.05,
+      "union_rec": 0.15,
+      "mrr_xr": 0.125,
+      "mrr_xr_frag": 0.15
+    },
+    "overall": {
+      "n": 60,
+      "gen_rec": 0.0833,
+      "ed_rec": 0.0333,
+      "union_rec": 0.0833,
+      "mrr_xr": 0.05985,
+      "mrr_xr_frag": 0.06818
+    }
+  }
+}

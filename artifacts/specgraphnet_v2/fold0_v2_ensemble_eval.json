@@ -1,0 +1,585 @@
+{
+  "n_queries": 300,
+  "n_cands_20ppm": 38353,
+  "observed_mass": {
+    "10ppm_v1_tta_linear": {
+      "n": 300,
+      "cov": 0.9433,
+      "mrr25": 0.6258,
+      "top1": 0.5,
+      "rec25": 0.8967
+    },
+    "10ppm_v2_single_linear": {
+      "n": 300,
+      "cov": 0.9433,
+      "mrr25": 0.6375,
+      "top1": 0.51,
+      "rec25": 0.9
+    },
+    "10ppm_v2_tta_linear": {
+      "n": 300,
+      "cov": 0.9433,
+      "mrr25": 0.6429,
+      "top1": 0.5133,
+      "rec25": 0.9067
+    },
+    "10ppm_v2_tta_rich": {
+      "lgb": {
+        "n": 300,
+        "cov": 0.9433,
+        "mrr25": 0.6622,
+        "top1": 0.53,
+        "rec25": 0.9167
+      },
+      "blend": {
+        "n": 300,
+        "cov": 0.9433,
+        "mrr25": 0.6729,
+        "top1": 0.55,
+        "rec25": 0.91
+      },
+      "top_gain": [
+        [
+          "cos_minus_max",
+          7642.2
+        ],
+        [
+          "in_chebi_lmsd",
+          2859.2
+        ],
+        [
+          "z_cos",
+          2056.3
+        ],
+        [
+          "rank_pct_cos",
+          917.3
+        ],
+        [
+          "coco_ann_lvl",
+          709.9
+        ],
+        [
+          "fp_minus_max",
+          450.8
+        ],
+        [
+          "in_coconut",
+          449.4
+        ],
+        [
+          "log1p_nsrc_notrain",
+          343.0
+        ],
+        [
+          "cos_minus_fgrp_max",
+          223.8
+        ],
+        [
+          "z_fp",
+          214.0
+        ]
+      ]
+    },
+    "10ppm_ens_v1_v2_tta_linear": {
+      "n": 300,
+      "cov": 0.9433,
+      "mrr25": 0.6379,
+      "top1": 0.5067,
+      "rec25": 0.9
+    },
+    "10ppm_ens_v1_v2_tta_rich": {
+      "lgb": {
+        "n": 300,
+        "cov": 0.9433,
+        "mrr25": 0.665,
+        "top1": 0.5233,
+        "rec25": 0.92
+      },
+      "blend": {
+        "n": 300,
+        "cov": 0.9433,
+        "mrr25": 0.674,
+        "top1": 0.54,
+        "rec25": 0.92
+      },
+      "top_gain": [
+        [
+          "cos_minus_max",
+          6943.5
+        ],
+        [
+          "in_chebi_lmsd",
+          2789.8
+        ],
+        [
+          "rank_pct_cos",
+          2095.2
+        ],
+        [
+          "z_cos",
+          1641.9
+        ],
+        [
+          "coco_ann_lvl",
+          735.3
+        ],
+        [
+          "in_coconut",
+          512.0
+        ],
+        [
+          "log1p_nsrc_notrain",
+          434.2
+        ],
+        [
+          "fp_minus_max",
+          293.1
+        ],
+        [
+          "cos_minus_fgrp_max",
+          264.9
+        ],
+        [
+          "z_fp",
+          182.7
+        ]
+      ]
+    },
+    "15ppm_v1_tta_linear": {
+      "n": 300,
+      "cov": 0.9467,
+      "mrr25": 0.6283,
+      "top1": 0.5033,
+      "rec25": 0.8967
+    },
+    "15ppm_v2_single_linear": {
+      "n": 300,
+      "cov": 0.9467,
+      "mrr25": 0.6375,
+      "top1": 0.51,
+      "rec25": 0.9
+    },
+    "15ppm_v2_tta_linear": {
+      "n": 300,
+      "cov": 0.9467,
+      "mrr25": 0.6505,
+      "top1": 0.5233,
+      "rec25": 0.91
+    },
+    "15ppm_v2_tta_rich": {
+      "lgb": {
+        "n": 300,
+        "cov": 0.9467,
+        "mrr25": 0.6677,
+        "top1": 0.5367,
+        "rec25": 0.9233
+      },
+      "blend": {
+        "n": 300,
+        "cov": 0.9467,
+        "mrr25": 0.675,
+        "top1": 0.5433,
+        "rec25": 0.9267
+      },
+      "top_gain": [
+        [
+          "cos_minus_max",
+          8769.3
+        ],
+        [
+          "in_chebi_lmsd",
+          2624.5
+        ],
+        [
+          "rank_pct_cos",
+          1810.9
+        ],
+        [
+          "z_cos",
+          1546.9
+        ],
+        [
+          "coco_ann_lvl",
+          648.2
+        ],
+        [
+          "in_coconut",
+          519.8
+        ],
+        [
+          "fp_minus_max",
+          480.5
+        ],
+        [
+          "log1p_nsrc_notrain",
+          457.4
+        ],
+        [
+          "z_fp",
+          272.0
+        ],
+        [
+          "ppm_minus_min",
+          226.3
+        ]
+      ]
+    },
+    "15ppm_ens_v1_v2_tta_linear": {
+      "n": 300,
+      "cov": 0.9467,
+      "mrr25": 0.6411,
+      "top1": 0.5133,
+      "rec25": 0.8967
+    },
+    "15ppm_ens_v1_v2_tta_rich": {
+      "lgb": {
+        "n": 300,
+        "cov": 0.9467,
+        "mrr25": 0.6803,
+        "top1": 0.5533,
+        "rec25": 0.92
+      },
+      "blend": {
+        "n": 300,
+        "cov": 0.9467,
+        "mrr25": 0.6798,
+        "top1": 0.5467,
+        "rec25": 0.92
+      },
+      "top_gain": [
+        [
+          "cos_minus_max",
+          8059.1
+        ],
+        [
+          "in_chebi_lmsd",
+          2693.2
+        ],
+        [
+          "rank_pct_cos",
+          2346.9
+        ],
+        [
+          "z_cos",
+          1942.9
+        ],
+        [
+          "coco_ann_lvl",
+          707.5
+        ],
+        [
+          "in_coconut",
+          520.8
+        ],
+        [
+          "log1p_nsrc_notrain",
+          400.6
+        ],
+        [
+          "fp_minus_max",
+          312.7
+        ],
+        [
+          "ppm_minus_min",
+          239.0
+        ],
+        [
+          "cos_minus_fgrp_max",
+          200.9
+        ]
+      ]
+    }
+  },
+  "jittered_3ppm_mass": {
+    "10ppm_v1_tta_linear": {
+      "n": 300,
+      "cov": 0.9267,
+      "mrr25": 0.6097,
+      "top1": 0.48,
+      "rec25": 0.88
+    },
+    "10ppm_v2_single_linear": {
+      "n": 300,
+      "cov": 0.9267,
+      "mrr25": 0.6331,
+      "top1": 0.5133,
+      "rec25": 0.8833
+    },
+    "10ppm_v2_tta_linear": {
+      "n": 300,
+      "cov": 0.9267,
+      "mrr25": 0.6275,
+      "top1": 0.5,
+      "rec25": 0.89
+    },
+    "10ppm_v2_tta_rich": {
+      "lgb": {
+        "n": 300,
+        "cov": 0.9267,
+        "mrr25": 0.6474,
+        "top1": 0.5167,
+        "rec25": 0.8967
+      },
+      "blend": {
+        "n": 300,
+        "cov": 0.9267,
+        "mrr25": 0.6543,
+        "top1": 0.5267,
+        "rec25": 0.9
+      },
+      "top_gain": [
+        [
+          "cos_minus_max",
+          7088.1
+        ],
+        [
+          "in_chebi_lmsd",
+          2838.9
+        ],
+        [
+          "z_cos",
+          1916.7
+        ],
+        [
+          "rank_pct_cos",
+          1317.8
+        ],
+        [
+          "coco_ann_lvl",
+          651.9
+        ],
+        [
+          "in_coconut",
+          510.0
+        ],
+        [
+          "fp_minus_max",
+          507.5
+        ],
+        [
+          "log1p_nsrc_notrain",
+          267.5
+        ],
+        [
+          "z_fp",
+          246.1
+        ],
+        [
+          "cos_minus_fgrp_max",
+          209.4
+        ]
+      ]
+    },
+    "10ppm_ens_v1_v2_tta_linear": {
+      "n": 300,
+      "cov": 0.9267,
+      "mrr25": 0.6295,
+      "top1": 0.5067,
+      "rec25": 0.88
+    },
+    "10ppm_ens_v1_v2_tta_rich": {
+      "lgb": {
+        "n": 300,
+        "cov": 0.9267,
+        "mrr25": 0.6468,
+        "top1": 0.51,
+        "rec25": 0.9
+      },
+      "blend": {
+        "n": 300,
+        "cov": 0.9267,
+        "mrr25": 0.6507,
+        "top1": 0.5133,
+        "rec25": 0.9
+      },
+      "top_gain": [
+        [
+          "cos_minus_max",
+          6785.5
+        ],
+        [
+          "in_chebi_lmsd",
+          2614.8
+        ],
+        [
+          "rank_pct_cos",
+          2547.4
+        ],
+        [
+          "z_cos",
+          1359.3
+        ],
+        [
+          "coco_ann_lvl",
+          725.2
+        ],
+        [
+          "log1p_nsrc_notrain",
+          466.1
+        ],
+        [
+          "in_coconut",
+          451.6
+        ],
+        [
+          "fp_minus_max",
+          295.7
+        ],
+        [
+          "cos_minus_fgrp_max",
+          238.1
+        ],
+        [
+          "z_fp",
+          210.1
+        ]
+      ]
+    },
+    "15ppm_v1_tta_linear": {
+      "n": 300,
+      "cov": 0.9467,
+      "mrr25": 0.6085,
+      "top1": 0.4733,
+      "rec25": 0.8933
+    },
+    "15ppm_v2_single_linear": {
+      "n": 300,
+      "cov": 0.9467,
+      "mrr25": 0.6459,
+      "top1": 0.5233,
+      "rec25": 0.9033
+    },
+    "15ppm_v2_tta_linear": {
+      "n": 300,
+      "cov": 0.9467,
+      "mrr25": 0.6442,
+      "top1": 0.5133,
+      "rec25": 0.9067
+    },
+    "15ppm_v2_tta_rich": {
+      "lgb": {
+        "n": 300,
+        "cov": 0.9467,
+        "mrr25": 0.6599,
+        "top1": 0.5233,
+        "rec25": 0.9167
+      },
+      "blend": {
+        "n": 300,
+        "cov": 0.9467,
+        "mrr25": 0.6712,
+        "top1": 0.5433,
+        "rec25": 0.9167
+      },
+      "top_gain": [
+        [
+          "cos_minus_max",
+          8821.2
+        ],
+        [
+          "in_chebi_lmsd",
+          2720.8
+        ],
+        [
+          "rank_pct_cos",
+          1749.0
+        ],
+        [
+          "z_cos",
+          1532.7
+        ],
+        [
+          "coco_ann_lvl",
+          646.7
+        ],
+        [
+          "in_coconut",
+          519.1
+        ],
+        [
+          "fp_minus_max",
+          451.6
+        ],
+        [
+          "z_fp",
+          330.6
+        ],
+        [
+          "log1p_nsrc_notrain",
+          319.7
+        ],
+        [
+          "cos_sim",
+          178.7
+        ]
+      ]
+    },
+    "15ppm_ens_v1_v2_tta_linear": {
+      "n": 300,
+      "cov": 0.9467,
+      "mrr25": 0.6399,
+      "top1": 0.5133,
+      "rec25": 0.8967
+    },
+    "15ppm_ens_v1_v2_tta_rich": {
+      "lgb": {
+        "n": 300,
+        "cov": 0.9467,
+        "mrr25": 0.6675,
+        "top1": 0.5367,
+        "rec25": 0.9133
+      },
+      "blend": {
+        "n": 300,
+        "cov": 0.9467,
+        "mrr25": 0.6747,
+        "top1": 0.5467,
+        "rec25": 0.9167
+      },
+      "top_gain": [
+        [
+          "cos_minus_max",
+          8125.6
+        ],
+        [
+          "in_chebi_lmsd",
+          2754.2
+        ],
+        [
+          "rank_pct_cos",
+          2538.7
+        ],
+        [
+          "z_cos",
+          1435.3
+        ],
+        [
+          "coco_ann_lvl",
+          762.0
+        ],
+        [
+          "in_coconut",
+          524.2
+        ],
+        [
+          "log1p_nsrc_notrain",
+          411.2
+        ],
+        [
+          "fp_minus_max",
+          278.9
+        ],
+        [
+          "z_fp",
+          262.4
+        ],
+        [
+          "v2_cos",
+          241.8
+        ]
+      ]
+    }
+  },
+  "elapsed_sec": 730.2
+}

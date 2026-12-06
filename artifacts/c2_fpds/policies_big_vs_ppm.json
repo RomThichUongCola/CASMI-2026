@@ -1,0 +1,93 @@
+{
+  "candidates": "artifacts/c2_timstof_dev500/candidates.parquet",
+  "pred_probs": "artifacts/c2_fpds/pred_probs_big.npy",
+  "fp_tanimoto_definition": "soft Tanimoto between the predicted bit probabilities and the candidate's binary Morgan fingerprint",
+  "queries": 300,
+  "reference": "ppm",
+  "metrics": {
+    "ppm": {
+      "molecules": 300,
+      "covered": 158,
+      "coverage": 0.5266666666666666,
+      "top1": 0.05333333333333334,
+      "mrr": 0.12528094656822614
+    },
+    "formula_ppm": {
+      "molecules": 300,
+      "covered": 180,
+      "coverage": 0.6,
+      "top1": 0.10333333333333333,
+      "mrr": 0.1899947192914921
+    },
+    "fp_tan": {
+      "molecules": 300,
+      "covered": 167,
+      "coverage": 0.5566666666666666,
+      "top1": 0.06666666666666667,
+      "mrr": 0.13391431008592472
+    },
+    "formula_fp": {
+      "molecules": 300,
+      "covered": 207,
+      "coverage": 0.69,
+      "top1": 0.15666666666666668,
+      "mrr": 0.24688591859076447
+    },
+    "blend_fp": {
+      "molecules": 300,
+      "covered": 197,
+      "coverage": 0.6566666666666666,
+      "top1": 0.10333333333333333,
+      "mrr": 0.18701328419415644
+    },
+    "formula_blend_fp": {
+      "molecules": 300,
+      "covered": 207,
+      "coverage": 0.69,
+      "top1": 0.15666666666666668,
+      "mrr": 0.24685224855709445
+    }
+  },
+  "paired": {
+    "formula_ppm": {
+      "delta": 0.06471377272326592,
+      "lo": 0.04595909980178758,
+      "hi": 0.08649999976413973,
+      "p_better": 1.0,
+      "better": 95,
+      "worse": 0
+    },
+    "fp_tan": {
+      "delta": 0.008633363517698552,
+      "lo": -0.024729999473699502,
+      "hi": 0.04253010400735801,
+      "p_better": 0.691,
+      "better": 109,
+      "worse": 101
+    },
+    "formula_fp": {
+      "delta": 0.12160497202253831,
+      "lo": 0.0886671237447268,
+      "hi": 0.1549276036595582,
+      "p_better": 1.0,
+      "better": 161,
+      "worse": 57
+    },
+    "blend_fp": {
+      "delta": 0.061732337625930306,
+      "lo": 0.029271524627476637,
+      "hi": 0.09392722548207229,
+      "p_better": 1.0,
+      "better": 137,
+      "worse": 75
+    },
+    "formula_blend_fp": {
+      "delta": 0.12157130198886829,
+      "lo": 0.08863261196021502,
+      "hi": 0.15492676190871646,
+      "p_better": 1.0,
+      "better": 161,
+      "worse": 57
+    }
+  }
+}

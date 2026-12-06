@@ -1,0 +1,16 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# Dữ liệu cuộc thi (CC BY-NC, không được phân phối lại) — tải bằng kaggle CLI.
+/data/
+
+# Output notebook tải về từ Kaggle (lớn, sinh lại được bằng kaggle kernels output).
+/kaggle/out/
+
+# Artifacts dựng lại được từ scripts/ (chỉ mục phổ ~1,3 GB).
+/artifacts/*.bin
+/artifacts/*.npy
+/artifacts/*.parquet
+
+# Cấu hình riêng của từng máy (quyền công cụ) — không commit.
+.claude/settings.local.json

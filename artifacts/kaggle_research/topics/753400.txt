@@ -1,0 +1,45 @@
+Topic #753400: Negative result: rule-based biotransformation of spectral analogs recovers few Class 3 molecules
+  Author: blaise yonga
+  Posted: 2026-10-28 02:28:37.662000
+  Votes: 2  Comments: 0
+
+I tested whether a simple generator can reach Class 3 molecules (structure in no database) and wanted to share the numbers, since the answer is mostly negative.
+
+Method. For each molecule, I take the 15 nearest library molecules by spectral similarity (cosine on a spectrum vector, excluding the molecule itself and any tautomer of it). I apply 65 hand-written biotransformation rules (hydroxylation, methylation, glycosylation, hydrogenation and so on, up to 2 steps) and keep products within 10 ppm of the precursor-derived mass. Candidates are scored with the same fingerprint model as the other candidates, with a penalty so they rank below database hits.
+
+Benchmark. 248 natural products from the public NP panel, with the true structure removed from the candidate pool, so it can only be found by generation. Sanity check: with the answer absent from all channels the score is exactly 0.
+
+Results
+
+
+
+
+Analogs allowed (max Tanimoto to truth)
+Truth generated
+
+
+
+
+no limit
+46%
+
+
+&lt;= 0.70
+32%
+
+
+&lt;= 0.55
+16.5%
+
+
+
+
+Even when the truth is generated, it ranks poorly. At a penalty of 20 the Class 3 MRR is 0.080 / 0.056 / 0.030 for the three rows above. The same penalty costs 0.004 to 0.011 MRR on molecules that are in the pool. Gating (generate only when the pool is not confident) cuts that cost but also cuts the gain.
+
+Net effect. If 20% of test molecules were Class 3 (a pure guess), the expected gain is between +0.004 and +0.010 MRR. That is below the noise of the public leaderboard, so I am not using it.
+
+Caveats. The panel molecules are known natural products with close analogs in train, so these numbers are optimistic for truly novel structures. I do not know the real Class 3 share in the test set.
+
+Has anyone made a generator (FRIGID, DiffMS or other) work on Class 3 with a measurable gain? I would be glad to compare notes on the validation setup.
+
+No comments

@@ -1,0 +1,64 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+from scripts.build_c3_formula_variant import build_variant
+
+
+class BuildC3FormulaVariantTest(unittest.TestCase):
+    def test_appends_formula_overlay_and_dataset_source(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            source = root / "source"
+            source.mkdir()
+            notebook = {
+                "cells": [{"cell_type": "code", "source": ["print('base')\n"]}],
+                "metadata": {},
+                "nbformat": 4,
+                "nbformat_minor": 5,
+            }
+            (source / "notebook.ipynb").write_text(
+                json.dumps(notebook),
+                encoding="utf-8",
+            )
+            (source / "kernel-metadata.json").write_text(
+                json.dumps(
+                    {
+                        "id": "old/id",
+                        "title": "old",
+                        "code_file": "notebook.ipynb",
+                        "dataset_sources": ["old/data"],
+                    }
+                ),
+                encoding="utf-8",
+            )
+            overlay = root / "overlay.py"
+            overlay.write_text("VALUE = 5\n", encoding="utf-8")
+            output = root / "output"
+
+            build_variant(
+                source,
+                output,
+                overlay=overlay,
+                kernel_id="new/id",
+                dataset="new/data",
+            )
+
+            built = json.loads(
+                (output / "notebook.ipynb").read_text(encoding="utf-8")
+            )
+            metadata = json.loads(
+                (output / "kernel-metadata.json").read_text(encoding="utf-8")
+            )
+            self.assertEqual(len(built["cells"]), 2)
+            self.assertEqual(built["cells"][-1]["source"], ["VALUE = 5\n"])
+            self.assertEqual(metadata["id"], "new/id")
+            self.assertEqual(
+                metadata["dataset_sources"],
+                ["old/data", "new/data"],
+            )
+
+
+if __name__ == "__main__":
+    unittest.main()

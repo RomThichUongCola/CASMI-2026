@@ -1022,7 +1022,6 @@ def train(args) -> dict:
         embeddings_path=Path(args.embeddings) if args.embeddings else None,
         peak_tokens=args.peak_tokens,
         fp_bits=args.fp_bits if (args.fp_weight > 0 or args.oracle_fp_condition) else 0,
-        oracle_fp_condition=args.oracle_fp_condition,
         want_structure_ids=args.struct_contrast_weight > 0,
         want_composition=args.formula_conditioning,
     )

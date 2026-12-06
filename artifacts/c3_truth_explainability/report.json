@@ -1,0 +1,237 @@
+{
+  "n_cases": 31,
+  "n_scored": 31,
+  "gate_share": 0.5,
+  "gate_count": 15,
+  "above_gate": 29,
+  "gate_passed": true,
+  "truth_share": {
+    "median": 0.843021766965429,
+    "mean": 0.783002139509511,
+    "p25": 0.7053152529096447,
+    "p75": 0.9555276292966123,
+    "max": 0.9943521594684385
+  },
+  "decoy_share_median": 0.008575966119640021,
+  "truth_beats_decoy": 29,
+  "gap_median": 0.6810886252616888,
+  "rows": [
+    {
+      "accession": "MSBNK-Chubu_Univ-UT001056",
+      "key14": "ITARWCGVFBXBLA",
+      "n_peaks": 5,
+      "truth_share": 0.0,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-Chubu_Univ-UT001279",
+      "key14": "BAKNWIAUPJAUFZ",
+      "n_peaks": 13,
+      "truth_share": 0.0,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ09999302",
+      "key14": "JARVQZZSZRJQGH",
+      "n_peaks": 5,
+      "truth_share": 0.9641509433962264,
+      "decoy_share": 0.4039083557951483
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10000702",
+      "key14": "GQDOXUYSQRPDKO",
+      "n_peaks": 7,
+      "truth_share": 0.9905594405594406,
+      "decoy_share": 0.006293706293706294
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10001302",
+      "key14": "QMHRLXNEGYTSRV",
+      "n_peaks": 9,
+      "truth_share": 0.8524926686217009,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002002",
+      "key14": "VLYNCWZASZUTNV",
+      "n_peaks": 7,
+      "truth_share": 0.8438241451500349,
+      "decoy_share": 0.16273551988834611
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002702",
+      "key14": "CFMCTTSCFUPASM",
+      "n_peaks": 6,
+      "truth_share": 0.9209986625055729,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002804",
+      "key14": "WOJUKBDBSVWYCH",
+      "n_peaks": 10,
+      "truth_share": 0.9469043151969981,
+      "decoy_share": 0.013133208255159476
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002902",
+      "key14": "TVMJSGGZULFVCZ",
+      "n_peaks": 22,
+      "truth_share": 0.8712653778558875,
+      "decoy_share": 0.01001757469244288
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10005905",
+      "key14": "AGLHMUXPZLHDTC",
+      "n_peaks": 16,
+      "truth_share": 0.7572474377745242,
+      "decoy_share": 0.009224011713030746
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10007702",
+      "key14": "YLJGNMFEAJARMT",
+      "n_peaks": 5,
+      "truth_share": 0.9888689407540395,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10009102",
+      "key14": "LWYNQIJUSSMHDO",
+      "n_peaks": 5,
+      "truth_share": 0.9839272175890826,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10009502",
+      "key14": "MOTAFHNEZHQHBP",
+      "n_peaks": 11,
+      "truth_share": 0.9878535773710483,
+      "decoy_share": 0.5525790349417637
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10010302",
+      "key14": "JGRUYNYDDOPAAY",
+      "n_peaks": 14,
+      "truth_share": 0.9370880267000415,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10010502",
+      "key14": "XRYLKXIFQSDSFP",
+      "n_peaks": 8,
+      "truth_share": 0.7730542838456507,
+      "decoy_share": 0.5561805101373446
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10011802",
+      "key14": "AUEDXKKUVMHVDB",
+      "n_peaks": 8,
+      "truth_share": 0.9943521594684385,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10012203",
+      "key14": "MKNGOFQNSJBJPM",
+      "n_peaks": 11,
+      "truth_share": 0.6210355987055016,
+      "decoy_share": 0.26553398058252425
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10015402",
+      "key14": "DVCSUGRKKGJBHN",
+      "n_peaks": 8,
+      "truth_share": 0.843021766965429,
+      "decoy_share": 0.4079385403329065
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10015802",
+      "key14": "NIQSGFPHZWQUIA",
+      "n_peaks": 6,
+      "truth_share": 0.7073496659242762,
+      "decoy_share": 0.3337416481069042
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10015902",
+      "key14": "AMLRLGOYEQQBCI",
+      "n_peaks": 21,
+      "truth_share": 0.8315468409586056,
+      "decoy_share": 0.046535947712418306
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10016603",
+      "key14": "SVJLJEMEWHBCNB",
+      "n_peaks": 5,
+      "truth_share": 0.9940709370037055,
+      "decoy_share": 0.008575966119640021
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10016701",
+      "key14": "ZDITZGRCUFFQRS",
+      "n_peaks": 6,
+      "truth_share": 0.9927102803738318,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-RIKEN-PR304228",
+      "key14": "ZKMZBAABQFUXFE",
+      "n_peaks": 13,
+      "truth_share": 0.897172236503856,
+      "decoy_share": 0.5506426735218508
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000119",
+      "key14": "BXKMAWZFXVEIMC",
+      "n_peaks": 13,
+      "truth_share": 0.8027159562429271,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000121",
+      "key14": "FJEBZINYFPJJAW",
+      "n_peaks": 25,
+      "truth_share": 0.8006765899864682,
+      "decoy_share": 0.4689445196211096
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000123",
+      "key14": "STLDIXSFXILIFT",
+      "n_peaks": 25,
+      "truth_share": 0.6517130307467058,
+      "decoy_share": 0.00035139092240117127
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000125",
+      "key14": "VMHJESQIJHKLBB",
+      "n_peaks": 21,
+      "truth_share": 0.8312144702842377,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000301",
+      "key14": "GFJWACFSUSFUOG",
+      "n_peaks": 26,
+      "truth_share": 0.5735990974050396,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000611",
+      "key14": "IFEJLMHZNQJGQU",
+      "n_peaks": 59,
+      "truth_share": 0.5470648815653965,
+      "decoy_share": 0.11472708547888774
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000643",
+      "key14": "YTCZZXIRLARSET",
+      "n_peaks": 49,
+      "truth_share": 0.6633069354451644,
+      "decoy_share": 0.0
+    },
+    {
+      "accession": "MSBNK-mFam-MC21_000606",
+      "key14": "OFUMQWOJBVNKLR",
+      "n_peaks": 19,
+      "truth_share": 0.7032808398950131,
+      "decoy_share": 0.04199475065616798
+    }
+  ]
+}

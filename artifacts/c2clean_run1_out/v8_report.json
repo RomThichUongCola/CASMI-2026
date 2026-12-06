@@ -1,0 +1,17 @@
+{
+  "mass": {
+    "status": "on",
+    "molecules": 400,
+    "candidates": 688,
+    "penalised": 447,
+    "beyond_5ppm": 420,
+    "lists_touched": 394
+  },
+  "mass_lead": {
+    "status": "ran",
+    "leader_moves": 0
+  },
+  "rr": {
+    "status": "off in this preset"
+  }
+}

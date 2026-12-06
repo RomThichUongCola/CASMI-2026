@@ -1,0 +1,31 @@
+{
+  "n_molecules": 200,
+  "coverage": 1.0,
+  "base_top1": 0.865,
+  "base_mrr_at_25": 0.9161041666666666,
+  "top1": 0.865,
+  "mrr_at_25": 0.9161041666666666,
+  "rank_distribution": {
+    "1.0": 173,
+    "2.0": 16,
+    "3.0": 2,
+    "4.0": 4,
+    "5.0": 1,
+    "6.0": 1,
+    "8.0": 1,
+    "16.0": 1
+  },
+  "fragment_weight": 0.0,
+  "fragment_top": 10,
+  "aggregate": "mean",
+  "fragment_used_molecules": 0,
+  "rank1_errors": 27,
+  "same_formula_errors": 26,
+  "different_formula_errors": 1,
+  "same_formula_fraction_of_errors": 0.9629629629629629,
+  "close_isomer_errors_tanimoto_ge_0_7": 5,
+  "close_isomer_fraction_of_errors": 0.18518518518518517,
+  "not_covered_errors": 0,
+  "unknown_errors": 0,
+  "elapsed_seconds": 98.3
+}

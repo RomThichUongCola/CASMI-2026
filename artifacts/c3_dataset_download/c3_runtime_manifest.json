@@ -1,0 +1,148 @@
+{
+  "name": "casmi26-c3-runtime-expanded-v1",
+  "version": 1,
+  "purpose": "hidden-test-generic Class-3 DreaMS parent retrieval and expanded MMPA editing",
+  "created_utc": "2026-11-12",
+  "config": {
+    "device": "cpu",
+    "gallery_instrument": "all",
+    "parents": 8,
+    "max_steps": 2,
+    "max_per_parent": 60,
+    "fragment_max_per_parent": 100,
+    "ppm": 10.0,
+    "parent_pool": 256,
+    "spectral_weight": 0.25,
+    "spectral_max_spectra": 8,
+    "base_weight": 0.5,
+    "rank_constant": 2.0,
+    "preserve_top": 1,
+    "library_tau": 0.9
+  },
+  "data": {
+    "gallery_rows": 498562,
+    "gallery_keys": 270028,
+    "embedding_shape": [
+      498562,
+      1024
+    ],
+    "embedding_dtype": "float16"
+  },
+  "files": [
+    {
+      "path": "assets/DreaMS_embedding_model_torchscript.pt",
+      "bytes": 468475544,
+      "sha256": "df69866990b194b27d5497e440f87f6ceca568ee512e7c22cb1f278721376f0c"
+    },
+    {
+      "path": "assets/dreams_adapter_120k_v1.pt",
+      "bytes": 6349298,
+      "sha256": "19efac84e4d67655a2a9a4d0a5d36a581a9962484d8c914a61a9c79edd6fd19d"
+    },
+    {
+      "path": "assets/fragment_vocabulary_top200.json",
+      "bytes": 124221,
+      "sha256": "784c6833a2007b179cb874db2b0caf1de0d03577a1edf8f9c421f0bbe3316c5c"
+    },
+    {
+      "path": "assets/gallery.parquet",
+      "bytes": 121651902,
+      "sha256": "5ad652d2c77244ebfd437cd315fa0bded2c5ec9ccc07d35a6ea4249b134a00b0"
+    },
+    {
+      "path": "assets/gallery_adapted.npy",
+      "bytes": 1021055104,
+      "sha256": "b749238738f2394ec371b1fdad24700709fe94b2906801c9158d4fc8f05b9950"
+    },
+    {
+      "path": "package/c3_runtime_expanded.py",
+      "bytes": 14402,
+      "sha256": "4e6bf6eff80055e945088248f9e6adcf78f818c51efb78ee1f56bfdca8f598cd"
+    },
+    {
+      "path": "package/scripts/build_c3_test_query_table.py",
+      "bytes": 11049,
+      "sha256": "a675500b2693da6381a8d3629371504ea688ad0ff5be3c21aa6d57b3b11c36f3"
+    },
+    {
+      "path": "package/scripts/diagnose_dreams_retrieval.py",
+      "bytes": 7153,
+      "sha256": "5399728d18fbc967d4afb252516e1484148a2cadcb3af11bc7ed28f75143840a"
+    },
+    {
+      "path": "package/scripts/dreams_embed.py",
+      "bytes": 7541,
+      "sha256": "ac8b011a4ac4cde2a3e7761bd4267fd5adbbf64966d32bf73bad3ef2178eb38a"
+    },
+    {
+      "path": "package/scripts/eval_gen_candidate_coverage.py",
+      "bytes": 12644,
+      "sha256": "384e961a236a39b4fb664c42df71c220abf52a2e563aed880a572e5d84f17bcc"
+    },
+    {
+      "path": "package/scripts/eval_timstof_analog_editing.py",
+      "bytes": 40703,
+      "sha256": "1e32b7e3f873cb5ddde8aab6a39a85082f51fef155cbf46b206d18d67c2cd8d2"
+    },
+    {
+      "path": "package/scripts/prepare_gen_train.py",
+      "bytes": 14910,
+      "sha256": "6ac733a846347f28e3d10677a14a3ef6caf42cc66eac0ac0e5aea0b1b62d4b53"
+    },
+    {
+      "path": "package/scripts/train_dreams_adapter.py",
+      "bytes": 31057,
+      "sha256": "003dfe65c7159315a4297ca9952e43b76ff9ae0c48f772dc5b0e0f1334ea0f06"
+    },
+    {
+      "path": "package/scripts/train_fp_predictor.py",
+      "bytes": 12959,
+      "sha256": "4a996eadf70207602439a32026df64b778bfb3dc3384fd130ccfaed524df5aaf"
+    },
+    {
+      "path": "package/scripts/train_gen_bf16.py",
+      "bytes": 29755,
+      "sha256": "6ce00725c5593a4cdd5ccaa5a60aa9a2db08d1373dad485fd59de51de5e8e8e6"
+    },
+    {
+      "path": "package/src/__init__.py",
+      "bytes": 67,
+      "sha256": "ff29ab9f91e36c88aff2bc4bf0166b0d19910a821dd892f099e392bff23dcbca"
+    },
+    {
+      "path": "package/src/casmi/__init__.py",
+      "bytes": 74,
+      "sha256": "e25cfe2753e085330915edd5c0dd44919f64688f1acac0004cf08a32cdd1a5df"
+    },
+    {
+      "path": "package/src/casmi/analog.py",
+      "bytes": 9656,
+      "sha256": "0094b5bfa430c096743284e810a664350135aa09ae557b3396814c0e470eec1f"
+    },
+    {
+      "path": "package/src/casmi/analog_edit.py",
+      "bytes": 11141,
+      "sha256": "7a80c366003d2948f73824223926f733d4fa61fea255ed0d10d28458061c2063"
+    },
+    {
+      "path": "package/src/casmi/c3_runtime_overlay.py",
+      "bytes": 8417,
+      "sha256": "c3c1c0e9b621eef68bea360287a220637d8ff2a11d24ab82ba6bd3523bb1fd33"
+    },
+    {
+      "path": "package/src/casmi/chem.py",
+      "bytes": 6078,
+      "sha256": "dd25132b9c9390acfbea4c3ab76e3b3684d65bf15cc58272e8729b9d11bab857"
+    },
+    {
+      "path": "package/src/casmi/fragment_edit.py",
+      "bytes": 10464,
+      "sha256": "9563aea47fe5d8638bc4dfe8734aa1273ace5ba89f929461319373dba1b580a7"
+    }
+  ],
+  "provenance": {
+    "nist_or_nist_derived": false,
+    "visible_test_key_lookup": false,
+    "truth_mass_or_key": false
+  }
+}

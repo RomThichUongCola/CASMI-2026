@@ -1,0 +1,154 @@
+dựng đặc trưng cho mẫu 150,000 dòng train ...
+  row group 1/21: lấy 7,143 dòng
+  row group 2/21: lấy 7,143 dòng
+  row group 3/21: lấy 7,143 dòng
+  row group 4/21: lấy 7,143 dòng
+  row group 5/21: lấy 7,143 dòng
+  row group 6/21: lấy 7,143 dòng
+  row group 7/21: lấy 7,143 dòng
+  row group 8/21: lấy 7,143 dòng
+  row group 9/21: lấy 7,143 dòng
+  row group 10/21: lấy 7,143 dòng
+  row group 11/21: lấy 7,143 dòng
+  row group 12/21: lấy 7,143 dòng
+  row group 13/21: lấy 7,143 dòng
+  row group 14/21: lấy 7,143 dòng
+  row group 15/21: lấy 7,143 dòng
+  row group 16/21: lấy 7,143 dòng
+  row group 17/21: lấy 7,143 dòng
+  row group 18/21: lấy 7,143 dòng
+  row group 19/21: lấy 7,143 dòng
+  row group 20/21: lấy 7,143 dòng
+  row group 21/21: lấy 1,184 dòng
+train mẫu: 144,044 dòng, test: 1,213 dòng
+
+=== AV-3 timsTOF vs máy khác (bỏ instrument_type) ===
+  dấu vân tay nguồn dữ liệu khác ngoài chính nhãn máy đo
+  n_pos=64,042  n_neg=80,002  AUC = 1.0000
+  AUC cao nhất khi hoán vị từng đặc trưng (mức sụt):
+    ingest_lib                       +0.4931
+    precursor_mz                     +0.0000
+    n_peaks                          +0.0000
+    mz_min                           +0.0000
+    mz_max                           +0.0000
+    mz_mean                          +0.0000
+    mz_std                           +0.0000
+    mz_span                          +0.0000
+
+=== AV-1 test vs train ngẫu nhiên (đủ đặc trưng) ===
+  AUC ~ 0,5 nghĩa là placeholder là mẫu ngẫu nhiên đều của train
+  n_pos=1,213  n_neg=144,044  AUC = 0.8713
+  AUC cao nhất khi hoán vị từng đặc trưng (mức sụt):
+    instrument_type                  +0.3047
+    precursor_mz                     +0.0881
+    log_base_peak_intensity          +0.0131
+    mz_min                           +0.0128
+    mz_std                           +0.0088
+    mz_median                        +0.0079
+    mz_span                          +0.0075
+    precursor_minus_base_peak        +0.0070
+
+=== AV-1b test vs train ngẫu nhiên (bỏ instrument_type) ===
+  phần tách được còn lại khi đã bỏ nhãn máy đo
+  n_pos=1,213  n_neg=144,044  AUC = 0.8709
+  AUC cao nhất khi hoán vị từng đặc trưng (mức sụt):
+    log_base_peak_intensity          +0.1699
+    precursor_mz                     +0.0996
+    ce_max                           +0.0222
+    mz_min                           +0.0106
+    precursor_minus_base_peak        +0.0082
+    mz_base                          +0.0071
+    collision_energy_orig_units      +0.0066
+    mz_median                        +0.0060
+
+=== AV-2 test vs train timsTOF (mọi dải khối lượng) ===
+  cùng máy đo; phần tách được là tiêu chí chọn của ban tổ chức
+  n_pos=1,213  n_neg=60,000  AUC = 0.6964
+  AUC cao nhất khi hoán vị từng đặc trưng (mức sụt):
+    precursor_mz                     +0.1767
+    mz_min                           +0.0177
+    mz_mean                          +0.0166
+    mz_base                          +0.0147
+    log_base_peak_intensity          +0.0102
+    mz_median                        +0.0098
+    n_peaks                          +0.0080
+    adduct                           +0.0076
+
+=== AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ ===
+  cùng máy đo, cùng cửa sổ, và mỗi phân tử chỉ góp tối đa 9 phổ như đề bài
+  n_pos=1,213  n_neg=6,768  AUC = 0.6051
+  AUC cao nhất khi hoán vị từng đặc trưng (mức sụt):
+    precursor_mz                     +0.0421
+    mz_base                          +0.0214
+    precursor_minus_base_peak        +0.0176
+    log_base_peak_intensity          +0.0131
+    mz_min                           +0.0128
+    mz_median                        +0.0126
+    mz_mean                          +0.0086
+    adduct                           +0.0076
+
+=== AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder ===
+  khớp cả máy đo lẫn cửa sổ; AUC ~ 0,5 nghĩa là đã giải thích hết quy tắc chọn
+  n_pos=1,213  n_neg=45,553  AUC = 0.5860
+  AUC cao nhất khi hoán vị từng đặc trưng (mức sụt):
+    precursor_mz                     +0.0522
+    log_base_peak_intensity          +0.0241
+    mz_min                           +0.0211
+    n_peaks                          +0.0206
+    mz_gap_mean                      +0.0178
+    adduct                           +0.0117
+    mz_median                        +0.0110
+    n_peaks_above_1pct               +0.0083
+
+=== AV-4 miền truy vấn ===
+  cửa sổ precursor_mz của placeholder: [245.09, 460.16]
+  nền so sánh (train timsTOF trong cửa sổ): 45,553 dòng
+  tỉ lệ train nằm trong cửa sổ này: 31.62% (trên mẫu 144,044)
+  đặc trưng                    trung vị test  trung vị nền      KS
+  precursor_mz                      329.1978      333.0857   0.070
+  log_base_peak_intensity            13.0694       12.7607   0.055
+  n_peaks                           230.0000      212.0000   0.040
+  mz_max                            318.8281      323.1021   0.054
+  mz_span                           267.1781      270.0734   0.043
+  mz_median                         145.5753      149.0656   0.062
+  mz_base                           148.0404      151.0584   0.040
+  mz_mean                           155.6244      159.4610   0.053
+  mz_std                             63.1017       64.5055   0.046
+  mz_gap_mean                         1.1389        1.2135   0.054
+  int_sum                             2.7488        2.7251   0.029
+  int_top5_frac                       0.7761        0.7763   0.018
+  n_peaks_above_1pct                 18.0000       18.0000   0.021
+  n_peaks_above_10pct                 5.0000        5.0000   0.010
+  precursor_minus_base_peak         174.1005      173.0839   0.031
+  ce_n                                1.0000        1.0000   0.020
+
+  adduct:
+    [M+C2H4O2-H]-      test  0.000   nền  0.000   lệch -0.000
+    [M+CH2O2-H]-       test  0.026   nền  0.030   lệch -0.005
+    [M+Cl]-            test  0.002   nền  0.002   lệch -0.001
+    [M+H]+             test  0.791   nền  0.713   lệch +0.077
+    [M+K]+             test  0.002   nền  0.001   lệch +0.000
+    [M+NH4]+           test  0.003   nền  0.006   lệch -0.003
+    [M+Na]+            test  0.018   nền  0.021   lệch -0.003
+    [M-2H2O+H]+        test  0.000   nền  0.000   lệch -0.000
+    [M-H2O+H]+         test  0.000   nền  0.000   lệch -0.000
+    [M-H]-             test  0.159   nền  0.225   lệch -0.066
+
+  ionization_mode:
+    negative           test  0.186   nền  0.258   lệch -0.072
+    positive           test  0.814   nền  0.742   lệch +0.072
+
+  collision_energy_orig_units:
+    eV                 test  1.000   nền  1.000   lệch +0.000
+
+  phổ placeholder nằm trong cửa sổ m/z [100, 1200]: 100.00%
+  phổ placeholder có >= 3 đỉnh: 100.00%
+  (không kiểm được |ppm| <= 20 vì test thiếu precursor_error_ppm và công thức)
+
+  phân tử timsTOF trong cửa sổ, đếm trên toàn bộ train: 179,502
+    bể phân tử để rút 400 truy vấn: 179,502 (400 chiếm 0.223%)
+    phổ mỗi phân tử: trung vị 6, p90 11, max 46, >9 phổ: 16.1%
+
+  đã ghi artifacts/adversarial_query_profile.csv
+
+đã ghi artifacts/adversarial_summary.csv và adversarial_importance.csv

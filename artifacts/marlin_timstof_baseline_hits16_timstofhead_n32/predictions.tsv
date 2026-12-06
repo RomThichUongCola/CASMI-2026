@@ -1,0 +1,2 @@
+spectrum_id	rank	smiles	formula	mass_err_ppm	tanimoto_to_predicted_fp
+AIGZCYYBBLPZQG	1	Cc1cc(N2CC3CN(c4cc(C)oc(=O)n4)CC(C2)O3)nc(C)n1	C17H21N5O3	0.82	0.3051

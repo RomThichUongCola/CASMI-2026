@@ -1,0 +1,13 @@
+[project]
+name = "casmi-2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=3.0.6",
+    "pyarrow>=26.0.0",
+    "rdkit>=2026.9.1",
+    "scipy>=1.18.1",
+    "selenium>=4.54.0",
+]

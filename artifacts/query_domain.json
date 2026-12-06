@@ -1,0 +1,23 @@
+{
+  "neutral_mass_window": [
+    246.0,
+    439.5
+  ],
+  "instrument": "timsTOF",
+  "n_molecules": 400,
+  "n_spectra_in_domain": 1818,
+  "n_spectra_kept": 1213,
+  "coverage_mean": 0.7280772283272284,
+  "coverage_median": 0.8,
+  "coverage_p25": 0.5,
+  "coverage_p75": 1.0,
+  "frac_molecules_keep_all": 0.4575,
+  "spectra_cap": 9,
+  "ks_kept_vs_dropped_in_domain": 0.09755881531344324,
+  "kept_n_peaks_p25": 101.0,
+  "kept_n_peaks_p50": 230.0,
+  "kept_n_peaks_p75": 443.0,
+  "domain_pool_n_peaks_p50": 213.5,
+  "kept_frac_over_200_peaks": 0.5531739488870568,
+  "domain_pool_frac_over_200_peaks": 0.5236523652365237
+}

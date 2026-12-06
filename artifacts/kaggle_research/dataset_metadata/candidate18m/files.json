@@ -1,0 +1,52 @@
+[
+  {
+    "name": "README.md",
+    "size": 454,
+    "creationDate": "2026-10-30T08:54:20.775000"
+  },
+  {
+    "name": "coconut/coconut_pure_shard_01.parquet",
+    "size": 19508538,
+    "creationDate": "2026-10-30T08:54:21.615000"
+  },
+  {
+    "name": "pubchem/pubchem_pure_shard_01.parquet",
+    "size": 86718246,
+    "creationDate": "2026-10-30T08:54:31.245000"
+  },
+  {
+    "name": "pubchem/pubchem_pure_shard_02.parquet",
+    "size": 86238712,
+    "creationDate": "2026-10-30T08:54:30.801000"
+  },
+  {
+    "name": "pubchem/pubchem_pure_shard_03.parquet",
+    "size": 95510148,
+    "creationDate": "2026-10-30T08:54:31.866000"
+  },
+  {
+    "name": "pubchem/pubchem_pure_shard_04.parquet",
+    "size": 82159845,
+    "creationDate": "2026-10-30T08:54:33.538000"
+  },
+  {
+    "name": "pubchem/pubchem_pure_shard_05.parquet",
+    "size": 80604198,
+    "creationDate": "2026-10-30T08:54:33.124000"
+  },
+  {
+    "name": "pubchem/pubchem_pure_shard_06.parquet",
+    "size": 85416717,
+    "creationDate": "2026-10-30T08:54:34.079000"
+  },
+  {
+    "name": "pubchem/pubchem_pure_shard_07.parquet",
+    "size": 81335906,
+    "creationDate": "2026-10-30T08:54:32.570000"
+  },
+  {
+    "name": "pubchem/pubchem_pure_shard_08.parquet",
+    "size": 2602452,
+    "creationDate": "2026-10-30T08:54:30.058000"
+  }
+]

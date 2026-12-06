@@ -1,0 +1,52 @@
+1,330 phổ truy vấn | lớp 1: 415 phổ (31.2%) | lớp 2: 457 phổ (34.4%) | lớp 3: 458 phổ (34.4%)
+tham chiếu 267,795 cấu trúc | CSDL 268,059 | giấu 132
+hàng xóm khả dụng: 821,804/823,134
+  25/400 phân tử  (182s)
+  50/400 phân tử  (268s)
+  75/400 phân tử  (359s)
+  100/400 phân tử  (444s)
+  125/400 phân tử  (523s)
+  150/400 phân tử  (616s)
+  175/400 phân tử  (671s)
+  200/400 phân tử  (721s)
+  225/400 phân tử  (830s)
+  250/400 phân tử  (932s)
+  275/400 phân tử  (1044s)
+  300/400 phân tử  (1179s)
+  325/400 phân tử  (1265s)
+  350/400 phân tử  (1299s)
+  375/400 phân tử  (1373s)
+  400/400 phân tử  (1416s)
+-> artifacts/channel_scores_seed0.pkl  (1416s)
+
+TỰ KIỂM hình dạng truy vấn (so với placeholder):
+  số đỉnh TRÊN TỪNG PHỔ: trung vị 210 (placeholder 230, nền timsTOF 140)
+  phổ/phân tử: trung vị 3 (placeholder 3), max 9 (placeholder 9)
+  tỉ lệ phổ vượt trần 200 đỉnh: 51.4% (placeholder 55,3%)
+  lớp: 1=136 2=132 3=132
+1,263 phổ truy vấn | lớp 1: 370 phổ (29.3%) | lớp 2: 439 phổ (34.8%) | lớp 3: 454 phổ (35.9%)
+tham chiếu 267,795 cấu trúc | CSDL 268,059 | giấu 132
+hàng xóm khả dụng: 821,871/823,134
+  25/400 phân tử  (193s)
+  50/400 phân tử  (341s)
+  75/400 phân tử  (432s)
+  100/400 phân tử  (549s)
+  125/400 phân tử  (657s)
+  150/400 phân tử  (752s)
+  175/400 phân tử  (846s)
+  200/400 phân tử  (903s)
+  225/400 phân tử  (997s)
+  250/400 phân tử  (1084s)
+  275/400 phân tử  (1175s)
+  300/400 phân tử  (1297s)
+  325/400 phân tử  (1419s)
+  350/400 phân tử  (1519s)
+  375/400 phân tử  (1619s)
+  400/400 phân tử  (1714s)
+-> artifacts/channel_scores_seed1.pkl  (1715s)
+
+TỰ KIỂM hình dạng truy vấn (so với placeholder):
+  số đỉnh TRÊN TỪNG PHỔ: trung vị 221 (placeholder 230, nền timsTOF 140)
+  phổ/phân tử: trung vị 3 (placeholder 3), max 9 (placeholder 9)
+  tỉ lệ phổ vượt trần 200 đỉnh: 53.8% (placeholder 55,3%)
+  lớp: 1=136 2=132 3=132

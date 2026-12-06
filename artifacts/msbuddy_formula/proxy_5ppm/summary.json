@@ -1,0 +1,22 @@
+{
+  "queries": 31,
+  "formula_coverage": 0.6129032258064516,
+  "top1": 0.6129032258064516,
+  "top3": 0.6129032258064516,
+  "top5": 0.6129032258064516,
+  "top10": 0.6129032258064516,
+  "top25": 0.6129032258064516,
+  "mrr@25": 0.6129032258064516,
+  "median_truth_rank": 1.0,
+  "median_candidates": 11.0,
+  "max_candidates": 58,
+  "rank_counts": {
+    "1": 19
+  },
+  "dataset": "proxy",
+  "queries_path": "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/artifacts/class3_proxy.parquet",
+  "candidate_ppm": 5.0,
+  "ms2_ppm": 10.0,
+  "instrument": null,
+  "uses_neutral_mass": false
+}

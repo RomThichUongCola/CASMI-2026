@@ -1,0 +1,41 @@
+{
+  "source": "dreams_base_adapter_rrf",
+  "fusion": {
+    "kind": "rrf",
+    "base_weight": 0.5,
+    "rank_constant": 2.0
+  },
+  "max_candidates": 25,
+  "molecules": 192,
+  "rows": 2031,
+  "candidate_count": {
+    "min": 0,
+    "median": 7.0,
+    "max": 25,
+    "empty": 34
+  },
+  "checks": {
+    "unique_molecule_candidate": true,
+    "ranks_within_contract": true,
+    "same_query_keys": true,
+    "mixed_union_absent": true
+  },
+  "files": {
+    "base_report": {
+      "path": "artifacts/timstof_fragment_editing_seed1_spectral025_pool256.json",
+      "sha256": "a930b556c9c6abd8b03c06ce09aae8121dbb641faa0ea160448dc9bdee6595fa"
+    },
+    "adapted_report": {
+      "path": "artifacts/timstof_fragment_editing_adapter_seed1.json",
+      "sha256": "69e7953e31b985ea56209c8535880c28efcee2fb1b3a8cd13574051e4a8a02a6"
+    },
+    "channel": {
+      "path": "artifacts/c3_dreams_channel_seed1/channel.parquet",
+      "sha256": "b454e18584cfa1f302473c5586800901848e34cb8b06f4a6d399b16356f946e5"
+    },
+    "adapter_checkpoint": {
+      "path": "artifacts/dreams_adapter_120k_v1/best.pt",
+      "sha256": "19efac84e4d67655a2a9a4d0a5d36a581a9962484d8c914a61a9c79edd6fd19d"
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "keys14": 3717,
+  "full_inchikeys": 3720,
+  "smiles": 3720,
+  "formulas": 1846,
+  "rows": 14341,
+  "rows_ge5_peaks": 14002,
+  "rows_ge10_peaks": 11793,
+  "rows_ge20_peaks": 7064,
+  "precursor_mz": {
+    "0.0": 206.165648,
+    "0.25": 296.186472,
+    "0.5": 319.166557,
+    "0.75": 338.187352,
+    "1.0": 901.270083
+  },
+  "num_peaks": {
+    "0.0": 1.0,
+    "0.25": 11.0,
+    "0.5": 19.0,
+    "0.75": 32.0,
+    "1.0": 580.0
+  },
+  "within_200_500_da_precursor": 13947,
+  "pubchem_cid_present_rows": 3561,
+  "pubchem_cid_missing_rows": 10780,
+  "multi_component_rows": 0,
+  "adducts_top10": {
+    "[M-H2O+H]+": 2821,
+    "[M+H]+": 1380,
+    "[M-NH3+H]+": 1115,
+    "[M-H4O2+H]+": 923,
+    "[M+NH4]+": 875,
+    "[M-CH3OH+H]+": 700,
+    "[M-H2+H]+": 665,
+    "[M+H2+H]+": 633,
+    "[M-H2O-H]-": 569,
+    "[M+O+H]+": 544
+  },
+  "formula_seen_in_train": 14154,
+  "formula_unseen_in_train": 187,
+  "overlap_main_candidate_pool": 0,
+  "overlap_coconut": 0,
+  "overlap_class3_proxy": 0,
+  "overlap_train_keys": 0
+}

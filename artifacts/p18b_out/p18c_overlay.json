@@ -1,0 +1,12 @@
+{
+ "status": "started",
+ "rows": 400,
+ "with_mass": 398,
+ "shards": 71,
+ "cand_pool": 737073,
+ "scored_existing": 398,
+ "scored_new": 398,
+ "replaced": 398,
+ "budget_hit": 0,
+ "seconds": 357.5
+}

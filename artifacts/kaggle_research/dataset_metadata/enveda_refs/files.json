@@ -1,0 +1,22 @@
+[
+  {
+    "name": "README.md",
+    "size": 1413,
+    "creationDate": "2026-10-17T04:18:19.292000"
+  },
+  {
+    "name": "content_manifest.json",
+    "size": 1381,
+    "creationDate": "2026-10-17T04:18:19.177000"
+  },
+  {
+    "name": "enveda180_hplus_hminus_references.parquet",
+    "size": 218514313,
+    "creationDate": "2026-10-17T04:18:25.371000"
+  },
+  {
+    "name": "enveda180_only_candidate_aliases.parquet",
+    "size": 116885,
+    "creationDate": "2026-10-17T04:18:21.880000"
+  }
+]

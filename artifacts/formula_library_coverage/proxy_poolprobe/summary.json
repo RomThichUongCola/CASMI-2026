@@ -1,0 +1,93 @@
+{
+  "per_query": "artifacts/msbuddy_formula/proxy_5ppm_halogen/per_query.csv",
+  "libraries": [
+    "/var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/artifacts/poolprobe/pool_meta.parquet"
+  ],
+  "summaries": {
+    "1": {
+      "top_k": 1,
+      "ppm": 10.0,
+      "queries": 31,
+      "shards": 1,
+      "scanned_rows": 710701,
+      "selected_rows": 1512,
+      "formula_groups": 87,
+      "candidate_structure_coverage": 0.7741935483870968,
+      "truth_formula_coverage": 0.6451612903225806,
+      "truth_structure_coverage": 0.0,
+      "median_candidate_structures": 6.0,
+      "p90_candidate_structures": 68.0,
+      "max_candidate_structures": 295,
+      "queries_with_more_than_25_candidates": 9,
+      "median_formula_groups_present": 1.0
+    },
+    "3": {
+      "top_k": 3,
+      "ppm": 10.0,
+      "queries": 31,
+      "shards": 1,
+      "scanned_rows": 710701,
+      "selected_rows": 1512,
+      "formula_groups": 87,
+      "candidate_structure_coverage": 0.9032258064516129,
+      "truth_formula_coverage": 0.7096774193548387,
+      "truth_structure_coverage": 0.0,
+      "median_candidate_structures": 12.0,
+      "p90_candidate_structures": 113.0,
+      "max_candidate_structures": 311,
+      "queries_with_more_than_25_candidates": 11,
+      "median_formula_groups_present": 1.0
+    },
+    "5": {
+      "top_k": 5,
+      "ppm": 10.0,
+      "queries": 31,
+      "shards": 1,
+      "scanned_rows": 710701,
+      "selected_rows": 1512,
+      "formula_groups": 87,
+      "candidate_structure_coverage": 0.967741935483871,
+      "truth_formula_coverage": 0.7096774193548387,
+      "truth_structure_coverage": 0.0,
+      "median_candidate_structures": 13.0,
+      "p90_candidate_structures": 113.0,
+      "max_candidate_structures": 311,
+      "queries_with_more_than_25_candidates": 12,
+      "median_formula_groups_present": 2.0
+    },
+    "10": {
+      "top_k": 10,
+      "ppm": 10.0,
+      "queries": 31,
+      "shards": 1,
+      "scanned_rows": 710701,
+      "selected_rows": 1512,
+      "formula_groups": 87,
+      "candidate_structure_coverage": 0.967741935483871,
+      "truth_formula_coverage": 0.7096774193548387,
+      "truth_structure_coverage": 0.0,
+      "median_candidate_structures": 14.0,
+      "p90_candidate_structures": 113.0,
+      "max_candidate_structures": 311,
+      "queries_with_more_than_25_candidates": 12,
+      "median_formula_groups_present": 2.0
+    },
+    "25": {
+      "top_k": 25,
+      "ppm": 10.0,
+      "queries": 31,
+      "shards": 1,
+      "scanned_rows": 710701,
+      "selected_rows": 1512,
+      "formula_groups": 87,
+      "candidate_structure_coverage": 0.967741935483871,
+      "truth_formula_coverage": 0.7096774193548387,
+      "truth_structure_coverage": 0.0,
+      "median_candidate_structures": 14.0,
+      "p90_candidate_structures": 113.0,
+      "max_candidate_structures": 311,
+      "queries_with_more_than_25_candidates": 13,
+      "median_formula_groups_present": 3.0
+    }
+  }
+}

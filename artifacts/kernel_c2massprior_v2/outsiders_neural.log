@@ -1,0 +1,10 @@
+[20:29:39] Tautomer enumeration stopped at 381 tautomers: max transforms reached
+[20:29:39] Tautomer enumeration stopped at 387 tautomers: max transforms reached
+[20:29:40] Can't kekulize mol.  Unkekulized atoms: 14 17 18 19
+[20:29:40] Can't kekulize mol.  Unkekulized atoms: 14 17 18 19
+[20:29:40] Can't kekulize mol.  Unkekulized atoms: 14 17 18 19
+[20:29:40] Can't kekulize mol.  Unkekulized atoms: 14 17 19 20
+[20:29:40] Can't kekulize mol.  Unkekulized atoms: 14 17 19 20
+[20:29:40] Can't kekulize mol.  Unkekulized atoms: 14 17 19 20
+NEURAL input failures kept at baseline: 0
+NEURAL FEATURES (240, 14) final_model.pt

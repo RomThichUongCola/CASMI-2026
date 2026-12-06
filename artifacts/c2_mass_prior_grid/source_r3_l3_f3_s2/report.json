@@ -1,0 +1,31 @@
+{
+  "config": {
+    "center_ppm": -1.5,
+    "free_ppm": 3.0,
+    "leader_off_ppm": 3.0,
+    "library_tau": 0.9,
+    "search_ranks": 3,
+    "min_sources": 2
+  },
+  "baseline": {
+    "queries": 248,
+    "covered": 180,
+    "coverage": 0.7258064516129032,
+    "top1": 0.34274193548387094,
+    "mrr@25": 0.4509199593498429
+  },
+  "variant": {
+    "queries": 248,
+    "covered": 180,
+    "coverage": 0.7258064516129032,
+    "top1": 0.3709677419354839,
+    "mrr@25": 0.4683930776294128
+  },
+  "paired": {
+    "delta": 0.017473118279569894,
+    "lo": 0.005376344086021506,
+    "hi": 0.031586021505376344,
+    "p_better": 0.99925
+  },
+  "leader_moves": 36
+}

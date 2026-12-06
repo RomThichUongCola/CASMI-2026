@@ -1,0 +1,19 @@
+{
+  "base_report": "artifacts/c3_test_dreams_full/raw_reports/base.json",
+  "base_report_sha256": "7d89f644e917e7a228b0680038c4fa0ca8d283664097d2bdbab943f74633c8ca",
+  "formula_partition": "artifacts/c3_test_formula_partition/formula_partition.parquet",
+  "formula_partition_sha256": "60327efeeb6c07b47f41687a53b7366e59f43096af9bf06453d25427fc6f9b05",
+  "top_k": 5,
+  "rows": 400,
+  "status_counts": {
+    "unchanged": 265,
+    "changed": 135
+  },
+  "matched_candidates": 8565,
+  "molecules_with_matches": 392,
+  "candidate_multiset_unchanged": true,
+  "contract": {
+    "rows_preserved": true,
+    "lists_1_to_25": true
+  }
+}

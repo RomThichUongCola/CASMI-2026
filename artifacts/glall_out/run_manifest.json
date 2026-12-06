@@ -1,0 +1,23 @@
+{
+ "secs": 6237,
+ "merge": {
+  "untouched": 3,
+  "gentle": 162,
+  "aggressive": 83,
+  "no_pc": 0,
+  "promoted": 206
+ },
+ "n_errors": 0,
+ "ice_health": "ICE NOT RUN",
+ "gl_health": "GL NOT RUN",
+ "ice_n_scored": 209,
+ "gl_n_scored": 209,
+ "families": [
+  "derivation",
+  "frag2",
+  "analog_struct",
+  "model_views",
+  "fragnet"
+ ],
+ "gpu": "Tesla T4"
+}

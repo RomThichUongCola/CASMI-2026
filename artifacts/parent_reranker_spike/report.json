@@ -1,0 +1,33 @@
+{
+ "training_data": {
+  "train_queries_sampled": 6000,
+  "validation_queries_sampled": 1500,
+  "candidate_parents_per_query": 24,
+  "holdout_excluded": true
+ },
+ "parent_structural_max_tanimoto": {
+  "validation": {
+   "dreams_only": {"median": 0.3622, "mean": 0.4017, "ge_0_5": 465},
+   "dreams_peak_0_25": {"median": 0.4121, "mean": 0.4297, "ge_0_5": 553},
+   "learned_pairwise": {"median": 0.4237, "mean": 0.4401, "ge_0_5": 580}
+  },
+  "seed0_generation_split": {
+   "dreams_only": {"median": 0.3577, "mean": 0.4137, "ge_0_5": 66},
+   "dreams_peak_0_25": {"median": 0.4615, "mean": 0.4776, "ge_0_5": 88},
+   "learned_pairwise": {"median": 0.4561, "mean": 0.4811, "ge_0_5": 90}
+  }
+ },
+ "seed0_generation": {
+  "dreams_peak_0_25": {
+   "generated_exact_rate": 0.140625,
+   "generated_recall25": 0.13541666666666666,
+   "generated_mrr": 0.0762397613960114
+  },
+  "learned_pairwise": {
+   "generated_exact_rate": 0.140625,
+   "generated_recall25": 0.13541666666666666,
+   "generated_mrr": 0.07299332611832611
+  }
+ },
+ "decision": "Reject the learned pairwise reranker. It did not increase Recall@25 and reduced generated MRR@25 on the seed-0 generation split."
+}

@@ -1,0 +1,34 @@
+[chờ] cngnguynhuuz/casmi26-glgate ...
+[xong] cngnguynhuuz/casmi26-glgate has status "KernelWorkerStatus.ERROR"  lúc 10:23:17
+[tải xong] 10:26:16
+baseline_submission.csv
+candidate_audit.csv
+candidate_audit.json
+casmi26-glgate.log
+download.log
+e004_candidate_inputs.json
+e004_verification.json
+eng_lists.json
+experiment_audit.csv
+experiment_audit.json
+gl_work
+holdout_comp
+holdout_groups.json
+ice_site
+ice_work
+pc_lists.json
+run_manifest.json
+submission.csv
+submission_e004_control.csv
+submission_reference.csv
+đáp án: 400 phân tử | nộp: 400 hàng
+
+=== MRR@25 đầu-cuối trên holdout ===
+  tổng            : 0.8078  (400 phân tử)
+  Class 1 (PART)  : 0.9033  top1=0.820  độ phủ=1.000  n=200
+  Class 2 (FULL)  : 0.7122  top1=0.505  độ phủ=1.000  n=200
+  hạng trung vị khi trúng: 1.0
+  SE = 0.0138 | khoảng tin cậy 95%: [0.7812, 0.8345]
+
+-> artifacts/holdout_e2e_casmi26_glgate_.csv
+[kết thúc] 10:26:21

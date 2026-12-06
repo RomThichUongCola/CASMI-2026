@@ -1,0 +1,83 @@
+{
+  "artifact": "artifacts/massbank_class3_holdout2_vocab_p16.json",
+  "per_query": "artifacts/msbuddy_formula/massbank_split_b_5ppm_halogen/per_query.csv",
+  "candidate_field": "generated_top25",
+  "mode": "stable_partition",
+  "summaries": {
+    "baseline": {
+      "queries": 64,
+      "recall25": 0.203125,
+      "top1": 0.0625,
+      "mrr@25": 0.10301339285714287,
+      "median_candidates_before": 1.5,
+      "median_candidates_after": 1.5,
+      "no_candidate_rate": 0.390625,
+      "mode": "unfiltered"
+    },
+    "oracle_formula": {
+      "queries": 64,
+      "recall25": 0.203125,
+      "top1": 0.0625,
+      "mrr@25": 0.10301339285714287,
+      "median_candidates_before": 1.5,
+      "median_candidates_after": 1.5,
+      "no_candidate_rate": 0.390625,
+      "mode": "oracle_formula"
+    },
+    "msbuddy_top1": {
+      "queries": 64,
+      "recall25": 0.203125,
+      "top1": 0.0625,
+      "mrr@25": 0.10093005952380953,
+      "median_candidates_before": 1.5,
+      "median_candidates_after": 1.5,
+      "no_candidate_rate": 0.390625,
+      "mode": "msbuddy_formula",
+      "top_k": 1
+    },
+    "msbuddy_top3": {
+      "queries": 64,
+      "recall25": 0.203125,
+      "top1": 0.0625,
+      "mrr@25": 0.10093005952380953,
+      "median_candidates_before": 1.5,
+      "median_candidates_after": 1.5,
+      "no_candidate_rate": 0.390625,
+      "mode": "msbuddy_formula",
+      "top_k": 3
+    },
+    "msbuddy_top5": {
+      "queries": 64,
+      "recall25": 0.203125,
+      "top1": 0.0625,
+      "mrr@25": 0.10301339285714287,
+      "median_candidates_before": 1.5,
+      "median_candidates_after": 1.5,
+      "no_candidate_rate": 0.390625,
+      "mode": "msbuddy_formula",
+      "top_k": 5
+    },
+    "msbuddy_top10": {
+      "queries": 64,
+      "recall25": 0.203125,
+      "top1": 0.0625,
+      "mrr@25": 0.10301339285714287,
+      "median_candidates_before": 1.5,
+      "median_candidates_after": 1.5,
+      "no_candidate_rate": 0.390625,
+      "mode": "msbuddy_formula",
+      "top_k": 10
+    },
+    "msbuddy_top25": {
+      "queries": 64,
+      "recall25": 0.203125,
+      "top1": 0.0625,
+      "mrr@25": 0.10301339285714287,
+      "median_candidates_before": 1.5,
+      "median_candidates_after": 1.5,
+      "no_candidate_rate": 0.390625,
+      "mode": "msbuddy_formula",
+      "top_k": 25
+    }
+  }
+}

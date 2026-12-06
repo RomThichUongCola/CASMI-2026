@@ -1,0 +1,450 @@
+{
+  "domain": {
+    "queries": 248,
+    "metric": "MRR@25"
+  },
+  "config": {
+    "ppm": 10.0,
+    "library_tau": 0.9,
+    "pool_rows": 504283,
+    "formula_gate": true,
+    "formula_source": "leader",
+    "placement": "tail",
+    "baseline": "tail_safe_glacier_w0.5 + mass_prior_3ppm"
+  },
+  "baseline": {
+    "molecules": 248,
+    "covered": 183,
+    "coverage": 0.7379032258064516,
+    "top1": 0.3870967741935484,
+    "mrr": 0.5023705063648137
+  },
+  "external_truth_in_top25": 6,
+  "formula_diagnostics": {
+    "leader_formula_matches_truth": 187,
+    "queries": 248,
+    "gate_formula_missing": 0
+  },
+  "policies": {
+    "top1_m0": {
+      "molecules": 248,
+      "covered": 184,
+      "coverage": 0.7419354838709677,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5025317966873943,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5025317966873943,
+        "delta": 0.00016129032258064516,
+        "lo": 0.0,
+        "hi": 0.0004838709677419355,
+        "p_better": 0.62625,
+        "better": 1,
+        "worse": 0
+      },
+      "changed_queries": 180,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top3_m0": {
+      "molecules": 248,
+      "covered": 184,
+      "coverage": 0.7419354838709677,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5025317966873943,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5025317966873943,
+        "delta": 0.00016129032258064516,
+        "lo": 0.0,
+        "hi": 0.0004838709677419355,
+        "p_better": 0.62625,
+        "better": 1,
+        "worse": 0
+      },
+      "changed_queries": 180,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top5_m0": {
+      "molecules": 248,
+      "covered": 184,
+      "coverage": 0.7419354838709677,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5025317966873943,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5025317966873943,
+        "delta": 0.00016129032258064516,
+        "lo": 0.0,
+        "hi": 0.0004838709677419355,
+        "p_better": 0.62625,
+        "better": 1,
+        "worse": 0
+      },
+      "changed_queries": 180,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top9_m0": {
+      "molecules": 248,
+      "covered": 184,
+      "coverage": 0.7419354838709677,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5025317966873943,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5025317966873943,
+        "delta": 0.00016129032258064516,
+        "lo": 0.0,
+        "hi": 0.0004838709677419355,
+        "p_better": 0.62625,
+        "better": 1,
+        "worse": 0
+      },
+      "changed_queries": 180,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top1_m0.02": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 146,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top3_m0.02": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 146,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top5_m0.02": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 146,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top9_m0.02": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 146,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top1_m0.05": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 116,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top3_m0.05": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 116,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top5_m0.05": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 116,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top9_m0.05": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 116,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top1_m0.1": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 83,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top3_m0.1": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 83,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top5_m0.1": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 83,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top9_m0.1": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 83,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top1_m0.2": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 69,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top3_m0.2": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 69,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top5_m0.2": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 69,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    },
+    "top9_m0.2": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3870967741935484,
+      "mrr": 0.5023705063648137,
+      "paired": {
+        "baseline_mrr": 0.5023705063648137,
+        "variant_mrr": 0.5023705063648137,
+        "delta": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "p_better": 0.0,
+        "better": 0,
+        "worse": 0
+      },
+      "changed_queries": 69,
+      "inserted_candidates": 0,
+      "library_tau": 0.9,
+      "placement": "tail"
+    }
+  }
+}

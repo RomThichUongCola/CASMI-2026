@@ -1,0 +1,33 @@
+{
+  "rows": 421671,
+  "raw_keys": 60517,
+  "canon_keys": 60377,
+  "raw_structures": 60517,
+  "multi_component_rows": 0,
+  "multi_component_keys": 0,
+  "peaks_ge5": 379024,
+  "peaks_ge10": 320878,
+  "peaks_median": 23.0,
+  "peaks_p90": 119.0,
+  "neutral_precursor_median": 350.136,
+  "raw": {
+    "novel_train": 1258,
+    "overlap_proxy": 0,
+    "overlap_exclude": 50,
+    "overlap_coconut": 17171,
+    "overlap_pubchem": 1883,
+    "overlap_old_massbank": 6822,
+    "overlap_massbank_harmonized": 7792,
+    "proxy_hits": []
+  },
+  "canon": {
+    "novel_train": 1842,
+    "overlap_proxy": 0,
+    "overlap_exclude": 50,
+    "overlap_coconut": 18587,
+    "overlap_pubchem": 1876,
+    "overlap_old_massbank": 6443,
+    "overlap_massbank_harmonized": 7375,
+    "proxy_hits": []
+  }
+}

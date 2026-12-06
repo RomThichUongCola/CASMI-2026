@@ -1,0 +1,210 @@
+{
+  "train": {
+    "rows": 15695,
+    "queries": 248,
+    "features": 43,
+    "positives": 193,
+    "base": {
+      "molecules": 193,
+      "covered": 180,
+      "coverage": 0.9326424870466321,
+      "top1": 0.44041450777202074,
+      "mrr": 0.5794204659003163
+    },
+    "mlp_full": {
+      "molecules": 193,
+      "covered": 191,
+      "coverage": 0.9896373056994818,
+      "top1": 0.5854922279792746,
+      "mrr": 0.7127810157602904
+    },
+    "mlp_tail_safe": {
+      "molecules": 193,
+      "covered": 191,
+      "coverage": 0.9896373056994818,
+      "top1": 0.44041450777202074,
+      "mrr": 0.64110571351504
+    },
+    "best_epochs": [
+      16,
+      19,
+      14,
+      15,
+      20,
+      15,
+      18,
+      15,
+      27,
+      17,
+      31,
+      16,
+      29,
+      16,
+      15
+    ],
+    "folds": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "best_epoch": 16,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "best_epoch": 19,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "best_epoch": 14,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "best_epoch": 15,
+        "valid_queries": 49
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "best_epoch": 20,
+        "valid_queries": 49
+      },
+      {
+        "repeat": 1,
+        "fold": 0,
+        "best_epoch": 15,
+        "valid_queries": 49
+      },
+      {
+        "repeat": 1,
+        "fold": 1,
+        "best_epoch": 18,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 1,
+        "fold": 2,
+        "best_epoch": 15,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 1,
+        "fold": 3,
+        "best_epoch": 27,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 1,
+        "fold": 4,
+        "best_epoch": 17,
+        "valid_queries": 49
+      },
+      {
+        "repeat": 2,
+        "fold": 0,
+        "best_epoch": 31,
+        "valid_queries": 49
+      },
+      {
+        "repeat": 2,
+        "fold": 1,
+        "best_epoch": 16,
+        "valid_queries": 49
+      },
+      {
+        "repeat": 2,
+        "fold": 2,
+        "best_epoch": 29,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 2,
+        "fold": 3,
+        "best_epoch": 16,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 2,
+        "fold": 4,
+        "best_epoch": 15,
+        "valid_queries": 50
+      }
+    ]
+  },
+  "transfer": {
+    "base": {
+      "ALL": {
+        "molecules": 400,
+        "covered": 400,
+        "coverage": 1.0,
+        "top1": 0.6675,
+        "mrr": 0.8052113095238096
+      },
+      "FULL": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.5,
+        "mrr": 0.7016726190476191
+      },
+      "PART": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.835,
+        "mrr": 0.90875
+      }
+    },
+    "mlp_full": {
+      "ALL": {
+        "molecules": 400,
+        "covered": 400,
+        "coverage": 1.0,
+        "top1": 0.64,
+        "mrr": 0.7423045634920635
+      },
+      "FULL": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.47,
+        "mrr": 0.6130615079365079
+      },
+      "PART": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.81,
+        "mrr": 0.871547619047619
+      }
+    },
+    "mlp_tail_safe": {
+      "ALL": {
+        "molecules": 400,
+        "covered": 400,
+        "coverage": 1.0,
+        "top1": 0.6675,
+        "mrr": 0.7560545634920635
+      },
+      "FULL": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.5,
+        "mrr": 0.628061507936508
+      },
+      "PART": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.835,
+        "mrr": 0.884047619047619
+      }
+    },
+    "n_queries": 400
+  }
+}

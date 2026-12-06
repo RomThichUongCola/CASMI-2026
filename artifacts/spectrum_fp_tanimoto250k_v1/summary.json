@@ -1,0 +1,18 @@
+{
+ "run": "spectrum_fp_tanimoto250k_v1",
+ "train_rows": 214387,
+ "validation_rows": 11302,
+ "evaluation_holdout_keys": 14034,
+ "best_epoch": 6,
+ "best_validation_soft_tanimoto": 0.21436004924789465,
+ "final_validation_soft_tanimoto": 0.21208073948072428,
+ "peak_vram_gib": 0.085,
+ "proxy_massbank": {
+  "rows": 31,
+  "soft_tanimoto_median": 0.11263393301647348,
+  "binary_tanimoto_median": 0.1796875,
+  "predicted_positive_fraction_mean": 0.037125126008064516,
+  "target_positive_fraction_mean": 0.02457157258064516
+ },
+ "decision": "model-level positive versus the old DreaMS-only MLP; not yet integrated into a Class-3 submission"
+}

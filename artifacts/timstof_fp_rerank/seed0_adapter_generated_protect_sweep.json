@@ -1,0 +1,9298 @@
+{
+ "candidates": "artifacts/timstof_fragment_editing_adapter_seed0.json",
+ "queries": "artifacts/timstof_fp_rerank/timstof_seed0_aligned.parquet",
+ "candidate_field": "generated_top25",
+ "mode": "predicted",
+ "fp_bits": 2048,
+ "protect_leader": true,
+ "baseline": {
+  "molecules": 192,
+  "covered": 31,
+  "coverage": 0.16145833333333334,
+  "top1": 0.041666666666666664,
+  "mrr": 0.08067349788647342,
+  "per_query": [
+   {
+    "molecule_id": "mb000",
+    "target": "AABJLRPAAQWXLM",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb001",
+    "target": "AABRLRGFSRSXTN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb002",
+    "target": "AACYZNDHSVBBLA",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb003",
+    "target": "AAHKQFVTBYBKGL",
+    "rank": 2,
+    "rr": 0.5
+   },
+   {
+    "molecule_id": "mb004",
+    "target": "AAJLRBLLHFWWCR",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb005",
+    "target": "AAJZDQXKJKUROX",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb006",
+    "target": "AAMNDZRMNJHJTL",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb007",
+    "target": "AANWLHMGGKNKMI",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb008",
+    "target": "AARKPNPGYLAZNA",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb009",
+    "target": "AATBQUUGWKGGFG",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb010",
+    "target": "AAUBFFDOYYPQLZ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb011",
+    "target": "AAWPBDCYYPVZMP",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb012",
+    "target": "AAXFMUCWWBWMPM",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb013",
+    "target": "ABENSIWCBBCHIQ",
+    "rank": 23,
+    "rr": 0.043478260869565216
+   },
+   {
+    "molecule_id": "mb014",
+    "target": "ABFIKWDFDSRLKA",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb015",
+    "target": "ABFIXUINMJTVFA",
+    "rank": 1,
+    "rr": 1.0
+   },
+   {
+    "molecule_id": "mb016",
+    "target": "ABHBPHQGBFVIJA",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb017",
+    "target": "ABHTVVZKOLCZCZ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb018",
+    "target": "ABLXFIQNRYOHNT",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb019",
+    "target": "ABNMVYYBOAAMMX",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb020",
+    "target": "MCZFFNCUELCXNJ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb021",
+    "target": "ABPAPWMPYGMXOU",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb022",
+    "target": "ABRDOPMSCAPBQO",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb023",
+    "target": "ABSFLQMONTZLPG",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb024",
+    "target": "ABSKNXNTCDEMFW",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb025",
+    "target": "ABTMQYDNUREDNN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb026",
+    "target": "ABWALACQRGZWKY",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb027",
+    "target": "ABZVYCWXIOAQAX",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb028",
+    "target": "ACAYWQPEKKBBKD",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb029",
+    "target": "ACBCAWYTGPBZSS",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb030",
+    "target": "ACCCIDXDGHMJQY",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb031",
+    "target": "ACDBJZZPLDQASN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb032",
+    "target": "ACDZXLTWRHTAKH",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb033",
+    "target": "ACEXEJSHVKYKTP",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb034",
+    "target": "ACFWOXWDSOXEEY",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb035",
+    "target": "ACHLWCPWISPMPK",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb036",
+    "target": "ACHUYSGABSEHJM",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb037",
+    "target": "ACJHPNOOLCGJAD",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb038",
+    "target": "ACJNJZMCDNXLML",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb039",
+    "target": "ACJVBPRYZRAOKB",
+    "rank": 4,
+    "rr": 0.25
+   },
+   {
+    "molecule_id": "mb040",
+    "target": "ACLIZOGDQMBTBL",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb041",
+    "target": "ACMGXFMGUPDFDM",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb042",
+    "target": "ACOHWKTYRVSFFO",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb043",
+    "target": "ACQGJBNBPHDYNA",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb044",
+    "target": "ACQSXPPBEWXQJM",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb045",
+    "target": "ACQZSUBSDRZHHT",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb046",
+    "target": "ACSLJGDJSYUDRK",
+    "rank": 1,
+    "rr": 1.0
+   },
+   {
+    "molecule_id": "mb047",
+    "target": "ACTRFVUNJMEWRU",
+    "rank": 3,
+    "rr": 0.3333333333333333
+   },
+   {
+    "molecule_id": "mb048",
+    "target": "ACWCJSDVHUWSML",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb049",
+    "target": "ACXIJQDUMOCVHF",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb050",
+    "target": "ACZDJWAIZVGQMW",
+    "rank": 3,
+    "rr": 0.3333333333333333
+   },
+   {
+    "molecule_id": "mb051",
+    "target": "ADAKUWMMVDMENJ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb052",
+    "target": "ADCDVFHPTYJPSX",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb053",
+    "target": "ADEWQNNSIBRYNJ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb054",
+    "target": "ADFFXAWJNROOSG",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb055",
+    "target": "ADGSMIKEYAUVCM",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb056",
+    "target": "ADHVEXKZNISCCA",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb057",
+    "target": "ADIPNABHZNNBTN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb058",
+    "target": "ADJNHXKNQVINOJ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb059",
+    "target": "ADVOMORNWNGKOP",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb060",
+    "target": "ADVXYLQDXXSHOT",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb061",
+    "target": "ADXQXYXQSGPYTO",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb062",
+    "target": "ADYIREOEJVYIKV",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb063",
+    "target": "AECTUWIIUKFAPN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb064",
+    "target": "AEDNBISABDKPCN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb065",
+    "target": "AEDYCQGVZSYSBZ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb066",
+    "target": "AEFBTPUPDACRFQ",
+    "rank": 1,
+    "rr": 1.0
+   },
+   {
+    "molecule_id": "mb067",
+    "target": "AEFDWYAMPXDSHC",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb068",
+    "target": "AEIPVHZIXORSHX",
+    "rank": 2,
+    "rr": 0.5
+   },
+   {
+    "molecule_id": "mb069",
+    "target": "AEIUAJHLFMUFGS",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb070",
+    "target": "AEJCLYLHZNHUIC",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb071",
+    "target": "AEJJOVOZLCBVEJ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb072",
+    "target": "AEJLPHIMJIXEEA",
+    "rank": 3,
+    "rr": 0.3333333333333333
+   },
+   {
+    "molecule_id": "mb073",
+    "target": "AEUBUEZLISZMEX",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb074",
+    "target": "AEUHMNJAOVNVPH",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb075",
+    "target": "AEUUNAPPSGRPAW",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb076",
+    "target": "AEVDZHNUKFVPJG",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb077",
+    "target": "AFBUQLFAWNKRSZ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb078",
+    "target": "AFCQPZBKWKGMJK",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb079",
+    "target": "AFDKDTCMJUVMID",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb080",
+    "target": "AFKGJXBYAKNZSO",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb081",
+    "target": "AFMAIBCWQNFOAV",
+    "rank": 1,
+    "rr": 1.0
+   },
+   {
+    "molecule_id": "mb082",
+    "target": "AFMFJOVMYOTZSS",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb083",
+    "target": "AFPKIFCBWDTKSH",
+    "rank": 2,
+    "rr": 0.5
+   },
+   {
+    "molecule_id": "mb084",
+    "target": "AFPQBTOSARLZAW",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb085",
+    "target": "AFPRVWLTJQUNHY",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb086",
+    "target": "AFQXIDVFUYYTKP",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb087",
+    "target": "AFSIJUKVZGACIM",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb088",
+    "target": "AFSSNJHHEIGADK",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb089",
+    "target": "AFUYJCONKJSMCX",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb090",
+    "target": "AFVUERWIVSXXFS",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb091",
+    "target": "AGAQMORLJNBJGB",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb092",
+    "target": "AGBHRRSNTUSIPF",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb093",
+    "target": "AGCXVIUTUWVMBR",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb094",
+    "target": "AGFWQYYNTGIPHU",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb095",
+    "target": "AGJWBKXBEUCHPL",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb096",
+    "target": "AGLHYEOKTPGJNV",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb097",
+    "target": "AGMQMXNYJHQVMX",
+    "rank": 1,
+    "rr": 1.0
+   },
+   {
+    "molecule_id": "mb098",
+    "target": "AGNIISLALGGGCZ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb099",
+    "target": "AGPPVQKJHVYEIP",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb100",
+    "target": "AGPWTIMCTDTDHE",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb101",
+    "target": "AGTGFGVPTZFQGY",
+    "rank": 2,
+    "rr": 0.5
+   },
+   {
+    "molecule_id": "mb102",
+    "target": "AGTNFPCAEDDLBQ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb103",
+    "target": "AGUGQSNEVLUBNG",
+    "rank": 1,
+    "rr": 1.0
+   },
+   {
+    "molecule_id": "mb104",
+    "target": "AGXVCZGYQIXWAD",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb105",
+    "target": "AHAWVYXONQZCIN",
+    "rank": 3,
+    "rr": 0.3333333333333333
+   },
+   {
+    "molecule_id": "mb106",
+    "target": "AHFYXHWDXGAAKZ",
+    "rank": 1,
+    "rr": 1.0
+   },
+   {
+    "molecule_id": "mb107",
+    "target": "AHKDNAYRSHJSBQ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb108",
+    "target": "AHLHQWQJZJDRIV",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb109",
+    "target": "AHNAHNNFDITAEI",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb110",
+    "target": "AHNHEYIBDMOFDI",
+    "rank": 16,
+    "rr": 0.0625
+   },
+   {
+    "molecule_id": "mb111",
+    "target": "AHOITYNWCLIRRD",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb112",
+    "target": "AHOJJRLGFLGDCZ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb113",
+    "target": "AHPVWZSRAVVKHT",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb114",
+    "target": "AHRZXMFTXVXKDI",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb115",
+    "target": "AHUSBCQVCCUUAG",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb116",
+    "target": "AHYMEEBQRSOGSG",
+    "rank": 4,
+    "rr": 0.25
+   },
+   {
+    "molecule_id": "mb117",
+    "target": "AHYPVINVCFADGP",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb118",
+    "target": "AHZFSWPFZMHVPO",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb119",
+    "target": "AIAOJVIHAVNOHM",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb120",
+    "target": "AIBJTDJJIVQWDN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb121",
+    "target": "AIEVPWUYQSBTTN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb122",
+    "target": "AIGZCYYBBLPZQG",
+    "rank": 3,
+    "rr": 0.3333333333333333
+   },
+   {
+    "molecule_id": "mb123",
+    "target": "AIMMSTIQRDLJKH",
+    "rank": 12,
+    "rr": 0.08333333333333333
+   },
+   {
+    "molecule_id": "mb124",
+    "target": "AIOKRSWKYOOUQZ",
+    "rank": 10,
+    "rr": 0.1
+   },
+   {
+    "molecule_id": "mb125",
+    "target": "AIQYFAZASCQKDU",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb126",
+    "target": "AIRBKYJJERTLHC",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb127",
+    "target": "AITMILLAUPQVIY",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb128",
+    "target": "AIUJCJBEKCSVNS",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb129",
+    "target": "AIUXAUFWIBAHOC",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb130",
+    "target": "AIWMYGPWQBYWIB",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb131",
+    "target": "AIWSDESVZVVWSM",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb132",
+    "target": "AIYXDFNBTHYQHB",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb133",
+    "target": "AJACRCFPSJLABV",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb134",
+    "target": "AJAVDLBXBHMWMR",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb135",
+    "target": "AJGFULYCHCXACG",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb136",
+    "target": "AJGRDTPMYUHBIS",
+    "rank": 4,
+    "rr": 0.25
+   },
+   {
+    "molecule_id": "mb137",
+    "target": "AJSBZMRRHBWXPI",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb138",
+    "target": "AJWUNLMKMCMHJO",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb139",
+    "target": "AJXGALCSKNQNAH",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb140",
+    "target": "AKFRCUPKULPWMF",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb141",
+    "target": "AKGPUKPYGABXHG",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb142",
+    "target": "AKHXOXHHVQGYFC",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb143",
+    "target": "AKIMLEONSXSGIV",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb144",
+    "target": "AKLQQEVLHYPHRL",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb145",
+    "target": "AKMNMRXUZRDQMU",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb146",
+    "target": "AKMVRQOKEHBEAP",
+    "rank": 1,
+    "rr": 1.0
+   },
+   {
+    "molecule_id": "mb147",
+    "target": "AKNJRTSRZHKJPT",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb148",
+    "target": "AKNYPNATZOAXMN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb149",
+    "target": "AKVGUYNQVUXTSU",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb150",
+    "target": "AKWHEISXSOZCIG",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb151",
+    "target": "ALCJNUOWRPTMSK",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb152",
+    "target": "ALDQCOISHJFJOG",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb153",
+    "target": "ALEXWSKIAMPSBV",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb154",
+    "target": "ALGIGSGCXYVZGX",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb155",
+    "target": "ALHPNVRUQSTKSW",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb156",
+    "target": "ALIYNROJQJNICX",
+    "rank": 5,
+    "rr": 0.2
+   },
+   {
+    "molecule_id": "mb157",
+    "target": "ALJPWPHQKGKCFV",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb158",
+    "target": "ALKPIBYFXXEEMX",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb159",
+    "target": "ALPOMAIZIYPYFX",
+    "rank": 3,
+    "rr": 0.3333333333333333
+   },
+   {
+    "molecule_id": "mb160",
+    "target": "ALRYETPHHFPYPX",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb161",
+    "target": "ALTUAHXMZMBKSP",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb162",
+    "target": "ALWGFRZWCGRNPM",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb163",
+    "target": "ALWHCBRKGNXASR",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb164",
+    "target": "ALYHCBDXTHHZLL",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb165",
+    "target": "ALYVSVFEADWAGP",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb166",
+    "target": "ALZASCJGYREWCF",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb167",
+    "target": "AMEQJYAIUFOJQJ",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb168",
+    "target": "AMFKUQRATNCAFI",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb169",
+    "target": "AMGUOAOQJLGHIL",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb170",
+    "target": "AMLAIGWQEXWUHB",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb171",
+    "target": "AMNBTTUSBCENBE",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb172",
+    "target": "AMODUTOOOPUSOP",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb173",
+    "target": "AMPLOAKVMSBEPI",
+    "rank": 4,
+    "rr": 0.25
+   },
+   {
+    "molecule_id": "mb174",
+    "target": "AMQMPLGSPOIRAP",
+    "rank": 2,
+    "rr": 0.5
+   },
+   {
+    "molecule_id": "mb175",
+    "target": "AMRIZZZEGALSCH",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb176",
+    "target": "AMTPBWBCOSAZSN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb177",
+    "target": "AMUFGKFEBCYRHN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb178",
+    "target": "ANBZFRROASAWHF",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb179",
+    "target": "ANCGCRUDMSCECE",
+    "rank": 2,
+    "rr": 0.5
+   },
+   {
+    "molecule_id": "mb180",
+    "target": "ANCMYQNUTQRCAU",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb181",
+    "target": "ANCXUIJFZDQHMS",
+    "rank": 2,
+    "rr": 0.5
+   },
+   {
+    "molecule_id": "mb182",
+    "target": "ANGQXOLBEFXONG",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb183",
+    "target": "ANHATZWSTPFNBI",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb184",
+    "target": "ANHSWAYOWGSHLR",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb185",
+    "target": "ANMNBXCQNHYQEC",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb186",
+    "target": "ANNDUUBADUTTNR",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb187",
+    "target": "ANNIDQHUAFBUKK",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb188",
+    "target": "ANOUGCFPNUQIIU",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb189",
+    "target": "ANPLORFHDCLSCW",
+    "rank": 2,
+    "rr": 0.5
+   },
+   {
+    "molecule_id": "mb190",
+    "target": "ANQQVKGJKYTOSN",
+    "rank": null,
+    "rr": 0.0
+   },
+   {
+    "molecule_id": "mb191",
+    "target": "ANRKWHZOPSJLOS",
+    "rank": null,
+    "rr": 0.0
+   }
+  ]
+ },
+ "variants": {
+  "0.2": {
+   "molecules": 192,
+   "covered": 31,
+   "coverage": 0.16145833333333334,
+   "top1": 0.041666666666666664,
+   "mrr": 0.07160556457431456,
+   "per_query": [
+    {
+     "molecule_id": "mb000",
+     "target": "AABJLRPAAQWXLM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb001",
+     "target": "AABRLRGFSRSXTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb002",
+     "target": "AACYZNDHSVBBLA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb003",
+     "target": "AAHKQFVTBYBKGL",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb004",
+     "target": "AAJLRBLLHFWWCR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb005",
+     "target": "AAJZDQXKJKUROX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb006",
+     "target": "AAMNDZRMNJHJTL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb007",
+     "target": "AANWLHMGGKNKMI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb008",
+     "target": "AARKPNPGYLAZNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb009",
+     "target": "AATBQUUGWKGGFG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb010",
+     "target": "AAUBFFDOYYPQLZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb011",
+     "target": "AAWPBDCYYPVZMP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb012",
+     "target": "AAXFMUCWWBWMPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb013",
+     "target": "ABENSIWCBBCHIQ",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb014",
+     "target": "ABFIKWDFDSRLKA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb015",
+     "target": "ABFIXUINMJTVFA",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb016",
+     "target": "ABHBPHQGBFVIJA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb017",
+     "target": "ABHTVVZKOLCZCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb018",
+     "target": "ABLXFIQNRYOHNT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb019",
+     "target": "ABNMVYYBOAAMMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb020",
+     "target": "MCZFFNCUELCXNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb021",
+     "target": "ABPAPWMPYGMXOU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb022",
+     "target": "ABRDOPMSCAPBQO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb023",
+     "target": "ABSFLQMONTZLPG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb024",
+     "target": "ABSKNXNTCDEMFW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb025",
+     "target": "ABTMQYDNUREDNN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb026",
+     "target": "ABWALACQRGZWKY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb027",
+     "target": "ABZVYCWXIOAQAX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb028",
+     "target": "ACAYWQPEKKBBKD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb029",
+     "target": "ACBCAWYTGPBZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb030",
+     "target": "ACCCIDXDGHMJQY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb031",
+     "target": "ACDBJZZPLDQASN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb032",
+     "target": "ACDZXLTWRHTAKH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb033",
+     "target": "ACEXEJSHVKYKTP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb034",
+     "target": "ACFWOXWDSOXEEY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb035",
+     "target": "ACHLWCPWISPMPK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb036",
+     "target": "ACHUYSGABSEHJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb037",
+     "target": "ACJHPNOOLCGJAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb038",
+     "target": "ACJNJZMCDNXLML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb039",
+     "target": "ACJVBPRYZRAOKB",
+     "rank": 15,
+     "rr": 0.06666666666666667
+    },
+    {
+     "molecule_id": "mb040",
+     "target": "ACLIZOGDQMBTBL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb041",
+     "target": "ACMGXFMGUPDFDM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb042",
+     "target": "ACOHWKTYRVSFFO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb043",
+     "target": "ACQGJBNBPHDYNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb044",
+     "target": "ACQSXPPBEWXQJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb045",
+     "target": "ACQZSUBSDRZHHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb046",
+     "target": "ACSLJGDJSYUDRK",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb047",
+     "target": "ACTRFVUNJMEWRU",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb048",
+     "target": "ACWCJSDVHUWSML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb049",
+     "target": "ACXIJQDUMOCVHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb050",
+     "target": "ACZDJWAIZVGQMW",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb051",
+     "target": "ADAKUWMMVDMENJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb052",
+     "target": "ADCDVFHPTYJPSX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb053",
+     "target": "ADEWQNNSIBRYNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb054",
+     "target": "ADFFXAWJNROOSG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb055",
+     "target": "ADGSMIKEYAUVCM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb056",
+     "target": "ADHVEXKZNISCCA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb057",
+     "target": "ADIPNABHZNNBTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb058",
+     "target": "ADJNHXKNQVINOJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb059",
+     "target": "ADVOMORNWNGKOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb060",
+     "target": "ADVXYLQDXXSHOT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb061",
+     "target": "ADXQXYXQSGPYTO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb062",
+     "target": "ADYIREOEJVYIKV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb063",
+     "target": "AECTUWIIUKFAPN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb064",
+     "target": "AEDNBISABDKPCN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb065",
+     "target": "AEDYCQGVZSYSBZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb066",
+     "target": "AEFBTPUPDACRFQ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb067",
+     "target": "AEFDWYAMPXDSHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb068",
+     "target": "AEIPVHZIXORSHX",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb069",
+     "target": "AEIUAJHLFMUFGS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb070",
+     "target": "AEJCLYLHZNHUIC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb071",
+     "target": "AEJJOVOZLCBVEJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb072",
+     "target": "AEJLPHIMJIXEEA",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb073",
+     "target": "AEUBUEZLISZMEX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb074",
+     "target": "AEUHMNJAOVNVPH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb075",
+     "target": "AEUUNAPPSGRPAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb076",
+     "target": "AEVDZHNUKFVPJG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb077",
+     "target": "AFBUQLFAWNKRSZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb078",
+     "target": "AFCQPZBKWKGMJK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb079",
+     "target": "AFDKDTCMJUVMID",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb080",
+     "target": "AFKGJXBYAKNZSO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb081",
+     "target": "AFMAIBCWQNFOAV",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb082",
+     "target": "AFMFJOVMYOTZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb083",
+     "target": "AFPKIFCBWDTKSH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb084",
+     "target": "AFPQBTOSARLZAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb085",
+     "target": "AFPRVWLTJQUNHY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb086",
+     "target": "AFQXIDVFUYYTKP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb087",
+     "target": "AFSIJUKVZGACIM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb088",
+     "target": "AFSSNJHHEIGADK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb089",
+     "target": "AFUYJCONKJSMCX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb090",
+     "target": "AFVUERWIVSXXFS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb091",
+     "target": "AGAQMORLJNBJGB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb092",
+     "target": "AGBHRRSNTUSIPF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb093",
+     "target": "AGCXVIUTUWVMBR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb094",
+     "target": "AGFWQYYNTGIPHU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb095",
+     "target": "AGJWBKXBEUCHPL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb096",
+     "target": "AGLHYEOKTPGJNV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb097",
+     "target": "AGMQMXNYJHQVMX",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb098",
+     "target": "AGNIISLALGGGCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb099",
+     "target": "AGPPVQKJHVYEIP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb100",
+     "target": "AGPWTIMCTDTDHE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb101",
+     "target": "AGTGFGVPTZFQGY",
+     "rank": 5,
+     "rr": 0.2
+    },
+    {
+     "molecule_id": "mb102",
+     "target": "AGTNFPCAEDDLBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb103",
+     "target": "AGUGQSNEVLUBNG",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb104",
+     "target": "AGXVCZGYQIXWAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb105",
+     "target": "AHAWVYXONQZCIN",
+     "rank": 5,
+     "rr": 0.2
+    },
+    {
+     "molecule_id": "mb106",
+     "target": "AHFYXHWDXGAAKZ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb107",
+     "target": "AHKDNAYRSHJSBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb108",
+     "target": "AHLHQWQJZJDRIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb109",
+     "target": "AHNAHNNFDITAEI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb110",
+     "target": "AHNHEYIBDMOFDI",
+     "rank": 22,
+     "rr": 0.045454545454545456
+    },
+    {
+     "molecule_id": "mb111",
+     "target": "AHOITYNWCLIRRD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb112",
+     "target": "AHOJJRLGFLGDCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb113",
+     "target": "AHPVWZSRAVVKHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb114",
+     "target": "AHRZXMFTXVXKDI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb115",
+     "target": "AHUSBCQVCCUUAG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb116",
+     "target": "AHYMEEBQRSOGSG",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb117",
+     "target": "AHYPVINVCFADGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb118",
+     "target": "AHZFSWPFZMHVPO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb119",
+     "target": "AIAOJVIHAVNOHM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb120",
+     "target": "AIBJTDJJIVQWDN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb121",
+     "target": "AIEVPWUYQSBTTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb122",
+     "target": "AIGZCYYBBLPZQG",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb123",
+     "target": "AIMMSTIQRDLJKH",
+     "rank": 12,
+     "rr": 0.08333333333333333
+    },
+    {
+     "molecule_id": "mb124",
+     "target": "AIOKRSWKYOOUQZ",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb125",
+     "target": "AIQYFAZASCQKDU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb126",
+     "target": "AIRBKYJJERTLHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb127",
+     "target": "AITMILLAUPQVIY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb128",
+     "target": "AIUJCJBEKCSVNS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb129",
+     "target": "AIUXAUFWIBAHOC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb130",
+     "target": "AIWMYGPWQBYWIB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb131",
+     "target": "AIWSDESVZVVWSM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb132",
+     "target": "AIYXDFNBTHYQHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb133",
+     "target": "AJACRCFPSJLABV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb134",
+     "target": "AJAVDLBXBHMWMR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb135",
+     "target": "AJGFULYCHCXACG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb136",
+     "target": "AJGRDTPMYUHBIS",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb137",
+     "target": "AJSBZMRRHBWXPI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb138",
+     "target": "AJWUNLMKMCMHJO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb139",
+     "target": "AJXGALCSKNQNAH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb140",
+     "target": "AKFRCUPKULPWMF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb141",
+     "target": "AKGPUKPYGABXHG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb142",
+     "target": "AKHXOXHHVQGYFC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb143",
+     "target": "AKIMLEONSXSGIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb144",
+     "target": "AKLQQEVLHYPHRL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb145",
+     "target": "AKMNMRXUZRDQMU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb146",
+     "target": "AKMVRQOKEHBEAP",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb147",
+     "target": "AKNJRTSRZHKJPT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb148",
+     "target": "AKNYPNATZOAXMN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb149",
+     "target": "AKVGUYNQVUXTSU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb150",
+     "target": "AKWHEISXSOZCIG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb151",
+     "target": "ALCJNUOWRPTMSK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb152",
+     "target": "ALDQCOISHJFJOG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb153",
+     "target": "ALEXWSKIAMPSBV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb154",
+     "target": "ALGIGSGCXYVZGX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb155",
+     "target": "ALHPNVRUQSTKSW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb156",
+     "target": "ALIYNROJQJNICX",
+     "rank": 10,
+     "rr": 0.1
+    },
+    {
+     "molecule_id": "mb157",
+     "target": "ALJPWPHQKGKCFV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb158",
+     "target": "ALKPIBYFXXEEMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb159",
+     "target": "ALPOMAIZIYPYFX",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb160",
+     "target": "ALRYETPHHFPYPX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb161",
+     "target": "ALTUAHXMZMBKSP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb162",
+     "target": "ALWGFRZWCGRNPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb163",
+     "target": "ALWHCBRKGNXASR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb164",
+     "target": "ALYHCBDXTHHZLL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb165",
+     "target": "ALYVSVFEADWAGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb166",
+     "target": "ALZASCJGYREWCF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb167",
+     "target": "AMEQJYAIUFOJQJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb168",
+     "target": "AMFKUQRATNCAFI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb169",
+     "target": "AMGUOAOQJLGHIL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb170",
+     "target": "AMLAIGWQEXWUHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb171",
+     "target": "AMNBTTUSBCENBE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb172",
+     "target": "AMODUTOOOPUSOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb173",
+     "target": "AMPLOAKVMSBEPI",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb174",
+     "target": "AMQMPLGSPOIRAP",
+     "rank": 5,
+     "rr": 0.2
+    },
+    {
+     "molecule_id": "mb175",
+     "target": "AMRIZZZEGALSCH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb176",
+     "target": "AMTPBWBCOSAZSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb177",
+     "target": "AMUFGKFEBCYRHN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb178",
+     "target": "ANBZFRROASAWHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb179",
+     "target": "ANCGCRUDMSCECE",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb180",
+     "target": "ANCMYQNUTQRCAU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb181",
+     "target": "ANCXUIJFZDQHMS",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb182",
+     "target": "ANGQXOLBEFXONG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb183",
+     "target": "ANHATZWSTPFNBI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb184",
+     "target": "ANHSWAYOWGSHLR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb185",
+     "target": "ANMNBXCQNHYQEC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb186",
+     "target": "ANNDUUBADUTTNR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb187",
+     "target": "ANNIDQHUAFBUKK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb188",
+     "target": "ANOUGCFPNUQIIU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb189",
+     "target": "ANPLORFHDCLSCW",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb190",
+     "target": "ANQQVKGJKYTOSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb191",
+     "target": "ANRKWHZOPSJLOS",
+     "rank": null,
+     "rr": 0.0
+    }
+   ]
+  },
+  "0.25": {
+   "molecules": 192,
+   "covered": 31,
+   "coverage": 0.16145833333333334,
+   "top1": 0.041666666666666664,
+   "mrr": 0.07190852862111086,
+   "per_query": [
+    {
+     "molecule_id": "mb000",
+     "target": "AABJLRPAAQWXLM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb001",
+     "target": "AABRLRGFSRSXTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb002",
+     "target": "AACYZNDHSVBBLA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb003",
+     "target": "AAHKQFVTBYBKGL",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb004",
+     "target": "AAJLRBLLHFWWCR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb005",
+     "target": "AAJZDQXKJKUROX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb006",
+     "target": "AAMNDZRMNJHJTL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb007",
+     "target": "AANWLHMGGKNKMI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb008",
+     "target": "AARKPNPGYLAZNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb009",
+     "target": "AATBQUUGWKGGFG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb010",
+     "target": "AAUBFFDOYYPQLZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb011",
+     "target": "AAWPBDCYYPVZMP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb012",
+     "target": "AAXFMUCWWBWMPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb013",
+     "target": "ABENSIWCBBCHIQ",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb014",
+     "target": "ABFIKWDFDSRLKA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb015",
+     "target": "ABFIXUINMJTVFA",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb016",
+     "target": "ABHBPHQGBFVIJA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb017",
+     "target": "ABHTVVZKOLCZCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb018",
+     "target": "ABLXFIQNRYOHNT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb019",
+     "target": "ABNMVYYBOAAMMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb020",
+     "target": "MCZFFNCUELCXNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb021",
+     "target": "ABPAPWMPYGMXOU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb022",
+     "target": "ABRDOPMSCAPBQO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb023",
+     "target": "ABSFLQMONTZLPG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb024",
+     "target": "ABSKNXNTCDEMFW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb025",
+     "target": "ABTMQYDNUREDNN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb026",
+     "target": "ABWALACQRGZWKY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb027",
+     "target": "ABZVYCWXIOAQAX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb028",
+     "target": "ACAYWQPEKKBBKD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb029",
+     "target": "ACBCAWYTGPBZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb030",
+     "target": "ACCCIDXDGHMJQY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb031",
+     "target": "ACDBJZZPLDQASN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb032",
+     "target": "ACDZXLTWRHTAKH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb033",
+     "target": "ACEXEJSHVKYKTP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb034",
+     "target": "ACFWOXWDSOXEEY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb035",
+     "target": "ACHLWCPWISPMPK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb036",
+     "target": "ACHUYSGABSEHJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb037",
+     "target": "ACJHPNOOLCGJAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb038",
+     "target": "ACJNJZMCDNXLML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb039",
+     "target": "ACJVBPRYZRAOKB",
+     "rank": 14,
+     "rr": 0.07142857142857142
+    },
+    {
+     "molecule_id": "mb040",
+     "target": "ACLIZOGDQMBTBL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb041",
+     "target": "ACMGXFMGUPDFDM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb042",
+     "target": "ACOHWKTYRVSFFO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb043",
+     "target": "ACQGJBNBPHDYNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb044",
+     "target": "ACQSXPPBEWXQJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb045",
+     "target": "ACQZSUBSDRZHHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb046",
+     "target": "ACSLJGDJSYUDRK",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb047",
+     "target": "ACTRFVUNJMEWRU",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb048",
+     "target": "ACWCJSDVHUWSML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb049",
+     "target": "ACXIJQDUMOCVHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb050",
+     "target": "ACZDJWAIZVGQMW",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb051",
+     "target": "ADAKUWMMVDMENJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb052",
+     "target": "ADCDVFHPTYJPSX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb053",
+     "target": "ADEWQNNSIBRYNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb054",
+     "target": "ADFFXAWJNROOSG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb055",
+     "target": "ADGSMIKEYAUVCM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb056",
+     "target": "ADHVEXKZNISCCA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb057",
+     "target": "ADIPNABHZNNBTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb058",
+     "target": "ADJNHXKNQVINOJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb059",
+     "target": "ADVOMORNWNGKOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb060",
+     "target": "ADVXYLQDXXSHOT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb061",
+     "target": "ADXQXYXQSGPYTO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb062",
+     "target": "ADYIREOEJVYIKV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb063",
+     "target": "AECTUWIIUKFAPN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb064",
+     "target": "AEDNBISABDKPCN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb065",
+     "target": "AEDYCQGVZSYSBZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb066",
+     "target": "AEFBTPUPDACRFQ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb067",
+     "target": "AEFDWYAMPXDSHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb068",
+     "target": "AEIPVHZIXORSHX",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb069",
+     "target": "AEIUAJHLFMUFGS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb070",
+     "target": "AEJCLYLHZNHUIC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb071",
+     "target": "AEJJOVOZLCBVEJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb072",
+     "target": "AEJLPHIMJIXEEA",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb073",
+     "target": "AEUBUEZLISZMEX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb074",
+     "target": "AEUHMNJAOVNVPH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb075",
+     "target": "AEUUNAPPSGRPAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb076",
+     "target": "AEVDZHNUKFVPJG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb077",
+     "target": "AFBUQLFAWNKRSZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb078",
+     "target": "AFCQPZBKWKGMJK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb079",
+     "target": "AFDKDTCMJUVMID",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb080",
+     "target": "AFKGJXBYAKNZSO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb081",
+     "target": "AFMAIBCWQNFOAV",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb082",
+     "target": "AFMFJOVMYOTZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb083",
+     "target": "AFPKIFCBWDTKSH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb084",
+     "target": "AFPQBTOSARLZAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb085",
+     "target": "AFPRVWLTJQUNHY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb086",
+     "target": "AFQXIDVFUYYTKP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb087",
+     "target": "AFSIJUKVZGACIM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb088",
+     "target": "AFSSNJHHEIGADK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb089",
+     "target": "AFUYJCONKJSMCX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb090",
+     "target": "AFVUERWIVSXXFS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb091",
+     "target": "AGAQMORLJNBJGB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb092",
+     "target": "AGBHRRSNTUSIPF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb093",
+     "target": "AGCXVIUTUWVMBR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb094",
+     "target": "AGFWQYYNTGIPHU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb095",
+     "target": "AGJWBKXBEUCHPL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb096",
+     "target": "AGLHYEOKTPGJNV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb097",
+     "target": "AGMQMXNYJHQVMX",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb098",
+     "target": "AGNIISLALGGGCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb099",
+     "target": "AGPPVQKJHVYEIP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb100",
+     "target": "AGPWTIMCTDTDHE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb101",
+     "target": "AGTGFGVPTZFQGY",
+     "rank": 5,
+     "rr": 0.2
+    },
+    {
+     "molecule_id": "mb102",
+     "target": "AGTNFPCAEDDLBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb103",
+     "target": "AGUGQSNEVLUBNG",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb104",
+     "target": "AGXVCZGYQIXWAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb105",
+     "target": "AHAWVYXONQZCIN",
+     "rank": 6,
+     "rr": 0.16666666666666666
+    },
+    {
+     "molecule_id": "mb106",
+     "target": "AHFYXHWDXGAAKZ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb107",
+     "target": "AHKDNAYRSHJSBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb108",
+     "target": "AHLHQWQJZJDRIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb109",
+     "target": "AHNAHNNFDITAEI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb110",
+     "target": "AHNHEYIBDMOFDI",
+     "rank": 19,
+     "rr": 0.05263157894736842
+    },
+    {
+     "molecule_id": "mb111",
+     "target": "AHOITYNWCLIRRD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb112",
+     "target": "AHOJJRLGFLGDCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb113",
+     "target": "AHPVWZSRAVVKHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb114",
+     "target": "AHRZXMFTXVXKDI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb115",
+     "target": "AHUSBCQVCCUUAG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb116",
+     "target": "AHYMEEBQRSOGSG",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb117",
+     "target": "AHYPVINVCFADGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb118",
+     "target": "AHZFSWPFZMHVPO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb119",
+     "target": "AIAOJVIHAVNOHM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb120",
+     "target": "AIBJTDJJIVQWDN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb121",
+     "target": "AIEVPWUYQSBTTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb122",
+     "target": "AIGZCYYBBLPZQG",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb123",
+     "target": "AIMMSTIQRDLJKH",
+     "rank": 12,
+     "rr": 0.08333333333333333
+    },
+    {
+     "molecule_id": "mb124",
+     "target": "AIOKRSWKYOOUQZ",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb125",
+     "target": "AIQYFAZASCQKDU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb126",
+     "target": "AIRBKYJJERTLHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb127",
+     "target": "AITMILLAUPQVIY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb128",
+     "target": "AIUJCJBEKCSVNS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb129",
+     "target": "AIUXAUFWIBAHOC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb130",
+     "target": "AIWMYGPWQBYWIB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb131",
+     "target": "AIWSDESVZVVWSM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb132",
+     "target": "AIYXDFNBTHYQHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb133",
+     "target": "AJACRCFPSJLABV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb134",
+     "target": "AJAVDLBXBHMWMR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb135",
+     "target": "AJGFULYCHCXACG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb136",
+     "target": "AJGRDTPMYUHBIS",
+     "rank": 9,
+     "rr": 0.1111111111111111
+    },
+    {
+     "molecule_id": "mb137",
+     "target": "AJSBZMRRHBWXPI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb138",
+     "target": "AJWUNLMKMCMHJO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb139",
+     "target": "AJXGALCSKNQNAH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb140",
+     "target": "AKFRCUPKULPWMF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb141",
+     "target": "AKGPUKPYGABXHG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb142",
+     "target": "AKHXOXHHVQGYFC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb143",
+     "target": "AKIMLEONSXSGIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb144",
+     "target": "AKLQQEVLHYPHRL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb145",
+     "target": "AKMNMRXUZRDQMU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb146",
+     "target": "AKMVRQOKEHBEAP",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb147",
+     "target": "AKNJRTSRZHKJPT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb148",
+     "target": "AKNYPNATZOAXMN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb149",
+     "target": "AKVGUYNQVUXTSU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb150",
+     "target": "AKWHEISXSOZCIG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb151",
+     "target": "ALCJNUOWRPTMSK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb152",
+     "target": "ALDQCOISHJFJOG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb153",
+     "target": "ALEXWSKIAMPSBV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb154",
+     "target": "ALGIGSGCXYVZGX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb155",
+     "target": "ALHPNVRUQSTKSW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb156",
+     "target": "ALIYNROJQJNICX",
+     "rank": 16,
+     "rr": 0.0625
+    },
+    {
+     "molecule_id": "mb157",
+     "target": "ALJPWPHQKGKCFV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb158",
+     "target": "ALKPIBYFXXEEMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb159",
+     "target": "ALPOMAIZIYPYFX",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb160",
+     "target": "ALRYETPHHFPYPX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb161",
+     "target": "ALTUAHXMZMBKSP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb162",
+     "target": "ALWGFRZWCGRNPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb163",
+     "target": "ALWHCBRKGNXASR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb164",
+     "target": "ALYHCBDXTHHZLL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb165",
+     "target": "ALYVSVFEADWAGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb166",
+     "target": "ALZASCJGYREWCF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb167",
+     "target": "AMEQJYAIUFOJQJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb168",
+     "target": "AMFKUQRATNCAFI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb169",
+     "target": "AMGUOAOQJLGHIL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb170",
+     "target": "AMLAIGWQEXWUHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb171",
+     "target": "AMNBTTUSBCENBE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb172",
+     "target": "AMODUTOOOPUSOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb173",
+     "target": "AMPLOAKVMSBEPI",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb174",
+     "target": "AMQMPLGSPOIRAP",
+     "rank": 5,
+     "rr": 0.2
+    },
+    {
+     "molecule_id": "mb175",
+     "target": "AMRIZZZEGALSCH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb176",
+     "target": "AMTPBWBCOSAZSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb177",
+     "target": "AMUFGKFEBCYRHN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb178",
+     "target": "ANBZFRROASAWHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb179",
+     "target": "ANCGCRUDMSCECE",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb180",
+     "target": "ANCMYQNUTQRCAU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb181",
+     "target": "ANCXUIJFZDQHMS",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb182",
+     "target": "ANGQXOLBEFXONG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb183",
+     "target": "ANHATZWSTPFNBI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb184",
+     "target": "ANHSWAYOWGSHLR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb185",
+     "target": "ANMNBXCQNHYQEC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb186",
+     "target": "ANNDUUBADUTTNR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb187",
+     "target": "ANNIDQHUAFBUKK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb188",
+     "target": "ANOUGCFPNUQIIU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb189",
+     "target": "ANPLORFHDCLSCW",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb190",
+     "target": "ANQQVKGJKYTOSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb191",
+     "target": "ANRKWHZOPSJLOS",
+     "rank": null,
+     "rr": 0.0
+    }
+   ]
+  },
+  "0.3": {
+   "molecules": 192,
+   "covered": 31,
+   "coverage": 0.16145833333333334,
+   "top1": 0.041666666666666664,
+   "mrr": 0.07072960771562746,
+   "per_query": [
+    {
+     "molecule_id": "mb000",
+     "target": "AABJLRPAAQWXLM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb001",
+     "target": "AABRLRGFSRSXTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb002",
+     "target": "AACYZNDHSVBBLA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb003",
+     "target": "AAHKQFVTBYBKGL",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb004",
+     "target": "AAJLRBLLHFWWCR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb005",
+     "target": "AAJZDQXKJKUROX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb006",
+     "target": "AAMNDZRMNJHJTL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb007",
+     "target": "AANWLHMGGKNKMI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb008",
+     "target": "AARKPNPGYLAZNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb009",
+     "target": "AATBQUUGWKGGFG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb010",
+     "target": "AAUBFFDOYYPQLZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb011",
+     "target": "AAWPBDCYYPVZMP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb012",
+     "target": "AAXFMUCWWBWMPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb013",
+     "target": "ABENSIWCBBCHIQ",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb014",
+     "target": "ABFIKWDFDSRLKA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb015",
+     "target": "ABFIXUINMJTVFA",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb016",
+     "target": "ABHBPHQGBFVIJA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb017",
+     "target": "ABHTVVZKOLCZCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb018",
+     "target": "ABLXFIQNRYOHNT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb019",
+     "target": "ABNMVYYBOAAMMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb020",
+     "target": "MCZFFNCUELCXNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb021",
+     "target": "ABPAPWMPYGMXOU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb022",
+     "target": "ABRDOPMSCAPBQO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb023",
+     "target": "ABSFLQMONTZLPG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb024",
+     "target": "ABSKNXNTCDEMFW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb025",
+     "target": "ABTMQYDNUREDNN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb026",
+     "target": "ABWALACQRGZWKY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb027",
+     "target": "ABZVYCWXIOAQAX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb028",
+     "target": "ACAYWQPEKKBBKD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb029",
+     "target": "ACBCAWYTGPBZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb030",
+     "target": "ACCCIDXDGHMJQY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb031",
+     "target": "ACDBJZZPLDQASN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb032",
+     "target": "ACDZXLTWRHTAKH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb033",
+     "target": "ACEXEJSHVKYKTP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb034",
+     "target": "ACFWOXWDSOXEEY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb035",
+     "target": "ACHLWCPWISPMPK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb036",
+     "target": "ACHUYSGABSEHJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb037",
+     "target": "ACJHPNOOLCGJAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb038",
+     "target": "ACJNJZMCDNXLML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb039",
+     "target": "ACJVBPRYZRAOKB",
+     "rank": 18,
+     "rr": 0.05555555555555555
+    },
+    {
+     "molecule_id": "mb040",
+     "target": "ACLIZOGDQMBTBL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb041",
+     "target": "ACMGXFMGUPDFDM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb042",
+     "target": "ACOHWKTYRVSFFO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb043",
+     "target": "ACQGJBNBPHDYNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb044",
+     "target": "ACQSXPPBEWXQJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb045",
+     "target": "ACQZSUBSDRZHHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb046",
+     "target": "ACSLJGDJSYUDRK",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb047",
+     "target": "ACTRFVUNJMEWRU",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb048",
+     "target": "ACWCJSDVHUWSML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb049",
+     "target": "ACXIJQDUMOCVHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb050",
+     "target": "ACZDJWAIZVGQMW",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb051",
+     "target": "ADAKUWMMVDMENJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb052",
+     "target": "ADCDVFHPTYJPSX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb053",
+     "target": "ADEWQNNSIBRYNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb054",
+     "target": "ADFFXAWJNROOSG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb055",
+     "target": "ADGSMIKEYAUVCM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb056",
+     "target": "ADHVEXKZNISCCA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb057",
+     "target": "ADIPNABHZNNBTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb058",
+     "target": "ADJNHXKNQVINOJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb059",
+     "target": "ADVOMORNWNGKOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb060",
+     "target": "ADVXYLQDXXSHOT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb061",
+     "target": "ADXQXYXQSGPYTO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb062",
+     "target": "ADYIREOEJVYIKV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb063",
+     "target": "AECTUWIIUKFAPN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb064",
+     "target": "AEDNBISABDKPCN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb065",
+     "target": "AEDYCQGVZSYSBZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb066",
+     "target": "AEFBTPUPDACRFQ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb067",
+     "target": "AEFDWYAMPXDSHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb068",
+     "target": "AEIPVHZIXORSHX",
+     "rank": 9,
+     "rr": 0.1111111111111111
+    },
+    {
+     "molecule_id": "mb069",
+     "target": "AEIUAJHLFMUFGS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb070",
+     "target": "AEJCLYLHZNHUIC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb071",
+     "target": "AEJJOVOZLCBVEJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb072",
+     "target": "AEJLPHIMJIXEEA",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb073",
+     "target": "AEUBUEZLISZMEX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb074",
+     "target": "AEUHMNJAOVNVPH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb075",
+     "target": "AEUUNAPPSGRPAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb076",
+     "target": "AEVDZHNUKFVPJG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb077",
+     "target": "AFBUQLFAWNKRSZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb078",
+     "target": "AFCQPZBKWKGMJK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb079",
+     "target": "AFDKDTCMJUVMID",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb080",
+     "target": "AFKGJXBYAKNZSO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb081",
+     "target": "AFMAIBCWQNFOAV",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb082",
+     "target": "AFMFJOVMYOTZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb083",
+     "target": "AFPKIFCBWDTKSH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb084",
+     "target": "AFPQBTOSARLZAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb085",
+     "target": "AFPRVWLTJQUNHY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb086",
+     "target": "AFQXIDVFUYYTKP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb087",
+     "target": "AFSIJUKVZGACIM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb088",
+     "target": "AFSSNJHHEIGADK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb089",
+     "target": "AFUYJCONKJSMCX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb090",
+     "target": "AFVUERWIVSXXFS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb091",
+     "target": "AGAQMORLJNBJGB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb092",
+     "target": "AGBHRRSNTUSIPF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb093",
+     "target": "AGCXVIUTUWVMBR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb094",
+     "target": "AGFWQYYNTGIPHU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb095",
+     "target": "AGJWBKXBEUCHPL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb096",
+     "target": "AGLHYEOKTPGJNV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb097",
+     "target": "AGMQMXNYJHQVMX",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb098",
+     "target": "AGNIISLALGGGCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb099",
+     "target": "AGPPVQKJHVYEIP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb100",
+     "target": "AGPWTIMCTDTDHE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb101",
+     "target": "AGTGFGVPTZFQGY",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb102",
+     "target": "AGTNFPCAEDDLBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb103",
+     "target": "AGUGQSNEVLUBNG",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb104",
+     "target": "AGXVCZGYQIXWAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb105",
+     "target": "AHAWVYXONQZCIN",
+     "rank": 5,
+     "rr": 0.2
+    },
+    {
+     "molecule_id": "mb106",
+     "target": "AHFYXHWDXGAAKZ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb107",
+     "target": "AHKDNAYRSHJSBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb108",
+     "target": "AHLHQWQJZJDRIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb109",
+     "target": "AHNAHNNFDITAEI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb110",
+     "target": "AHNHEYIBDMOFDI",
+     "rank": 19,
+     "rr": 0.05263157894736842
+    },
+    {
+     "molecule_id": "mb111",
+     "target": "AHOITYNWCLIRRD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb112",
+     "target": "AHOJJRLGFLGDCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb113",
+     "target": "AHPVWZSRAVVKHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb114",
+     "target": "AHRZXMFTXVXKDI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb115",
+     "target": "AHUSBCQVCCUUAG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb116",
+     "target": "AHYMEEBQRSOGSG",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb117",
+     "target": "AHYPVINVCFADGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb118",
+     "target": "AHZFSWPFZMHVPO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb119",
+     "target": "AIAOJVIHAVNOHM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb120",
+     "target": "AIBJTDJJIVQWDN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb121",
+     "target": "AIEVPWUYQSBTTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb122",
+     "target": "AIGZCYYBBLPZQG",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb123",
+     "target": "AIMMSTIQRDLJKH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb124",
+     "target": "AIOKRSWKYOOUQZ",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb125",
+     "target": "AIQYFAZASCQKDU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb126",
+     "target": "AIRBKYJJERTLHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb127",
+     "target": "AITMILLAUPQVIY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb128",
+     "target": "AIUJCJBEKCSVNS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb129",
+     "target": "AIUXAUFWIBAHOC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb130",
+     "target": "AIWMYGPWQBYWIB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb131",
+     "target": "AIWSDESVZVVWSM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb132",
+     "target": "AIYXDFNBTHYQHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb133",
+     "target": "AJACRCFPSJLABV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb134",
+     "target": "AJAVDLBXBHMWMR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb135",
+     "target": "AJGFULYCHCXACG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb136",
+     "target": "AJGRDTPMYUHBIS",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb137",
+     "target": "AJSBZMRRHBWXPI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb138",
+     "target": "AJWUNLMKMCMHJO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb139",
+     "target": "AJXGALCSKNQNAH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb140",
+     "target": "AKFRCUPKULPWMF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb141",
+     "target": "AKGPUKPYGABXHG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb142",
+     "target": "AKHXOXHHVQGYFC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb143",
+     "target": "AKIMLEONSXSGIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb144",
+     "target": "AKLQQEVLHYPHRL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb145",
+     "target": "AKMNMRXUZRDQMU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb146",
+     "target": "AKMVRQOKEHBEAP",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb147",
+     "target": "AKNJRTSRZHKJPT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb148",
+     "target": "AKNYPNATZOAXMN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb149",
+     "target": "AKVGUYNQVUXTSU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb150",
+     "target": "AKWHEISXSOZCIG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb151",
+     "target": "ALCJNUOWRPTMSK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb152",
+     "target": "ALDQCOISHJFJOG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb153",
+     "target": "ALEXWSKIAMPSBV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb154",
+     "target": "ALGIGSGCXYVZGX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb155",
+     "target": "ALHPNVRUQSTKSW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb156",
+     "target": "ALIYNROJQJNICX",
+     "rank": 15,
+     "rr": 0.06666666666666667
+    },
+    {
+     "molecule_id": "mb157",
+     "target": "ALJPWPHQKGKCFV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb158",
+     "target": "ALKPIBYFXXEEMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb159",
+     "target": "ALPOMAIZIYPYFX",
+     "rank": 9,
+     "rr": 0.1111111111111111
+    },
+    {
+     "molecule_id": "mb160",
+     "target": "ALRYETPHHFPYPX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb161",
+     "target": "ALTUAHXMZMBKSP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb162",
+     "target": "ALWGFRZWCGRNPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb163",
+     "target": "ALWHCBRKGNXASR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb164",
+     "target": "ALYHCBDXTHHZLL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb165",
+     "target": "ALYVSVFEADWAGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb166",
+     "target": "ALZASCJGYREWCF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb167",
+     "target": "AMEQJYAIUFOJQJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb168",
+     "target": "AMFKUQRATNCAFI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb169",
+     "target": "AMGUOAOQJLGHIL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb170",
+     "target": "AMLAIGWQEXWUHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb171",
+     "target": "AMNBTTUSBCENBE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb172",
+     "target": "AMODUTOOOPUSOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb173",
+     "target": "AMPLOAKVMSBEPI",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb174",
+     "target": "AMQMPLGSPOIRAP",
+     "rank": 5,
+     "rr": 0.2
+    },
+    {
+     "molecule_id": "mb175",
+     "target": "AMRIZZZEGALSCH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb176",
+     "target": "AMTPBWBCOSAZSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb177",
+     "target": "AMUFGKFEBCYRHN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb178",
+     "target": "ANBZFRROASAWHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb179",
+     "target": "ANCGCRUDMSCECE",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb180",
+     "target": "ANCMYQNUTQRCAU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb181",
+     "target": "ANCXUIJFZDQHMS",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb182",
+     "target": "ANGQXOLBEFXONG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb183",
+     "target": "ANHATZWSTPFNBI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb184",
+     "target": "ANHSWAYOWGSHLR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb185",
+     "target": "ANMNBXCQNHYQEC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb186",
+     "target": "ANNDUUBADUTTNR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb187",
+     "target": "ANNIDQHUAFBUKK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb188",
+     "target": "ANOUGCFPNUQIIU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb189",
+     "target": "ANPLORFHDCLSCW",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb190",
+     "target": "ANQQVKGJKYTOSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb191",
+     "target": "ANRKWHZOPSJLOS",
+     "rank": null,
+     "rr": 0.0
+    }
+   ]
+  },
+  "0.35": {
+   "molecules": 192,
+   "covered": 31,
+   "coverage": 0.16145833333333334,
+   "top1": 0.041666666666666664,
+   "mrr": 0.07154930785445492,
+   "per_query": [
+    {
+     "molecule_id": "mb000",
+     "target": "AABJLRPAAQWXLM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb001",
+     "target": "AABRLRGFSRSXTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb002",
+     "target": "AACYZNDHSVBBLA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb003",
+     "target": "AAHKQFVTBYBKGL",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb004",
+     "target": "AAJLRBLLHFWWCR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb005",
+     "target": "AAJZDQXKJKUROX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb006",
+     "target": "AAMNDZRMNJHJTL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb007",
+     "target": "AANWLHMGGKNKMI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb008",
+     "target": "AARKPNPGYLAZNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb009",
+     "target": "AATBQUUGWKGGFG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb010",
+     "target": "AAUBFFDOYYPQLZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb011",
+     "target": "AAWPBDCYYPVZMP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb012",
+     "target": "AAXFMUCWWBWMPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb013",
+     "target": "ABENSIWCBBCHIQ",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb014",
+     "target": "ABFIKWDFDSRLKA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb015",
+     "target": "ABFIXUINMJTVFA",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb016",
+     "target": "ABHBPHQGBFVIJA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb017",
+     "target": "ABHTVVZKOLCZCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb018",
+     "target": "ABLXFIQNRYOHNT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb019",
+     "target": "ABNMVYYBOAAMMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb020",
+     "target": "MCZFFNCUELCXNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb021",
+     "target": "ABPAPWMPYGMXOU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb022",
+     "target": "ABRDOPMSCAPBQO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb023",
+     "target": "ABSFLQMONTZLPG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb024",
+     "target": "ABSKNXNTCDEMFW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb025",
+     "target": "ABTMQYDNUREDNN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb026",
+     "target": "ABWALACQRGZWKY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb027",
+     "target": "ABZVYCWXIOAQAX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb028",
+     "target": "ACAYWQPEKKBBKD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb029",
+     "target": "ACBCAWYTGPBZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb030",
+     "target": "ACCCIDXDGHMJQY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb031",
+     "target": "ACDBJZZPLDQASN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb032",
+     "target": "ACDZXLTWRHTAKH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb033",
+     "target": "ACEXEJSHVKYKTP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb034",
+     "target": "ACFWOXWDSOXEEY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb035",
+     "target": "ACHLWCPWISPMPK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb036",
+     "target": "ACHUYSGABSEHJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb037",
+     "target": "ACJHPNOOLCGJAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb038",
+     "target": "ACJNJZMCDNXLML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb039",
+     "target": "ACJVBPRYZRAOKB",
+     "rank": 17,
+     "rr": 0.058823529411764705
+    },
+    {
+     "molecule_id": "mb040",
+     "target": "ACLIZOGDQMBTBL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb041",
+     "target": "ACMGXFMGUPDFDM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb042",
+     "target": "ACOHWKTYRVSFFO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb043",
+     "target": "ACQGJBNBPHDYNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb044",
+     "target": "ACQSXPPBEWXQJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb045",
+     "target": "ACQZSUBSDRZHHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb046",
+     "target": "ACSLJGDJSYUDRK",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb047",
+     "target": "ACTRFVUNJMEWRU",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb048",
+     "target": "ACWCJSDVHUWSML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb049",
+     "target": "ACXIJQDUMOCVHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb050",
+     "target": "ACZDJWAIZVGQMW",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb051",
+     "target": "ADAKUWMMVDMENJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb052",
+     "target": "ADCDVFHPTYJPSX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb053",
+     "target": "ADEWQNNSIBRYNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb054",
+     "target": "ADFFXAWJNROOSG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb055",
+     "target": "ADGSMIKEYAUVCM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb056",
+     "target": "ADHVEXKZNISCCA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb057",
+     "target": "ADIPNABHZNNBTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb058",
+     "target": "ADJNHXKNQVINOJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb059",
+     "target": "ADVOMORNWNGKOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb060",
+     "target": "ADVXYLQDXXSHOT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb061",
+     "target": "ADXQXYXQSGPYTO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb062",
+     "target": "ADYIREOEJVYIKV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb063",
+     "target": "AECTUWIIUKFAPN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb064",
+     "target": "AEDNBISABDKPCN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb065",
+     "target": "AEDYCQGVZSYSBZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb066",
+     "target": "AEFBTPUPDACRFQ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb067",
+     "target": "AEFDWYAMPXDSHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb068",
+     "target": "AEIPVHZIXORSHX",
+     "rank": 9,
+     "rr": 0.1111111111111111
+    },
+    {
+     "molecule_id": "mb069",
+     "target": "AEIUAJHLFMUFGS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb070",
+     "target": "AEJCLYLHZNHUIC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb071",
+     "target": "AEJJOVOZLCBVEJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb072",
+     "target": "AEJLPHIMJIXEEA",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb073",
+     "target": "AEUBUEZLISZMEX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb074",
+     "target": "AEUHMNJAOVNVPH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb075",
+     "target": "AEUUNAPPSGRPAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb076",
+     "target": "AEVDZHNUKFVPJG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb077",
+     "target": "AFBUQLFAWNKRSZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb078",
+     "target": "AFCQPZBKWKGMJK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb079",
+     "target": "AFDKDTCMJUVMID",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb080",
+     "target": "AFKGJXBYAKNZSO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb081",
+     "target": "AFMAIBCWQNFOAV",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb082",
+     "target": "AFMFJOVMYOTZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb083",
+     "target": "AFPKIFCBWDTKSH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb084",
+     "target": "AFPQBTOSARLZAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb085",
+     "target": "AFPRVWLTJQUNHY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb086",
+     "target": "AFQXIDVFUYYTKP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb087",
+     "target": "AFSIJUKVZGACIM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb088",
+     "target": "AFSSNJHHEIGADK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb089",
+     "target": "AFUYJCONKJSMCX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb090",
+     "target": "AFVUERWIVSXXFS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb091",
+     "target": "AGAQMORLJNBJGB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb092",
+     "target": "AGBHRRSNTUSIPF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb093",
+     "target": "AGCXVIUTUWVMBR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb094",
+     "target": "AGFWQYYNTGIPHU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb095",
+     "target": "AGJWBKXBEUCHPL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb096",
+     "target": "AGLHYEOKTPGJNV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb097",
+     "target": "AGMQMXNYJHQVMX",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb098",
+     "target": "AGNIISLALGGGCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb099",
+     "target": "AGPPVQKJHVYEIP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb100",
+     "target": "AGPWTIMCTDTDHE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb101",
+     "target": "AGTGFGVPTZFQGY",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb102",
+     "target": "AGTNFPCAEDDLBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb103",
+     "target": "AGUGQSNEVLUBNG",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb104",
+     "target": "AGXVCZGYQIXWAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb105",
+     "target": "AHAWVYXONQZCIN",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb106",
+     "target": "AHFYXHWDXGAAKZ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb107",
+     "target": "AHKDNAYRSHJSBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb108",
+     "target": "AHLHQWQJZJDRIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb109",
+     "target": "AHNAHNNFDITAEI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb110",
+     "target": "AHNHEYIBDMOFDI",
+     "rank": 12,
+     "rr": 0.08333333333333333
+    },
+    {
+     "molecule_id": "mb111",
+     "target": "AHOITYNWCLIRRD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb112",
+     "target": "AHOJJRLGFLGDCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb113",
+     "target": "AHPVWZSRAVVKHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb114",
+     "target": "AHRZXMFTXVXKDI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb115",
+     "target": "AHUSBCQVCCUUAG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb116",
+     "target": "AHYMEEBQRSOGSG",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb117",
+     "target": "AHYPVINVCFADGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb118",
+     "target": "AHZFSWPFZMHVPO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb119",
+     "target": "AIAOJVIHAVNOHM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb120",
+     "target": "AIBJTDJJIVQWDN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb121",
+     "target": "AIEVPWUYQSBTTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb122",
+     "target": "AIGZCYYBBLPZQG",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb123",
+     "target": "AIMMSTIQRDLJKH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb124",
+     "target": "AIOKRSWKYOOUQZ",
+     "rank": 12,
+     "rr": 0.08333333333333333
+    },
+    {
+     "molecule_id": "mb125",
+     "target": "AIQYFAZASCQKDU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb126",
+     "target": "AIRBKYJJERTLHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb127",
+     "target": "AITMILLAUPQVIY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb128",
+     "target": "AIUJCJBEKCSVNS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb129",
+     "target": "AIUXAUFWIBAHOC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb130",
+     "target": "AIWMYGPWQBYWIB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb131",
+     "target": "AIWSDESVZVVWSM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb132",
+     "target": "AIYXDFNBTHYQHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb133",
+     "target": "AJACRCFPSJLABV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb134",
+     "target": "AJAVDLBXBHMWMR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb135",
+     "target": "AJGFULYCHCXACG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb136",
+     "target": "AJGRDTPMYUHBIS",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb137",
+     "target": "AJSBZMRRHBWXPI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb138",
+     "target": "AJWUNLMKMCMHJO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb139",
+     "target": "AJXGALCSKNQNAH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb140",
+     "target": "AKFRCUPKULPWMF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb141",
+     "target": "AKGPUKPYGABXHG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb142",
+     "target": "AKHXOXHHVQGYFC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb143",
+     "target": "AKIMLEONSXSGIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb144",
+     "target": "AKLQQEVLHYPHRL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb145",
+     "target": "AKMNMRXUZRDQMU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb146",
+     "target": "AKMVRQOKEHBEAP",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb147",
+     "target": "AKNJRTSRZHKJPT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb148",
+     "target": "AKNYPNATZOAXMN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb149",
+     "target": "AKVGUYNQVUXTSU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb150",
+     "target": "AKWHEISXSOZCIG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb151",
+     "target": "ALCJNUOWRPTMSK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb152",
+     "target": "ALDQCOISHJFJOG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb153",
+     "target": "ALEXWSKIAMPSBV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb154",
+     "target": "ALGIGSGCXYVZGX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb155",
+     "target": "ALHPNVRUQSTKSW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb156",
+     "target": "ALIYNROJQJNICX",
+     "rank": 12,
+     "rr": 0.08333333333333333
+    },
+    {
+     "molecule_id": "mb157",
+     "target": "ALJPWPHQKGKCFV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb158",
+     "target": "ALKPIBYFXXEEMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb159",
+     "target": "ALPOMAIZIYPYFX",
+     "rank": 10,
+     "rr": 0.1
+    },
+    {
+     "molecule_id": "mb160",
+     "target": "ALRYETPHHFPYPX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb161",
+     "target": "ALTUAHXMZMBKSP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb162",
+     "target": "ALWGFRZWCGRNPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb163",
+     "target": "ALWHCBRKGNXASR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb164",
+     "target": "ALYHCBDXTHHZLL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb165",
+     "target": "ALYVSVFEADWAGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb166",
+     "target": "ALZASCJGYREWCF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb167",
+     "target": "AMEQJYAIUFOJQJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb168",
+     "target": "AMFKUQRATNCAFI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb169",
+     "target": "AMGUOAOQJLGHIL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb170",
+     "target": "AMLAIGWQEXWUHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb171",
+     "target": "AMNBTTUSBCENBE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb172",
+     "target": "AMODUTOOOPUSOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb173",
+     "target": "AMPLOAKVMSBEPI",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb174",
+     "target": "AMQMPLGSPOIRAP",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb175",
+     "target": "AMRIZZZEGALSCH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb176",
+     "target": "AMTPBWBCOSAZSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb177",
+     "target": "AMUFGKFEBCYRHN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb178",
+     "target": "ANBZFRROASAWHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb179",
+     "target": "ANCGCRUDMSCECE",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb180",
+     "target": "ANCMYQNUTQRCAU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb181",
+     "target": "ANCXUIJFZDQHMS",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb182",
+     "target": "ANGQXOLBEFXONG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb183",
+     "target": "ANHATZWSTPFNBI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb184",
+     "target": "ANHSWAYOWGSHLR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb185",
+     "target": "ANMNBXCQNHYQEC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb186",
+     "target": "ANNDUUBADUTTNR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb187",
+     "target": "ANNIDQHUAFBUKK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb188",
+     "target": "ANOUGCFPNUQIIU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb189",
+     "target": "ANPLORFHDCLSCW",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb190",
+     "target": "ANQQVKGJKYTOSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb191",
+     "target": "ANRKWHZOPSJLOS",
+     "rank": null,
+     "rr": 0.0
+    }
+   ]
+  },
+  "0.4": {
+   "molecules": 192,
+   "covered": 31,
+   "coverage": 0.16145833333333334,
+   "top1": 0.041666666666666664,
+   "mrr": 0.07217573582463288,
+   "per_query": [
+    {
+     "molecule_id": "mb000",
+     "target": "AABJLRPAAQWXLM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb001",
+     "target": "AABRLRGFSRSXTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb002",
+     "target": "AACYZNDHSVBBLA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb003",
+     "target": "AAHKQFVTBYBKGL",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb004",
+     "target": "AAJLRBLLHFWWCR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb005",
+     "target": "AAJZDQXKJKUROX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb006",
+     "target": "AAMNDZRMNJHJTL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb007",
+     "target": "AANWLHMGGKNKMI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb008",
+     "target": "AARKPNPGYLAZNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb009",
+     "target": "AATBQUUGWKGGFG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb010",
+     "target": "AAUBFFDOYYPQLZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb011",
+     "target": "AAWPBDCYYPVZMP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb012",
+     "target": "AAXFMUCWWBWMPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb013",
+     "target": "ABENSIWCBBCHIQ",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb014",
+     "target": "ABFIKWDFDSRLKA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb015",
+     "target": "ABFIXUINMJTVFA",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb016",
+     "target": "ABHBPHQGBFVIJA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb017",
+     "target": "ABHTVVZKOLCZCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb018",
+     "target": "ABLXFIQNRYOHNT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb019",
+     "target": "ABNMVYYBOAAMMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb020",
+     "target": "MCZFFNCUELCXNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb021",
+     "target": "ABPAPWMPYGMXOU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb022",
+     "target": "ABRDOPMSCAPBQO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb023",
+     "target": "ABSFLQMONTZLPG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb024",
+     "target": "ABSKNXNTCDEMFW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb025",
+     "target": "ABTMQYDNUREDNN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb026",
+     "target": "ABWALACQRGZWKY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb027",
+     "target": "ABZVYCWXIOAQAX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb028",
+     "target": "ACAYWQPEKKBBKD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb029",
+     "target": "ACBCAWYTGPBZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb030",
+     "target": "ACCCIDXDGHMJQY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb031",
+     "target": "ACDBJZZPLDQASN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb032",
+     "target": "ACDZXLTWRHTAKH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb033",
+     "target": "ACEXEJSHVKYKTP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb034",
+     "target": "ACFWOXWDSOXEEY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb035",
+     "target": "ACHLWCPWISPMPK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb036",
+     "target": "ACHUYSGABSEHJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb037",
+     "target": "ACJHPNOOLCGJAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb038",
+     "target": "ACJNJZMCDNXLML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb039",
+     "target": "ACJVBPRYZRAOKB",
+     "rank": 17,
+     "rr": 0.058823529411764705
+    },
+    {
+     "molecule_id": "mb040",
+     "target": "ACLIZOGDQMBTBL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb041",
+     "target": "ACMGXFMGUPDFDM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb042",
+     "target": "ACOHWKTYRVSFFO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb043",
+     "target": "ACQGJBNBPHDYNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb044",
+     "target": "ACQSXPPBEWXQJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb045",
+     "target": "ACQZSUBSDRZHHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb046",
+     "target": "ACSLJGDJSYUDRK",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb047",
+     "target": "ACTRFVUNJMEWRU",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb048",
+     "target": "ACWCJSDVHUWSML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb049",
+     "target": "ACXIJQDUMOCVHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb050",
+     "target": "ACZDJWAIZVGQMW",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb051",
+     "target": "ADAKUWMMVDMENJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb052",
+     "target": "ADCDVFHPTYJPSX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb053",
+     "target": "ADEWQNNSIBRYNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb054",
+     "target": "ADFFXAWJNROOSG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb055",
+     "target": "ADGSMIKEYAUVCM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb056",
+     "target": "ADHVEXKZNISCCA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb057",
+     "target": "ADIPNABHZNNBTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb058",
+     "target": "ADJNHXKNQVINOJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb059",
+     "target": "ADVOMORNWNGKOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb060",
+     "target": "ADVXYLQDXXSHOT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb061",
+     "target": "ADXQXYXQSGPYTO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb062",
+     "target": "ADYIREOEJVYIKV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb063",
+     "target": "AECTUWIIUKFAPN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb064",
+     "target": "AEDNBISABDKPCN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb065",
+     "target": "AEDYCQGVZSYSBZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb066",
+     "target": "AEFBTPUPDACRFQ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb067",
+     "target": "AEFDWYAMPXDSHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb068",
+     "target": "AEIPVHZIXORSHX",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb069",
+     "target": "AEIUAJHLFMUFGS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb070",
+     "target": "AEJCLYLHZNHUIC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb071",
+     "target": "AEJJOVOZLCBVEJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb072",
+     "target": "AEJLPHIMJIXEEA",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb073",
+     "target": "AEUBUEZLISZMEX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb074",
+     "target": "AEUHMNJAOVNVPH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb075",
+     "target": "AEUUNAPPSGRPAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb076",
+     "target": "AEVDZHNUKFVPJG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb077",
+     "target": "AFBUQLFAWNKRSZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb078",
+     "target": "AFCQPZBKWKGMJK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb079",
+     "target": "AFDKDTCMJUVMID",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb080",
+     "target": "AFKGJXBYAKNZSO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb081",
+     "target": "AFMAIBCWQNFOAV",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb082",
+     "target": "AFMFJOVMYOTZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb083",
+     "target": "AFPKIFCBWDTKSH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb084",
+     "target": "AFPQBTOSARLZAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb085",
+     "target": "AFPRVWLTJQUNHY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb086",
+     "target": "AFQXIDVFUYYTKP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb087",
+     "target": "AFSIJUKVZGACIM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb088",
+     "target": "AFSSNJHHEIGADK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb089",
+     "target": "AFUYJCONKJSMCX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb090",
+     "target": "AFVUERWIVSXXFS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb091",
+     "target": "AGAQMORLJNBJGB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb092",
+     "target": "AGBHRRSNTUSIPF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb093",
+     "target": "AGCXVIUTUWVMBR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb094",
+     "target": "AGFWQYYNTGIPHU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb095",
+     "target": "AGJWBKXBEUCHPL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb096",
+     "target": "AGLHYEOKTPGJNV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb097",
+     "target": "AGMQMXNYJHQVMX",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb098",
+     "target": "AGNIISLALGGGCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb099",
+     "target": "AGPPVQKJHVYEIP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb100",
+     "target": "AGPWTIMCTDTDHE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb101",
+     "target": "AGTGFGVPTZFQGY",
+     "rank": 5,
+     "rr": 0.2
+    },
+    {
+     "molecule_id": "mb102",
+     "target": "AGTNFPCAEDDLBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb103",
+     "target": "AGUGQSNEVLUBNG",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb104",
+     "target": "AGXVCZGYQIXWAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb105",
+     "target": "AHAWVYXONQZCIN",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb106",
+     "target": "AHFYXHWDXGAAKZ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb107",
+     "target": "AHKDNAYRSHJSBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb108",
+     "target": "AHLHQWQJZJDRIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb109",
+     "target": "AHNAHNNFDITAEI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb110",
+     "target": "AHNHEYIBDMOFDI",
+     "rank": 18,
+     "rr": 0.05555555555555555
+    },
+    {
+     "molecule_id": "mb111",
+     "target": "AHOITYNWCLIRRD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb112",
+     "target": "AHOJJRLGFLGDCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb113",
+     "target": "AHPVWZSRAVVKHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb114",
+     "target": "AHRZXMFTXVXKDI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb115",
+     "target": "AHUSBCQVCCUUAG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb116",
+     "target": "AHYMEEBQRSOGSG",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb117",
+     "target": "AHYPVINVCFADGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb118",
+     "target": "AHZFSWPFZMHVPO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb119",
+     "target": "AIAOJVIHAVNOHM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb120",
+     "target": "AIBJTDJJIVQWDN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb121",
+     "target": "AIEVPWUYQSBTTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb122",
+     "target": "AIGZCYYBBLPZQG",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb123",
+     "target": "AIMMSTIQRDLJKH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb124",
+     "target": "AIOKRSWKYOOUQZ",
+     "rank": 12,
+     "rr": 0.08333333333333333
+    },
+    {
+     "molecule_id": "mb125",
+     "target": "AIQYFAZASCQKDU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb126",
+     "target": "AIRBKYJJERTLHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb127",
+     "target": "AITMILLAUPQVIY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb128",
+     "target": "AIUJCJBEKCSVNS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb129",
+     "target": "AIUXAUFWIBAHOC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb130",
+     "target": "AIWMYGPWQBYWIB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb131",
+     "target": "AIWSDESVZVVWSM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb132",
+     "target": "AIYXDFNBTHYQHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb133",
+     "target": "AJACRCFPSJLABV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb134",
+     "target": "AJAVDLBXBHMWMR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb135",
+     "target": "AJGFULYCHCXACG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb136",
+     "target": "AJGRDTPMYUHBIS",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb137",
+     "target": "AJSBZMRRHBWXPI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb138",
+     "target": "AJWUNLMKMCMHJO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb139",
+     "target": "AJXGALCSKNQNAH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb140",
+     "target": "AKFRCUPKULPWMF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb141",
+     "target": "AKGPUKPYGABXHG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb142",
+     "target": "AKHXOXHHVQGYFC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb143",
+     "target": "AKIMLEONSXSGIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb144",
+     "target": "AKLQQEVLHYPHRL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb145",
+     "target": "AKMNMRXUZRDQMU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb146",
+     "target": "AKMVRQOKEHBEAP",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb147",
+     "target": "AKNJRTSRZHKJPT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb148",
+     "target": "AKNYPNATZOAXMN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb149",
+     "target": "AKVGUYNQVUXTSU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb150",
+     "target": "AKWHEISXSOZCIG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb151",
+     "target": "ALCJNUOWRPTMSK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb152",
+     "target": "ALDQCOISHJFJOG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb153",
+     "target": "ALEXWSKIAMPSBV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb154",
+     "target": "ALGIGSGCXYVZGX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb155",
+     "target": "ALHPNVRUQSTKSW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb156",
+     "target": "ALIYNROJQJNICX",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb157",
+     "target": "ALJPWPHQKGKCFV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb158",
+     "target": "ALKPIBYFXXEEMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb159",
+     "target": "ALPOMAIZIYPYFX",
+     "rank": 10,
+     "rr": 0.1
+    },
+    {
+     "molecule_id": "mb160",
+     "target": "ALRYETPHHFPYPX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb161",
+     "target": "ALTUAHXMZMBKSP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb162",
+     "target": "ALWGFRZWCGRNPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb163",
+     "target": "ALWHCBRKGNXASR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb164",
+     "target": "ALYHCBDXTHHZLL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb165",
+     "target": "ALYVSVFEADWAGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb166",
+     "target": "ALZASCJGYREWCF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb167",
+     "target": "AMEQJYAIUFOJQJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb168",
+     "target": "AMFKUQRATNCAFI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb169",
+     "target": "AMGUOAOQJLGHIL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb170",
+     "target": "AMLAIGWQEXWUHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb171",
+     "target": "AMNBTTUSBCENBE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb172",
+     "target": "AMODUTOOOPUSOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb173",
+     "target": "AMPLOAKVMSBEPI",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb174",
+     "target": "AMQMPLGSPOIRAP",
+     "rank": 9,
+     "rr": 0.1111111111111111
+    },
+    {
+     "molecule_id": "mb175",
+     "target": "AMRIZZZEGALSCH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb176",
+     "target": "AMTPBWBCOSAZSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb177",
+     "target": "AMUFGKFEBCYRHN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb178",
+     "target": "ANBZFRROASAWHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb179",
+     "target": "ANCGCRUDMSCECE",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb180",
+     "target": "ANCMYQNUTQRCAU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb181",
+     "target": "ANCXUIJFZDQHMS",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb182",
+     "target": "ANGQXOLBEFXONG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb183",
+     "target": "ANHATZWSTPFNBI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb184",
+     "target": "ANHSWAYOWGSHLR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb185",
+     "target": "ANMNBXCQNHYQEC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb186",
+     "target": "ANNDUUBADUTTNR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb187",
+     "target": "ANNIDQHUAFBUKK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb188",
+     "target": "ANOUGCFPNUQIIU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb189",
+     "target": "ANPLORFHDCLSCW",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb190",
+     "target": "ANQQVKGJKYTOSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb191",
+     "target": "ANRKWHZOPSJLOS",
+     "rank": null,
+     "rr": 0.0
+    }
+   ]
+  },
+  "0.45": {
+   "molecules": 192,
+   "covered": 31,
+   "coverage": 0.16145833333333334,
+   "top1": 0.041666666666666664,
+   "mrr": 0.07239669542059247,
+   "per_query": [
+    {
+     "molecule_id": "mb000",
+     "target": "AABJLRPAAQWXLM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb001",
+     "target": "AABRLRGFSRSXTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb002",
+     "target": "AACYZNDHSVBBLA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb003",
+     "target": "AAHKQFVTBYBKGL",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb004",
+     "target": "AAJLRBLLHFWWCR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb005",
+     "target": "AAJZDQXKJKUROX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb006",
+     "target": "AAMNDZRMNJHJTL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb007",
+     "target": "AANWLHMGGKNKMI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb008",
+     "target": "AARKPNPGYLAZNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb009",
+     "target": "AATBQUUGWKGGFG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb010",
+     "target": "AAUBFFDOYYPQLZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb011",
+     "target": "AAWPBDCYYPVZMP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb012",
+     "target": "AAXFMUCWWBWMPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb013",
+     "target": "ABENSIWCBBCHIQ",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb014",
+     "target": "ABFIKWDFDSRLKA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb015",
+     "target": "ABFIXUINMJTVFA",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb016",
+     "target": "ABHBPHQGBFVIJA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb017",
+     "target": "ABHTVVZKOLCZCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb018",
+     "target": "ABLXFIQNRYOHNT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb019",
+     "target": "ABNMVYYBOAAMMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb020",
+     "target": "MCZFFNCUELCXNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb021",
+     "target": "ABPAPWMPYGMXOU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb022",
+     "target": "ABRDOPMSCAPBQO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb023",
+     "target": "ABSFLQMONTZLPG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb024",
+     "target": "ABSKNXNTCDEMFW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb025",
+     "target": "ABTMQYDNUREDNN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb026",
+     "target": "ABWALACQRGZWKY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb027",
+     "target": "ABZVYCWXIOAQAX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb028",
+     "target": "ACAYWQPEKKBBKD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb029",
+     "target": "ACBCAWYTGPBZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb030",
+     "target": "ACCCIDXDGHMJQY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb031",
+     "target": "ACDBJZZPLDQASN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb032",
+     "target": "ACDZXLTWRHTAKH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb033",
+     "target": "ACEXEJSHVKYKTP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb034",
+     "target": "ACFWOXWDSOXEEY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb035",
+     "target": "ACHLWCPWISPMPK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb036",
+     "target": "ACHUYSGABSEHJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb037",
+     "target": "ACJHPNOOLCGJAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb038",
+     "target": "ACJNJZMCDNXLML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb039",
+     "target": "ACJVBPRYZRAOKB",
+     "rank": 17,
+     "rr": 0.058823529411764705
+    },
+    {
+     "molecule_id": "mb040",
+     "target": "ACLIZOGDQMBTBL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb041",
+     "target": "ACMGXFMGUPDFDM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb042",
+     "target": "ACOHWKTYRVSFFO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb043",
+     "target": "ACQGJBNBPHDYNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb044",
+     "target": "ACQSXPPBEWXQJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb045",
+     "target": "ACQZSUBSDRZHHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb046",
+     "target": "ACSLJGDJSYUDRK",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb047",
+     "target": "ACTRFVUNJMEWRU",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb048",
+     "target": "ACWCJSDVHUWSML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb049",
+     "target": "ACXIJQDUMOCVHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb050",
+     "target": "ACZDJWAIZVGQMW",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb051",
+     "target": "ADAKUWMMVDMENJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb052",
+     "target": "ADCDVFHPTYJPSX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb053",
+     "target": "ADEWQNNSIBRYNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb054",
+     "target": "ADFFXAWJNROOSG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb055",
+     "target": "ADGSMIKEYAUVCM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb056",
+     "target": "ADHVEXKZNISCCA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb057",
+     "target": "ADIPNABHZNNBTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb058",
+     "target": "ADJNHXKNQVINOJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb059",
+     "target": "ADVOMORNWNGKOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb060",
+     "target": "ADVXYLQDXXSHOT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb061",
+     "target": "ADXQXYXQSGPYTO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb062",
+     "target": "ADYIREOEJVYIKV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb063",
+     "target": "AECTUWIIUKFAPN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb064",
+     "target": "AEDNBISABDKPCN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb065",
+     "target": "AEDYCQGVZSYSBZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb066",
+     "target": "AEFBTPUPDACRFQ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb067",
+     "target": "AEFDWYAMPXDSHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb068",
+     "target": "AEIPVHZIXORSHX",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb069",
+     "target": "AEIUAJHLFMUFGS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb070",
+     "target": "AEJCLYLHZNHUIC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb071",
+     "target": "AEJJOVOZLCBVEJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb072",
+     "target": "AEJLPHIMJIXEEA",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb073",
+     "target": "AEUBUEZLISZMEX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb074",
+     "target": "AEUHMNJAOVNVPH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb075",
+     "target": "AEUUNAPPSGRPAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb076",
+     "target": "AEVDZHNUKFVPJG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb077",
+     "target": "AFBUQLFAWNKRSZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb078",
+     "target": "AFCQPZBKWKGMJK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb079",
+     "target": "AFDKDTCMJUVMID",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb080",
+     "target": "AFKGJXBYAKNZSO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb081",
+     "target": "AFMAIBCWQNFOAV",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb082",
+     "target": "AFMFJOVMYOTZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb083",
+     "target": "AFPKIFCBWDTKSH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb084",
+     "target": "AFPQBTOSARLZAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb085",
+     "target": "AFPRVWLTJQUNHY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb086",
+     "target": "AFQXIDVFUYYTKP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb087",
+     "target": "AFSIJUKVZGACIM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb088",
+     "target": "AFSSNJHHEIGADK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb089",
+     "target": "AFUYJCONKJSMCX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb090",
+     "target": "AFVUERWIVSXXFS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb091",
+     "target": "AGAQMORLJNBJGB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb092",
+     "target": "AGBHRRSNTUSIPF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb093",
+     "target": "AGCXVIUTUWVMBR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb094",
+     "target": "AGFWQYYNTGIPHU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb095",
+     "target": "AGJWBKXBEUCHPL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb096",
+     "target": "AGLHYEOKTPGJNV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb097",
+     "target": "AGMQMXNYJHQVMX",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb098",
+     "target": "AGNIISLALGGGCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb099",
+     "target": "AGPPVQKJHVYEIP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb100",
+     "target": "AGPWTIMCTDTDHE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb101",
+     "target": "AGTGFGVPTZFQGY",
+     "rank": 6,
+     "rr": 0.16666666666666666
+    },
+    {
+     "molecule_id": "mb102",
+     "target": "AGTNFPCAEDDLBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb103",
+     "target": "AGUGQSNEVLUBNG",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb104",
+     "target": "AGXVCZGYQIXWAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb105",
+     "target": "AHAWVYXONQZCIN",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb106",
+     "target": "AHFYXHWDXGAAKZ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb107",
+     "target": "AHKDNAYRSHJSBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb108",
+     "target": "AHLHQWQJZJDRIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb109",
+     "target": "AHNAHNNFDITAEI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb110",
+     "target": "AHNHEYIBDMOFDI",
+     "rank": 18,
+     "rr": 0.05555555555555555
+    },
+    {
+     "molecule_id": "mb111",
+     "target": "AHOITYNWCLIRRD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb112",
+     "target": "AHOJJRLGFLGDCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb113",
+     "target": "AHPVWZSRAVVKHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb114",
+     "target": "AHRZXMFTXVXKDI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb115",
+     "target": "AHUSBCQVCCUUAG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb116",
+     "target": "AHYMEEBQRSOGSG",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb117",
+     "target": "AHYPVINVCFADGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb118",
+     "target": "AHZFSWPFZMHVPO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb119",
+     "target": "AIAOJVIHAVNOHM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb120",
+     "target": "AIBJTDJJIVQWDN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb121",
+     "target": "AIEVPWUYQSBTTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb122",
+     "target": "AIGZCYYBBLPZQG",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb123",
+     "target": "AIMMSTIQRDLJKH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb124",
+     "target": "AIOKRSWKYOOUQZ",
+     "rank": 9,
+     "rr": 0.1111111111111111
+    },
+    {
+     "molecule_id": "mb125",
+     "target": "AIQYFAZASCQKDU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb126",
+     "target": "AIRBKYJJERTLHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb127",
+     "target": "AITMILLAUPQVIY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb128",
+     "target": "AIUJCJBEKCSVNS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb129",
+     "target": "AIUXAUFWIBAHOC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb130",
+     "target": "AIWMYGPWQBYWIB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb131",
+     "target": "AIWSDESVZVVWSM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb132",
+     "target": "AIYXDFNBTHYQHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb133",
+     "target": "AJACRCFPSJLABV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb134",
+     "target": "AJAVDLBXBHMWMR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb135",
+     "target": "AJGFULYCHCXACG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb136",
+     "target": "AJGRDTPMYUHBIS",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb137",
+     "target": "AJSBZMRRHBWXPI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb138",
+     "target": "AJWUNLMKMCMHJO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb139",
+     "target": "AJXGALCSKNQNAH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb140",
+     "target": "AKFRCUPKULPWMF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb141",
+     "target": "AKGPUKPYGABXHG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb142",
+     "target": "AKHXOXHHVQGYFC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb143",
+     "target": "AKIMLEONSXSGIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb144",
+     "target": "AKLQQEVLHYPHRL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb145",
+     "target": "AKMNMRXUZRDQMU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb146",
+     "target": "AKMVRQOKEHBEAP",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb147",
+     "target": "AKNJRTSRZHKJPT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb148",
+     "target": "AKNYPNATZOAXMN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb149",
+     "target": "AKVGUYNQVUXTSU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb150",
+     "target": "AKWHEISXSOZCIG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb151",
+     "target": "ALCJNUOWRPTMSK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb152",
+     "target": "ALDQCOISHJFJOG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb153",
+     "target": "ALEXWSKIAMPSBV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb154",
+     "target": "ALGIGSGCXYVZGX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb155",
+     "target": "ALHPNVRUQSTKSW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb156",
+     "target": "ALIYNROJQJNICX",
+     "rank": 6,
+     "rr": 0.16666666666666666
+    },
+    {
+     "molecule_id": "mb157",
+     "target": "ALJPWPHQKGKCFV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb158",
+     "target": "ALKPIBYFXXEEMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb159",
+     "target": "ALPOMAIZIYPYFX",
+     "rank": 10,
+     "rr": 0.1
+    },
+    {
+     "molecule_id": "mb160",
+     "target": "ALRYETPHHFPYPX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb161",
+     "target": "ALTUAHXMZMBKSP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb162",
+     "target": "ALWGFRZWCGRNPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb163",
+     "target": "ALWHCBRKGNXASR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb164",
+     "target": "ALYHCBDXTHHZLL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb165",
+     "target": "ALYVSVFEADWAGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb166",
+     "target": "ALZASCJGYREWCF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb167",
+     "target": "AMEQJYAIUFOJQJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb168",
+     "target": "AMFKUQRATNCAFI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb169",
+     "target": "AMGUOAOQJLGHIL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb170",
+     "target": "AMLAIGWQEXWUHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb171",
+     "target": "AMNBTTUSBCENBE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb172",
+     "target": "AMODUTOOOPUSOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb173",
+     "target": "AMPLOAKVMSBEPI",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb174",
+     "target": "AMQMPLGSPOIRAP",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb175",
+     "target": "AMRIZZZEGALSCH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb176",
+     "target": "AMTPBWBCOSAZSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb177",
+     "target": "AMUFGKFEBCYRHN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb178",
+     "target": "ANBZFRROASAWHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb179",
+     "target": "ANCGCRUDMSCECE",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb180",
+     "target": "ANCMYQNUTQRCAU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb181",
+     "target": "ANCXUIJFZDQHMS",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb182",
+     "target": "ANGQXOLBEFXONG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb183",
+     "target": "ANHATZWSTPFNBI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb184",
+     "target": "ANHSWAYOWGSHLR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb185",
+     "target": "ANMNBXCQNHYQEC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb186",
+     "target": "ANNDUUBADUTTNR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb187",
+     "target": "ANNIDQHUAFBUKK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb188",
+     "target": "ANOUGCFPNUQIIU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb189",
+     "target": "ANPLORFHDCLSCW",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb190",
+     "target": "ANQQVKGJKYTOSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb191",
+     "target": "ANRKWHZOPSJLOS",
+     "rank": null,
+     "rr": 0.0
+    }
+   ]
+  },
+  "0.5": {
+   "molecules": 192,
+   "covered": 31,
+   "coverage": 0.16145833333333334,
+   "top1": 0.041666666666666664,
+   "mrr": 0.07127092114756588,
+   "per_query": [
+    {
+     "molecule_id": "mb000",
+     "target": "AABJLRPAAQWXLM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb001",
+     "target": "AABRLRGFSRSXTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb002",
+     "target": "AACYZNDHSVBBLA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb003",
+     "target": "AAHKQFVTBYBKGL",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb004",
+     "target": "AAJLRBLLHFWWCR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb005",
+     "target": "AAJZDQXKJKUROX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb006",
+     "target": "AAMNDZRMNJHJTL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb007",
+     "target": "AANWLHMGGKNKMI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb008",
+     "target": "AARKPNPGYLAZNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb009",
+     "target": "AATBQUUGWKGGFG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb010",
+     "target": "AAUBFFDOYYPQLZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb011",
+     "target": "AAWPBDCYYPVZMP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb012",
+     "target": "AAXFMUCWWBWMPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb013",
+     "target": "ABENSIWCBBCHIQ",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb014",
+     "target": "ABFIKWDFDSRLKA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb015",
+     "target": "ABFIXUINMJTVFA",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb016",
+     "target": "ABHBPHQGBFVIJA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb017",
+     "target": "ABHTVVZKOLCZCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb018",
+     "target": "ABLXFIQNRYOHNT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb019",
+     "target": "ABNMVYYBOAAMMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb020",
+     "target": "MCZFFNCUELCXNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb021",
+     "target": "ABPAPWMPYGMXOU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb022",
+     "target": "ABRDOPMSCAPBQO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb023",
+     "target": "ABSFLQMONTZLPG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb024",
+     "target": "ABSKNXNTCDEMFW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb025",
+     "target": "ABTMQYDNUREDNN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb026",
+     "target": "ABWALACQRGZWKY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb027",
+     "target": "ABZVYCWXIOAQAX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb028",
+     "target": "ACAYWQPEKKBBKD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb029",
+     "target": "ACBCAWYTGPBZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb030",
+     "target": "ACCCIDXDGHMJQY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb031",
+     "target": "ACDBJZZPLDQASN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb032",
+     "target": "ACDZXLTWRHTAKH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb033",
+     "target": "ACEXEJSHVKYKTP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb034",
+     "target": "ACFWOXWDSOXEEY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb035",
+     "target": "ACHLWCPWISPMPK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb036",
+     "target": "ACHUYSGABSEHJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb037",
+     "target": "ACJHPNOOLCGJAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb038",
+     "target": "ACJNJZMCDNXLML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb039",
+     "target": "ACJVBPRYZRAOKB",
+     "rank": 19,
+     "rr": 0.05263157894736842
+    },
+    {
+     "molecule_id": "mb040",
+     "target": "ACLIZOGDQMBTBL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb041",
+     "target": "ACMGXFMGUPDFDM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb042",
+     "target": "ACOHWKTYRVSFFO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb043",
+     "target": "ACQGJBNBPHDYNA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb044",
+     "target": "ACQSXPPBEWXQJM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb045",
+     "target": "ACQZSUBSDRZHHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb046",
+     "target": "ACSLJGDJSYUDRK",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb047",
+     "target": "ACTRFVUNJMEWRU",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb048",
+     "target": "ACWCJSDVHUWSML",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb049",
+     "target": "ACXIJQDUMOCVHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb050",
+     "target": "ACZDJWAIZVGQMW",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb051",
+     "target": "ADAKUWMMVDMENJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb052",
+     "target": "ADCDVFHPTYJPSX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb053",
+     "target": "ADEWQNNSIBRYNJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb054",
+     "target": "ADFFXAWJNROOSG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb055",
+     "target": "ADGSMIKEYAUVCM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb056",
+     "target": "ADHVEXKZNISCCA",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb057",
+     "target": "ADIPNABHZNNBTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb058",
+     "target": "ADJNHXKNQVINOJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb059",
+     "target": "ADVOMORNWNGKOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb060",
+     "target": "ADVXYLQDXXSHOT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb061",
+     "target": "ADXQXYXQSGPYTO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb062",
+     "target": "ADYIREOEJVYIKV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb063",
+     "target": "AECTUWIIUKFAPN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb064",
+     "target": "AEDNBISABDKPCN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb065",
+     "target": "AEDYCQGVZSYSBZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb066",
+     "target": "AEFBTPUPDACRFQ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb067",
+     "target": "AEFDWYAMPXDSHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb068",
+     "target": "AEIPVHZIXORSHX",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb069",
+     "target": "AEIUAJHLFMUFGS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb070",
+     "target": "AEJCLYLHZNHUIC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb071",
+     "target": "AEJJOVOZLCBVEJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb072",
+     "target": "AEJLPHIMJIXEEA",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb073",
+     "target": "AEUBUEZLISZMEX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb074",
+     "target": "AEUHMNJAOVNVPH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb075",
+     "target": "AEUUNAPPSGRPAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb076",
+     "target": "AEVDZHNUKFVPJG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb077",
+     "target": "AFBUQLFAWNKRSZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb078",
+     "target": "AFCQPZBKWKGMJK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb079",
+     "target": "AFDKDTCMJUVMID",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb080",
+     "target": "AFKGJXBYAKNZSO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb081",
+     "target": "AFMAIBCWQNFOAV",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb082",
+     "target": "AFMFJOVMYOTZSS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb083",
+     "target": "AFPKIFCBWDTKSH",
+     "rank": 11,
+     "rr": 0.09090909090909091
+    },
+    {
+     "molecule_id": "mb084",
+     "target": "AFPQBTOSARLZAW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb085",
+     "target": "AFPRVWLTJQUNHY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb086",
+     "target": "AFQXIDVFUYYTKP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb087",
+     "target": "AFSIJUKVZGACIM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb088",
+     "target": "AFSSNJHHEIGADK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb089",
+     "target": "AFUYJCONKJSMCX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb090",
+     "target": "AFVUERWIVSXXFS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb091",
+     "target": "AGAQMORLJNBJGB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb092",
+     "target": "AGBHRRSNTUSIPF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb093",
+     "target": "AGCXVIUTUWVMBR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb094",
+     "target": "AGFWQYYNTGIPHU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb095",
+     "target": "AGJWBKXBEUCHPL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb096",
+     "target": "AGLHYEOKTPGJNV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb097",
+     "target": "AGMQMXNYJHQVMX",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb098",
+     "target": "AGNIISLALGGGCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb099",
+     "target": "AGPPVQKJHVYEIP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb100",
+     "target": "AGPWTIMCTDTDHE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb101",
+     "target": "AGTGFGVPTZFQGY",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb102",
+     "target": "AGTNFPCAEDDLBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb103",
+     "target": "AGUGQSNEVLUBNG",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb104",
+     "target": "AGXVCZGYQIXWAD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb105",
+     "target": "AHAWVYXONQZCIN",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb106",
+     "target": "AHFYXHWDXGAAKZ",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb107",
+     "target": "AHKDNAYRSHJSBQ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb108",
+     "target": "AHLHQWQJZJDRIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb109",
+     "target": "AHNAHNNFDITAEI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb110",
+     "target": "AHNHEYIBDMOFDI",
+     "rank": 18,
+     "rr": 0.05555555555555555
+    },
+    {
+     "molecule_id": "mb111",
+     "target": "AHOITYNWCLIRRD",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb112",
+     "target": "AHOJJRLGFLGDCZ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb113",
+     "target": "AHPVWZSRAVVKHT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb114",
+     "target": "AHRZXMFTXVXKDI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb115",
+     "target": "AHUSBCQVCCUUAG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb116",
+     "target": "AHYMEEBQRSOGSG",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb117",
+     "target": "AHYPVINVCFADGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb118",
+     "target": "AHZFSWPFZMHVPO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb119",
+     "target": "AIAOJVIHAVNOHM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb120",
+     "target": "AIBJTDJJIVQWDN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb121",
+     "target": "AIEVPWUYQSBTTN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb122",
+     "target": "AIGZCYYBBLPZQG",
+     "rank": 4,
+     "rr": 0.25
+    },
+    {
+     "molecule_id": "mb123",
+     "target": "AIMMSTIQRDLJKH",
+     "rank": 14,
+     "rr": 0.07142857142857142
+    },
+    {
+     "molecule_id": "mb124",
+     "target": "AIOKRSWKYOOUQZ",
+     "rank": 9,
+     "rr": 0.1111111111111111
+    },
+    {
+     "molecule_id": "mb125",
+     "target": "AIQYFAZASCQKDU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb126",
+     "target": "AIRBKYJJERTLHC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb127",
+     "target": "AITMILLAUPQVIY",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb128",
+     "target": "AIUJCJBEKCSVNS",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb129",
+     "target": "AIUXAUFWIBAHOC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb130",
+     "target": "AIWMYGPWQBYWIB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb131",
+     "target": "AIWSDESVZVVWSM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb132",
+     "target": "AIYXDFNBTHYQHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb133",
+     "target": "AJACRCFPSJLABV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb134",
+     "target": "AJAVDLBXBHMWMR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb135",
+     "target": "AJGFULYCHCXACG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb136",
+     "target": "AJGRDTPMYUHBIS",
+     "rank": 7,
+     "rr": 0.14285714285714285
+    },
+    {
+     "molecule_id": "mb137",
+     "target": "AJSBZMRRHBWXPI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb138",
+     "target": "AJWUNLMKMCMHJO",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb139",
+     "target": "AJXGALCSKNQNAH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb140",
+     "target": "AKFRCUPKULPWMF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb141",
+     "target": "AKGPUKPYGABXHG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb142",
+     "target": "AKHXOXHHVQGYFC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb143",
+     "target": "AKIMLEONSXSGIV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb144",
+     "target": "AKLQQEVLHYPHRL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb145",
+     "target": "AKMNMRXUZRDQMU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb146",
+     "target": "AKMVRQOKEHBEAP",
+     "rank": 1,
+     "rr": 1.0
+    },
+    {
+     "molecule_id": "mb147",
+     "target": "AKNJRTSRZHKJPT",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb148",
+     "target": "AKNYPNATZOAXMN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb149",
+     "target": "AKVGUYNQVUXTSU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb150",
+     "target": "AKWHEISXSOZCIG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb151",
+     "target": "ALCJNUOWRPTMSK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb152",
+     "target": "ALDQCOISHJFJOG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb153",
+     "target": "ALEXWSKIAMPSBV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb154",
+     "target": "ALGIGSGCXYVZGX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb155",
+     "target": "ALHPNVRUQSTKSW",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb156",
+     "target": "ALIYNROJQJNICX",
+     "rank": 6,
+     "rr": 0.16666666666666666
+    },
+    {
+     "molecule_id": "mb157",
+     "target": "ALJPWPHQKGKCFV",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb158",
+     "target": "ALKPIBYFXXEEMX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb159",
+     "target": "ALPOMAIZIYPYFX",
+     "rank": 10,
+     "rr": 0.1
+    },
+    {
+     "molecule_id": "mb160",
+     "target": "ALRYETPHHFPYPX",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb161",
+     "target": "ALTUAHXMZMBKSP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb162",
+     "target": "ALWGFRZWCGRNPM",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb163",
+     "target": "ALWHCBRKGNXASR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb164",
+     "target": "ALYHCBDXTHHZLL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb165",
+     "target": "ALYVSVFEADWAGP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb166",
+     "target": "ALZASCJGYREWCF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb167",
+     "target": "AMEQJYAIUFOJQJ",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb168",
+     "target": "AMFKUQRATNCAFI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb169",
+     "target": "AMGUOAOQJLGHIL",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb170",
+     "target": "AMLAIGWQEXWUHB",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb171",
+     "target": "AMNBTTUSBCENBE",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb172",
+     "target": "AMODUTOOOPUSOP",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb173",
+     "target": "AMPLOAKVMSBEPI",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb174",
+     "target": "AMQMPLGSPOIRAP",
+     "rank": 8,
+     "rr": 0.125
+    },
+    {
+     "molecule_id": "mb175",
+     "target": "AMRIZZZEGALSCH",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb176",
+     "target": "AMTPBWBCOSAZSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb177",
+     "target": "AMUFGKFEBCYRHN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb178",
+     "target": "ANBZFRROASAWHF",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb179",
+     "target": "ANCGCRUDMSCECE",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb180",
+     "target": "ANCMYQNUTQRCAU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb181",
+     "target": "ANCXUIJFZDQHMS",
+     "rank": 2,
+     "rr": 0.5
+    },
+    {
+     "molecule_id": "mb182",
+     "target": "ANGQXOLBEFXONG",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb183",
+     "target": "ANHATZWSTPFNBI",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb184",
+     "target": "ANHSWAYOWGSHLR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb185",
+     "target": "ANMNBXCQNHYQEC",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb186",
+     "target": "ANNDUUBADUTTNR",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb187",
+     "target": "ANNIDQHUAFBUKK",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb188",
+     "target": "ANOUGCFPNUQIIU",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb189",
+     "target": "ANPLORFHDCLSCW",
+     "rank": 3,
+     "rr": 0.3333333333333333
+    },
+    {
+     "molecule_id": "mb190",
+     "target": "ANQQVKGJKYTOSN",
+     "rank": null,
+     "rr": 0.0
+    },
+    {
+     "molecule_id": "mb191",
+     "target": "ANRKWHZOPSJLOS",
+     "rank": null,
+     "rr": 0.0
+    }
+   ]
+  }
+ }
+}

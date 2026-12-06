@@ -1,0 +1,140 @@
+{
+  "train": {
+    "rows": 15695,
+    "queries": 248,
+    "features": 58,
+    "positives": 193,
+    "base": {
+      "molecules": 193,
+      "covered": 180,
+      "coverage": 0.9326424870466321,
+      "top1": 0.44041450777202074,
+      "mrr": 0.5794204659003163
+    },
+    "mlp_full": {
+      "molecules": 193,
+      "covered": 191,
+      "coverage": 0.9896373056994818,
+      "top1": 0.5751295336787565,
+      "mrr": 0.7037625485354837
+    },
+    "mlp_tail_safe": {
+      "molecules": 193,
+      "covered": 191,
+      "coverage": 0.9896373056994818,
+      "top1": 0.44041450777202074,
+      "mrr": 0.635109698794551
+    },
+    "best_epochs": [
+      14,
+      15,
+      15,
+      12,
+      15
+    ],
+    "folds": [
+      {
+        "repeat": 0,
+        "fold": 0,
+        "best_epoch": 14,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 0,
+        "fold": 1,
+        "best_epoch": 15,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 0,
+        "fold": 2,
+        "best_epoch": 15,
+        "valid_queries": 50
+      },
+      {
+        "repeat": 0,
+        "fold": 3,
+        "best_epoch": 12,
+        "valid_queries": 49
+      },
+      {
+        "repeat": 0,
+        "fold": 4,
+        "best_epoch": 15,
+        "valid_queries": 49
+      }
+    ]
+  },
+  "transfer": {
+    "base": {
+      "ALL": {
+        "molecules": 400,
+        "covered": 400,
+        "coverage": 1.0,
+        "top1": 0.6675,
+        "mrr": 0.8052113095238096
+      },
+      "FULL": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.5,
+        "mrr": 0.7016726190476191
+      },
+      "PART": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.835,
+        "mrr": 0.90875
+      }
+    },
+    "mlp_full": {
+      "ALL": {
+        "molecules": 400,
+        "covered": 400,
+        "coverage": 1.0,
+        "top1": 0.71,
+        "mrr": 0.83415625
+      },
+      "FULL": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.58,
+        "mrr": 0.7556458333333333
+      },
+      "PART": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.84,
+        "mrr": 0.9126666666666668
+      }
+    },
+    "mlp_tail_safe": {
+      "ALL": {
+        "molecules": 400,
+        "covered": 400,
+        "coverage": 1.0,
+        "top1": 0.6675,
+        "mrr": 0.8108229166666666
+      },
+      "FULL": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.5,
+        "mrr": 0.7131458333333334
+      },
+      "PART": {
+        "molecules": 200,
+        "covered": 200,
+        "coverage": 1.0,
+        "top1": 0.835,
+        "mrr": 0.9085000000000001
+      }
+    },
+    "n_queries": 400
+  }
+}

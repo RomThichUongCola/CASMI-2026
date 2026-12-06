@@ -1,0 +1,34 @@
+[chờ] cngnguynhuuz/casmi26-libtau099 ...
+[xong] cngnguynhuuz/casmi26-libtau099 has status "KernelWorkerStatus.COMPLETE"  lúc 02:55:09
+[tải xong] 02:58:09
+baseline_submission.csv
+candidate_audit.csv
+candidate_audit.json
+casmi26-libtau099.log
+download.log
+e004_candidate_inputs.json
+e004_verification.json
+eng_lists.json
+experiment_audit.csv
+experiment_audit_factorial.csv
+experiment_audit_factorial.json
+experiment_audit.json
+experiment_verification.json
+gl_work
+holdout_groups.json
+ice_site
+ice_work
+pc_lists.json
+run_manifest.json
+submission.csv
+đáp án: 400 phân tử | nộp: 400 hàng
+
+=== MRR@25 đầu-cuối trên holdout ===
+  tổng            : 0.8068  (400 phân tử)
+  Class 1 (PART)  : 0.9021  top1=0.815  độ phủ=1.000  n=200
+  Class 2 (FULL)  : 0.7115  top1=0.505  độ phủ=1.000  n=200
+  hạng trung vị khi trúng: 1.0
+  SE = 0.0138 | khoảng tin cậy 95%: [0.7794, 0.8339]
+
+-> artifacts/holdout_e2e_casmi26_libtau099_.csv
+[kết thúc] 02:58:14

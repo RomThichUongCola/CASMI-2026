@@ -1,0 +1,4 @@
+spectrum_id	rank	smiles	formula	mass_err_ppm	tanimoto_to_predicted_fp
+MSBNK-Eawag-EQ10010302	1	CC(c1ccccc1)N1CCN(C(=O)N2CCN(C(=O)c3ccccc3)CCN(C(=O)N3CCN(C(C)c4ccccc4)CC3)CC2)CC1	C39H51N7O3	0.02	0.4390
+MSBNK-Eawag-EQ10015802	1	CC(C)NC(=O)c1cc(C2CCCN2)n(C)n1	C12H20N4O	0.05	0.3830
+MSBNK-Eawag-EQ10016603	1	C[Si](C)(C)Cc1cc(C[Si](C)(C)C)c(F)cc1F	C14H24F2Si2	7.21	0.2000

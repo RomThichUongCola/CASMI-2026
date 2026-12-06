@@ -1,0 +1,53 @@
+[{"stream_name":"stderr","time":11.473412854,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.473466142,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.473472794,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.473476642,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.229196856,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.229224894,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.229229602,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.229233262,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.184447661,"data":"974 public notebooks, 678 with a score, 279 of those below 0.4 not drawn\n"}
+,{"stream_name":"stdout","time":16.673393077,"data":"8 modules and the pinned pipeline source ready (0.37 MB)\n"}
+,{"stream_name":"stdout","time":16.790065719,"data":"Fragment source: eeacdcf0afb1\n"}
+,{"stream_name":"stdout","time":23.231771683,"data":"в–¶ Official RDKit wheel\n"}
+,{"stream_name":"stdout","time":26.228563066,"data":"Official-metric RDKit: 2026.03.3\n"}
+,{"stream_name":"stdout","time":26.246616143,"data":"  done in 3 s\n"}
+,{"stream_name":"stdout","time":26.454380059000002,"data":"OURS BUNDLE READY: ['config.json', 'config_used.json', 'features.py', 'final_model.pt', 'model.py'] from /kaggle/input/datasets/bgunshui/casmi26-scorer-v2-model\n"}
+,{"stream_name":"stdout","time":26.486461862,"data":"Fast commit: unique dummy SMILES written cleanly; scoring rerun runs full pipeline.\n"}
+,{"stream_name":"stdout","time":26.543249065,"data":"SUBMISSION READY: /kaggle/working/submission.csv rows 400 control sample (fast commit)\n"}
+,{"stream_name":"stdout","time":26.543274484,"data":"EXPERIMENT: {\"status\": \"skipped_fast_commit\"}\n"}
+,{"stream_name":"stdout","time":26.581372448,"data":"Public provenance-aware reranker: /kaggle/working/parallax_public_provenance.py\n"}
+,{"stream_name":"stdout","time":28.790067564,"data":"SUBMISSION READY: /kaggle/working/submission.csv molecules 400 provenance {'status': 'disabled in this experiment'}\n"}
+,{"stream_name":"stdout","time":28.858977728,"data":"V8 MASS | mass prior {\"status\": \"off: no pipeline answer in this run\"}\n"}
+,{"stream_name":"stdout","time":28.950274374,"data":"SUBMISSION READY: /kaggle/working/submission.csv molecules 400 MERGE {\"status\": \"skipped_fast_commit\"}\n"}
+,{"stream_name":"stdout","time":29.072032783,"data":"SUBMISSION READY: /kaggle/working/submission.csv molecules 400 | V8 MASS | mass lead {\"status\": \"off: no mass table\"} | RR {\"status\": \"off in this preset\"}\n"}
+,{"stream_name":"stdout","time":41.102663652,"data":"[apex-extlib] Loading Takumu Hata extlib from /kaggle/input/datasets/takumuhata/casmi26-extlib/ext_meta.parquet...\n"}
+,{"stream_name":"stdout","time":64.875736001,"data":"[apex-extlib] Loaded 200724 reference spectra from Source A.\n"}
+,{"stream_name":"stdout","time":67.127509537,"data":"[apex-extlib] Loading MassBank harmonized from /kaggle/input/datasets/samartalwar/casmi-2026-spectral-library-massbankharmonized/spectra.parquet...\n"}
+,{"stream_name":"stdout","time":70.167604445,"data":"[apex-extlib] Total references after Source B: 324884 spectra.\n"}
+,{"stream_name":"stdout","time":74.963500103,"data":"[apex-extlib] SUCCESS: 0 library matches (TAU=0.82, K=4), 0 Rank-1 promotions applied in 45.4s.\n"}
+,{"stream_name":"stdout","time":75.033935549,"data":"Fast commit: skipping layer audit plot.\n"}
+,{"stream_name":"stdout","time":75.214569568,"data":"[c2union] GLACIER failed; tail union will use available scores: FileNotFoundError(2, 'No such file or directory')\n"}
+,{"stream_name":"stdout","time":75.21932807,"data":"CLASS2_UNION: library_max artifact missing; skipped\n"}
+,{"stream_name":"stderr","time":75.220079559,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":75.220107187,"data":"  File \"/tmp/ipykernel_22/1354831826.py\", line 33, in \u003ccell line: 0\u003e\n"}
+,{"stream_name":"stderr","time":75.22011763,"data":"    _payload = _c2u_json.loads(open('/kaggle/working/e004_candidate_inputs.json').read())\n"}
+,{"stream_name":"stderr","time":75.22012169,"data":"                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":75.220133032,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/e004_candidate_inputs.json'\n"}
+,{"stream_name":"stderr","time":75.220136846,"data":"\n"}
+,{"stream_name":"stderr","time":75.220140147,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":75.220143441,"data":"  File \"/tmp/ipykernel_22/1354831826.py\", line 33, in \u003ccell line: 0\u003e\n"}
+,{"stream_name":"stderr","time":75.220146999,"data":"    _payload = _c2u_json.loads(open('/kaggle/working/e004_candidate_inputs.json').read())\n"}
+,{"stream_name":"stderr","time":75.220150437,"data":"                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":75.220153864,"data":"FileNotFoundError: [Errno 2] No such file or directory: '/kaggle/working/e004_candidate_inputs.json'\n"}
+,{"stream_name":"stderr","time":77.962399269,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":77.962429578,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":78.172190998,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":78.172222622,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":79.065148938,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":79.181776456,"data":"[NbConvertApp] Writing 1019128 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":81.739797509,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":82.872973921,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":82.873004614,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":82.873320871,"data":"[NbConvertApp] Writing 1796679 bytes to __results__.html\n"}
+]

@@ -1,0 +1,138 @@
+[
+ {
+  "key": "ASXJFNXEOASBJI",
+  "nm": 347.22491354783944,
+  "n_cand": 235,
+  "precursor_mz": 348.23219,
+  "adduct": "[M+H]+",
+  "ion_mode": "1"
+ },
+ {
+  "key": "BOCZYIUKFAQNLG",
+  "nm": 425.2002235478394,
+  "n_cand": 289,
+  "precursor_mz": 426.2075,
+  "adduct": "[M+H]+",
+  "ion_mode": "1"
+ },
+ {
+  "key": "CLKGIOYRLWWQNR",
+  "nm": 184.06687645216053,
+  "n_cand": 299,
+  "precursor_mz": 183.0596,
+  "adduct": "[M-H]-",
+  "ion_mode": "-1"
+ },
+ {
+  "key": "CWNLLWATKFUNON",
+  "nm": 238.13267645216055,
+  "n_cand": 1,
+  "precursor_mz": 237.1254,
+  "adduct": "[M-H]-",
+  "ion_mode": "-1"
+ },
+ {
+  "key": "GPBCXXQDAKRVAS",
+  "nm": 196.08587645216053,
+  "n_cand": 4,
+  "precursor_mz": 195.0786,
+  "adduct": "[M-H]-",
+  "ion_mode": "-1"
+ },
+ {
+  "key": "IYHHRZBKXXKDDY",
+  "nm": 432.1101235478394,
+  "n_cand": 349,
+  "precursor_mz": 433.1174,
+  "adduct": "[M+H]+",
+  "ion_mode": "1"
+ },
+ {
+  "key": "KMUPVKAZDBVWBO",
+  "nm": 534.2260764521606,
+  "n_cand": 411,
+  "precursor_mz": 533.2188,
+  "adduct": "[M-H]-",
+  "ion_mode": "-1"
+ },
+ {
+  "key": "MNKNAPFEXFDRAP",
+  "nm": 168.05477645216055,
+  "n_cand": 2,
+  "precursor_mz": 167.0475,
+  "adduct": "[M-H]-",
+  "ion_mode": "-1"
+ },
+ {
+  "key": "OYUDTSOHULXQEL",
+  "nm": 182.07037645216053,
+  "n_cand": 3,
+  "precursor_mz": 181.0631,
+  "adduct": "[M-H]-",
+  "ion_mode": "-1"
+ },
+ {
+  "key": "PSIRYXWQEOZQRA",
+  "nm": 194.07017645216055,
+  "n_cand": 2,
+  "precursor_mz": 193.0629,
+  "adduct": "[M-H]-",
+  "ion_mode": "-1"
+ },
+ {
+  "key": "RUKISNQKOIKZGT",
+  "nm": 214.07422354783947,
+  "n_cand": 876,
+  "precursor_mz": 215.0815,
+  "adduct": "[M+H]+",
+  "ion_mode": "1"
+ },
+ {
+  "key": "TVUFMTIYEHVXRU",
+  "nm": 248.15252354783945,
+  "n_cand": 2978,
+  "precursor_mz": 249.1598,
+  "adduct": "[M+H]+",
+  "ion_mode": "1"
+ },
+ {
+  "key": "VZTHSNCTTRCPEI",
+  "nm": 419.18452354783943,
+  "n_cand": 2191,
+  "precursor_mz": 420.1918,
+  "adduct": "[M+H]+",
+  "ion_mode": "1"
+ },
+ {
+  "key": "WQNQTJSLPDZSDK",
+  "nm": 528.0752235478394,
+  "n_cand": 107,
+  "precursor_mz": 529.0825,
+  "adduct": "[M+H]+",
+  "ion_mode": "1"
+ },
+ {
+  "key": "XMRMVBVJGSKMEN",
+  "nm": 384.05542354783944,
+  "n_cand": 408,
+  "precursor_mz": 385.0627,
+  "adduct": "[M+H]+",
+  "ion_mode": "1"
+ },
+ {
+  "key": "ZCDOBSPXKGOBOI",
+  "nm": 521.1984235478394,
+  "n_cand": 455,
+  "precursor_mz": 522.2057,
+  "adduct": "[M+H]+",
+  "ion_mode": "1"
+ },
+ {
+  "key": "ZZDBWKNXQCIZFX",
+  "nm": 303.21982354783944,
+  "n_cand": 678,
+  "precursor_mz": 304.2271,
+  "adduct": "[M+H]+",
+  "ion_mode": "1"
+ }
+]

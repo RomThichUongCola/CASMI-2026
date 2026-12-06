@@ -1,0 +1,50 @@
+{
+  "source": "dreams_base_adapter_rrf",
+  "fusion": {
+    "kind": "rrf",
+    "base_weight": 0.5,
+    "rank_constant": 2.0
+  },
+  "max_candidates": 25,
+  "molecules": 400,
+  "rows": 6295,
+  "candidate_count": {
+    "min": 0,
+    "median": 17.0,
+    "max": 25,
+    "empty": 14
+  },
+  "checks": {
+    "unique_molecule_candidate": true,
+    "ranks_within_contract": true,
+    "same_query_keys": true,
+    "mixed_union_absent": true
+  },
+  "mass_audit": {
+    "ppm": 10.0,
+    "candidates": 6295,
+    "missing_query_mass": 0,
+    "invalid_candidates": 0,
+    "mass_violations": 0,
+    "max_candidate_ppm": 0.0,
+    "violation_examples": []
+  },
+  "files": {
+    "base_report": {
+      "path": "artifacts/c3_test_dreams_full/raw_reports/base.json",
+      "sha256": "7d89f644e917e7a228b0680038c4fa0ca8d283664097d2bdbab943f74633c8ca"
+    },
+    "adapted_report": {
+      "path": "artifacts/c3_test_dreams_full/raw_reports/adapted.json",
+      "sha256": "433896e884a90a869f950d49e068137e744188b240580b595b35567816975785"
+    },
+    "channel": {
+      "path": "artifacts/c3_test_dreams_full/channel_local/channel.parquet",
+      "sha256": "e257598d6b79e4c7c36007a0c2099b6db5078983e078de23649c72cadc237ded"
+    },
+    "adapter_checkpoint": {
+      "path": "artifacts/dreams_adapter_120k_v1/best.pt",
+      "sha256": "19efac84e4d67655a2a9a4d0a5d36a581a9962484d8c914a61a9c79edd6fd19d"
+    }
+  }
+}

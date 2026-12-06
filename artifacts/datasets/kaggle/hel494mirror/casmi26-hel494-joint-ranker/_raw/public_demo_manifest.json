@@ -1,0 +1,10 @@
+{
+  "artifact_kind": "public_demo",
+  "competition_weights": false,
+  "seed": 20261116,
+  "replaced_files": {
+    "joint_scn.txt": "59cfd804f6786e2dea2fd1fc7a579d89561f0b4cd5fa4cd9ca6bf8bd9c8d759e",
+    "joint_scn.json": "2e474bab3748067646616374ea908815f047ebeb004a186ba966098c2facfb21"
+  },
+  "note": "This version does not contain the model weights used for the 0.494 score."
+}

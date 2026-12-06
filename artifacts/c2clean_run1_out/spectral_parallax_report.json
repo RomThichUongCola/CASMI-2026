@@ -1,0 +1,13 @@
+{
+  "control_sha256": "d5754cb0630276418814d834a02a39d1c47009c0248b0a9182fdb4134661b7ab",
+  "submission_sha256": "74a1b3635f28cc3c2d9727e4a23270de787bf2b014be1d7b90bda97a79c6a14c",
+  "rows": 400,
+  "changed_rows": 2,
+  "top1_changed": 0,
+  "tail_changed": 0,
+  "adjacent_swaps": 3,
+  "time_budget_exceeded": false,
+  "elapsed_seconds": 2.54,
+  "outcome": "experimental_unvalidated",
+  "baseline": "V2_0.468_user_reported"
+}

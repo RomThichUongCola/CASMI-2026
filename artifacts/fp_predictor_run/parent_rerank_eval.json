@@ -1,0 +1,35 @@
+{
+ "checkpoint_sha256": "cb56d194bf3df6d9120cdf906ac5d67f65ae566c13025904bc730cc253a11682",
+ "validation_soft_tanimoto": 0.14902025044518766,
+ "query_fingerprint_quality": {
+  "seed0": {
+   "soft_tanimoto_median": 0.10680580655790109,
+   "binary_tanimoto_median": 0.19480519477989563,
+   "cosine_median": 0.3777373731136322
+  },
+  "seed1": {
+   "soft_tanimoto_median": 0.10457597060775757,
+   "binary_tanimoto_median": 0.18544973542503895,
+   "cosine_median": 0.3688957244157791
+  }
+ },
+ "parent_structural_max_tanimoto_median": {
+  "seed0": {
+   "dreams_only": 0.3577,
+   "fingerprint_only": 0.3471,
+   "fingerprint_weight_0_5": 0.3638,
+   "dreams_peak_0_25": 0.4615,
+   "dreams_peak_0_25_fingerprint_0_025": 0.4635,
+   "dreams_peak_0_25_fingerprint_0_1": 0.4635
+  },
+  "seed1": {
+   "dreams_only": 0.3237,
+   "fingerprint_only": 0.3217,
+   "fingerprint_weight_0_5": 0.3421,
+   "dreams_peak_0_25": 0.3985,
+   "dreams_peak_0_25_fingerprint_0_025": 0.3985,
+   "dreams_peak_0_25_fingerprint_0_1": 0.4
+  }
+ },
+ "decision": "Do not integrate the fingerprint predictor. It is weaker than raw-spectrum parent reranking and adds negligible complementary signal."
+}

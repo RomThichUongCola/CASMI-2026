@@ -1,0 +1,98 @@
+[
+ {
+  "epoch": 1,
+  "train_loss": 1.1240956614128501,
+  "val_loss": 1.1095689107786935,
+  "val_tanimoto": 0.14655075008952217,
+  "seconds": 4.6,
+  "vram_gib": 0.073
+ },
+ {
+  "epoch": 2,
+  "train_loss": 1.0771592844880604,
+  "val_loss": 1.0997019331410247,
+  "val_tanimoto": 0.15731759210310733,
+  "seconds": 9.4,
+  "vram_gib": 0.074
+ },
+ {
+  "epoch": 3,
+  "train_loss": 1.0581343853288638,
+  "val_loss": 1.0905697525672193,
+  "val_tanimoto": 0.1657264395083214,
+  "seconds": 14.8,
+  "vram_gib": 0.074
+ },
+ {
+  "epoch": 4,
+  "train_loss": 1.0433431191084919,
+  "val_loss": 1.08475036216232,
+  "val_tanimoto": 0.16637175782596156,
+  "seconds": 19.8,
+  "vram_gib": 0.074
+ },
+ {
+  "epoch": 5,
+  "train_loss": 1.0310843075458331,
+  "val_loss": 1.0795719196211617,
+  "val_tanimoto": 0.1757786308648374,
+  "seconds": 24.8,
+  "vram_gib": 0.074
+ },
+ {
+  "epoch": 6,
+  "train_loss": 1.0195472302563704,
+  "val_loss": 1.07673472278523,
+  "val_tanimoto": 0.17789597010841973,
+  "seconds": 29.3,
+  "vram_gib": 0.074
+ },
+ {
+  "epoch": 7,
+  "train_loss": 1.00891942354105,
+  "val_loss": 1.076074188610293,
+  "val_tanimoto": 0.18328276197537988,
+  "seconds": 33.8,
+  "vram_gib": 0.074
+ },
+ {
+  "epoch": 8,
+  "train_loss": 0.9991578861509353,
+  "val_loss": 1.0735880046520594,
+  "val_tanimoto": 0.18801311248379535,
+  "seconds": 38.7,
+  "vram_gib": 0.074
+ },
+ {
+  "epoch": 9,
+  "train_loss": 0.9894108634830314,
+  "val_loss": 1.0712094666822902,
+  "val_tanimoto": 0.1860867642819099,
+  "seconds": 43.6,
+  "vram_gib": 0.074
+ },
+ {
+  "epoch": 10,
+  "train_loss": 0.9806863139579671,
+  "val_loss": 1.067633071035709,
+  "val_tanimoto": 0.18960676107625418,
+  "seconds": 49.1,
+  "vram_gib": 0.074
+ },
+ {
+  "epoch": 11,
+  "train_loss": 0.9721619790779249,
+  "val_loss": 1.0697366246637308,
+  "val_tanimoto": 0.19633334142633077,
+  "seconds": 54.6,
+  "vram_gib": 0.074
+ },
+ {
+  "epoch": 12,
+  "train_loss": 0.9639893856122594,
+  "val_loss": 1.068576619310199,
+  "val_tanimoto": 0.19509231561014814,
+  "seconds": 59.9,
+  "vram_gib": 0.074
+ }
+]

@@ -1,0 +1,33 @@
+[chờ] cngnguynhuuz/casmi26-fraglam0 ...
+[xong] cngnguynhuuz/casmi26-fraglam0 has status "KernelWorkerStatus.COMPLETE"  lúc 05:36:59
+[tải xong] 05:37:28
+baseline_submission.csv
+candidate_audit.csv
+candidate_audit.json
+casmi26-fraglam0.log
+download.log
+e004_candidate_inputs.json
+e004_verification.json
+eng_lists.json
+experiment_audit.csv
+experiment_audit_factorial.csv
+experiment_audit_factorial.json
+experiment_audit.json
+experiment_verification.json
+holdout_groups.json
+pc_lists.json
+run_manifest.json
+submission.csv
+submission_e004_control.csv
+submission_reference.csv
+đáp án: 400 phân tử | nộp: 400 hàng
+
+=== MRR@25 đầu-cuối trên holdout ===
+  tổng            : 0.8078  (400 phân tử)
+  Class 1 (PART)  : 0.9033  top1=0.820  độ phủ=1.000  n=200
+  Class 2 (FULL)  : 0.7122  top1=0.505  độ phủ=1.000  n=200
+  hạng trung vị khi trúng: 1.0
+  SE = 0.0138 | khoảng tin cậy 95%: [0.7812, 0.8345]
+
+-> artifacts/holdout_e2e_casmi26_fraglam0_.csv
+[kết thúc] 05:37:33

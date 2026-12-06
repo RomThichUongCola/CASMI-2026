@@ -1,0 +1,70 @@
+scenario=structure_removed_from_pool rows=28455 molecules=250 truth_in_candidates=250
+{
+  "molecules": 250,
+  "covered": 99,
+  "coverage": 0.396,
+  "top1": 0.34,
+  "mrr": 0.3605333333333333
+}
+fold=0 best_iter=46 valid_molecules=54
+fold=1 best_iter=46 valid_molecules=51
+fold=2 best_iter=34 valid_molecules=51
+fold=3 best_iter=42 valid_molecules=48
+fold=4 best_iter=38 valid_molecules=46
+{
+  "scenario": "structure_removed_from_pool",
+  "rows": 28455,
+  "molecules": 250,
+  "truth_in_candidates": 250,
+  "baseline": {
+    "molecules": 250,
+    "covered": 99,
+    "coverage": 0.396,
+    "top1": 0.34,
+    "mrr": 0.3605333333333333
+  },
+  "verifier": {
+    "molecules": 250,
+    "covered": 99,
+    "coverage": 0.396,
+    "top1": 0.38,
+    "mrr": 0.3846666666666666
+  },
+  "paired_vs_ranker": {
+    "delta": 0.024133333333333284,
+    "lo": 0.011199999999999988,
+    "hi": 0.03840333333333339,
+    "p_better": 1.0
+  },
+  "best_iterations": [
+    46,
+    46,
+    34,
+    42,
+    38
+  ],
+  "features": [
+    "rank",
+    "ranker_score",
+    "score_z",
+    "score_gap",
+    "in_pool",
+    "is_generated",
+    "source_2",
+    "source_3",
+    "formula_freq",
+    "formula_matches_leader",
+    "formula_is_mode",
+    "lib_max",
+    "lib_high"
+  ],
+  "fold_source": "data/external/casmi26_panel/casmi26-identity-disjoint-validation-folds/structures.parquet",
+  "fold_column": "fold_identity",
+  "fold_counts": {
+    "0": 54,
+    "1": 51,
+    "2": 51,
+    "3": 48,
+    "4": 46
+  }
+}

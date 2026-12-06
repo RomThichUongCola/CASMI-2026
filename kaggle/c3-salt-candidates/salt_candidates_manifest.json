@@ -1,0 +1,30 @@
+{
+  "rows": 1145,
+  "columns": [
+    "candidate_key",
+    "smiles",
+    "formula",
+    "exact_mass",
+    "n_entries",
+    "coconut_id",
+    "source"
+  ],
+  "source": "COCONUT 11/2026",
+  "source_path": "data/external/coconut/coconut_csv-11-2026.csv",
+  "source_sha256": "9c78f9e44d95bb5248a65b92b96b43f148a9051dec6fc45c71914e287aba5abd",
+  "license": "CC0 1.0",
+  "filter": {
+    "formula_sodium_atoms": 1,
+    "formula_mass_tolerance_ppm": 2.0,
+    "deduplication": "tautomer-standardized InChIKey14"
+  },
+  "audit": {
+    "input_rows": 1822,
+    "output_rows": 1145,
+    "rejected_sodium_count": 464,
+    "rejected_invalid": 0,
+    "rejected_mass": 7,
+    "deduplicated": 206
+  },
+  "output_sha256": "067621143dd6a079432b8cdd5e1e1b4a027b5e9f1a332b798cd202353bb569e6"
+}

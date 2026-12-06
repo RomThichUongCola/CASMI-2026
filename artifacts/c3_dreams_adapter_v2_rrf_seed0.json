@@ -1,0 +1,71 @@
+{
+ "config": {
+  "fusion": "rrf",
+  "base_weight": 0.5,
+  "rank_constant": 2.0,
+  "n_boot": 50000,
+  "seed": 2026
+ },
+ "datasets": {
+  "seed0": {
+   "base": {
+    "queries": 192,
+    "covered": 26,
+    "coverage": 0.13541666666666666,
+    "top1": 0.057291666666666664,
+    "mrr": 0.07737078672280878
+   },
+   "expanded": {
+    "queries": 192,
+    "covered": 29,
+    "coverage": 0.15104166666666666,
+    "top1": 0.041666666666666664,
+    "mrr": 0.07770346696127946
+   },
+   "union": {
+    "queries": 192,
+    "covered": 29,
+    "coverage": 0.15104166666666666,
+    "top1": 0.0625,
+    "mrr": 0.0856858368347339
+   },
+   "mixed_union": {
+    "queries": 192,
+    "covered": 29,
+    "coverage": 0.15104166666666666,
+    "top1": 0.041666666666666664,
+    "mrr": 0.07240426886566592
+   },
+   "paired_union_vs_base": {
+    "delta": 0.00831505011192511,
+    "lo": 0.0016202749796499793,
+    "hi": 0.017062406994047617,
+    "p_better": 0.9982,
+    "queries": 192
+   },
+   "inputs": {
+    "base": "artifacts/timstof_fragment_editing_spectral025_pool256.json",
+    "expanded": "artifacts/timstof_fragment_editing_adapter_v2_seed0.json"
+   },
+   "fusion": {
+    "kind": "rrf",
+    "base_weight": 0.5,
+    "rank_constant": 2.0
+   }
+  }
+ },
+ "aggregate": {
+  "unique_keys": 192,
+  "appearances": 192,
+  "base_mrr": 0.07737078672280877,
+  "ensemble_mrr": 0.0856858368347339,
+  "paired": {
+   "delta": 0.00831505011192511,
+   "lo": 0.0016770761790292964,
+   "hi": 0.017148282490079377,
+   "p_better": 0.99814
+  },
+  "keys_better": 9,
+  "keys_worse": 1
+ }
+}

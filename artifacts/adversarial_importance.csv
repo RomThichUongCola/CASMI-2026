@@ -1,0 +1,156 @@
+experiment,feature,auc_drop_mean,auc_drop_std
+AV-3 timsTOF vs máy khác (bỏ instrument_type),ingest_lib,0.49312872085624776,0.002513976035694815
+AV-3 timsTOF vs máy khác (bỏ instrument_type),precursor_mz,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),n_peaks,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),mz_min,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),mz_max,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),mz_mean,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),mz_std,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),mz_span,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),mz_median,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),log_base_peak_intensity,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),mz_base,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),mz_gap_mean,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),int_top5_frac,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),int_sum,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),n_peaks_above_10pct,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),precursor_minus_base_peak,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),ce_n,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),n_peaks_above_1pct,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),ce_mean,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),ce_min,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),ce_span,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),ce_max,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),adduct,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),ionization_mode,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),collision_energy_orig_units,0.0,0.0
+AV-3 timsTOF vs máy khác (bỏ instrument_type),ce_orig_bucket,0.0,0.0
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),instrument_type,0.304678635497253,0.0024437501090873626
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),precursor_mz,0.08810390738872065,0.0014463324573001052
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),log_base_peak_intensity,0.013106850543782985,0.0008298503948361564
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),mz_min,0.012848413499271164,0.006022337264678482
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),mz_std,0.008768172814590525,0.003876802103913352
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),mz_median,0.007897746384123772,0.0009209035340587266
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),mz_span,0.007504204507231771,0.002776458555521997
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),precursor_minus_base_peak,0.006995365698695595,0.006289959927680769
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),adduct,0.005128891505026674,0.0016904886457264887
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),ce_max,0.004816636767948561,0.003796974569056422
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),mz_gap_mean,0.003475258810778444,0.0027006373300770105
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),mz_base,0.00183764996075797,0.0004888729298730333
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),n_peaks,0.0012636880068767065,0.0006318806659541738
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),ce_n,0.001087192136637179,0.0014127751896857602
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),int_sum,0.0010726165115670556,0.0017245570376441073
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),mz_max,0.0005923683522068476,0.0011195716913787995
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),mz_mean,0.0005585921441118765,0.0031951928983695484
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),ce_min,0.0004269910677578981,0.00037669872181316573
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),ce_orig_bucket,0.0001659378854131551,0.00022031296937294966
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),ce_span,0.0,0.0
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),ionization_mode,0.0,0.0
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),collision_energy_orig_units,0.0,0.0
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),ce_mean,-0.000142205777927266,6.982476987528027e-05
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),int_top5_frac,-0.0012860653286990154,0.003088734713346928
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),n_peaks_above_10pct,-0.0026625275628808045,0.0007953029595040566
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),n_peaks_above_1pct,-0.0027924468363419073,0.001176455052054626
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),log_base_peak_intensity,0.16992712187464956,0.00851753488159119
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),precursor_mz,0.09956137646223406,0.001280503825235549
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),ce_max,0.022236564263557208,0.005579796263220898
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),mz_min,0.010572513734723602,0.0018554441064483956
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),precursor_minus_base_peak,0.008161415704301659,0.0036692363831175604
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),mz_base,0.007142383301565913,0.000924936550885405
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),collision_energy_orig_units,0.006606261912770399,0.0023203139848320085
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),mz_median,0.005979276451022105,0.0018114726924467188
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),mz_std,0.005675991329371651,0.0026742037230794947
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),mz_span,0.005466933886459506,0.0023085472729175065
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),adduct,0.005462262211757644,0.0011596441323323125
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),mz_gap_mean,0.003749486115782741,0.003204373570239387
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),n_peaks,0.0020887057592405465,0.0009863255430244086
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),n_peaks_above_1pct,0.0018786672646410318,0.0021977772719583427
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),mz_mean,0.0014260287027692737,0.00416764715672242
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),ce_span,0.0012706020854355387,0.0017979432397007148
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),int_sum,0.0011070934708673486,0.001405129823466246
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),ce_min,0.0004034925440070669,0.0002272435210603964
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),ce_orig_bucket,0.00031767387973239786,7.841948353087511e-05
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),mz_max,0.0003040793063497915,0.001651771128252115
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),n_peaks_above_10pct,0.00023507867100188337,0.00043042193898223464
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),ionization_mode,0.0,0.0
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),int_top5_frac,-0.00010371117838322193,0.0038809812861086822
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),ce_mean,-0.00031122696864379257,0.00027098706199649625
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),ce_n,-0.0005251896699929685,0.00023775943039323354
+AV-2 test vs train timsTOF (mọi dải khối lượng),precursor_mz,0.1767250966625968,0.010717487240159976
+AV-2 test vs train timsTOF (mọi dải khối lượng),mz_min,0.01769197700447715,0.005581712391510258
+AV-2 test vs train timsTOF (mọi dải khối lượng),mz_mean,0.01662227818477831,0.008637325354427617
+AV-2 test vs train timsTOF (mọi dải khối lượng),mz_base,0.014658043345543473,0.0010306491157576942
+AV-2 test vs train timsTOF (mọi dải khối lượng),log_base_peak_intensity,0.010176180301180468,0.0033195932231680878
+AV-2 test vs train timsTOF (mọi dải khối lượng),mz_median,0.009760505698005906,0.0015970854727551758
+AV-2 test vs train timsTOF (mọi dải khối lượng),n_peaks,0.007996743996744105,0.00257795417316573
+AV-2 test vs train timsTOF (mọi dải khối lượng),adduct,0.00757855107855121,0.0012645362009672835
+AV-2 test vs train timsTOF (mọi dải khối lượng),precursor_minus_base_peak,0.006650030525030696,0.001299621171938579
+AV-2 test vs train timsTOF (mọi dải khối lượng),mz_span,0.006390796703296786,0.0010235361495728916
+AV-2 test vs train timsTOF (mọi dải khối lượng),mz_std,0.004553469678469775,0.0013475671859631009
+AV-2 test vs train timsTOF (mọi dải khối lượng),n_peaks_above_1pct,0.004501500814000951,0.0037363408878212565
+AV-2 test vs train timsTOF (mọi dải khối lượng),int_top5_frac,0.0030289987789988704,0.0044867324639970285
+AV-2 test vs train timsTOF (mọi dải khối lượng),int_sum,0.0021336741961743475,0.001262743319120837
+AV-2 test vs train timsTOF (mọi dải khối lượng),mz_gap_mean,0.0018315527065528858,0.0018782641366458252
+AV-2 test vs train timsTOF (mọi dải khối lượng),n_peaks_above_10pct,0.0015354853479854953,0.000839032057025716
+AV-2 test vs train timsTOF (mọi dải khối lượng),ce_max,0.00016564916564928053,7.739307648435545e-05
+AV-2 test vs train timsTOF (mọi dải khối lượng),collision_energy_orig_units,0.0,0.0
+AV-2 test vs train timsTOF (mọi dải khối lượng),instrument_type,0.0,0.0
+AV-2 test vs train timsTOF (mọi dải khối lượng),ce_n,0.0,0.0
+AV-2 test vs train timsTOF (mọi dải khối lượng),ce_span,0.0,0.0
+AV-2 test vs train timsTOF (mọi dải khối lượng),ionization_mode,0.0,0.0
+AV-2 test vs train timsTOF (mọi dải khối lượng),ce_min,-0.00021354802604785691,0.00013309136955004226
+AV-2 test vs train timsTOF (mọi dải khối lượng),ce_orig_bucket,-0.0006198616198614578,0.00020003533039943849
+AV-2 test vs train timsTOF (mọi dải khối lượng),mz_max,-0.0011923076923074927,0.001341570847639911
+AV-2 test vs train timsTOF (mọi dải khối lượng),ce_mean,-0.0018388278388276798,0.00046298009663628853
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",precursor_mz,0.042118229710548793,0.006629849616298999
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",mz_base,0.021449582749435054,0.006524853438668293
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",precursor_minus_base_peak,0.017576465877795266,0.0035808065923890204
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",log_base_peak_intensity,0.013066696966253843,0.010509406825915018
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",mz_min,0.012840802722634362,0.003991200648221475
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",mz_median,0.012646921435695457,0.0039330835898754085
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",mz_mean,0.008557829828140054,0.003538355255246218
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",adduct,0.007619534576698617,0.0009162160035110105
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",mz_span,0.003905129828320364,0.003909101374834284
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",n_peaks,0.0033852574472958974,0.0018733115052637537
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",int_top5_frac,0.003332052815066174,0.003624768507810965
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",int_sum,0.0030831633490423136,0.010459478244682388
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",ce_n,0.0009942052039541387,0.0015179960880980512
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",ce_min,0.0008381984009753948,0.002128189778946767
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",ionization_mode,0.0006880531252762001,0.00021987096595476888
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",mz_max,0.00014653818198873125,0.003356899034593513
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",collision_energy_orig_units,0.0,0.0
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",ce_span,0.0,0.0
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",instrument_type,0.0,0.0
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",n_peaks_above_1pct,-0.00022905045061616391,0.004313211951692474
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",mz_gap_mean,-0.00038550814030876196,0.006966448280724641
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",ce_max,-0.000924768650027108,0.0004859161578129455
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",ce_orig_bucket,-0.0011736581160510056,0.0005725362971807236
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",ce_mean,-0.0015221935458271663,0.0009261948452477872
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",mz_std,-0.0015533047290801811,0.010290165605110093
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",n_peaks_above_10pct,-0.0027341770325521875,0.004785064687983702
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,precursor_mz,0.05216268925474258,0.004921231643346992
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,log_base_peak_intensity,0.024058329835440945,0.00627330762039384
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,mz_min,0.02112958203804105,0.0044928548043469945
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,n_peaks,0.02056640125570323,0.0034382029378810302
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,mz_gap_mean,0.017798978669021137,0.01013214775219312
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,adduct,0.011706212953834894,0.009953182719324275
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,mz_median,0.01095138519220181,0.005520842896971357
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,n_peaks_above_1pct,0.008334063736156564,0.001657445399744716
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,mz_base,0.006797302897112667,0.005350100241656346
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,int_sum,0.0066124573752995115,0.00517373436051987
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,mz_mean,0.006533118206248652,0.0027555766564293766
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,mz_span,0.004994548112505104,0.0017665721275623753
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,mz_max,0.004495997928604445,0.0055471823861518
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,precursor_minus_base_peak,0.003448405952796422,0.0035046979636965173
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,mz_std,0.002503003362801478,0.001739004928722684
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,int_top5_frac,0.0003832939585903435,0.0036845062415708316
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,ce_min,0.00037940741145781054,0.0010728898302482617
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,ce_orig_bucket,2.0437877162623092e-05,0.0008882034628100766
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,ce_span,0.0,0.0
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,ionization_mode,0.0,0.0
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,instrument_type,0.0,0.0
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,ce_max,0.0,0.0
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,collision_energy_orig_units,0.0,0.0
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,ce_mean,-7.1029999318961146e-06,0.0006191976455289871
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,ce_n,-0.00020126283297653794,0.0003458550599093066
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,n_peaks_above_10pct,-0.0004555301277091954,0.001329430553843785

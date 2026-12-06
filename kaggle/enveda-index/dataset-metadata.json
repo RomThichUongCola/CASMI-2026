@@ -1,0 +1,7 @@
+{
+  "title": "Enveda-180 filtered spectral index (CC-BY-4.0)",
+  "id": "cngnguynhuuz/enveda180-index",
+  "licenses": [{"name": "CC-BY-4.0"}],
+  "isPrivate": true,
+  "description": "Compact spectral index (1,162,062 spectra / 184,057 structures) built from the Enveda-180 filtered release, Zenodo record 21346580, CC-BY-4.0. Structures absent from train.parquet are used as an external reference library; competition hosts confirmed in discussion 745148 that this release may be used."
+}

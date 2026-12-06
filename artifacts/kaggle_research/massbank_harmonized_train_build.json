@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "scanned": 139744,
+    "bad_key": 0,
+    "train": 122822,
+    "exclude": 3112,
+    "old": 2952,
+    "license": 0,
+    "ms_type": 10643,
+    "adduct": 121,
+    "smiles": 0,
+    "formula": 0,
+    "peaks": 49,
+    "written": 45
+  },
+  "output_rows": 24,
+  "output_keys": 8,
+  "out": "artifacts/gen_train_massbank_harmonized_novel.parquet",
+  "bytes": 10400
+}

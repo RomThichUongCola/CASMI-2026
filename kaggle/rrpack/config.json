@@ -1,0 +1,35 @@
+{
+ "features": [
+  "f_expl_max",
+  "f_expl_mean",
+  "f_frac_max",
+  "f_frac_mean",
+  "f_comb_max",
+  "f_comb_mean",
+  "f_comp_max",
+  "f_comp_mean",
+  "f_loss_max",
+  "f_loss_mean",
+  "f_nfrag",
+  "f_npair",
+  "f_nring"
+ ],
+ "ppm": 10.0,
+ "lib_tau": 0.9,
+ "topn": 25,
+ "note": "reranker cung cong thuc; dac trung KHONG phu thuoc be; train C1 + C3 (Enveda ngoai be)",
+ "c3_enveda": {
+  "mrr": 0.42,
+  "top1": 0.335,
+  "sd_mrr": 0.027,
+  "seeds": 5
+ },
+ "c3_timstof": {
+  "mrr": 0.517,
+  "top1": 0.423
+ },
+ "baseline_v0_c3_timstof": {
+  "mrr": 0.425,
+  "top1": 0.313
+ }
+}

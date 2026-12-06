@@ -1,0 +1,54 @@
+[analog-edit] 5/192
+[analog-edit] 10/192
+[analog-edit] 15/192
+[analog-edit] 20/192
+[analog-edit] 25/192
+[analog-edit] 30/192
+[analog-edit] 35/192
+[analog-edit] 40/192
+[analog-edit] 45/192
+[analog-edit] 50/192
+[analog-edit] 55/192
+[analog-edit] 60/192
+[analog-edit] 65/192
+[analog-edit] 70/192
+[analog-edit] 75/192
+[analog-edit] 80/192
+[analog-edit] 85/192
+[analog-edit] 90/192
+[analog-edit] 95/192
+[analog-edit] 100/192
+[analog-edit] 105/192
+[analog-edit] 110/192
+[analog-edit] 115/192
+[analog-edit] 120/192
+[analog-edit] 125/192
+[analog-edit] 130/192
+[analog-edit] 135/192
+[analog-edit] 140/192
+[analog-edit] 145/192
+[analog-edit] 150/192
+[analog-edit] 155/192
+[analog-edit] 160/192
+[analog-edit] 165/192
+[analog-edit] 170/192
+[analog-edit] 175/192
+[analog-edit] 180/192
+[analog-edit] 185/192
+[analog-edit] 190/192
+{
+ "n_queries": 192,
+ "generated_exact_rate": 0.03125,
+ "generated_recall25": 0.03125,
+ "generated_mrr": 0.01515758547008547,
+ "mixed_recall25": 0.03125,
+ "mixed_mrr": 0.01495845734126984,
+ "median_n_generated": 6.0,
+ "median_n_manual_generated": 2.0,
+ "median_n_fragment_generated": 3.0,
+ "median_n_mixed": 61.5,
+ "median_min_generated_mass_error_ppm": 0.025634806392980523,
+ "median_max_parent_tanimoto": 0.3237006237006237,
+ "parent_key_leaks": 0,
+ "oracle_formula": false
+}

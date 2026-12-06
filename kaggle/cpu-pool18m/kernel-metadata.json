@@ -1,0 +1,18 @@
+{
+  "id": "cngnguynhuuz/casmi26-cpu-pool18m",
+  "title": "casmi26 cpu pool18m",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "rishavae/casmi-2026-candidate-database"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

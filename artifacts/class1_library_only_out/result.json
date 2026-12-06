@@ -1,0 +1,18 @@
+{
+  "submission_ref": 58273150,
+  "status": "complete",
+  "public_mrr_at_25": 0.151,
+  "metric_scope": "combined hidden test across classes 1-3",
+  "class1_only_mrr": null,
+  "solution": "train-library spectral retrieval only",
+  "uses_class2_or_class3_channels": false,
+  "uses_isomer_correction": false,
+  "source_kernel": "prvsiyan/casmi-library-only-probe-v1",
+  "source_notebook_sha256": "8161925f3f16d224904bb99bc65e0a5c3248fbd05cca007efe6f41046e7c001b",
+  "submission_kernel": "nguynhucng/casmi26-class1-library-only",
+  "submission_version": 1,
+  "rows": 400,
+  "unique_molecule_ids": 400,
+  "fallback_cco_rows": 0,
+  "submission_sha256": "8545b88106b76352108bccee2768d78d0c4833d59aedec51f3b8ec9abb835512"
+}

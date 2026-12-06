@@ -1,0 +1,83 @@
+{
+ "mode": "rank2",
+ "key": "metric_identity",
+ "is_rerun": true,
+ "rows": 400,
+ "eligible": 400,
+ "inserted": 119,
+ "moved_from": {
+  "absent": 1,
+  "2": 61,
+  "3": 32,
+  "4": 25,
+  "5": 19,
+  "6": 13,
+  "7": 9,
+  "8": 3,
+  "9": 2,
+  "10": 7,
+  "11": 3,
+  "14": 1,
+  "15": 2,
+  "20": 1,
+  "22": 1
+ },
+ "same_as_rank1": 220,
+ "no_eng": 0,
+ "invalid_x2": 0,
+ "already_rank2": 61,
+ "skipped": 0,
+ "changed_rows": 119,
+ "tail_dropped": 1,
+ "extra_twins_dropped": 0,
+ "base_sha256": "aba188d56e56c9ac8553f20fc26bd9e57b9e0ebb38c5347851c252f65c3c7ab0",
+ "submission_sha256": "c584b4024b28d99925e8ea571bec26a25b3cb0d78079095f9e95161ead4ba31f",
+ "status": "applied",
+ "examples": [
+  {
+   "molecule_id": "h0_ACJGKNGW",
+   "tag": "inserted",
+   "moved_from": "3",
+   "before": [
+    "CCc1ccccc1C(=O)NCC(C(=O)O)C1CCOCC1",
+    "CCc1ccccc1C(=O)N1CCCC(COC)(C(=O)O)C1",
+    "Cc1ccc(C)c(C(=O)NCC(C(=O)O)C2CCOCC2)c1"
+   ],
+   "after": [
+    "CCc1ccccc1C(=O)NCC(C(=O)O)C1CCOCC1",
+    "Cc1ccc(C)c(C(=O)NCC(C(=O)O)C2CCOCC2)c1",
+    "CCc1ccccc1C(=O)N1CCCC(COC)(C(=O)O)C1"
+   ]
+  },
+  {
+   "molecule_id": "h0_AEJFUFMM",
+   "tag": "inserted",
+   "moved_from": "5",
+   "before": [
+    "CC1(C)COCCN1C(=O)COc1ccc(CC#N)cc1",
+    "COc1cc(C#N)ccc1CN(C(C)=O)C(CO)=C(C)C",
+    "CC1CN(CC(O1)C)C(=O)COC2=CC=C(C=C2)CC#N"
+   ],
+   "after": [
+    "CC1(C)COCCN1C(=O)COc1ccc(CC#N)cc1",
+    "COC(=O)CN(CC(C)C)C(=O)c1cccc2cc[nH]c12",
+    "COc1cc(C#N)ccc1CN(C(C)=O)C(CO)=C(C)C"
+   ]
+  },
+  {
+   "molecule_id": "h0_AETKTYJD",
+   "tag": "inserted",
+   "moved_from": "4",
+   "before": [
+    "Cc1cn(C(=O)c2c(F)cc(Br)cc2F)cc1C(N)=O",
+    "COc1ccncc1NC(=O)c1c(F)cc(Br)cc1F",
+    "COC1=C(C=CC=N1)NC(=O)C2=C(C=C(C=C2F)Br)F"
+   ],
+   "after": [
+    "Cc1cn(C(=O)c2c(F)cc(Br)cc2F)cc1C(N)=O",
+    "CSC(=NC1=CN=CC=C1)SCC2=C(C=CC=C2Cl)Cl",
+    "COc1ccncc1NC(=O)c1c(F)cc(Br)cc1F"
+   ]
+  }
+ ]
+}

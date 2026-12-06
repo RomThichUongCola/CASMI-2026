@@ -1,0 +1,215 @@
+{
+  "version": 49,
+  "method": "canqiang_E006_window40_ice_fallback_plus_v7c_fragment_gap_plus_e2_rank2_rel150_e2_bags_chebi_lmsd_pubchem_spectral_bonus_np_bonus_pubchemlite_lotus_refs_depth6_poplam015_fold0_n1a_syn050_pcdelta_extlib_n1challenger_jointicegl",
+  "source_notebook_sha256": "ee55b55c7f5bdb08f1a8154396b18fdb0203fb7178b3a52429e0999e69ad7e53",
+  "determinism": {
+    "applied": true,
+    "original_source_root": "/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v4b-models/code",
+    "work_source_root": "/kaggle/working/v43_v4code",
+    "original_sha256": "d914bf9d5eb56cfff434b5d53a4d55881b97697aa834a627d9932a4f8c650d27",
+    "patched_sha256": "e4943fb26a8141f47ea95e744910c2d0f4746e36e72ef43e3263e7f327cfc0b5",
+    "original_line": "ad = max(set(adducts), key=adducts.count)",
+    "patched_line": "ad = max(adducts, key=adducts.count)",
+    "subprocess_pythonhashseed": "0",
+    "torch_seed": 0,
+    "cuda_seed": 0,
+    "cudnn_deterministic": true,
+    "cudnn_benchmark": false
+  },
+  "rdkit": "2026.03.3",
+  "output_rows": 400,
+  "input_molecules": 400,
+  "processed_molecules": 12,
+  "processed_ids": [
+    "m_005e53",
+    "m_006153",
+    "m_00b5aa",
+    "m_01e922",
+    "m_0259d4",
+    "m_02d188",
+    "m_0318b5",
+    "m_043e86",
+    "m_050bf1",
+    "m_05b52e",
+    "m_068354",
+    "m_06e13d"
+  ],
+  "scoring_rerun": false,
+  "smoke_n": 12,
+  "placeholder_rows": 388,
+  "main_errors": 0,
+  "main_lists": 12,
+  "engine2_lists": 12,
+  "pubchem_lists": 12,
+  "engine2_nonempty": 12,
+  "pubchem_nonempty": 12,
+  "merge": {
+    "untouched": 12,
+    "gentle": 0,
+    "aggressive": 0,
+    "no_pc": 0,
+    "promoted": 0
+  },
+  "stages": {
+    "ice": {
+      "status": "ok",
+      "n_mols": 12,
+      "n_mols_scored": 11,
+      "n_mols_covered": 11,
+      "n_cands": 814,
+      "n_scored": 793,
+      "errors": [],
+      "rdkit": "2025.03.6",
+      "torch": "2.10.0+cu128",
+      "device": "cuda",
+      "t_load": 28.92,
+      "n_pred": 1599,
+      "n_pred_fail": 0,
+      "t_pred": 38.54,
+      "n_bad_smiles": 0,
+      "pred_per_s": 41.49,
+      "max_mem_gb": 3.81,
+      "seconds": 74.59,
+      "log_tail": [
+        "[ice     0.3s] stubbed (absent) modules: ['pygmtools']",
+        "[ice    27.3s] ms_pred tautomer mode v2 cache /tmp/ice_ms_pred_cache",
+        "[ice    28.9s] model loaded on cuda (rdkit 2025.03.6, torch 2.10.0+cu128, numba True)",
+        "[ice    74.6s] chunk: 11 mols 1599 jobs 38.9s (11/11 covered mols scored)"
+      ]
+    },
+    "gl": {
+      "model": "glacier",
+      "status": "ok",
+      "n_mols": 11,
+      "n_mols_scored": 11,
+      "n_mols_covered": 11,
+      "n_cands": 793,
+      "n_scored": 793,
+      "errors": [],
+      "rdkit": "2025.03.6",
+      "torch": "2.10.0+cu128",
+      "device": "cuda",
+      "t_load": 18.08,
+      "n_pred": 1599,
+      "n_pred_fail": 0,
+      "n_feat_fail": 0,
+      "t_pred": 18.36,
+      "n_bad_smiles": 0,
+      "pred_per_s": 87.07,
+      "bs_final": 32,
+      "max_mem_gb": 0.33,
+      "seconds": 42.21,
+      "log_tail": [
+        "[gl     0.3s] site ready (marker matches): /kaggle/working/ice_site",
+        "[gl     0.4s] stubbed (absent) modules: ['pygmtools']",
+        "[gl    18.1s] GLACIER loaded: 15,108,154 params ",
+        "[gl    18.1s] model loaded on cuda (rdkit 2025.03.6, torch 2.10.0+cu128, numba True, threads 2)",
+        "[gl    42.2s] chunk: 11 mols 1599 jobs 19.0s (11/11 covered mols scored)"
+      ]
+    }
+  },
+  "final_overlay": {
+    "experiment": "E006",
+    "window": 40,
+    "ice_fallback": true,
+    "source_experiment": "E004",
+    "base_report_file": "e004_verification.json",
+    "control_file": "submission_e004_control.csv",
+    "control_sha256": "af9aec508539438eabd1922e05290a670e7dfa38dcfe09c27b732bbf290a037c",
+    "submission_sha256": "1a329efa23e758afcdd33be4a2801c70de0e9aedf450f01897dd465d75dcea3b",
+    "processed_ids": [
+      "m_005e53",
+      "m_006153",
+      "m_00b5aa",
+      "m_01e922",
+      "m_0259d4",
+      "m_02d188",
+      "m_0318b5",
+      "m_043e86",
+      "m_050bf1",
+      "m_05b52e",
+      "m_068354",
+      "m_06e13d"
+    ],
+    "output_rows": 400,
+    "changed_rows": 1,
+    "changed_top1": 0,
+    "fallback_rows": 0,
+    "fallback_finite_rows": 0,
+    "fallback_changed_rows": 0,
+    "fallback_changed_top1": 0,
+    "same_run_control_reconstructed": true,
+    "n1_challenger": {
+      "complement": false,
+      "proxy_covered_molecules": 0,
+      "joint_rerank_rows": 0,
+      "joint_finite_ice_rows": 0,
+      "joint_finite_both_rows": 0
+    },
+    "provenance": {
+      "base_notebook_sha256": "1f0f9b3026a93ddb5ad6fa6993c8ac0a4bfaddc54594eb1dd6dda7a20d8ef0d6",
+      "base_source_code_sha256": "eee496a371fce179b4aeda1c5082a58212c724eaf1ca4ba0c943bbe8d7196ef2",
+      "helper_source_sha256": "a027a69ddda2c2e14639e3ec5196d5f1eb2ab57cba10ef929723148f31fc8f34",
+      "source_script_version_id": 356740494,
+      "ice_policy_source_script_version_id": 356785434,
+      "ice_policy_source": "samanyu1808/casmi26-iceberg-where-glacier-is-blind-lb-0-438/1"
+    },
+    "limitations": [
+      "Visible smoke is not independent validation.",
+      "An inactive fallback in visible smoke says nothing about hidden benefit."
+    ]
+  },
+  "rank2_overlay": {
+    "control_sha256": "1a329efa23e758afcdd33be4a2801c70de0e9aedf450f01897dd465d75dcea3b",
+    "rows": 400,
+    "inserted": 1,
+    "status": "ok",
+    "submission_sha256": "1a329efa23e758afcdd33be4a2801c70de0e9aedf450f01897dd465d75dcea3b"
+  },
+  "pubchem_fpnet_ensemble": {
+    "models": "A+B+fold0",
+    "fold0_weight": 0.3333333333333333,
+    "raw_logit_scale": 1.5,
+    "fold0_path": "/kaggle/input/datasets/dmitriigluzdov/casmi26-fold-safe-fpnet/fpnet_fold0.pt"
+  },
+  "mounted_datasets": [
+    "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets",
+    "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+    "dmitriigluzdov/casmi26-natural-product-panel-benchmark",
+    "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+    "dmitriigluzdov/casmi26-fold-safe-fpnet"
+  ],
+  "mounted_files": 593,
+  "mounted_input_inventory": {
+    "path": "v43_mounted_input_hashes.json",
+    "bytes": 152037,
+    "sha256": "b07ab9e3b6ee3fc4deba37ce94c974450d38ee16ad332aafc7d02669af093347"
+  },
+  "train": {
+    "path": "/kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra/train.parquet",
+    "bytes": 3033286496,
+    "sha256": "9423f90ec08b941a9646b535bf0606183e86ff0c5a297978f5a70693d41bcd98"
+  },
+  "test": {
+    "path": "/kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra/test.parquet",
+    "bytes": 4848729,
+    "sha256": "2fa29c4aa06e93b48e0cd6619fd2de3f4e956f0019d242141678b7287f2b43e0"
+  },
+  "processed_test": {
+    "path": "/kaggle/working/smoke_comp/test.parquet",
+    "bytes": 138800,
+    "sha256": "39a3a0c67069d30cf861650b2b8957ef2857d79f20c631817620c9786597ca7e"
+  },
+  "submission": {
+    "path": "submission.csv",
+    "bytes": 17303,
+    "sha256": "1a329efa23e758afcdd33be4a2801c70de0e9aedf450f01897dd465d75dcea3b"
+  },
+  "source_manifest": {
+    "path": "/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v4b-models/MANIFEST.json",
+    "bytes": 9209,
+    "sha256": "e64b960037769971e146a35932e29ed3f042de1716e4dbe281ebd84a7cfc3b6a"
+  },
+  "elapsed_seconds": 1213.61,
+  "notebook_elapsed_seconds": 1230.88
+}

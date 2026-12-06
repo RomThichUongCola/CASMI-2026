@@ -1,0 +1,98 @@
+{
+  "seed": 20261123,
+  "np_universe_molecules": 26738,
+  "np_universe_spectra": 735246,
+  "np_class1_crossinst": {
+    "molecules": 1000,
+    "enveda_np_250": 240,
+    "mode_class": {
+      "both": 658,
+      "pos_only": 288,
+      "neg_only": 54
+    }
+  },
+  "np_class2_strict": {
+    "molecules": 1500,
+    "spectra": 82338,
+    "enveda_np_250": 240,
+    "folds": {
+      "0": 300,
+      "1": 300,
+      "2": 300,
+      "3": 300,
+      "4": 300
+    },
+    "mode_class": {
+      "both": 737,
+      "pos_only": 656,
+      "neg_only": 107
+    },
+    "element_rates": {
+      "C": 1.0,
+      "H": 1.0,
+      "O": 0.9747,
+      "N": 0.4673,
+      "S": 0.08,
+      "P": 0.0327,
+      "F": 0.0387,
+      "Cl": 0.066,
+      "Br": 0.01,
+      "I": 0.002
+    },
+    "adducts": {
+      "[M+H]+": 42814,
+      "[M-H]-": 15814,
+      "[M+Na]+": 14920,
+      "[M+NH4]+": 3255,
+      "[M+CH2O2-H]-": 1992,
+      "[M+K]+": 1522,
+      "[M-H2O+H]+": 1241,
+      "[M+Cl]-": 564,
+      "[M]+": 186,
+      "[M]-": 30
+    }
+  },
+  "np_class3_strict": {
+    "molecules": 500,
+    "spectra": 10831,
+    "fold_scaffold_values": [
+      4
+    ],
+    "mode_class": {
+      "pos_only": 265,
+      "both": 210,
+      "neg_only": 25
+    },
+    "element_rates": {
+      "C": 1.0,
+      "H": 1.0,
+      "O": 0.976,
+      "N": 0.566,
+      "S": 0.084,
+      "P": 0.026,
+      "F": 0.048,
+      "Cl": 0.062,
+      "Br": 0.014,
+      "I": 0.002
+    },
+    "adducts": {
+      "[M+H]+": 5260,
+      "[M-H]-": 2379,
+      "[M+Na]+": 1443,
+      "[M+NH4]+": 712,
+      "[M+CH2O2-H]-": 375,
+      "[M+K]+": 237,
+      "[M-H2O+H]+": 209,
+      "[M+Cl]-": 118,
+      "[M]+": 96,
+      "[M]-": 2
+    }
+  },
+  "assertions": {
+    "c2_c3_key_overlap": 0,
+    "c2_c3_scaffold_overlap": 0,
+    "c3_proxy_overlap_in_splits": 0,
+    "dimer_adducts_in_c2_c3": 0,
+    "e180_only_in_np_universe": 0
+  }
+}

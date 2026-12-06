@@ -1,0 +1,116 @@
+{
+  "domain": {
+    "queries": 248,
+    "candidate_rows": 15695,
+    "features": 64,
+    "metric": "MRR@25",
+    "folds": 5,
+    "repeats": 1,
+    "best_iterations": [
+      40,
+      90,
+      40,
+      45,
+      89
+    ],
+    "median_best_iteration": 45
+  },
+  "candidate_coverage": 0.7782258064516129,
+  "baselines": {
+    "base": {
+      "molecules": 248,
+      "covered": 180,
+      "coverage": 0.7258064516129032,
+      "top1": 0.34274193548387094,
+      "mrr": 0.4509199593498429
+    },
+    "rrf_union": {
+      "molecules": 248,
+      "covered": 182,
+      "coverage": 0.7338709677419355,
+      "top1": 0.31048387096774194,
+      "mrr": 0.43421457786093004
+    },
+    "tail_safe_glacier_w0.5": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.34274193548387094,
+      "mrr": 0.4775049149669643
+    },
+    "gated_tail_safe_glacier_w0.5": {
+      "molecules": 248,
+      "covered": 182,
+      "coverage": 0.7338709677419355,
+      "top1": 0.34274193548387094,
+      "mrr": 0.47695003025648186
+    }
+  },
+  "variants": {
+    "ltr_full": {
+      "molecules": 248,
+      "covered": 192,
+      "coverage": 0.7741935483870968,
+      "top1": 0.532258064516129,
+      "mrr": 0.6116545797392571
+    },
+    "ltr_tail_safe": {
+      "molecules": 248,
+      "covered": 192,
+      "coverage": 0.7741935483870968,
+      "top1": 0.34274193548387094,
+      "mrr": 0.511515370829887
+    },
+    "ltr_tail_safe_glacier_gate": {
+      "molecules": 248,
+      "covered": 189,
+      "coverage": 0.7620967741935484,
+      "top1": 0.34274193548387094,
+      "mrr": 0.5030412284847768
+    }
+  },
+  "paired": {
+    "ltr_full": {
+      "vs_base": {
+        "delta": 0.16073462038941416,
+        "lo": 0.1230699353982702,
+        "hi": 0.19823014582039036,
+        "p_better": 1.0
+      },
+      "vs_tail_safe_glacier": {
+        "delta": 0.1341496647722928,
+        "lo": 0.0988916182186463,
+        "hi": 0.16922172430800278,
+        "p_better": 1.0
+      }
+    },
+    "ltr_tail_safe": {
+      "vs_base": {
+        "delta": 0.06059541148004405,
+        "lo": 0.0464133326826876,
+        "hi": 0.07486641292409633,
+        "p_better": 1.0
+      },
+      "vs_tail_safe_glacier": {
+        "delta": 0.03401045586292267,
+        "lo": 0.021823124136958374,
+        "hi": 0.04677401360762362,
+        "p_better": 1.0
+      }
+    },
+    "ltr_tail_safe_glacier_gate": {
+      "vs_base": {
+        "delta": 0.05212126913493392,
+        "lo": 0.038437248766531686,
+        "hi": 0.06621637942478881,
+        "p_better": 1.0
+      },
+      "vs_tail_safe_glacier": {
+        "delta": 0.025536313517812548,
+        "lo": 0.01357194759765329,
+        "hi": 0.03818902156508894,
+        "p_better": 1.0
+      }
+    }
+  }
+}

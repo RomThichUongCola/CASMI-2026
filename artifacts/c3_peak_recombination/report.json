@@ -1,0 +1,258 @@
+{
+  "n_cases": 31,
+  "cases_with_products": 1,
+  "median_products": 0.0,
+  "truth_in_top25": 0,
+  "gate": 3,
+  "gate_passed": false,
+  "rows": [
+    {
+      "accession": "MSBNK-Chubu_Univ-UT001056",
+      "key14": "ITARWCGVFBXBLA",
+      "peaks": 5,
+      "peak_matched_halves": 208,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Chubu_Univ-UT001279",
+      "key14": "BAKNWIAUPJAUFZ",
+      "peaks": 13,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ09999302",
+      "key14": "JARVQZZSZRJQGH",
+      "peaks": 5,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10000702",
+      "key14": "GQDOXUYSQRPDKO",
+      "peaks": 7,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10001302",
+      "key14": "QMHRLXNEGYTSRV",
+      "peaks": 9,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002002",
+      "key14": "VLYNCWZASZUTNV",
+      "peaks": 7,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002702",
+      "key14": "CFMCTTSCFUPASM",
+      "peaks": 6,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002804",
+      "key14": "WOJUKBDBSVWYCH",
+      "peaks": 10,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002902",
+      "key14": "TVMJSGGZULFVCZ",
+      "peaks": 22,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10005905",
+      "key14": "AGLHMUXPZLHDTC",
+      "peaks": 16,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10007702",
+      "key14": "YLJGNMFEAJARMT",
+      "peaks": 5,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10009102",
+      "key14": "LWYNQIJUSSMHDO",
+      "peaks": 5,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10009502",
+      "key14": "MOTAFHNEZHQHBP",
+      "peaks": 11,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10010302",
+      "key14": "JGRUYNYDDOPAAY",
+      "peaks": 14,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10010502",
+      "key14": "XRYLKXIFQSDSFP",
+      "peaks": 8,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10011802",
+      "key14": "AUEDXKKUVMHVDB",
+      "peaks": 8,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10012203",
+      "key14": "MKNGOFQNSJBJPM",
+      "peaks": 11,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10015402",
+      "key14": "DVCSUGRKKGJBHN",
+      "peaks": 8,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10015802",
+      "key14": "NIQSGFPHZWQUIA",
+      "peaks": 6,
+      "peak_matched_halves": 400,
+      "products": 1,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10015902",
+      "key14": "AMLRLGOYEQQBCI",
+      "peaks": 21,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10016603",
+      "key14": "SVJLJEMEWHBCNB",
+      "peaks": 5,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10016701",
+      "key14": "ZDITZGRCUFFQRS",
+      "peaks": 6,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-RIKEN-PR304228",
+      "key14": "ZKMZBAABQFUXFE",
+      "peaks": 13,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000119",
+      "key14": "BXKMAWZFXVEIMC",
+      "peaks": 13,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000121",
+      "key14": "FJEBZINYFPJJAW",
+      "peaks": 25,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000123",
+      "key14": "STLDIXSFXILIFT",
+      "peaks": 25,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000125",
+      "key14": "VMHJESQIJHKLBB",
+      "peaks": 21,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000301",
+      "key14": "GFJWACFSUSFUOG",
+      "peaks": 26,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000611",
+      "key14": "IFEJLMHZNQJGQU",
+      "peaks": 59,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000643",
+      "key14": "YTCZZXIRLARSET",
+      "peaks": 49,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    },
+    {
+      "accession": "MSBNK-mFam-MC21_000606",
+      "key14": "OFUMQWOJBVNKLR",
+      "peaks": 19,
+      "peak_matched_halves": 400,
+      "products": 0,
+      "truth_in_top25": false
+    }
+  ]
+}

@@ -1,0 +1,390 @@
+Input Notebook:  /workspace/val_nb/casmi26-val-0512-400mol.ipynb
+Output Notebook: /workspace/val_nb/casmi26-val-0512-400mol.out.ipynb
+/opt/py312/lib/python3.12/site-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.
+  _validate(nbdict, ref, version, version_minor, relax_add_props)
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+<IPython.core.display.HTML object>
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+Ending Cell 10-----------------------------------------
+Executing Cell 11--------------------------------------
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+8 modules and the pinned pipeline source ready (0.37 MB)
+
+Ending Cell 12-----------------------------------------
+Executing Cell 13--------------------------------------
+Ending Cell 13-----------------------------------------
+Executing Cell 14--------------------------------------
+Fragment source: eeacdcf0afb1
+
+Ending Cell 14-----------------------------------------
+Executing Cell 15--------------------------------------
+BUNDLE FALLBACK candidates 1
+
+▶ Official RDKit wheel
+
+Official-metric RDKit: 2026.03.3
+
+  done in 0 s
+
+<IPython.core.display.HTML object>
+OURS BUNDLE READY: ['config.json', 'config_used.json', 'features.py', 'final_model.pt', 'model.py'] from /kaggle/input/notebooks/popwenman/casmi26-scorer-train-v80/casmi_spectrum_model_ours_v80
+▶ Public 0.465 pipeline
+
+  ✓    0.1 min   Datasets, priors and wheels                     2 s
+
+      engine lists 397 0s
+
+      pubchem lists 398 2s
+
+  ✓    1.1 min   Engine 1 · library, pool, spectrum cache       59 s
+
+  ✓    1.2 min   Engine 1 · models and rankers                  11 s
+
+      errors 0 | popularity re-ranked lists 348
+
+  ✓    7.9 min   Engine 1 · candidate lists                    398 s
+
+  ✓    8.0 min   GLACIER + ICEBERG forward models                5 s
+
+      merge stats {'untouched': 40, 'gentle': 258, 'aggressive': 38, 'no_pc': 64, 'promoted': 71}
+
+  ✓    9.3 min   Two-engine fusion                              79 s
+
+  ✓   10.6 min   Metric audit and safe tail                     79 s
+
+  ✓   13.5 min   Metric-identity fusion                        174 s
+
+  ✓   13.5 min   Fragment score gap                              4 s
+
+  ✓   17.1 min   Window-40 overlay                             215 s
+
+      RANK2_OVERLAY {"control_sha256": "8d361c46df7488cbd072101f80f2bd616d0bd6e3558022f917b0d220c7d0ce27", "rows": 400, "inserted": 268, "status": "ok", "submission_sha256": "53ba62738d0
+
+  ✓   17.2 min   Execution receipt                               4 s
+
+      EXPORTED FROZEN FINAL25 9116 candidate rows
+
+  done in 18.9 min
+
+<IPython.core.display.HTML object>
+▶ Neural scorer · final lists
+
+      NEURAL input failures kept at baseline: 0
+
+      NEURAL FEATURES (9116, 20) final_model.pt
+
+  done in 1.7 min
+
+▶ Neural scorer · final lists
+
+      NEURAL input failures kept at baseline: 0
+
+      NEURAL FEATURES (9116, 20) final_model.pt
+
+  done in 1.6 min
+
+ENSEMBLE primary neural = 0.5*z(public) + 0.5*z(ours)
+
+▶ Outside candidates · collect
+
+      OUTSIDERS 6390 candidates for 350 molecules {"fusion_overflow": 3640, "pubchem": 2093, "engine2": 459, "main_tail": 198} 55s
+
+  done in 56 s
+
+▶ Neural scorer · outside candidates
+
+      NEURAL input failures kept at baseline: 0
+
+      NEURAL FEATURES (6390, 14) final_model.pt
+
+  done in 51 s
+
+▶ Neural scorer · outside candidates (public)
+
+      NEURAL input failures kept at baseline: 0
+
+      NEURAL FEATURES (6390, 14) final_model.pt
+
+  done in 52 s
+
+ENSEMBLE outsider neural = 0.5*z(public) + 0.5*z(ours)
+
+V1 rebuilt exactly: the new code reproduces the public 0.466 file row for row.
+
+<IPython.core.display.HTML object>
+<IPython.core.display.HTML object>
+<IPython.core.display.HTML object>
+Exact V2 control: 17347faf39146995
+
+Ending Cell 15-----------------------------------------
+Executing Cell 16--------------------------------------
+PARALLAX 40 / 400 elapsed 3.0 s
+
+PARALLAX 80 / 400 elapsed 3.7 s
+
+PARALLAX 120 / 400 elapsed 4.4 s
+
+PARALLAX 160 / 400 elapsed 5.1 s
+
+PARALLAX 200 / 400 elapsed 5.3 s
+
+PARALLAX 240 / 400 elapsed 5.4 s
+
+PARALLAX 280 / 400 elapsed 6.1 s
+
+PARALLAX 320 / 400 elapsed 6.3 s
+
+PARALLAX 360 / 400 elapsed 6.7 s
+
+PARALLAX 400 / 400 elapsed 7.3 s
+
+PARALLAX REPORT {"control_sha256": "17347faf39146995c82bc51b7b2630548ac07ada533d461e7189fd9b7f42546f", "submission_sha256": "d69c640d1f42ecf93f17af3dbc1b39264528a372ab5985a129bd76ab037c0f99", "rows": 400, "changed_rows": 83, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 127, "time_budget_exceeded": false, "elapsed_seconds": 7.31, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+
+SUBMISSION READY: /kaggle/working/submission.csv rows 400 control CUSTOM
+EXPERIMENT: {"control_sha256": "17347faf39146995c82bc51b7b2630548ac07ada533d461e7189fd9b7f42546f", "submission_sha256": "d69c640d1f42ecf93f17af3dbc1b39264528a372ab5985a129bd76ab037c0f99", "rows": 400, "changed_rows": 83, "top1_changed": 0, "tail_changed": 0, "adjacent_swaps": 127, "time_budget_exceeded": false, "elapsed_seconds": 7.31, "outcome": "experimental_unvalidated", "baseline": "V2_0.468_user_reported"}
+
+Ending Cell 16-----------------------------------------
+Executing Cell 17--------------------------------------
+Public provenance-aware reranker: /kaggle/working/parallax_public_provenance.py
+
+Ending Cell 17-----------------------------------------
+Executing Cell 18--------------------------------------
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 provenance {'status': 'disabled in this experiment'}
+
+Ending Cell 18-----------------------------------------
+Executing Cell 19--------------------------------------
+Ending Cell 19-----------------------------------------
+Executing Cell 20--------------------------------------
+V8 MASS | mass prior {"status": "on", "molecules": 396, "candidates": 9064, "penalised": 3536, "beyond_5ppm": 2971, "lists_touched": 320}
+
+Documentation Prior: loaded 710701 pool records from pool_popularity.csv
+Final layer: dedup reclaimed 0, outsider fills 0, LOTUS fills 0, old leader pinned 0, library-hit molecules 50
+Documentation Prior: reordered secondary ranks in 367 / 400 rows.
+
+SUBMISSION READY: /kaggle/working/submission.csv molecules 400 MERGE {"status": "applied", "rows": 400, "merged": 400, "leader_moves": 0, "ranks_reordered": 367, "dedup_swaps": 0, "outsider_fills": 0, "lotus_fills": 0, "old_leader_pinned": 0, "lib_hit_molecules": 50, "skipped": {}, "skipped_leader_moves": 0, "output_equals_custom": false, "output_sha256": "7e22f180b44f68a6e3520d7c011c29c8350cca7c1232cb6a10dbdd27efa64e15"} | V8 mass lead: {"status": "ran", "leader_moves": 63}
+
+Ending Cell 20-----------------------------------------
+Executing Cell 21--------------------------------------
+Ending Cell 21-----------------------------------------
+Executing Cell 22--------------------------------------
+[n1c-omni] molecules 400, spectra 0, connected 0, edges 0, changed 0, top1_changed 0, mass_guarded 0 in 0.1s
+
+Ending Cell 22-----------------------------------------
+Executing Cell 23--------------------------------------
+Ending Cell 23-----------------------------------------
+Executing Cell 24--------------------------------------
+[n1c-dl1] {'status': 'applied', 'enabled': True, 'with_spectra': 0, 'with_neighbours': 0, 'with_library_anchors': 0, 'raw_library_edges': 0, 'changed_lists': 0, 'top1_changed': 0, 'elapsed_s': 177.77}
+
+Ending Cell 24-----------------------------------------
+Executing Cell 25--------------------------------------
+[dual-sync] consensus molecules=84, adjusted=0, demoted=0 in 0.3s
+
+Ending Cell 25-----------------------------------------
+Executing Cell 26--------------------------------------
+Ending Cell 26-----------------------------------------
+Executing Cell 27--------------------------------------
+[apex-extlib] Loading Source A from /kaggle/input/casmi26-extlib-gnps-full/ext_meta.parquet...
+[apex-extlib] compliance (rule 750330): excluded_rows=117 matched_rows_from_excluded=0
+
+[apex-extlib] Loaded 198464 reference spectra from Source A.
+[apex-extlib] Loading Source B (MassBank harmonized) from /kaggle/input/casmi-2026-spectral-library-massbankharmonized/spectra.parquet...
+
+[apex-extlib] Total references after Source B: 322624 spectra.
+
+[apex-extlib] SUCCESS: 0 library matches (TAU=0.8, TIER2=0.72, K=4, mass_rejected=0), 0 Rank-1 promotions, 0/0 Tier-2 Rank-2 hedges applied in 17.9s.
+
+Stage 7 Adduct-Aware ExtLib2 + CES-FSE + TAP-SV active. Verified final submission rows: 400
+
+Ending Cell 27-----------------------------------------
+Executing Cell 28--------------------------------------
+Ending Cell 28-----------------------------------------
+Executing Cell 29--------------------------------------
+P5TAIL FAILED RuntimeError('p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)')
+
+[p5tail] {"status": "parent file kept after an error", "rdkit": "2026.03.3", "selftest": "passed", "rerun": null, "counts": null, "total_s": 7.2, "exception": "RuntimeError('p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)')"}
+
+Traceback (most recent call last):
+  File "/tmp/ipykernel_198561/2278546239.py", line 267, in _p5_tail_stage
+    e1 = _p5_rerun(deadline - merge_guard, root)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/ipykernel_198561/2278546239.py", line 190, in _p5_rerun
+    raise RuntimeError(f'p5tail: Engine 1 rerun exit code {rc} (log {log})')
+RuntimeError: p5tail: Engine 1 rerun exit code 1 (log /kaggle/working/p5tail_runner.log)
+
+Ending Cell 29-----------------------------------------
+Executing Cell 30--------------------------------------
+Ending Cell 30-----------------------------------------
+Executing Cell 31--------------------------------------
+[fr3to25] {"status": "applied", "w": 3.0, "keep": 2, "n_models": 1, "counts": {"feature_errors": 0, "scored": 379, "changed": 374, "moved_candidates": 6199, "rank3_changed": 203, "skipped_short_or_empty": 20, "skipped_few_peaks": 1, "seconds": 52.9}, "dry_counts": null, "total_s": 56.4, "exception": null}
+
+Ending Cell 31-----------------------------------------
+Executing Cell 32--------------------------------------
+Ending Cell 32-----------------------------------------
+Executing Cell 33--------------------------------------
+[aprior] {"version": "1.0.1", "status": "applied", "lam": 0.5, "gamma": 1.5, "keep1": true, "n_train": 60000, "train_molecules": 60000, "label_rates": [0.932, 0.367, 0.057, 0.049], "engine": "lightgbm", "train_s": 78.4, "molecules": 400, "scored": 391, "changed_lists": 329, "top1_changed": 0, "elapsed_s": 86.3}
+
+Ending Cell 33-----------------------------------------
+Executing Cell 34--------------------------------------
+Ending Cell 34-----------------------------------------
+Executing Cell 35--------------------------------------
+[uniq] {"version": "1.1.1", "status": "applied", "tau_own": 0.6, "delta": 0.05, "sink": true, "tau_sink": 0.85, "delta_sink": 0.1, "min_match": 4, "cap_s": 1800.0, "molecules": 400, "with_spectra": 400, "leaders": 383, "leaders_with_references": 119, "read_s": 18.1, "fp_runner": {"molecules": 29, "no_logits": 0, "no_window": 2, "seconds": 5.5, "models": 3, "wall_s": 7.8}, "fp_molecules": 29, "duplicate_structures": 14, "duplicate_claimants": 31, "with_references": 5, "decided": 1, "demoted": 3, "sunk": 1, "rounds": 3, "decided_fp": 14, "demoted_fp": 15, "no_evidence": 1, "changed_lists": 17, "top1_changed": 16, "pairs_scored": 127, "elapsed_s": 26.25}
+
+Ending Cell 35-----------------------------------------
+Executing Cell 36--------------------------------------
+Ending Cell 36-----------------------------------------
+Executing Cell 37--------------------------------------
+[npx] {"version": "1.0.0", "status": "applied", "lam": 0.35, "rank1": true, "train": 50000, "auc_holdout": 0.9999, "np_examples": 250, "np_examples_median_p": 1.0, "np_examples_share_p_gt_0_5": 0.924, "engine": "lightgbm", "train_s": 115.9, "gate_ok": true, "table_keys": 483105, "molecules": 400, "changed_lists": 247, "top1_changed": 11, "scored": 8535, "unscored": 0, "elapsed_s": 135.9}
+
+Ending Cell 37-----------------------------------------
+Executing Cell 38--------------------------------------
+Ending Cell 38-----------------------------------------
+Executing Cell 39--------------------------------------
+[npf] {"version": "1.0.0", "status": "applied", "lam": 0.35, "families": ["Terpenoids", "Shikimates and Phenylpropanoids", "Alkaloids", "Polyketides", "Amino acids and Peptides", "Fatty acids", "Carbohydrates"], "ln_ratio": {"Terpenoids": -0.612, "Shikimates and Phenylpropanoids": 0.441, "Alkaloids": 0.666, "Polyketides": -0.444, "Amino acids and Peptides": -0.094, "Fatty acids": -0.3, "Carbohydrates": 0.832}, "examples_with_family": 204, "example_mix": {"Shikimates and Phenylpropanoids": 63, "Alkaloids": 59, "Terpenoids": 41, "Polyketides": 17, "Amino acids and Peptides": 11, "Fatty acids": 8, "Carbohydrates": 5}, "holdout_acc": 0.959, "train": 27000, "train_s": 83.0, "gate_ok": true, "molecules": 400, "changed_lists": 267, "scored": 8190, "from_table": 1137, "elapsed_s": 99.5}
+
+Ending Cell 39-----------------------------------------
+Executing Cell 40--------------------------------------
+[e180x] {"version": "1.0.1", "status": "applied", "use_tier_b": true, "e180": 182941, "other": 95157, "natural": 483364, "tier_a": 182895, "tier_b": 66525, "tables": ["pool_meta", "natural_products"], "sets_s": 1.4, "lead_a": 7, "top5_a": 20, "top5_b": 46, "flagged_a": 553, "flagged_b": 368, "unkeyed": 0, "molecules": 400, "changed_lists": 194, "top1_changed": 7, "elapsed_s": 5.0}
+
+Ending Cell 40-----------------------------------------
+Executing Cell 41--------------------------------------
+Ending Cell 41-----------------------------------------
+Executing Cell 42--------------------------------------
+Ending Cell 42-----------------------------------------
+Executing Cell 43--------------------------------------
+Ending Cell 43-----------------------------------------
+Executing Cell 44--------------------------------------
+Ending Cell 44-----------------------------------------
+Executing Cell 45--------------------------------------
+<Figure size 1032x432 with 1 Axes>
+<IPython.core.display.HTML object>
+Ending Cell 45-----------------------------------------
+Executing Cell 46--------------------------------------
+Ending Cell 46-----------------------------------------
+Executing Cell 47--------------------------------------
+Primary MRR@25: 0.6594 | Uncond blend: 0.6717 (248/219) | Gated(0.2): 0.6740 (126/75)
+
+Ending Cell 47-----------------------------------------
+Executing Cell 48--------------------------------------
+Ending Cell 48-----------------------------------------
+Executing Cell 49--------------------------------------
+Ending Cell 49-----------------------------------------
+Executing Cell 50--------------------------------------
+Ending Cell 50-----------------------------------------
+Executing Cell 51--------------------------------------
+Ending Cell 51-----------------------------------------
+Executing Cell 52--------------------------------------
+Ending Cell 52-----------------------------------------
+Executing Cell 53--------------------------------------
+[vt] scorers [['/kaggle/input/casmi26-scorer-v2-model/final_model.pt', 0.125], ['/kaggle/input/casmi-scorer-x1full/final_model.pt', 0.375], ['/kaggle/working/ours_bundle/final_model.pt', 0.15]]
+
+[vt] prior /kaggle/input/casmi26-vtlp/vt_lp_e1.npy
+
+[vt] parent spectra {'w': 1.0, 'minm': 4, 'gate': False, 'pid': '/kaggle/input/casmi26-vtpid/vt_pid.npy', 'train': '/kaggle/working/val_comp/train.parquet'}
+
+[vt] session 0.59 h, overlay budget 6000 s
+
+[vt] logits for 398 molecules 180s on cpu
+
+[vt] parent spectra: 383/398 molecules with a query spectrum, 85015 parents in the windows, 31114 with a library spectrum, 39815 consensus spectra, w 1.0, 33s
+
+[vt]   virtual tier 25/398 227s
+
+[vt]   virtual tier 50/398 230s
+
+[vt]   virtual tier 75/398 234s
+
+[vt]   virtual tier 100/398 238s
+
+[vt]   virtual tier 125/398 243s
+
+[vt]   virtual tier 150/398 248s
+
+[vt]   virtual tier 175/398 252s
+
+[vt]   virtual tier 200/398 256s
+
+[vt]   virtual tier 225/398 265s
+
+[vt]   virtual tier 250/398 270s
+
+[vt]   virtual tier 275/398 278s
+
+[vt]   virtual tier 300/398 283s
+
+[vt]   virtual tier 325/398 293s
+
+[vt]   virtual tier 350/398 300s
+
+[vt]   virtual tier 375/398 311s
+
+[vt]   virtual tier 398/398 347s
+
+[vt] parent-spectrum evidence non-zero for 246/398 molecules, on the first candidate for 119
+
+[vt] neural rerank 359/398 molecules, top-1 changed 157, 3 scorers, 18s on cpu
+
+[vt] vt_runner done 398 failed 0 window median 453 mean 1199 max 17154 369s
+
+[vt] stratum test reads rank 1 before UNIQ (34 rank-1 changes by UNIQ)
+
+[vt] stratum notrestpos: 85 of 400 molecules
+
+VT OVERLAY {'mode': 'score', 'c': 1.0, 'c1': 1.5, 'pmin': 1, 'kmax': 1, 'strat': 'notrestpos', 'fill': [3, 8], 'cmp1': True} molecules 398/400 merge failures 0 changed 83 | window median 453 max 17154 | first insert at rank 1: 14, 2-5: 69, 6+: 0, none: 2 | 372s
+
+Ending Cell 53-----------------------------------------
+Executing Cell 54--------------------------------------
+[OFFLINE-VAL-400] FULL PIPELINE METRICS:
+{
+  "overall": {
+    "n": 400,
+    "mrr25": 0.31101,
+    "top1": 0.235,
+    "top5": 0.4225,
+    "hit25": 0.5
+  },
+  "C1": {
+    "n": 40,
+    "mrr25": 0.97083,
+    "top1": 0.95,
+    "top5": 1.0,
+    "hit25": 1.0
+  },
+  "C2": {
+    "n": 200,
+    "mrr25": 0.24138,
+    "top1": 0.16,
+    "top5": 0.355,
+    "hit25": 0.455
+  },
+  "C3": {
+    "n": 160,
+    "mrr25": 0.23309,
+    "top1": 0.15,
+    "top5": 0.3625,
+    "hit25": 0.4313
+  }
+}
+
+[OFFLINE-VAL-400] FROZEN STAGES: [('Sources and RDKit wheel', 0.15358543395996094, 'ok'), ('Public 0.465 pipeline', 1136.9610726833344, 'ok'), ('Neural scorer · final lists', 99.14762234687805, 'ok'), ('Neural scorer · final lists', 96.97363615036011, 'ok'), ('Outside candidates · collect', 55.61901021003723, 'ok'), ('Neural scorer · outside candidates', 51.0958993434906, 'ok'), ('Neural scorer · outside candidates (public)', 51.54269742965698, 'ok'), ('Consensus and checks', 0.011537551879882812, 'ok')]
+
+Ending Cell 54-----------------------------------------

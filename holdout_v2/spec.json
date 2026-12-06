@@ -1,0 +1,21 @@
+{
+  "seed": 20261114,
+  "variant": "cross-instrument class 1",
+  "n_molecules": 400,
+  "n_full_class2": 200,
+  "n_part_class1": 200,
+  "n_query_spectra": 1307,
+  "n_rows_in_domain": 1837,
+  "neutral_mass_window": [
+    246.0,
+    439.5
+  ],
+  "peak_weight": 0.25,
+  "spectra_cap": 9,
+  "query_instrument": "timsTOF",
+  "part_reference_spectra": 3915,
+  "part_reference_min_per_molecule": 2,
+  "part_reference_median_per_molecule": 10,
+  "note": "FULL = b\u1ecf m\u1ecdi d\u00f2ng c\u1ee7a ph\u00e2n t\u1eed (Class 2). PART = b\u1ecf M\u1eccI d\u00f2ng timsTOF, ch\u1ec9 gi\u1eef ph\u1ed5 thi\u1ebft b\u1ecb kh\u00e1c l\u00e0m tham chi\u1ebfu (Class 1 ch\u00e9o thi\u1ebft b\u1ecb).",
+  "known_limitation": "B\u1ec3 \u1ee9ng vi\u00ean t\u0129nh v\u1eabn ch\u1ee9a c\u1ea5u tr\u00fac \u0111\u00e1nh gi\u00e1; kh\u00f4ng d\u00f9ng b\u1ea3n n\u00e0y \u0111\u1ec3 ch\u1ea5m Class 2."
+}

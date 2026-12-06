@@ -1,0 +1,18 @@
+{
+ "mode": "swap",
+ "swap": 2.66,
+ "ins": 0.58,
+ "molecules": 400,
+ "with_candidates": 400,
+ "candidates": 76894,
+ "scored": 400,
+ "agree": 365,
+ "swapped": 0,
+ "inserted": 0,
+ "below": 35,
+ "library_kept": 0,
+ "failed": 0,
+ "timed_out": 0,
+ "budget_s": 4500.0,
+ "seconds": 151.6
+}

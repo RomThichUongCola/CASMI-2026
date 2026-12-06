@@ -1,0 +1,19 @@
+{
+  "fraghub_pure_exp_rows": 64412,
+  "fraghub_pure_exp_mols": 35420,
+  "fraghub_sources": {
+    "fraghub_ALL_GNPS.json": 35074,
+    "fraghub_MassBank_RIKENformat.msp": 1,
+    "fraghub_MoNA-export-Experimental": 360
+  },
+  "unpaired_np_mols": 250000,
+  "unpaired_sources": {
+    "lotus": 130144,
+    "coconut": 61007,
+    "chebi_lmsd": 58849
+  },
+  "overlap_with_train": 0,
+  "overlap_with_true_zero_leak_val": 0,
+  "overlap_with_c3_strict": 0,
+  "elapsed_sec": 150.9
+}

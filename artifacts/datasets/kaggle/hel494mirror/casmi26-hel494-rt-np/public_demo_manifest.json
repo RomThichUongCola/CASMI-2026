@@ -1,0 +1,9 @@
+{
+  "artifact_kind": "public_demo",
+  "competition_weights": false,
+  "seed": 20261116,
+  "replaced_files": {
+    "rt_best.pt": "c834ef3a2ab2701c3352e4c0899a2765e05cda4df6adf583d0c4d1414e18ceee"
+  },
+  "note": "This version does not contain the model weights used for the 0.494 score."
+}

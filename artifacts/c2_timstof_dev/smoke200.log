@@ -1,0 +1,18 @@
+[dev] pool rows 710,701
+[dev] timsTOF rows 1,154,969
+[dev] excluded keys 147,424
+[dev] queries 8
+[dev] candidate rows 1,139 over 8 queries
+[dev] gallery keys 957 spectra 6,320; dev spectra 52
+[dev] honest: {'molecules': 8, 'covered': 1, 'coverage': 0.125, 'top1': 0.0, 'mrr': 0.009615384615384616}
+[dev] leak_audit: {'molecules': 8, 'covered': 7, 'coverage': 0.875, 'top1': 0.875, 'mrr': 0.875}
+{
+  "queries": 8,
+  "queries_scored": 8,
+  "truth_in_window": 7,
+  "truth_in_window_rate": 0.875,
+  "mean_candidates": 142.375,
+  "mean_window": 190.25,
+  "median_window": 210.5
+}
+[dev] leak_audit minus honest MRR = +0.8654

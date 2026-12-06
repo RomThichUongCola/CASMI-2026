@@ -1,0 +1,259 @@
+{
+  "index_formulas": 49815,
+  "n_cases": 31,
+  "cases_with_products": 23,
+  "median_products": 418.0,
+  "truth_in_top25": 0,
+  "gate_count": 12,
+  "gate_passed": false,
+  "rows": [
+    {
+      "accession": "MSBNK-Chubu_Univ-UT001056",
+      "key14": "ITARWCGVFBXBLA",
+      "formula": "C88H152N2O16P2",
+      "products": 324,
+      "truth_in_top25": false,
+      "top1_share": 0.0
+    },
+    {
+      "accession": "MSBNK-Chubu_Univ-UT001279",
+      "key14": "BAKNWIAUPJAUFZ",
+      "formula": "C72H144N2O16P2",
+      "products": 37,
+      "truth_in_top25": false,
+      "top1_share": 0.21304199385455785
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ09999302",
+      "key14": "JARVQZZSZRJQGH",
+      "formula": "C19H20N6O2",
+      "products": 863,
+      "truth_in_top25": false,
+      "top1_share": 0.9898921832884098
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10000702",
+      "key14": "GQDOXUYSQRPDKO",
+      "formula": "C24H28N4O3",
+      "products": 2345,
+      "truth_in_top25": false,
+      "top1_share": 0.9863636363636363
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10001302",
+      "key14": "QMHRLXNEGYTSRV",
+      "formula": "C16H19F3N4O2",
+      "products": 45,
+      "truth_in_top25": false,
+      "top1_share": 0.9175953079178886
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002002",
+      "key14": "VLYNCWZASZUTNV",
+      "formula": "C24H25N3O4",
+      "products": 2645,
+      "truth_in_top25": false,
+      "top1_share": 0.9895324494068388
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002702",
+      "key14": "CFMCTTSCFUPASM",
+      "formula": "C18H21N5O2",
+      "products": 1171,
+      "truth_in_top25": false,
+      "top1_share": 0.9664734730271958
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002804",
+      "key14": "WOJUKBDBSVWYCH",
+      "formula": "C18H19F2N5",
+      "products": 0,
+      "truth_in_top25": false,
+      "top1_share": null
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10002902",
+      "key14": "TVMJSGGZULFVCZ",
+      "formula": "C29H35N7O3",
+      "products": 1984,
+      "truth_in_top25": false,
+      "top1_share": 0.7811072056239016
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10005905",
+      "key14": "AGLHMUXPZLHDTC",
+      "formula": "C18H18N6",
+      "products": 160,
+      "truth_in_top25": false,
+      "top1_share": 0.921376281112738
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10007702",
+      "key14": "YLJGNMFEAJARMT",
+      "formula": "C27H28N4O2",
+      "products": 1501,
+      "truth_in_top25": false,
+      "top1_share": 0.9824057450628366
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10009102",
+      "key14": "LWYNQIJUSSMHDO",
+      "formula": "C21H24N8O3",
+      "products": 823,
+      "truth_in_top25": false,
+      "top1_share": 0.997573919636088
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10009502",
+      "key14": "MOTAFHNEZHQHBP",
+      "formula": "C29H37N7O2",
+      "products": 1406,
+      "truth_in_top25": false,
+      "top1_share": 0.9584026622296173
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10010302",
+      "key14": "JGRUYNYDDOPAAY",
+      "formula": "C39H51N7O3",
+      "products": 1436,
+      "truth_in_top25": false,
+      "top1_share": 0.8552357113057989
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10010502",
+      "key14": "XRYLKXIFQSDSFP",
+      "formula": "C26H29N3O4",
+      "products": 2912,
+      "truth_in_top25": false,
+      "top1_share": 0.9914977109221712
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10011802",
+      "key14": "AUEDXKKUVMHVDB",
+      "formula": "C29H37N7O2",
+      "products": 1406,
+      "truth_in_top25": false,
+      "top1_share": 0.9732558139534884
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10012203",
+      "key14": "MKNGOFQNSJBJPM",
+      "formula": "C5H4N4O2S",
+      "products": 13,
+      "truth_in_top25": false,
+      "top1_share": 0.7271035598705502
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10015402",
+      "key14": "DVCSUGRKKGJBHN",
+      "formula": "C25H30N4O2",
+      "products": 1725,
+      "truth_in_top25": false,
+      "top1_share": 0.9897567221510883
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10015802",
+      "key14": "NIQSGFPHZWQUIA",
+      "formula": "C12H20N4O",
+      "products": 418,
+      "truth_in_top25": false,
+      "top1_share": 1.0
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10015902",
+      "key14": "AMLRLGOYEQQBCI",
+      "formula": "C36H38N2O7",
+      "products": 3000,
+      "truth_in_top25": false,
+      "top1_share": 0.8787799564270151
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10016603",
+      "key14": "SVJLJEMEWHBCNB",
+      "formula": "C13H17F3N4",
+      "products": 5,
+      "truth_in_top25": false,
+      "top1_share": 0.9913181577554262
+    },
+    {
+      "accession": "MSBNK-Eawag-EQ10016701",
+      "key14": "ZDITZGRCUFFQRS",
+      "formula": "C20H21N7O3",
+      "products": 930,
+      "truth_in_top25": false,
+      "top1_share": 0.979626168224299
+    },
+    {
+      "accession": "MSBNK-RIKEN-PR304228",
+      "key14": "ZKMZBAABQFUXFE",
+      "formula": "C15H10O4",
+      "products": 129,
+      "truth_in_top25": false,
+      "top1_share": 0.9489288774635818
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000119",
+      "key14": "BXKMAWZFXVEIMC",
+      "formula": "C24H48NaO9P",
+      "products": 0,
+      "truth_in_top25": false,
+      "top1_share": null
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000121",
+      "key14": "FJEBZINYFPJJAW",
+      "formula": "C22H44NaO9P",
+      "products": 0,
+      "truth_in_top25": false,
+      "top1_share": null
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000123",
+      "key14": "STLDIXSFXILIFT",
+      "formula": "C24H46NaO9P",
+      "products": 0,
+      "truth_in_top25": false,
+      "top1_share": null
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000125",
+      "key14": "VMHJESQIJHKLBB",
+      "formula": "C20H40NaO9P",
+      "products": 0,
+      "truth_in_top25": false,
+      "top1_share": null
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000301",
+      "key14": "GFJWACFSUSFUOG",
+      "formula": "C19H27NaO5S",
+      "products": 0,
+      "truth_in_top25": false,
+      "top1_share": null
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000611",
+      "key14": "IFEJLMHZNQJGQU",
+      "formula": "C22H28ClNaO6",
+      "products": 0,
+      "truth_in_top25": false,
+      "top1_share": null
+    },
+    {
+      "accession": "MSBNK-mFam-MC02_000643",
+      "key14": "YTCZZXIRLARSET",
+      "formula": "C24H29NaO5",
+      "products": 0,
+      "truth_in_top25": false,
+      "top1_share": null
+    },
+    {
+      "accession": "MSBNK-mFam-MC21_000606",
+      "key14": "OFUMQWOJBVNKLR",
+      "formula": "C15H16O7",
+      "products": 436,
+      "truth_in_top25": false,
+      "top1_share": 0.7782152230971129
+    }
+  ]
+}

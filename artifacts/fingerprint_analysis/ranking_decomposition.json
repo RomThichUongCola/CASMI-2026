@@ -1,0 +1,72 @@
+{
+ "MassBank A generated": {
+  "molecules": 64,
+  "covered": 15,
+  "coverage": 0.234375,
+  "baseline_top1": 0.078125,
+  "pred_top1": 0.09375,
+  "oracle_top1_ceiling": 0.234375,
+  "baseline_top1_given_covered": 0.3333333333333333,
+  "pred_top1_given_covered": 0.4,
+  "captured_of_oracle_top1_gain": 0.1,
+  "baseline_mrr": 0.11121651785714284,
+  "pred_mrr": 0.12493179563492063,
+  "mrr_per_coverage": 0.533042328042328
+ },
+ "MassBank B generated": {
+  "molecules": 64,
+  "covered": 13,
+  "coverage": 0.203125,
+  "baseline_top1": 0.0625,
+  "pred_top1": 0.078125,
+  "oracle_top1_ceiling": 0.203125,
+  "baseline_top1_given_covered": 0.3076923076923077,
+  "pred_top1_given_covered": 0.38461538461538464,
+  "captured_of_oracle_top1_gain": 0.1111111111111111,
+  "baseline_mrr": 0.10301339285714287,
+  "pred_mrr": 0.10928199404761905,
+  "mrr_per_coverage": 0.5380036630036631
+ },
+ "Class3 proxy": {
+  "molecules": 31,
+  "covered": 5,
+  "coverage": 0.16129032258064516,
+  "baseline_top1": 0.03225806451612903,
+  "pred_top1": 0.06451612903225806,
+  "oracle_top1_ceiling": 0.16129032258064516,
+  "baseline_top1_given_covered": 0.2,
+  "pred_top1_given_covered": 0.4,
+  "captured_of_oracle_top1_gain": 0.25,
+  "baseline_mrr": 0.057942623307648766,
+  "pred_mrr": 0.06997736276174307,
+  "mrr_per_coverage": 0.43385964912280706
+ },
+ "timsTOF generated": {
+  "molecules": 192,
+  "covered": 31,
+  "coverage": 0.16145833333333334,
+  "baseline_top1": 0.041666666666666664,
+  "pred_top1": 0.03125,
+  "oracle_top1_ceiling": 0.16145833333333334,
+  "baseline_top1_given_covered": 0.25806451612903225,
+  "pred_top1_given_covered": 0.1935483870967742,
+  "captured_of_oracle_top1_gain": -0.0869565217391304,
+  "baseline_mrr": 0.08067349788647342,
+  "pred_mrr": 0.058717560156704894,
+  "mrr_per_coverage": 0.3636700500028174
+ },
+ "timsTOF mixed": {
+  "molecules": 192,
+  "covered": 31,
+  "coverage": 0.16145833333333334,
+  "baseline_top1": 0.026041666666666668,
+  "pred_top1": 0.005208333333333333,
+  "oracle_top1_ceiling": 0.16145833333333334,
+  "baseline_top1_given_covered": 0.16129032258064516,
+  "pred_top1_given_covered": 0.03225806451612903,
+  "captured_of_oracle_top1_gain": -0.15384615384615385,
+  "baseline_mrr": 0.06853131677350427,
+  "pred_mrr": 0.025395986577778376,
+  "mrr_per_coverage": 0.15729127170753057
+ }
+}

@@ -1,0 +1,89 @@
+[{"stream_name":"stderr","time":5.65355756,"data":"/usr/local/lib/python3.12/dist-packages/nbformat/__init__.py:96: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":5.653612837,"data":"  validate(nb)\n"}
+,{"stream_name":"stderr","time":6.426110375,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.42614179,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.426145498,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.426148409,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.00233288,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.002362853,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.002386095,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.002393078,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.351910097,"data":"torch 2.10.0+cu128 | cuda True\n"}
+,{"stream_name":"stdout","time":16.239060928,"data":"Processing /kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp312-cp312-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":16.441721791,"data":"Processing /kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp312-cp312-manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":16.746079153,"data":"Installing collected packages: rdkit\n"}
+,{"stream_name":"stdout","time":16.948504772,"data":"Installing collected packages: rdkit\n"}
+,{"stream_name":"stdout","time":18.178611441,"data":"Successfully installed rdkit-2026.3.3\n"}
+,{"stream_name":"stdout","time":18.390904678,"data":"Successfully installed rdkit-2026.3.3\n"}
+,{"stream_name":"stdout","time":18.393397255,"data":"rdkit 2026.03.3\n"}
+,{"stream_name":"stdout","time":18.395211194,"data":"COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra\n"}
+,{"stream_name":"stdout","time":18.445677145,"data":"vocab 30 \u003cpad\u003e\u003cbos\u003e\u003ceos\u003e#()+-123456=BCFHNOS[]clnors\n"}
+,{"stream_name":"stdout","time":23.958114444,"data":"  rg 0: 20,298 cấu trúc | 5s\n"}
+,{"stream_name":"stdout","time":28.995784981,"data":"  rg 1: 41,091 cấu trúc | 11s\n"}
+,{"stream_name":"stdout","time":34.27135298,"data":"  rg 2: 61,851 cấu trúc | 16s\n"}
+,{"stream_name":"stdout","time":39.305619111,"data":"  rg 3: 82,602 cấu trúc | 21s\n"}
+,{"stream_name":"stdout","time":43.904227416,"data":"  rg 4: 103,252 cấu trúc | 25s\n"}
+,{"stream_name":"stdout","time":48.503465661,"data":"  rg 5: 124,031 cấu trúc | 30s\n"}
+,{"stream_name":"stdout","time":52.957482184,"data":"  rg 6: 144,982 cấu trúc | 34s\n"}
+,{"stream_name":"stdout","time":58.010568135,"data":"  rg 7: 165,851 cấu trúc | 40s\n"}
+,{"stream_name":"stdout","time":58.678636226,"data":"dữ liệu: 165,851 phổ | 40 token trung vị\n"}
+,{"stream_name":"stderr","time":58.921163043,"data":"/tmp/ipykernel_22/1688186072.py:72: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n"}
+,{"stream_name":"stderr","time":58.921210229,"data":"  self.enc = nn.TransformerEncoder(enc, LAYERS)\n"}
+,{"stream_name":"stderr","time":58.921215489,"data":"\n"}
+,{"stream_name":"stderr","time":58.921219335,"data":"/tmp/ipykernel_22/1688186072.py:72: UserWarning: enable_nested_tensor is True, but self.use_nested_tensor is False because encoder_layer.norm_first was True\n"}
+,{"stream_name":"stderr","time":58.921223352,"data":"  self.enc = nn.TransformerEncoder(enc, LAYERS)\n"}
+,{"stream_name":"stdout","time":64.102813686,"data":"tham số 8.0M\n"}
+,{"stream_name":"stderr","time":65.522917321,"data":"/tmp/ipykernel_22/1688186072.py:119: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":65.522952114,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":65.522958227,"data":"  tot += float(loss); nb += 1\n"}
+,{"stream_name":"stderr","time":65.522962145,"data":"\n"}
+,{"stream_name":"stderr","time":65.522965602,"data":"/tmp/ipykernel_22/1688186072.py:119: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.\n"}
+,{"stream_name":"stderr","time":65.522969662,"data":"Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)\n"}
+,{"stream_name":"stderr","time":65.522973771,"data":"  tot += float(loss); nb += 1\n"}
+,{"stream_name":"stdout","time":187.308916886,"data":"  epoch 1/12 | loss 1.083 | 169s\n"}
+,{"stream_name":"stdout","time":315.587265997,"data":"  epoch 2/12 | loss 0.727 | 297s\n"}
+,{"stream_name":"stdout","time":443.567163201,"data":"  epoch 3/12 | loss 0.664 | 425s\n"}
+,{"stream_name":"stdout","time":571.637706045,"data":"  epoch 4/12 | loss 0.630 | 553s\n"}
+,{"stream_name":"stdout","time":699.694038409,"data":"  epoch 5/12 | loss 0.608 | 681s\n"}
+,{"stream_name":"stdout","time":827.661945945,"data":"  epoch 6/12 | loss 0.590 | 809s\n"}
+,{"stream_name":"stdout","time":955.379971782,"data":"  epoch 7/12 | loss 0.577 | 937s\n"}
+,{"stream_name":"stdout","time":1083.271864809,"data":"  epoch 8/12 | loss 0.566 | 1065s\n"}
+,{"stream_name":"stdout","time":1211.125333916,"data":"  epoch 9/12 | loss 0.556 | 1193s\n"}
+,{"stream_name":"stdout","time":1338.970958334,"data":"  epoch 10/12 | loss 0.548 | 1320s\n"}
+,{"stream_name":"stdout","time":1466.591144922,"data":"  epoch 11/12 | loss 0.541 | 1448s\n"}
+,{"stream_name":"stdout","time":1594.413467725,"data":"  epoch 12/12 | loss 0.535 | 1576s\n"}
+,{"stream_name":"stdout","time":1701.642285325,"data":"  eval 5/31 | trúng 0 | vào top25 0/5 | 1683s\n"}
+,{"stream_name":"stdout","time":1802.775843121,"data":"  eval 10/31 | trúng 0 | vào top25 0/10 | 1784s\n"}
+,{"stream_name":"stdout","time":1911.067113991,"data":"  eval 15/31 | trúng 0 | vào top25 0/15 | 1893s\n"}
+,{"stream_name":"stdout","time":2011.625371121,"data":"  eval 20/31 | trúng 0 | vào top25 0/20 | 1993s\n"}
+,{"stream_name":"stdout","time":2118.754353111,"data":"  eval 25/31 | trúng 0 | vào top25 0/25 | 2100s\n"}
+,{"stream_name":"stdout","time":2236.136758317,"data":"  eval 30/31 | trúng 0 | vào top25 0/30 | 2218s\n"}
+,{"stream_name":"stderr","time":2258.459790406,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":2258.45981042,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":2258.459815338,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":2258.460078708,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":2258.460145074,"data":"  File \"/usr/local/lib/python3.12/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":2258.460369597,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":2258.460614773,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":2258.460621894,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":2258.460625823,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":2258.460629451,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":2258.460633049,"data":"NameError                                 Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":2258.460636638,"data":"/tmp/ipykernel_22/1688186072.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":2258.460640612,"data":"    192 v = d0['rank'].dropna().values\n"}
+,{"stream_name":"stderr","time":2258.460644157,"data":"    193 # tách theo độ dài để biết thất bại là do mô hình hay do cấu trúc quá dài\n"}
+,{"stream_name":"stderr","time":2258.460649074,"data":"--\u003e 194 _slen = {c['mid']: len(str(x)) for c, x in zip(_ev, _d.smiles.astype(str))}\n"}
+,{"stream_name":"stderr","time":2258.460652912,"data":"    195 d0['slen'] = d0.mid.map(_slen)\n"}
+,{"stream_name":"stderr","time":2258.460656461,"data":"    196 _short = d0[d0.slen \u003c= 80]; _long = d0[d0.slen \u003e 80]\n"}
+,{"stream_name":"stderr","time":2258.460660205,"data":"\n"}
+,{"stream_name":"stderr","time":2258.460663736,"data":"NameError: name '_ev' is not defined\n"}
+,{"stream_name":"stderr","time":2258.460673943,"data":"\n"}
+,{"stream_name":"stderr","time":2260.67140865,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2260.67144011,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2260.826410552,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2260.826431158,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2261.509208957,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2261.871430721,"data":"[NbConvertApp] Writing 32184 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2264.480736386,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2265.411298873,"data":"[NbConvertApp] Writing 367661 bytes to __results__.html\n"}
+]

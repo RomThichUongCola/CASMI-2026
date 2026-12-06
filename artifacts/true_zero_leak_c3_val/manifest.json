@@ -1,0 +1,35 @@
+{
+  "n_train_ref_ik14": 275810,
+  "n_train_ref_scaffolds": 126081,
+  "n_total_zero_leak_mols": 4435,
+  "n_total_spectra": 15912,
+  "by_source": {
+    "enveda180_novel": 3716,
+    "massbank_open_nov": 663,
+    "msnlib": 56
+  },
+  "by_tier": {
+    "tier_b_analog_known_scaffold": 2713,
+    "tier_a2_unseen_scaffold_sim60p": 864,
+    "tier_a_hard_unseen_scaffold": 858
+  },
+  "by_source_x_tier": {
+    "enveda180_novel__tier_a2_unseen_scaffold_sim60p": 797,
+    "enveda180_novel__tier_a_hard_unseen_scaffold": 574,
+    "enveda180_novel__tier_b_analog_known_scaffold": 2345,
+    "massbank_open_nov__tier_a2_unseen_scaffold_sim60p": 55,
+    "massbank_open_nov__tier_a_hard_unseen_scaffold": 269,
+    "massbank_open_nov__tier_b_analog_known_scaffold": 339,
+    "msnlib__tier_a2_unseen_scaffold_sim60p": 12,
+    "msnlib__tier_a_hard_unseen_scaffold": 15,
+    "msnlib__tier_b_analog_known_scaffold": 29
+  },
+  "tanimoto_quantiles": {
+    "p10": 0.4667,
+    "p25": 0.5577,
+    "median": 0.6364,
+    "p75": 0.7172,
+    "p90": 0.7885
+  },
+  "elapsed_sec": 317.2
+}

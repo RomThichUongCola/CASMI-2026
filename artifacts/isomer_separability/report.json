@@ -1,0 +1,14 @@
+{
+  "anchors": 150,
+  "min_class": 50,
+  "universe_median": 115,
+  "rank_median": 2.0,
+  "chance_top1": 0.0087,
+  "top1": 0.44,
+  "top5": 0.8467,
+  "top10": 0.9067,
+  "top25": 0.9667,
+  "percentile_median": 0.9942,
+  "own_score_median": 0.6601,
+  "top_score_median": 0.6946
+}

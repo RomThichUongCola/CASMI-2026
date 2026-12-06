@@ -1,0 +1,10 @@
+{
+  "source_rows": 1223082,
+  "source_keys": 192026,
+  "novel_rows": 182727,
+  "novel_keys": 121116,
+  "novel_qtof_rows": 85132,
+  "novel_qtof_200_500_rows": 2266,
+  "out": "artifacts/gen_train_fraghub_pos_novel.parquet",
+  "bytes": 23853339
+}

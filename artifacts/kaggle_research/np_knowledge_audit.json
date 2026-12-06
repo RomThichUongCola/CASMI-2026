@@ -1,0 +1,28 @@
+{
+  "dataset_id": 12286675,
+  "dataset_slug": "dmitriigluzdov/casmi26-natural-product-knowledge-table",
+  "dataset_license": "other; NPAtlas CC BY-NC 4.0 and per-record spectral terms",
+  "external_spectra_file": "artifacts/datasets/kaggle/np_knowledge/external_reference_spectra/external_delta.parquet",
+  "external_spectra_sha256": "e75558832935f28e85a5419022c4cfba4d0d4b49f1063544c317c8ae61c2ac41",
+  "rows": 1384,
+  "keys": 782,
+  "source_rows": {
+    "MassBank": 403,
+    "MoNA": 543,
+    "GNPS": 438
+  },
+  "license_rows": {
+    "CC BY 4.0": 510,
+    "CC0 1.0": 438,
+    "CC BY": 403,
+    "CC-BY": 33
+  },
+  "evaluation_key_overlap": 8,
+  "class3_proxy_identity_hits": 0,
+  "novel_rows_after_train_and_evaluation_exclusion": 165,
+  "novel_keys_after_train_and_evaluation_exclusion": 114,
+  "external_candidate_addition_rows": 84,
+  "external_candidate_addition_keys": 84,
+  "external_candidate_proxy_identity_hits": 0,
+  "decision": "reject generator training: too few identity-disjoint rows and no Class-3 proxy coverage"
+}

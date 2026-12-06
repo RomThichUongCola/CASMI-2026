@@ -1,0 +1,45 @@
+{
+  "method": "b160w_b80s_tail_rerank",
+  "candidate_set_preserved": true,
+  "rank1_protected": true,
+  "checkpoint_sha256": {
+    "b160w": "724ef22c0844d48d035c71642f1b34a19a4f242f6c4f6d42cd064019f54c3c45",
+    "b80s": "9a38c95ae15951a24fdb39dae013e9a3f0bb1f58e5a24f1a75c1e3a8817fad87"
+  },
+  "device": "cpu",
+  "config": {
+    "max_queries": 3,
+    "n_boot": 10000,
+    "seed": 2026
+  },
+  "domains": {
+    "validation": {
+      "queries": 3,
+      "base": {
+        "queries": 3,
+        "covered": 3,
+        "coverage": 1.0,
+        "top1": 0.0,
+        "mrr": 0.24206349206349206
+      },
+      "treatment": {
+        "queries": 3,
+        "covered": 3,
+        "coverage": 1.0,
+        "top1": 0.0,
+        "mrr": 0.21405228758169934
+      },
+      "paired": {
+        "delta": -0.02801120448179271,
+        "lo": -0.19117647058823528,
+        "hi": 0.19047619047619047,
+        "p_better": 0.3686,
+        "queries": 3
+      }
+    }
+  },
+  "runtime": {
+    "wall_seconds": 10.352,
+    "peak_rss_bytes": 798269440
+  }
+}

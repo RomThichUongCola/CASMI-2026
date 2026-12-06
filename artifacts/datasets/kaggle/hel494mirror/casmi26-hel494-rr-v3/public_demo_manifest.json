@@ -1,0 +1,13 @@
+{
+  "artifact_kind": "public_demo",
+  "competition_weights": false,
+  "seed": 20261116,
+  "replaced_files": {
+    "rr_reranker.pt": "68f40871b2c6cf29fc168853e396b1d719fdcf5a141d06e392a07c2a2f8756f1",
+    "fs0_lean_plain.pt": "a44ed414fdb14ec23767ca17474198a129e64e67e9e1d6ae077866fab11f9e0f",
+    "rr3_selftest.json": "517340aa171ddfb5a97e4430a43ddc9a9a3584a98d13cdec8a45759c47f04810",
+    "rr3_config.json": "550f16ce67bef75a4d50a558824cf3a015f03645c2bb3ea4b80d5e03e356c874",
+    "rr_deploy.py": "9c675868422f91c80ae28893f57d01cf295079388565b2d1902437e18151bba8"
+  },
+  "note": "This version does not contain the model weights used for the 0.494 score."
+}

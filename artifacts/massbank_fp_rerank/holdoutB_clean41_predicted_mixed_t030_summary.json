@@ -1,0 +1,31 @@
+{
+ "split": "B_clean41_no_A_key_overlap",
+ "candidate_field": "mixed_top25",
+ "threshold": 0.3,
+ "protect_leader": false,
+ "baseline": {
+  "molecules": 41,
+  "covered": 8,
+  "coverage": 0.1951219512195122,
+  "top1": 0.04878048780487805,
+  "mrr": 0.09552845528455284
+ },
+ "variant": {
+  "molecules": 41,
+  "covered": 8,
+  "coverage": 0.1951219512195122,
+  "top1": 0.0975609756097561,
+  "mrr": 0.12238675958188153
+ },
+ "paired_delta_mrr": 0.02685830429732869,
+ "ci95": [
+  -0.02555168408826945,
+  0.08638211382113822
+ ],
+ "p_better": 0.82065,
+ "paired_counts": {
+  "better": 3,
+  "worse": 4,
+  "equal": 34
+ }
+}

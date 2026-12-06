@@ -1,0 +1,19 @@
+{
+  "id": "nguynhucng/casmi26-specgraphnet-v2-train",
+  "title": "CASMI26 SpecGraphNet v2 Train",
+  "code_file": "train_specgraphnet_v2.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [],
+  "kernel_sources": [
+    "nguynhucng/casmi26-specgraphnet-cache-prep"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

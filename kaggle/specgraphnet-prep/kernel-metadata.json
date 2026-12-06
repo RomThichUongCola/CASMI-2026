@@ -1,0 +1,22 @@
+{
+  "id": "nguynhucng/casmi26-specgraphnet-cache-prep",
+  "title": "CASMI26 SpecGraphNet Cache Prep",
+  "code_file": "prep_cache.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "keywords": [],
+  "dataset_sources": [
+    "metric/rdkit-2026-3-3-wheel",
+    "nguynhucng/casmi26-np-superpool-v1",
+    "nguynhucng/casmi26-np-benchmark-v1"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "model_sources": []
+}

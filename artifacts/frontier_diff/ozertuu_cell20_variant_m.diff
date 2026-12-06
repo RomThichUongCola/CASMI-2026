@@ -1,0 +1,58 @@
+--- base
++++ ozertuu
+@@ -22,16 +22,4 @@
+     except Exception as e:
+         print(f'Note: pool_popularity lookup exception ({e}); proceeding with neutral prior.')
+-
+-    # Augment np_map with LOTUS knowledge base (150,000+ verified natural products)
+-    try:
+-        _lotus_hits = sorted(glob.glob(str(input_root / '**/candidates_lotus.parquet'), recursive=True))
+-        if _lotus_hits:
+-            _ldf = pd.read_parquet(_lotus_hits[0], columns=['inchikey14'])
+-            for _k in _ldf['inchikey14'].dropna():
+-                if _k: np_map[str(_k)] = 1
+-            print(f'LOTUS Knowledge Base: augmented np_map with {len(_ldf)} verified natural products from {Path(_lotus_hits[0]).name}')
+-    except Exception as _e:
+-        print(f'Note: LOTUS np_map augmentation skipped ({_e})')
+-
+     return pop_map, spec_map, np_map
+ 
+@@ -87,22 +75,18 @@
+                 counts['ranks_reordered'] += 1
+ 
+-        # 1. MSI Level-1 Library Leader Promotion (Multi-Rank Ranks 2–3)
++        # 1. MSI Level-1 Library Leader Promotion (0.484 Proven Mechanism)
+         lib_promoted = False
+-        if p[0] == v[0] and lib_hit and rest:
++        if p[0] == v[0] and lib_hit and rest and (rest[0] in cinfo):
+             lead_k14 = cinfo.get(leader, (0, 0, ''))[2] if leader in cinfo else ''
+-            if float(spec_map.get(lead_k14, 0.0)) == 0.0:
+-                for _idx in range(min(2, len(rest))):
+-                    cand = rest[_idx]
+-                    if cand in cinfo:
+-                        cand_br, cand_nr, cand_k14 = cinfo[cand]
+-                        if (float(spec_map.get(cand_k14, 0.0)) == 1.0 and
+-                            cand_br <= 3 and cand_nr <= 3):
+-                            old_lead = leader
+-                            leader = cand
+-                            rest = [old_lead] + [x for x in rest if x != cand]
+-                            lib_promoted = True
+-                            counts['lib_leader_promotions'] = counts.get('lib_leader_promotions', 0) + 1
+-                            counts['moved_ids'].append(mid)
+-                            break
++            cand_br, cand_nr, cand_k14 = cinfo[rest[0]]
++            if (float(spec_map.get(lead_k14, 0.0)) == 0.0 and
++                float(spec_map.get(cand_k14, 0.0)) == 1.0 and
++                cand_br <= 3 and cand_nr <= 3):
++                old_lead = leader
++                leader = rest[0]
++                rest = [old_lead] + rest[1:]
++                lib_promoted = True
++                counts['lib_leader_promotions'] = counts.get('lib_leader_promotions', 0) + 1
++                counts['moved_ids'].append(mid)
+ 
+         # 2. Calibrated High-Confidence Natural-Product Promotion (0.484 Proven Mechanism)
+@@ -369,3 +353,2 @@
+                                       'output_equals_custom', 'outsider_fills', 'old_leader_pinned', 'lib_hit_molecules', 'output_sha256', 'exception') if k in MERGE_REPORT},
+     default=str))
+-

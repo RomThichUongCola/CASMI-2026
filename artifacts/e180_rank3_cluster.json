@@ -1,0 +1,626 @@
+{
+ "e1013": {
+  "f_true": "C13H20N2O3",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C13H20N2O3",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C13H20N2O3",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C13H20N2O3",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1014": {
+  "f_true": "C15H19N5O2",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C15H19N5O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C15H19N5O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C15H19N5O2",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1022": {
+  "f_true": "C15H13N3O4",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C15H13N3O4",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C15H13N3O4",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C15H13N3O4",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1027": {
+  "f_true": "C19H22N4O3",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C18H26O7",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C19H22N4O3",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C19H22N4O3",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1028": {
+  "f_true": "C18H24N4O2",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C18H24N4O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C18H24N4O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C18H24N4O2",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1034": {
+  "f_true": "C18H29N5O",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C18H29N5O",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C18H29N5O",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C18H29N5O",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1036": {
+  "f_true": "C12H14BrN3O2S",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C12H14BrN3O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C12H10Cl2F3NO3",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C12H14BrN3O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1040": {
+  "f_true": "C18H23N5O2",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C18H23N5O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C18H23N5O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C18H23N5O2",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1042": {
+  "f_true": "C20H24N4O",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C19H29ClN2O",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C20H24N4O",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C20H24N4O",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1043": {
+  "f_true": "C20H23N5O",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C19H27NO5",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C20H23N5O",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C20H23N5O",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1048": {
+  "f_true": "C20H17F2N3O3",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C17H18F3N3O4",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C19H19N3O6",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C20H17F2N3O3",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1058": {
+  "f_true": "C18H15N5O2S",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C20H13F2N3O2",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C18H15N5O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C18H15N5O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1064": {
+  "f_true": "C17H20N2O4S",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C17H20N2O4S",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C17H20N2O4S",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C17H20N2O4S",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1067": {
+  "f_true": "C15H25N3O2",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C15H25N3O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C15H25N3O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C15H25N3O2",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1078": {
+  "f_true": "C21H30N2O2",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C21H30N2O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C21H30N2O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C21H30N2O2",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1089": {
+  "f_true": "C14H21N3O3",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C14H21N3O3",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C14H21N3O3",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C14H21N3O3",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1102": {
+  "f_true": "C17H20N6O2S",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C17H20N6O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C17H31Cl3O2",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C17H20N6O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1106": {
+  "f_true": "C12H24N4O2S",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C12H32OS3",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C12H24N4O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C12H24N4O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1109": {
+  "f_true": "C16H20N2O2S",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C16H20N2O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C16H20N2O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C16H20N2O2S",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1111": {
+  "f_true": "C17H19NO5S",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C17H19NO5S",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C19H21Cl2NO",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C17H19NO5S",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1124": {
+  "f_true": "C13H24N2O3",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C13H24N2O3",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C13H24N2O3",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C13H24N2O3",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1135": {
+  "f_true": "C18H20F3N5O2",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C15H21N7O6",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C15H21N7O6",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C18H20F3N5O2",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1138": {
+  "f_true": "C15H21N3O3",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C15H21N3O3",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C15H21N3O3",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C15H21N3O3",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ },
+ "e1144": {
+  "f_true": "C19H26FN3O2",
+  "top": [
+   {
+    "rk": 1,
+    "same": false,
+    "form": "C19H29N3OS",
+    "tani": 1.0,
+    "formula_eq": false
+   },
+   {
+    "rk": 2,
+    "same": false,
+    "form": "C19H26FN3O2",
+    "tani": 1.0,
+    "formula_eq": true
+   },
+   {
+    "rk": 3,
+    "same": true,
+    "form": "C19H26FN3O2",
+    "tani": 1.0,
+    "formula_eq": true
+   }
+  ]
+ }
+}

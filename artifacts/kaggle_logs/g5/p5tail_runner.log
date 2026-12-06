@@ -1,0 +1,125 @@
+P5TAIL CELL 2 START
+Official-metric RDKit: 2026.03.3
+P5TAIL CELL 2 DONE 0.0
+P5TAIL CELL 3 START
+P5TAIL CELL 3 DONE 3.0
+P5TAIL CELL 4 START
+P5TAIL CELL 4 DONE 0.0
+P5TAIL CELL 5 START
+P5TAIL CELL 5 DONE 11.1
+P5TAIL CELL 6 START
+<pandas.io.formats.style.Styler at 0x7b68acbafcb0>
+training structures (distinct inchikey14): 275,810; test molecules: 400
+P5TAIL CELL 6 DONE 0.6
+P5TAIL CELL 9 START
+<pandas.io.formats.style.Styler at 0x7b68acda0a50>
+P5TAIL CELL 9 DONE 0.2
+P5TAIL CELL 12 START
+<pandas.io.formats.style.Styler at 0x7b68acda0a50>
+P5TAIL CELL 12 DONE 2.8
+P5TAIL CELL 14 START
+documentation prior alone: MRR@25 = 0.8034 (250 molecules)
+<pandas.io.formats.style.Styler at 0x7b68acc17ed0>
+P5TAIL CELL 14 DONE 0.0
+P5TAIL CELL 16 START
+<pandas.io.formats.style.Styler at 0x7b68acda0a50>
+<pandas.io.formats.style.Styler at 0x7b68acda0a50>
+Prior-only ranking of the PubChem candidates with the answer formula; 250 molecules, ties averaged
+<pandas.io.formats.style.Styler at 0x7b68acda0a50>
+<pandas.io.formats.style.Styler at 0x7b68acda0a50>
+PubChem-channel shortlist with the documentation prior; 250 molecules
+<pandas.io.formats.style.Styler at 0x7b68acda0a50>
+P5TAIL CELL 16 DONE 0.7
+P5TAIL CELL 18 START
+<pandas.io.formats.style.Styler at 0x7b68acda0a50>
+<pandas.io.formats.style.Styler at 0x7b68acda0a50>
+P5TAIL CELL 18 DONE 0.5
+P5TAIL CELL 20 START
+P5TAIL CELL 20 DONE 0.1
+P5TAIL CELL 21 START
+P5TAIL CELL 21 DONE 0.0
+P5TAIL CELL 22 START
+P5TAIL CELL 22 DONE 0.0
+P5TAIL CELL 23 START
+P5TAIL CELL 23 DONE 0.0
+P5TAIL CELL 24 START
+P5TAIL CELL 24 DONE 0.0
+P5TAIL CELL 25 START
+P5TAIL CELL 25 DONE 0.0
+P5TAIL CELL 26 START
+PubChem fold-safe model: /kaggle/input/datasets/dmitriigluzdov/casmi26-fold-safe-fpnet/fpnet_fold0.pt
+v17 popularity prior 0.15 200 /kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior
+depositor-source bonus 0.5 bits 1
+natural-product bonus 1.0
+LOTUS literature prior 0.5
+PubChem synonym prior 0.5 (pc_lsynonyms.npy)
+PubChem supplements: legacy delta 36303 rows + growth 11177 rows
+rdkit wheel: ['/kaggle/input/datasets/metric/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl', '/kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-2026-3-3-wheel/rdkit-2026.3.3-cp313-cp313-manylinux_2_28_x86_64.whl']
+ 
+rdkit 2026.03.3
+V4CODE /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v4b-models/code 
+V4MOD /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v4b-models 
+V3CODE /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v3-models/code 
+POOL /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-v2-pool 
+PC /kaggle/input/datasets/dmitriigluzdov/casmi26-pubchem-popularity-prior/casmi26-pubchem-tier 
+COMP /kaggle/input/competitions/enveda-CASMI26-molecule-id-mass-spectra
+64 files match MANIFEST.json; families ['derivation', 'frag2', 'analog_struct', 'model_views', 'fragnet'] 21s
+Simulator RDKit wheel: /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/rdkit-wheels/rdkit-2025.3.6-cp313-cp313-manylinux_2_28_x86_64.whl
+P5TAIL CELL 26 DONE 23.0
+P5TAIL CELL 27 START
+P5TAIL CELL 27 DONE 0.0
+P5TAIL CELL 29 START
+P5TAIL CELL 29 DONE 0.0
+P5TAIL CELL 30 START
+RERUN False | sig 654e030e4173780e945252b4a5adf70b | COMP /kaggle/working/smoke_comp | ICE_BUDGET 300
+P5TAIL CELL 30 DONE 0.0
+P5TAIL CELL 31 START
+P5TAIL CELL 31 DONE 0.0
+P5TAIL CELL 33 START
+P5TAIL CELL 33 DONE 0.0
+P5TAIL CELL 35 START
+P5TAIL CELL 35 DONE 0.0
+P5TAIL CELL 36 START
+rg 0: 131072 spectra, 8056471 peaks, total peaks 8056471, 15s
+rg 1: 131072 spectra, 7943857 peaks, total peaks 16000328, 26s
+rg 2: 131072 spectra, 7940932 peaks, total peaks 23941260, 36s
+rg 3: 131072 spectra, 7902093 peaks, total peaks 31843353, 45s
+rg 4: 131072 spectra, 7987759 peaks, total peaks 39831112, 56s
+rg 5: 131072 spectra, 7932300 peaks, total peaks 47763412, 66s
+rg 6: 131072 spectra, 7917009 peaks, total peaks 55680421, 76s
+rg 7: 131072 spectra, 7907716 peaks, total peaks 63588137, 86s
+rg 8: 131072 spectra, 8532604 peaks, total peaks 72120741, 96s
+rg 9: 131072 spectra, 11067599 peaks, total peaks 83188340, 106s
+rg 10: 131072 spectra, 6944108 peaks, total peaks 90132448, 112s
+rg 11: 131072 spectra, 11047607 peaks, total peaks 101180055, 123s
+rg 12: 131072 spectra, 4306455 peaks, total peaks 105486510, 126s
+rg 13: 131072 spectra, 4384884 peaks, total peaks 109871394, 129s
+rg 14: 131072 spectra, 4353287 peaks, total peaks 114224681, 133s
+rg 15: 131072 spectra, 4390836 peaks, total peaks 118615517, 136s
+rg 16: 131072 spectra, 3587033 peaks, total peaks 122202550, 139s
+rg 17: 131072 spectra, 3264195 peaks, total peaks 125466745, 143s
+rg 18: 131072 spectra, 3297555 peaks, total peaks 128764300, 146s
+rg 19: 48056 spectra, 4310906 peaks, total peaks 133075206, 148s
+rg 20: 1184 spectra, 152902 peaks, total peaks 133228108, 148s
+spectra 2539608 peaks 133228108 sid<0: 0 nm nan: 339
+done 150s
+casmi from /kaggle/working/v43_v4code/casmi/__init__.py
+cache built 182s
+P5TAIL CELL 36 DONE 159.2
+P5TAIL CELL 37 START
+[Library] 2,540,359 spectra, 275,810 structures, 133,282,446 peaks (1.2s)
+[Pool] 710,701 structures, nbits 10226, frag yes (3.9s)
+engine FP bank: /kaggle/input/datasets/dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets/casmi26-fpnet-full1/fpnet_full1.pt
+[Engine] reps 445,849 (0.5s)
+external reference spectra: 751 added for 469 structures
+derivation prior self-test mismatches: 0
+engine ready; ranker features 160 boosters 4 204s
+P5TAIL CELL 37 DONE 21.5
+P5TAIL CELL 38 START
+P5TAIL CELL 38 DONE 0.0
+P5TAIL CELL 39 START (P5 order)
+v19 pool popularity re-rank, mu 0.15 pool 710701
+  12/12 molecules 260s
+errors 0 | popularity re-ranked lists 12
+P5TAIL CELL 39 DONE 56.6
+P5TAIL RUNNER DONE {"molecules": 12, "new_rows": 104, "parents_changed": 12, "n_err": 0, "is_rerun": false, "dev": "cuda", "wall_s": 286.1}

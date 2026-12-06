@@ -1,0 +1,29 @@
+Topic #754610: Clarification on permitted external resources for final submissions
+  Author: blaise yonga
+  Posted: 2026-10-31 18:59:44.601000
+  Votes: 0  Comments: 3
+
+Hello organizers. Could you please clarify the following for final-submission eligibility?
+
+Is a model fine-tuned from an officially released checkpoint (for example a DreaMS-derived model) permitted, when the checkpoint's own pretraining data is not fully documented?
+Are public datasets permitted that contain training rows or features produced by a participant's own simulation code, when that code is not published?
+Must a final submission be reproducible end-to-end from the competition data and openly documented resources?
+Could a score relying on such artifacts be removed retroactively, and if so, on what basis?
+
+
+Could you please confirm before the final-submission deadline, so participants can still adjust their selections? Thank you.
+
+Comments:
+├─ David Healey (2026-11-05 00:24:21.220000) [+1]
+│  Officially released DreaMS checkpoints are fine to use.  
+│  
+│  
+│    
+│  Must a final submission be reproducible end-to-end from the competition data and openly documented resources?
+│    Yes.  But if there is ...
+  ├─ wata (2026-11-08 07:39:33.347000) [+1]
+  │  Thank you, David. Here is one technicality on the "reproducible end-to-end" point.
+  │  
+  │  The public dataset ahmedberatozer/casmi26-v2-pool contains a candidate pool built from train.parquet and COCONUT....
+  ├─ Aravindhan Chandran (2026-11-10 02:00:09.797000) [+-1]
+  │  Thanks, David. Quick follow-up so there’s no ambiguity: does “officially released DreaMS checkpoints” include the self-supervised checkpoint ssl_model.ckpt from Zenodo (record 10997887, CC BY 4.0)?...

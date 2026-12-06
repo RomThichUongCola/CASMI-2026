@@ -1,0 +1,2412 @@
+{
+ "report": {
+  "experiment": "forward_tiebreak_rank1_rank2",
+  "D": 2.0,
+  "G": 0.5,
+  "fired_molecules": 26,
+  "changed_top1": 26,
+  "n_molecules": 400
+ },
+ "rows": [
+  {
+   "molecule_id": "h0_ACJGKNGW",
+   "fired": false,
+   "d_rrf": 1.1097564416455896,
+   "d_gl": 0.3761163904965181
+  },
+  {
+   "molecule_id": "h0_AEJFUFMM",
+   "fired": false,
+   "d_rrf": 1.8837781416766353,
+   "d_gl": -1.329759802996892
+  },
+  {
+   "molecule_id": "h0_AETKTYJD",
+   "fired": false,
+   "d_rrf": 0.9667755879748974,
+   "d_gl": -0.6610242583494552
+  },
+  {
+   "molecule_id": "h0_AGRKQYQE",
+   "fired": false,
+   "d_rrf": -0.313144329017508,
+   "d_gl": -1.4122403353829154
+  },
+  {
+   "molecule_id": "h0_AGXCKULR",
+   "fired": false,
+   "d_rrf": -0.32820837666989755,
+   "d_gl": -2.5785330615460156
+  },
+  {
+   "molecule_id": "h0_AHLFBKVF",
+   "fired": false,
+   "d_rrf": -0.13641195710907672,
+   "d_gl": -1.7723576534456402
+  },
+  {
+   "molecule_id": "h0_AINUZUUE",
+   "fired": false,
+   "d_rrf": 1.158776199974728,
+   "d_gl": 0.17882805632485432
+  },
+  {
+   "molecule_id": "h0_AJYATEUT",
+   "fired": false,
+   "d_rrf": 0.6147158294295105,
+   "d_gl": -3.2426416321136893
+  },
+  {
+   "molecule_id": "h0_AKCZTUQN",
+   "fired": false,
+   "d_rrf": 0.5962294936805717,
+   "d_gl": -0.903093152116434
+  },
+  {
+   "molecule_id": "h0_AKEWSDVB",
+   "fired": false,
+   "d_rrf": -0.7974299224131023,
+   "d_gl": -1.2853180208398272
+  },
+  {
+   "molecule_id": "h0_AKFVDXUK",
+   "fired": false,
+   "d_rrf": -0.295610037021125,
+   "d_gl": -2.2993975571215057
+  },
+  {
+   "molecule_id": "h0_AMUMKRHI",
+   "fired": false,
+   "d_rrf": -0.9401251112206088,
+   "d_gl": -3.1561180069106647
+  },
+  {
+   "molecule_id": "h0_AQYBTZQP",
+   "fired": false,
+   "d_rrf": -1.4667326561070717,
+   "d_gl": -3.0200796269069774
+  },
+  {
+   "molecule_id": "h0_AQZJNFXR",
+   "fired": false,
+   "d_rrf": 1.884678950704328,
+   "d_gl": -2.13015442852711
+  },
+  {
+   "molecule_id": "h0_ATNCKPUB",
+   "fired": false,
+   "d_rrf": -1.3140607436684444,
+   "d_gl": -1.631931919607906
+  },
+  {
+   "molecule_id": "h0_ATUFBHUX",
+   "fired": false,
+   "d_rrf": 0.77432263829931,
+   "d_gl": -0.490264119351504
+  },
+  {
+   "molecule_id": "h0_ATZADZJE",
+   "fired": false,
+   "d_rrf": 1.8249534063448367,
+   "d_gl": -2.625673209950521
+  },
+  {
+   "molecule_id": "h0_AUWWRHPM",
+   "fired": false,
+   "d_rrf": 0.7717130425545671,
+   "d_gl": 0.16694254499826133
+  },
+  {
+   "molecule_id": "h0_AVBQSWXJ",
+   "fired": true,
+   "d_rrf": 1.4137893275158233,
+   "d_gl": 0.6568738157407346
+  },
+  {
+   "molecule_id": "h0_AVWLAGRP",
+   "fired": false,
+   "d_rrf": 0.7109018792425967,
+   "d_gl": 0.1848608222239192
+  },
+  {
+   "molecule_id": "h0_AXIWKOLV",
+   "fired": false,
+   "d_rrf": 1.0508356589975085,
+   "d_gl": -2.295871534261526
+  },
+  {
+   "molecule_id": "h0_AXLNFSQB",
+   "fired": false,
+   "d_rrf": -1.2039257707699702,
+   "d_gl": -1.5237882386949624
+  },
+  {
+   "molecule_id": "h0_BEUBJZLE",
+   "fired": false,
+   "d_rrf": 1.2792071357512365,
+   "d_gl": 0.07437355516987987
+  },
+  {
+   "molecule_id": "h0_BIMKUWYN",
+   "fired": true,
+   "d_rrf": 0.04363515399500928,
+   "d_gl": 0.6125561565398834
+  },
+  {
+   "molecule_id": "h0_BJAXYYHE",
+   "fired": false,
+   "d_rrf": 0.6870068594870815,
+   "d_gl": 0.06077990812148948
+  },
+  {
+   "molecule_id": "h0_BJKWLQSN",
+   "fired": false,
+   "d_rrf": 0.7763648505411593,
+   "d_gl": 0.09685436836970451
+  },
+  {
+   "molecule_id": "h0_BJMAEWOC",
+   "fired": true,
+   "d_rrf": 1.298488317388816,
+   "d_gl": 0.5273975620714773
+  },
+  {
+   "molecule_id": "h0_BLJFNBIG",
+   "fired": false,
+   "d_rrf": 1.8274961798727865,
+   "d_gl": -2.051139451608514
+  },
+  {
+   "molecule_id": "h0_BLMBJICA",
+   "fired": false,
+   "d_rrf": -0.34492178490280234,
+   "d_gl": -2.0875493152520233
+  },
+  {
+   "molecule_id": "h0_BMQRLLZY",
+   "fired": false,
+   "d_rrf": -0.44963470590055943,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_BMWQTTHI",
+   "fired": true,
+   "d_rrf": 1.23569036590494,
+   "d_gl": 0.645520107047894
+  },
+  {
+   "molecule_id": "h0_BMYKCXQC",
+   "fired": false,
+   "d_rrf": 1.781158848425992,
+   "d_gl": -1.5407168739086015
+  },
+  {
+   "molecule_id": "h0_BQKDRPWR",
+   "fired": false,
+   "d_rrf": 1.0332842606335173,
+   "d_gl": -0.3586739093610669
+  },
+  {
+   "molecule_id": "h0_BUPMCSYO",
+   "fired": false,
+   "d_rrf": 1.3461271734738127,
+   "d_gl": -0.060831786216024586
+  },
+  {
+   "molecule_id": "h0_BVTGRVRY",
+   "fired": false,
+   "d_rrf": -0.8161658793742461,
+   "d_gl": -2.2992785599596814
+  },
+  {
+   "molecule_id": "h0_BVTRMMSB",
+   "fired": false,
+   "d_rrf": 1.1633991254207576,
+   "d_gl": 0.30884268020360484
+  },
+  {
+   "molecule_id": "h0_BZJPCDQX",
+   "fired": false,
+   "d_rrf": -1.234127513645134,
+   "d_gl": -2.929178528637422
+  },
+  {
+   "molecule_id": "h0_CDCPZDZX",
+   "fired": true,
+   "d_rrf": 1.1825935232862272,
+   "d_gl": 0.5758062979153826
+  },
+  {
+   "molecule_id": "h0_CENJTFRF",
+   "fired": false,
+   "d_rrf": -1.2082614694970886,
+   "d_gl": -2.6480905156287227
+  },
+  {
+   "molecule_id": "h0_CESAAADU",
+   "fired": true,
+   "d_rrf": 1.1666869316897903,
+   "d_gl": 0.876255081729957
+  },
+  {
+   "molecule_id": "h0_CFFHNLSI",
+   "fired": false,
+   "d_rrf": 1.4816847005676628,
+   "d_gl": -0.035276831773274786
+  },
+  {
+   "molecule_id": "h0_CHFLQYKG",
+   "fired": false,
+   "d_rrf": 1.4273876449721117,
+   "d_gl": 0.3170285061289291
+  },
+  {
+   "molecule_id": "h0_CHXYPGAX",
+   "fired": false,
+   "d_rrf": 0.07881906199467137,
+   "d_gl": -0.12895185670436327
+  },
+  {
+   "molecule_id": "h0_CMAFLPVX",
+   "fired": true,
+   "d_rrf": 1.2543326531863777,
+   "d_gl": 0.9956238549200623
+  },
+  {
+   "molecule_id": "h0_CMFDBDNT",
+   "fired": false,
+   "d_rrf": 0.7277282421421234,
+   "d_gl": -3.621714694850138
+  },
+  {
+   "molecule_id": "h0_CQOLXTIL",
+   "fired": false,
+   "d_rrf": 0.7058088668626692,
+   "d_gl": 0.0028914845280616497
+  },
+  {
+   "molecule_id": "h0_CQRZEJGD",
+   "fired": false,
+   "d_rrf": 2.149618452616129,
+   "d_gl": -2.4026507535053083
+  },
+  {
+   "molecule_id": "h0_CRKXAFNX",
+   "fired": false,
+   "d_rrf": -0.14617556458412095,
+   "d_gl": -2.5875588971254984
+  },
+  {
+   "molecule_id": "h0_CUGXNWFJ",
+   "fired": false,
+   "d_rrf": 0.9689999747623548,
+   "d_gl": -2.2240829938320568
+  },
+  {
+   "molecule_id": "h0_CURFMQSR",
+   "fired": true,
+   "d_rrf": 0.8661028075002579,
+   "d_gl": 0.9382269638765262
+  },
+  {
+   "molecule_id": "h0_CWTSZVQD",
+   "fired": false,
+   "d_rrf": 1.3943946449010558,
+   "d_gl": -2.051333317032492
+  },
+  {
+   "molecule_id": "h0_CYPOTTLT",
+   "fired": false,
+   "d_rrf": -0.1738018392750722,
+   "d_gl": -0.76508809056842
+  },
+  {
+   "molecule_id": "h0_CYUMALZZ",
+   "fired": true,
+   "d_rrf": 0.8717205950498577,
+   "d_gl": 0.5631868402561424
+  },
+  {
+   "molecule_id": "h0_CYZPFNZG",
+   "fired": false,
+   "d_rrf": 1.3909760408499303,
+   "d_gl": 0.15715768895908666
+  },
+  {
+   "molecule_id": "h0_CZAPHKAN",
+   "fired": false,
+   "d_rrf": 0.4415623999353717,
+   "d_gl": -2.046904062287961
+  },
+  {
+   "molecule_id": "h0_CZNWTMPZ",
+   "fired": false,
+   "d_rrf": 1.3424652844614502,
+   "d_gl": 0.37177213604785875
+  },
+  {
+   "molecule_id": "h0_DAUYKYWJ",
+   "fired": false,
+   "d_rrf": -0.301243029491453,
+   "d_gl": -1.7338337103438444
+  },
+  {
+   "molecule_id": "h0_DCXLZWBN",
+   "fired": false,
+   "d_rrf": 1.402618242317962,
+   "d_gl": -0.19697923481816115
+  },
+  {
+   "molecule_id": "h0_DDPRZHHK",
+   "fired": false,
+   "d_rrf": 1.28962678706828,
+   "d_gl": -3.5329319117249116
+  },
+  {
+   "molecule_id": "h0_DGABYGNN",
+   "fired": false,
+   "d_rrf": 0.840004146492987,
+   "d_gl": -1.057575466742919
+  },
+  {
+   "molecule_id": "h0_DHDSBJJF",
+   "fired": false,
+   "d_rrf": -1.2827061174748688,
+   "d_gl": -1.8146048682304667
+  },
+  {
+   "molecule_id": "h0_DJLOGKBR",
+   "fired": true,
+   "d_rrf": 1.3015056048578684,
+   "d_gl": 2.268413684393974
+  },
+  {
+   "molecule_id": "h0_DJUDHKZR",
+   "fired": false,
+   "d_rrf": 0.0,
+   "d_gl": -1.667701933098169
+  },
+  {
+   "molecule_id": "h0_DQWAYBFP",
+   "fired": false,
+   "d_rrf": -1.197224261657143,
+   "d_gl": -1.2162584064928323
+  },
+  {
+   "molecule_id": "h0_DSWIIQRW",
+   "fired": false,
+   "d_rrf": -1.3202892512787112,
+   "d_gl": -1.335257378895005
+  },
+  {
+   "molecule_id": "h0_DXPCKJKV",
+   "fired": false,
+   "d_rrf": 0.8021910638468617,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_DYLYDIHM",
+   "fired": false,
+   "d_rrf": 1.3796057129321297,
+   "d_gl": -0.055151637477905524
+  },
+  {
+   "molecule_id": "h0_FAJGDVLP",
+   "fired": false,
+   "d_rrf": 0.31833079093196437,
+   "d_gl": -0.9915823514295037
+  },
+  {
+   "molecule_id": "h0_FARGVFXF",
+   "fired": false,
+   "d_rrf": 1.356719572922578,
+   "d_gl": 0.20318707003415248
+  },
+  {
+   "molecule_id": "h0_FBFBLZGQ",
+   "fired": false,
+   "d_rrf": 1.2906679229967386,
+   "d_gl": -3.548289951419222
+  },
+  {
+   "molecule_id": "h0_FEOZBDQD",
+   "fired": false,
+   "d_rrf": 2.32755217418027,
+   "d_gl": -0.6217583158956559
+  },
+  {
+   "molecule_id": "h0_FGIZQKWX",
+   "fired": false,
+   "d_rrf": -1.2355942496427053,
+   "d_gl": -2.545568671499802
+  },
+  {
+   "molecule_id": "h0_FJJOIEOZ",
+   "fired": false,
+   "d_rrf": 0.20150059870831605,
+   "d_gl": 0.10058514668771346
+  },
+  {
+   "molecule_id": "h0_FKTAQFBG",
+   "fired": false,
+   "d_rrf": 1.098751497145675,
+   "d_gl": -1.792866443741296
+  },
+  {
+   "molecule_id": "h0_FLMGGBXS",
+   "fired": false,
+   "d_rrf": 1.4562241134830431,
+   "d_gl": 0.4303719380105382
+  },
+  {
+   "molecule_id": "h0_FMAYFRJO",
+   "fired": false,
+   "d_rrf": -0.17262001096594348,
+   "d_gl": -2.8794538226143507
+  },
+  {
+   "molecule_id": "h0_FMKHXKYM",
+   "fired": false,
+   "d_rrf": 1.0966486563303657,
+   "d_gl": -0.162647064303709
+  },
+  {
+   "molecule_id": "h0_FNIOTYJO",
+   "fired": false,
+   "d_rrf": 1.452583487196624,
+   "d_gl": -2.26984428065211
+  },
+  {
+   "molecule_id": "h0_FODLLWGK",
+   "fired": false,
+   "d_rrf": 1.7393188554194872,
+   "d_gl": -3.647388385115963
+  },
+  {
+   "molecule_id": "h0_FOTSDIHB",
+   "fired": false,
+   "d_rrf": 0.17540121517272622,
+   "d_gl": -0.018011592503926477
+  },
+  {
+   "molecule_id": "h0_FPRMBCNF",
+   "fired": false,
+   "d_rrf": 2.090977171514229,
+   "d_gl": -2.304718763618223
+  },
+  {
+   "molecule_id": "h0_FQPVABSA",
+   "fired": false,
+   "d_rrf": 1.683306946020658,
+   "d_gl": -2.8271271363804407
+  },
+  {
+   "molecule_id": "h0_FUAAWFFG",
+   "fired": false,
+   "d_rrf": -0.8846358334962299,
+   "d_gl": -2.3204290099530036
+  },
+  {
+   "molecule_id": "h0_FVBGTFHW",
+   "fired": false,
+   "d_rrf": 1.734141585333387,
+   "d_gl": -1.7717603537607323
+  },
+  {
+   "molecule_id": "h0_FVBWWIAS",
+   "fired": false,
+   "d_rrf": 1.604303306881524,
+   "d_gl": -2.6358456477155237
+  },
+  {
+   "molecule_id": "h0_FVGQRCDX",
+   "fired": false,
+   "d_rrf": 1.3567428764417677,
+   "d_gl": -0.304624086122945
+  },
+  {
+   "molecule_id": "h0_GAHOPBDO",
+   "fired": false,
+   "d_rrf": -0.7747482019230507,
+   "d_gl": -1.4751796304336642
+  },
+  {
+   "molecule_id": "h0_GAKVYSOD",
+   "fired": false,
+   "d_rrf": 0.4630470373553741,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_GATGCXOW",
+   "fired": false,
+   "d_rrf": -1.476930154895372,
+   "d_gl": -1.6861799819616634
+  },
+  {
+   "molecule_id": "h0_GCLOJZHP",
+   "fired": false,
+   "d_rrf": 1.2470984333676767,
+   "d_gl": 0.23019299918066993
+  },
+  {
+   "molecule_id": "h0_GCWBQJGT",
+   "fired": false,
+   "d_rrf": 1.6131012138438878,
+   "d_gl": -0.06552619348165373
+  },
+  {
+   "molecule_id": "h0_GDGKUORT",
+   "fired": false,
+   "d_rrf": -1.1779086764944962,
+   "d_gl": -2.235443783860197
+  },
+  {
+   "molecule_id": "h0_GDPREOZU",
+   "fired": false,
+   "d_rrf": 1.200940697261533,
+   "d_gl": -0.22392590881097996
+  },
+  {
+   "molecule_id": "h0_GIOOFYPR",
+   "fired": false,
+   "d_rrf": 1.3570742311078792,
+   "d_gl": -3.8110443742193953
+  },
+  {
+   "molecule_id": "h0_GRXGKZJY",
+   "fired": false,
+   "d_rrf": 0.34959189374068944,
+   "d_gl": -3.447580725048632
+  },
+  {
+   "molecule_id": "h0_GSQZDWPP",
+   "fired": false,
+   "d_rrf": -0.9024767057661209,
+   "d_gl": -2.179125156647946
+  },
+  {
+   "molecule_id": "h0_GTJLIRSZ",
+   "fired": false,
+   "d_rrf": 0.040335692008220736,
+   "d_gl": -0.11682892919079757
+  },
+  {
+   "molecule_id": "h0_GUTIDUPA",
+   "fired": false,
+   "d_rrf": 1.044514296307758,
+   "d_gl": -1.3684547668548317
+  },
+  {
+   "molecule_id": "h0_GVZMYOSO",
+   "fired": false,
+   "d_rrf": 0.9840349625578984,
+   "d_gl": 0.012055748538653877
+  },
+  {
+   "molecule_id": "h0_GZGORUQN",
+   "fired": false,
+   "d_rrf": 0.4725496256405606,
+   "d_gl": -0.9277883303158934
+  },
+  {
+   "molecule_id": "h0_GZOLCXRS",
+   "fired": false,
+   "d_rrf": 0.8194109298977406,
+   "d_gl": -1.1161263225942073
+  },
+  {
+   "molecule_id": "h0_GZTVDDVG",
+   "fired": false,
+   "d_rrf": -0.13258395028595604,
+   "d_gl": -2.275475857590646
+  },
+  {
+   "molecule_id": "h0_HCGAYSIR",
+   "fired": false,
+   "d_rrf": -2.5547054215823213,
+   "d_gl": -3.2216158620160154
+  },
+  {
+   "molecule_id": "h0_HDDGJCHU",
+   "fired": false,
+   "d_rrf": 0.040430331648024787,
+   "d_gl": -0.017256155889900038
+  },
+  {
+   "molecule_id": "h0_HDTMNOYF",
+   "fired": false,
+   "d_rrf": 0.03819313286820858,
+   "d_gl": -0.18150322269095875
+  },
+  {
+   "molecule_id": "h0_HEGIHWNF",
+   "fired": false,
+   "d_rrf": -1.3204863573339514,
+   "d_gl": -1.8631169903435736
+  },
+  {
+   "molecule_id": "h0_HHIGZFWO",
+   "fired": false,
+   "d_rrf": 0.04070297037748327,
+   "d_gl": -0.010046232267696853
+  },
+  {
+   "molecule_id": "h0_HIVHIROO",
+   "fired": false,
+   "d_rrf": 1.1940903503424745,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_HJIAJMQY",
+   "fired": false,
+   "d_rrf": 1.2344553817155832,
+   "d_gl": 0.0707701299214637
+  },
+  {
+   "molecule_id": "h0_HJXUUZUF",
+   "fired": false,
+   "d_rrf": -0.8558764745269793,
+   "d_gl": -1.9822965743175276
+  },
+  {
+   "molecule_id": "h0_HLMPDSVI",
+   "fired": false,
+   "d_rrf": 0.7636520881682944,
+   "d_gl": -4.226522441531855
+  },
+  {
+   "molecule_id": "h0_HNOVZQCR",
+   "fired": false,
+   "d_rrf": 1.8688405666129702,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_HNRWNGSD",
+   "fired": false,
+   "d_rrf": 1.407160412160474,
+   "d_gl": 0.1687539042177908
+  },
+  {
+   "molecule_id": "h0_HNTDPSZP",
+   "fired": false,
+   "d_rrf": 1.720709227479208,
+   "d_gl": -2.41299518459243
+  },
+  {
+   "molecule_id": "h0_HSEACECL",
+   "fired": false,
+   "d_rrf": 0.3695504391557045,
+   "d_gl": -0.10377353003362866
+  },
+  {
+   "molecule_id": "h0_HXIQZBVJ",
+   "fired": false,
+   "d_rrf": -1.3689257466643574,
+   "d_gl": -3.098103606176393
+  },
+  {
+   "molecule_id": "h0_HYBRYAPK",
+   "fired": false,
+   "d_rrf": 0.9096550187097732,
+   "d_gl": -1.4794010235071653
+  },
+  {
+   "molecule_id": "h0_ICTKDIMY",
+   "fired": false,
+   "d_rrf": -1.2731194489475604,
+   "d_gl": -1.3820290374584612
+  },
+  {
+   "molecule_id": "h0_IEUWCUVN",
+   "fired": true,
+   "d_rrf": 1.2478447516386213,
+   "d_gl": 0.8245686431593611
+  },
+  {
+   "molecule_id": "h0_IGPAVNFA",
+   "fired": false,
+   "d_rrf": 1.31812716034173,
+   "d_gl": 0.05419455894458958
+  },
+  {
+   "molecule_id": "h0_IKJQLXNC",
+   "fired": false,
+   "d_rrf": 1.4197821156383015,
+   "d_gl": -2.3089955577097894
+  },
+  {
+   "molecule_id": "h0_IMEOOPJT",
+   "fired": false,
+   "d_rrf": 1.4313225052831515,
+   "d_gl": 0.020798227135528258
+  },
+  {
+   "molecule_id": "h0_IQCNCILQ",
+   "fired": true,
+   "d_rrf": 1.1888896734032903,
+   "d_gl": 0.7900160663180209
+  },
+  {
+   "molecule_id": "h0_IQKZQYHN",
+   "fired": false,
+   "d_rrf": 1.9215641742017922,
+   "d_gl": -3.1327667972739377
+  },
+  {
+   "molecule_id": "h0_ISCDRBKK",
+   "fired": false,
+   "d_rrf": 1.393923752475724,
+   "d_gl": 0.06946119279958163
+  },
+  {
+   "molecule_id": "h0_JAYHDUYS",
+   "fired": false,
+   "d_rrf": 0.8218014245325709,
+   "d_gl": -4.027820482908643
+  },
+  {
+   "molecule_id": "h0_JCRSPUIX",
+   "fired": false,
+   "d_rrf": -1.3637086590040177,
+   "d_gl": -3.324118572360768
+  },
+  {
+   "molecule_id": "h0_JDYCOYIC",
+   "fired": false,
+   "d_rrf": 0.0,
+   "d_gl": -2.600519249889267
+  },
+  {
+   "molecule_id": "h0_JHBBLEJK",
+   "fired": false,
+   "d_rrf": 0.9910211234214312,
+   "d_gl": -0.015172029957442823
+  },
+  {
+   "molecule_id": "h0_JHTHGUDG",
+   "fired": false,
+   "d_rrf": 1.2739781283449765,
+   "d_gl": 0.32601227444877057
+  },
+  {
+   "molecule_id": "h0_JIMIRZCI",
+   "fired": false,
+   "d_rrf": 0.6467205175197992,
+   "d_gl": -3.0976586245852156
+  },
+  {
+   "molecule_id": "h0_JMHRQFNG",
+   "fired": false,
+   "d_rrf": -0.35330685125879646,
+   "d_gl": -2.058624757047935
+  },
+  {
+   "molecule_id": "h0_JOVYKKPA",
+   "fired": false,
+   "d_rrf": 0.799301717258365,
+   "d_gl": 0.07852832978488022
+  },
+  {
+   "molecule_id": "h0_JPJUTFRY",
+   "fired": false,
+   "d_rrf": 0.6104402810403897,
+   "d_gl": -1.832851475308322
+  },
+  {
+   "molecule_id": "h0_JRZWEJXY",
+   "fired": false,
+   "d_rrf": -0.3586563047233593,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_JSKFDJBQ",
+   "fired": false,
+   "d_rrf": 0.0,
+   "d_gl": -2.691394606566286
+  },
+  {
+   "molecule_id": "h0_JUBANRHH",
+   "fired": false,
+   "d_rrf": 0.25389682162974214,
+   "d_gl": -2.0768596243965995
+  },
+  {
+   "molecule_id": "h0_JVSMHIVD",
+   "fired": false,
+   "d_rrf": -1.3208358420322626,
+   "d_gl": -1.9312281334570518
+  },
+  {
+   "molecule_id": "h0_JZIGRMGW",
+   "fired": false,
+   "d_rrf": -1.2818129747097722,
+   "d_gl": -2.705915475348613
+  },
+  {
+   "molecule_id": "h0_KATZUPGR",
+   "fired": false,
+   "d_rrf": 1.5356477544828278,
+   "d_gl": -4.371774232554462
+  },
+  {
+   "molecule_id": "h0_KCJXQCVL",
+   "fired": false,
+   "d_rrf": -0.8950965684382264,
+   "d_gl": -4.88997823253041
+  },
+  {
+   "molecule_id": "h0_KDQGBUGI",
+   "fired": false,
+   "d_rrf": 1.245296795289323,
+   "d_gl": -0.2170276101152524
+  },
+  {
+   "molecule_id": "h0_KDZBVBJC",
+   "fired": false,
+   "d_rrf": 0.7852317428727202,
+   "d_gl": 0.016173508799686598
+  },
+  {
+   "molecule_id": "h0_KFBPFNFK",
+   "fired": false,
+   "d_rrf": 1.2922380698511677,
+   "d_gl": -0.4211157824271843
+  },
+  {
+   "molecule_id": "h0_KFDLYXKV",
+   "fired": false,
+   "d_rrf": 1.971083539879369,
+   "d_gl": -2.667889328799979
+  },
+  {
+   "molecule_id": "h0_KFEDIKQE",
+   "fired": false,
+   "d_rrf": 1.3032520791122808,
+   "d_gl": 0.3240258551958748
+  },
+  {
+   "molecule_id": "h0_KIGDHKGK",
+   "fired": false,
+   "d_rrf": -0.8754817576055096,
+   "d_gl": -4.163912680055317
+  },
+  {
+   "molecule_id": "h0_KIGFKWJL",
+   "fired": false,
+   "d_rrf": 0.04268601726895005,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_KJXMHEJV",
+   "fired": true,
+   "d_rrf": 1.3519176416587082,
+   "d_gl": 0.7193341605671865
+  },
+  {
+   "molecule_id": "h0_KLFQXCKD",
+   "fired": false,
+   "d_rrf": 0.9189843637460822,
+   "d_gl": -2.6641823109609586
+  },
+  {
+   "molecule_id": "h0_KQAHWNCX",
+   "fired": false,
+   "d_rrf": 1.1731712331012716,
+   "d_gl": 0.2120303331017912
+  },
+  {
+   "molecule_id": "h0_KRHWVOMQ",
+   "fired": false,
+   "d_rrf": 2.029138571090992,
+   "d_gl": -1.9913471684693493
+  },
+  {
+   "molecule_id": "h0_KSJHNBYX",
+   "fired": false,
+   "d_rrf": -0.751396357637637,
+   "d_gl": -2.869488988165149
+  },
+  {
+   "molecule_id": "h0_KWFFFVJP",
+   "fired": false,
+   "d_rrf": 1.2887063327166617,
+   "d_gl": 0.025699975510924844
+  },
+  {
+   "molecule_id": "h0_KYEFDGZD",
+   "fired": false,
+   "d_rrf": -0.8322809095132011,
+   "d_gl": -2.7410161818687784
+  },
+  {
+   "molecule_id": "h0_KYIAFYZE",
+   "fired": true,
+   "d_rrf": 1.271123424247863,
+   "d_gl": 0.9083441517422634
+  },
+  {
+   "molecule_id": "h0_KYVKTZHX",
+   "fired": false,
+   "d_rrf": 0.8303970820374227,
+   "d_gl": -2.592823680073246
+  },
+  {
+   "molecule_id": "h0_LAUBGHVO",
+   "fired": false,
+   "d_rrf": 2.687973911277185,
+   "d_gl": 2.5446987016633327
+  },
+  {
+   "molecule_id": "h0_LDXLQDDC",
+   "fired": false,
+   "d_rrf": 1.326779972167256,
+   "d_gl": -0.023795654171419045
+  },
+  {
+   "molecule_id": "h0_LEEJAKRU",
+   "fired": false,
+   "d_rrf": 0.896787146100424,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_LEKLCJDN",
+   "fired": false,
+   "d_rrf": 0.7425612048494958,
+   "d_gl": -1.7676016750164893
+  },
+  {
+   "molecule_id": "h0_LENDRBNY",
+   "fired": false,
+   "d_rrf": -0.18098949156328237,
+   "d_gl": -0.2084048782604866
+  },
+  {
+   "molecule_id": "h0_LFKICILF",
+   "fired": false,
+   "d_rrf": 1.1267466350365338,
+   "d_gl": -2.146871522540991
+  },
+  {
+   "molecule_id": "h0_LGNZQNRO",
+   "fired": false,
+   "d_rrf": 0.14655808160997275,
+   "d_gl": -1.3204009916241977
+  },
+  {
+   "molecule_id": "h0_LIFFTPXV",
+   "fired": false,
+   "d_rrf": 1.3300928444002167,
+   "d_gl": -0.2426639868953382
+  },
+  {
+   "molecule_id": "h0_LKXJHJZM",
+   "fired": true,
+   "d_rrf": 1.170345930909494,
+   "d_gl": 1.0593583348034838
+  },
+  {
+   "molecule_id": "h0_LLLGBPWR",
+   "fired": false,
+   "d_rrf": 1.3980090425106413,
+   "d_gl": -0.44303982714340795
+  },
+  {
+   "molecule_id": "h0_LNRYEDNO",
+   "fired": true,
+   "d_rrf": 0.9288959410930357,
+   "d_gl": 0.5877798501403344
+  },
+  {
+   "molecule_id": "h0_LNVQUWIQ",
+   "fired": false,
+   "d_rrf": -0.1906437221194448,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_LNYPUDUH",
+   "fired": false,
+   "d_rrf": 1.7541556035061059,
+   "d_gl": -2.1153434940589206
+  },
+  {
+   "molecule_id": "h0_LPNRJHGL",
+   "fired": false,
+   "d_rrf": 1.8381496658700485,
+   "d_gl": -3.7049542894811123
+  },
+  {
+   "molecule_id": "h0_LQMSCSRP",
+   "fired": false,
+   "d_rrf": 1.9041577117896777,
+   "d_gl": -2.015090042849949
+  },
+  {
+   "molecule_id": "h0_LQYZYYQZ",
+   "fired": false,
+   "d_rrf": -0.862911722071465,
+   "d_gl": -1.8061428932632808
+  },
+  {
+   "molecule_id": "h0_LSDSWUYH",
+   "fired": false,
+   "d_rrf": 0.786948134861948,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_LWNYYWJU",
+   "fired": false,
+   "d_rrf": -0.14509023624523243,
+   "d_gl": -0.3348287106724801
+  },
+  {
+   "molecule_id": "h0_LXXLRLPQ",
+   "fired": false,
+   "d_rrf": 0.7671382881272635,
+   "d_gl": -2.093994552354261
+  },
+  {
+   "molecule_id": "h0_LYMVCGKP",
+   "fired": false,
+   "d_rrf": 1.2676173903935057,
+   "d_gl": -0.0586375463330604
+  },
+  {
+   "molecule_id": "h0_MAMQULSW",
+   "fired": false,
+   "d_rrf": 0.7251154610096564,
+   "d_gl": -1.5257843742558144
+  },
+  {
+   "molecule_id": "h0_MBHDTVMD",
+   "fired": false,
+   "d_rrf": 0.19498958469244299,
+   "d_gl": -0.6348702155261072
+  },
+  {
+   "molecule_id": "h0_MDESZFOQ",
+   "fired": false,
+   "d_rrf": 1.4100576608756887,
+   "d_gl": 0.16192522435901147
+  },
+  {
+   "molecule_id": "h0_MGDKGECR",
+   "fired": false,
+   "d_rrf": 1.3879503379172844,
+   "d_gl": -0.009213097481235
+  },
+  {
+   "molecule_id": "h0_MGGWIUSW",
+   "fired": false,
+   "d_rrf": 1.2902688086802905,
+   "d_gl": -2.1549599349591575
+  },
+  {
+   "molecule_id": "h0_MJTJAFDY",
+   "fired": false,
+   "d_rrf": 1.266733183005713,
+   "d_gl": -0.11472486641035795
+  },
+  {
+   "molecule_id": "h0_MJUBVCAR",
+   "fired": false,
+   "d_rrf": -1.423019774477055,
+   "d_gl": -2.2270740520708823
+  },
+  {
+   "molecule_id": "h0_MKHRIUYN",
+   "fired": false,
+   "d_rrf": 1.2522132641862287,
+   "d_gl": 0.049180033310582516
+  },
+  {
+   "molecule_id": "h0_MTNIKOBW",
+   "fired": false,
+   "d_rrf": 0.3711534560179408,
+   "d_gl": -0.7707124266054057
+  },
+  {
+   "molecule_id": "h0_MTNKKNUL",
+   "fired": false,
+   "d_rrf": 0.645127012011556,
+   "d_gl": -1.1033468531040318
+  },
+  {
+   "molecule_id": "h0_MVCDJSLI",
+   "fired": false,
+   "d_rrf": -0.8869108726497903,
+   "d_gl": -2.0626066063475066
+  },
+  {
+   "molecule_id": "h0_MWKOOMWB",
+   "fired": false,
+   "d_rrf": 0.4946616005568303,
+   "d_gl": -2.498091284984453
+  },
+  {
+   "molecule_id": "h0_MXCVEBKW",
+   "fired": true,
+   "d_rrf": 1.3035432954690545,
+   "d_gl": 1.0005190507144137
+  },
+  {
+   "molecule_id": "h0_MXTMFOCY",
+   "fired": false,
+   "d_rrf": -0.8872113692617674,
+   "d_gl": -2.0388158072370812
+  },
+  {
+   "molecule_id": "h0_NBDQQCJD",
+   "fired": false,
+   "d_rrf": 0.6123567895988327,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h0_NBJXPHGK",
+   "fired": false,
+   "d_rrf": -0.7944527586857169,
+   "d_gl": -1.4172969151477024
+  },
+  {
+   "molecule_id": "h0_NDILXLQP",
+   "fired": false,
+   "d_rrf": 0.23819662825782828,
+   "d_gl": -3.767031865392158
+  },
+  {
+   "molecule_id": "h0_NDJMBNHV",
+   "fired": false,
+   "d_rrf": -0.7489800045184571,
+   "d_gl": -1.2870924250672617
+  },
+  {
+   "molecule_id": "h0_NECHSTUI",
+   "fired": false,
+   "d_rrf": 0.7235582164813639,
+   "d_gl": -0.12434653984814137
+  },
+  {
+   "molecule_id": "h0_NEIORSMD",
+   "fired": false,
+   "d_rrf": 0.0,
+   "d_gl": -0.635337942185773
+  },
+  {
+   "molecule_id": "h0_NGEAEQZB",
+   "fired": false,
+   "d_rrf": -1.1779775538320594,
+   "d_gl": -2.6187442049111573
+  },
+  {
+   "molecule_id": "h0_NGNOFEPJ",
+   "fired": true,
+   "d_rrf": 1.393568525040961,
+   "d_gl": 1.0875523204892306
+  },
+  {
+   "molecule_id": "h0_NIDBOGLA",
+   "fired": false,
+   "d_rrf": 0.9862807443886439,
+   "d_gl": -0.4617869303227704
+  },
+  {
+   "molecule_id": "h1_NINRGALC",
+   "fired": false,
+   "d_rrf": 1.8992167779365279,
+   "d_gl": -1.8986430002760732
+  },
+  {
+   "molecule_id": "h1_NJKBYDUF",
+   "fired": false,
+   "d_rrf": 0.8998660579777389,
+   "d_gl": -0.2645916873334859
+  },
+  {
+   "molecule_id": "h1_NKAQERFP",
+   "fired": false,
+   "d_rrf": 3.1086083519833902,
+   "d_gl": 1.0052704681093014
+  },
+  {
+   "molecule_id": "h1_NKXJAKSM",
+   "fired": false,
+   "d_rrf": 1.4795223500520343,
+   "d_gl": -1.0538115036311244
+  },
+  {
+   "molecule_id": "h1_NMIQLFZP",
+   "fired": false,
+   "d_rrf": 0.8710300403460183,
+   "d_gl": -0.034316315696828026
+  },
+  {
+   "molecule_id": "h1_NPWDYUZR",
+   "fired": false,
+   "d_rrf": -1.2812725784640133,
+   "d_gl": -2.2083188261360727
+  },
+  {
+   "molecule_id": "h1_NSOSSDNW",
+   "fired": false,
+   "d_rrf": 1.5751120223614863,
+   "d_gl": -0.8105073653626037
+  },
+  {
+   "molecule_id": "h1_NTYJPZNR",
+   "fired": false,
+   "d_rrf": 3.0359167840075116,
+   "d_gl": 0.20437505055286143
+  },
+  {
+   "molecule_id": "h1_NUIORHUM",
+   "fired": false,
+   "d_rrf": -0.7641996289864812,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_NWKYVLWY",
+   "fired": false,
+   "d_rrf": 0.21311212786278544,
+   "d_gl": -0.06878159194524947
+  },
+  {
+   "molecule_id": "h1_NYASTDSG",
+   "fired": false,
+   "d_rrf": 2.61370790127308,
+   "d_gl": -3.4427960683898817
+  },
+  {
+   "molecule_id": "h1_NZQKAYRY",
+   "fired": false,
+   "d_rrf": 0.911813637799717,
+   "d_gl": -1.7176423155121032
+  },
+  {
+   "molecule_id": "h1_NZVLQRWX",
+   "fired": false,
+   "d_rrf": -1.24893429298869,
+   "d_gl": -1.3890226408291446
+  },
+  {
+   "molecule_id": "h1_OBJUUZGB",
+   "fired": false,
+   "d_rrf": 0.0,
+   "d_gl": -0.2822042208322765
+  },
+  {
+   "molecule_id": "h1_OCMCPZAR",
+   "fired": false,
+   "d_rrf": 2.6152216875221206,
+   "d_gl": -0.48910100021136005
+  },
+  {
+   "molecule_id": "h1_OCRAWJAR",
+   "fired": false,
+   "d_rrf": 2.6508722012216936,
+   "d_gl": -2.1558348726569787
+  },
+  {
+   "molecule_id": "h1_ODTYXWWC",
+   "fired": false,
+   "d_rrf": 1.322441403034305,
+   "d_gl": 0.009692608032938699
+  },
+  {
+   "molecule_id": "h1_OERSLTLP",
+   "fired": false,
+   "d_rrf": 3.1084914140975872,
+   "d_gl": -0.41450661071232364
+  },
+  {
+   "molecule_id": "h1_OERUIMQY",
+   "fired": false,
+   "d_rrf": 1.7408347157148696,
+   "d_gl": -1.1968961585348303
+  },
+  {
+   "molecule_id": "h1_OFHNSHGE",
+   "fired": true,
+   "d_rrf": 1.2993089821042874,
+   "d_gl": 0.8033601494569627
+  },
+  {
+   "molecule_id": "h1_OGLSTDZZ",
+   "fired": false,
+   "d_rrf": 2.547025819783777,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_OHJOFUZR",
+   "fired": false,
+   "d_rrf": 0.9877586633416064,
+   "d_gl": 0.35230228206385206
+  },
+  {
+   "molecule_id": "h1_OJVFFKFK",
+   "fired": false,
+   "d_rrf": 1.3940649237956617,
+   "d_gl": -1.544429680073868
+  },
+  {
+   "molecule_id": "h1_OLIBQIUI",
+   "fired": false,
+   "d_rrf": 0.5289168123576133,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_OLXVQXZC",
+   "fired": false,
+   "d_rrf": -0.9674004086744601,
+   "d_gl": -3.1189471948625194
+  },
+  {
+   "molecule_id": "h1_OMNNCLMC",
+   "fired": false,
+   "d_rrf": 0.6224857407213753,
+   "d_gl": -2.336282933733239
+  },
+  {
+   "molecule_id": "h1_OMVBYWGP",
+   "fired": false,
+   "d_rrf": 4.250699163548815,
+   "d_gl": 3.988312851137858
+  },
+  {
+   "molecule_id": "h1_OPGRUILG",
+   "fired": false,
+   "d_rrf": 2.6434408818764092,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_OQRICOBK",
+   "fired": false,
+   "d_rrf": 1.6278223393880007,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_ORIPVJHS",
+   "fired": false,
+   "d_rrf": 0.8292917126136277,
+   "d_gl": -0.626956282524803
+  },
+  {
+   "molecule_id": "h1_ORRULZPJ",
+   "fired": false,
+   "d_rrf": 1.1943135624390697,
+   "d_gl": 0.2832348023662885
+  },
+  {
+   "molecule_id": "h1_OTGKOJUK",
+   "fired": false,
+   "d_rrf": -1.3700615591474927,
+   "d_gl": -1.5028510750439206
+  },
+  {
+   "molecule_id": "h1_OTGRKFHB",
+   "fired": false,
+   "d_rrf": -0.16988810368149831,
+   "d_gl": -1.4958226996641844
+  },
+  {
+   "molecule_id": "h1_OTUJDUXW",
+   "fired": false,
+   "d_rrf": 3.359730984913156,
+   "d_gl": 0.19462163711920066
+  },
+  {
+   "molecule_id": "h1_OTXDTAHL",
+   "fired": false,
+   "d_rrf": 0.8818663047191464,
+   "d_gl": -0.8252079082470616
+  },
+  {
+   "molecule_id": "h1_OYRUMBSP",
+   "fired": false,
+   "d_rrf": 0.2245746794747281,
+   "d_gl": -0.15266828790209352
+  },
+  {
+   "molecule_id": "h1_OZHZBDLA",
+   "fired": false,
+   "d_rrf": 0.2198376987065367,
+   "d_gl": -0.28512598401522604
+  },
+  {
+   "molecule_id": "h1_PFLUPDJO",
+   "fired": false,
+   "d_rrf": 3.183678129566226,
+   "d_gl": 0.15768737911179098
+  },
+  {
+   "molecule_id": "h1_PHXMFTPF",
+   "fired": false,
+   "d_rrf": 4.235651712135397,
+   "d_gl": -1.0278184351533999
+  },
+  {
+   "molecule_id": "h1_PJJLBZYE",
+   "fired": false,
+   "d_rrf": -1.4636722990235738,
+   "d_gl": -1.0787926737473303
+  },
+  {
+   "molecule_id": "h1_PLMCVIAY",
+   "fired": false,
+   "d_rrf": 1.4890632407221585,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_PLOOIJDR",
+   "fired": false,
+   "d_rrf": 3.1113096886022196,
+   "d_gl": 0.013678536555546628
+  },
+  {
+   "molecule_id": "h1_PMYBAIRH",
+   "fired": false,
+   "d_rrf": 1.1042282661878273,
+   "d_gl": -0.8740650713675155
+  },
+  {
+   "molecule_id": "h1_PSRTUYLB",
+   "fired": false,
+   "d_rrf": 1.3208211412944688,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_PSWCZGJR",
+   "fired": false,
+   "d_rrf": 0.29330184852968566,
+   "d_gl": -1.656983213385621
+  },
+  {
+   "molecule_id": "h1_PXRCVBBU",
+   "fired": false,
+   "d_rrf": -0.3875668682965956,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_PYVLVDZX",
+   "fired": false,
+   "d_rrf": -0.3734374901061226,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_PZTIZKKB",
+   "fired": false,
+   "d_rrf": 3.2914119913081064,
+   "d_gl": -1.7000323552684047
+  },
+  {
+   "molecule_id": "h1_QDWULWRS",
+   "fired": false,
+   "d_rrf": 1.9866132154117877,
+   "d_gl": -0.3398437363528919
+  },
+  {
+   "molecule_id": "h1_QFNAAFNE",
+   "fired": false,
+   "d_rrf": 3.490308713505224,
+   "d_gl": -1.4183538758991
+  },
+  {
+   "molecule_id": "h1_QFTYQDLL",
+   "fired": false,
+   "d_rrf": 0.9121768817331648,
+   "d_gl": -1.1545881024871818
+  },
+  {
+   "molecule_id": "h1_QGJNTJOW",
+   "fired": false,
+   "d_rrf": 2.7063996516520348,
+   "d_gl": 0.9788523683851482
+  },
+  {
+   "molecule_id": "h1_QGLSTBIK",
+   "fired": false,
+   "d_rrf": -1.269207164586237,
+   "d_gl": -1.5170288932553304
+  },
+  {
+   "molecule_id": "h1_QKDOQVHW",
+   "fired": false,
+   "d_rrf": 1.195707307521247,
+   "d_gl": -0.03215766407311538
+  },
+  {
+   "molecule_id": "h1_QLEKMYPZ",
+   "fired": false,
+   "d_rrf": 1.4503393312669475,
+   "d_gl": -0.251306158788678
+  },
+  {
+   "molecule_id": "h1_QLTIOOKL",
+   "fired": false,
+   "d_rrf": 3.440056304672859,
+   "d_gl": -3.057230002627678
+  },
+  {
+   "molecule_id": "h1_QNRPFFZZ",
+   "fired": false,
+   "d_rrf": 2.6674722728154143,
+   "d_gl": -0.3949619707828802
+  },
+  {
+   "molecule_id": "h1_QOFRBVGT",
+   "fired": false,
+   "d_rrf": 0.9308105601561381,
+   "d_gl": -0.4595568657237328
+  },
+  {
+   "molecule_id": "h1_QQTPTRVR",
+   "fired": false,
+   "d_rrf": 0.22187143436301326,
+   "d_gl": -1.3888567734446031
+  },
+  {
+   "molecule_id": "h1_QRDRXMBF",
+   "fired": false,
+   "d_rrf": 1.3744028625412836,
+   "d_gl": -0.04155774839460791
+  },
+  {
+   "molecule_id": "h1_QRIRAHOB",
+   "fired": false,
+   "d_rrf": 3.1383164931828134,
+   "d_gl": -0.19150523474949765
+  },
+  {
+   "molecule_id": "h1_QUGUMGHU",
+   "fired": false,
+   "d_rrf": -1.3126614008161728,
+   "d_gl": -3.4059581394215557
+  },
+  {
+   "molecule_id": "h1_QUMNKJFL",
+   "fired": false,
+   "d_rrf": 2.577284165566856,
+   "d_gl": -0.6879361702624438
+  },
+  {
+   "molecule_id": "h1_QUOCSBQY",
+   "fired": false,
+   "d_rrf": 1.1973500794959588,
+   "d_gl": -0.2606301171029384
+  },
+  {
+   "molecule_id": "h1_QXZJZDXA",
+   "fired": false,
+   "d_rrf": 0.3343214514662649,
+   "d_gl": -3.1022402441306474
+  },
+  {
+   "molecule_id": "h1_RATLAFUN",
+   "fired": false,
+   "d_rrf": 0.36537704246859315,
+   "d_gl": -0.40731653531884504
+  },
+  {
+   "molecule_id": "h1_RBHNIICV",
+   "fired": false,
+   "d_rrf": 2.1937951405713925,
+   "d_gl": -0.014572756134831444
+  },
+  {
+   "molecule_id": "h1_RCYSPTNI",
+   "fired": false,
+   "d_rrf": 0.8766208281360135,
+   "d_gl": -0.355256722376033
+  },
+  {
+   "molecule_id": "h1_RHEAXHXC",
+   "fired": false,
+   "d_rrf": 1.296799205040333,
+   "d_gl": 0.0009365085305719223
+  },
+  {
+   "molecule_id": "h1_RIQYZIBC",
+   "fired": false,
+   "d_rrf": 2.4901885813344764,
+   "d_gl": 0.002116980462328888
+  },
+  {
+   "molecule_id": "h1_RITYPCQL",
+   "fired": false,
+   "d_rrf": 1.1790771641871003,
+   "d_gl": -2.4476124074973438
+  },
+  {
+   "molecule_id": "h1_RJBYAOMC",
+   "fired": false,
+   "d_rrf": 0.9177461092732764,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_RLPQVBNO",
+   "fired": false,
+   "d_rrf": 0.8936368492717301,
+   "d_gl": -1.5316359590768693
+  },
+  {
+   "molecule_id": "h1_RMPNOXBS",
+   "fired": false,
+   "d_rrf": 2.605254185511433,
+   "d_gl": -0.5795105388322834
+  },
+  {
+   "molecule_id": "h1_RNLGOCVV",
+   "fired": false,
+   "d_rrf": 1.5159504859061006,
+   "d_gl": -0.7592261781989461
+  },
+  {
+   "molecule_id": "h1_RNOIVSHQ",
+   "fired": false,
+   "d_rrf": 1.3180015870482475,
+   "d_gl": 0.2618940830944898
+  },
+  {
+   "molecule_id": "h1_ROVSYTOE",
+   "fired": false,
+   "d_rrf": 0.8931277395990929,
+   "d_gl": -0.18021149484919774
+  },
+  {
+   "molecule_id": "h1_RRNQAPWI",
+   "fired": false,
+   "d_rrf": 1.5543168705209087,
+   "d_gl": -2.7084357362636196
+  },
+  {
+   "molecule_id": "h1_RVRCLHLY",
+   "fired": false,
+   "d_rrf": 1.5377625921966152,
+   "d_gl": -2.06028083344139
+  },
+  {
+   "molecule_id": "h1_RWTAVEFX",
+   "fired": false,
+   "d_rrf": 2.492278902980144,
+   "d_gl": -2.6123128883012603
+  },
+  {
+   "molecule_id": "h1_RWTKVWHV",
+   "fired": false,
+   "d_rrf": 2.274352849740965,
+   "d_gl": -0.6078624428361238
+  },
+  {
+   "molecule_id": "h1_RXNZQBBC",
+   "fired": true,
+   "d_rrf": 0.5935183936324688,
+   "d_gl": 0.5747199622532788
+  },
+  {
+   "molecule_id": "h1_RYMUSTZY",
+   "fired": false,
+   "d_rrf": -0.7986054836472014,
+   "d_gl": -1.6781251435358486
+  },
+  {
+   "molecule_id": "h1_RZAFWAGX",
+   "fired": false,
+   "d_rrf": 0.9838348993633292,
+   "d_gl": -0.024805404600438896
+  },
+  {
+   "molecule_id": "h1_RZBMTTVA",
+   "fired": false,
+   "d_rrf": -1.3217454508278348,
+   "d_gl": -2.3055385606404712
+  },
+  {
+   "molecule_id": "h1_RZRWDAXO",
+   "fired": false,
+   "d_rrf": 1.865601744444963,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_SCOPMORJ",
+   "fired": false,
+   "d_rrf": 2.6592843436665365,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_SDPLLAVL",
+   "fired": false,
+   "d_rrf": 2.722688437807326,
+   "d_gl": 2.085505378449143
+  },
+  {
+   "molecule_id": "h1_SEHAUQAR",
+   "fired": false,
+   "d_rrf": 1.8741396905659904,
+   "d_gl": -2.911526575919568
+  },
+  {
+   "molecule_id": "h1_SEHLDWBZ",
+   "fired": false,
+   "d_rrf": 3.3322914881183303,
+   "d_gl": -0.8337366810854918
+  },
+  {
+   "molecule_id": "h1_SGBLDMTZ",
+   "fired": false,
+   "d_rrf": 0.797709438467562,
+   "d_gl": -2.6952676416696337
+  },
+  {
+   "molecule_id": "h1_SGGPHIFZ",
+   "fired": false,
+   "d_rrf": 0.904067399345236,
+   "d_gl": -0.18147552284505375
+  },
+  {
+   "molecule_id": "h1_SIVPYDGZ",
+   "fired": false,
+   "d_rrf": 2.7658609304420048,
+   "d_gl": -0.049627425330365904
+  },
+  {
+   "molecule_id": "h1_SJNCUZRR",
+   "fired": false,
+   "d_rrf": 0.93592352236224,
+   "d_gl": 0.08001792670896202
+  },
+  {
+   "molecule_id": "h1_SKAXPQNT",
+   "fired": false,
+   "d_rrf": 2.2880765074072293,
+   "d_gl": -2.713646364205794
+  },
+  {
+   "molecule_id": "h1_SKQRSMPR",
+   "fired": false,
+   "d_rrf": 0.0,
+   "d_gl": -0.9639411505009119
+  },
+  {
+   "molecule_id": "h1_SMKNIQGX",
+   "fired": false,
+   "d_rrf": 0.7027599014924197,
+   "d_gl": -2.602243850443
+  },
+  {
+   "molecule_id": "h1_SNUUFXLJ",
+   "fired": true,
+   "d_rrf": 1.3460859797922526,
+   "d_gl": 1.381139260898781
+  },
+  {
+   "molecule_id": "h1_SOVACGPR",
+   "fired": false,
+   "d_rrf": 1.3723553345901474,
+   "d_gl": -0.23956976256066176
+  },
+  {
+   "molecule_id": "h1_SPUXJBRW",
+   "fired": false,
+   "d_rrf": 2.6730629341612775,
+   "d_gl": -0.2566294910715494
+  },
+  {
+   "molecule_id": "h1_SXJBRRYA",
+   "fired": false,
+   "d_rrf": 0.9347843962854729,
+   "d_gl": -0.1525658098522118
+  },
+  {
+   "molecule_id": "h1_SXTVBLZL",
+   "fired": false,
+   "d_rrf": 3.4182072957906233,
+   "d_gl": -0.9074809665277344
+  },
+  {
+   "molecule_id": "h1_TUIQZFJH",
+   "fired": false,
+   "d_rrf": 1.2439970088892698,
+   "d_gl": -0.7216095235126205
+  },
+  {
+   "molecule_id": "h1_TVGIGNIT",
+   "fired": false,
+   "d_rrf": 2.522931815542986,
+   "d_gl": -0.05834159792833893
+  },
+  {
+   "molecule_id": "h1_TVLLFNYZ",
+   "fired": false,
+   "d_rrf": -0.16698577818207294,
+   "d_gl": -3.5968929925797717
+  },
+  {
+   "molecule_id": "h1_TVVVCOCD",
+   "fired": false,
+   "d_rrf": 2.01579420259882,
+   "d_gl": -3.241116410771444
+  },
+  {
+   "molecule_id": "h1_TXGNDSQS",
+   "fired": false,
+   "d_rrf": 3.422303389233224,
+   "d_gl": 0.1215979104997329
+  },
+  {
+   "molecule_id": "h1_TYBSKWLY",
+   "fired": false,
+   "d_rrf": 3.0371381017265016,
+   "d_gl": -0.35621517201645636
+  },
+  {
+   "molecule_id": "h1_TYKOGGFV",
+   "fired": false,
+   "d_rrf": 0.860276428847186,
+   "d_gl": -0.9880157671950321
+  },
+  {
+   "molecule_id": "h1_TZMJUJBY",
+   "fired": false,
+   "d_rrf": 2.5376087229417803,
+   "d_gl": -0.0010287984596568656
+  },
+  {
+   "molecule_id": "h1_UABIFJAF",
+   "fired": false,
+   "d_rrf": 1.8896086700289303,
+   "d_gl": -1.1119144081472974
+  },
+  {
+   "molecule_id": "h1_UBCVMWFQ",
+   "fired": false,
+   "d_rrf": 2.685694544705256,
+   "d_gl": -0.18124146971023647
+  },
+  {
+   "molecule_id": "h1_UCFACLAD",
+   "fired": false,
+   "d_rrf": 3.2811995804311094,
+   "d_gl": -0.31171774760953963
+  },
+  {
+   "molecule_id": "h1_UDBMMULN",
+   "fired": false,
+   "d_rrf": 0.5376717618135651,
+   "d_gl": -0.6062926539185902
+  },
+  {
+   "molecule_id": "h1_UFSYDCUO",
+   "fired": false,
+   "d_rrf": 0.9482394392772546,
+   "d_gl": -0.09376005708616075
+  },
+  {
+   "molecule_id": "h1_UIKGLVLK",
+   "fired": false,
+   "d_rrf": 3.1595326584278376,
+   "d_gl": -1.0901285999267483
+  },
+  {
+   "molecule_id": "h1_UIQAFTBX",
+   "fired": false,
+   "d_rrf": 0.23997660776605878,
+   "d_gl": 0.05999037659209602
+  },
+  {
+   "molecule_id": "h1_UMGQYORE",
+   "fired": false,
+   "d_rrf": 1.3579252225904677,
+   "d_gl": -0.659887200631323
+  },
+  {
+   "molecule_id": "h1_UQQOUVKK",
+   "fired": false,
+   "d_rrf": 1.6286316765581723,
+   "d_gl": -2.0451530892553342
+  },
+  {
+   "molecule_id": "h1_UYQPLZPH",
+   "fired": false,
+   "d_rrf": -0.3260707278541315,
+   "d_gl": -0.8028974802653797
+  },
+  {
+   "molecule_id": "h1_VARXVTWM",
+   "fired": false,
+   "d_rrf": 0.22226887971523412,
+   "d_gl": 0.15913883601428358
+  },
+  {
+   "molecule_id": "h1_VEHSXQXA",
+   "fired": false,
+   "d_rrf": 0.8798649892971879,
+   "d_gl": 0.4613978912998231
+  },
+  {
+   "molecule_id": "h1_VEZHICZD",
+   "fired": false,
+   "d_rrf": 1.0707987247478057,
+   "d_gl": -1.9588744558291107
+  },
+  {
+   "molecule_id": "h1_VFSPKFNK",
+   "fired": false,
+   "d_rrf": 3.3109688227411485,
+   "d_gl": -0.48672182058791025
+  },
+  {
+   "molecule_id": "h1_VGEIHSAC",
+   "fired": false,
+   "d_rrf": 0.2329195025096107,
+   "d_gl": 0.0699148365901634
+  },
+  {
+   "molecule_id": "h1_VNOAACRK",
+   "fired": false,
+   "d_rrf": 2.887060052832777,
+   "d_gl": -0.5494025573771899
+  },
+  {
+   "molecule_id": "h1_VONYRYCP",
+   "fired": false,
+   "d_rrf": 0.03940402799331544,
+   "d_gl": -0.6292735736218072
+  },
+  {
+   "molecule_id": "h1_VPQVXDMX",
+   "fired": false,
+   "d_rrf": 0.9581338130803925,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_VSIXZLRQ",
+   "fired": true,
+   "d_rrf": 1.0416806694428362,
+   "d_gl": 1.8593023394296646
+  },
+  {
+   "molecule_id": "h1_VTPLUHGA",
+   "fired": false,
+   "d_rrf": 3.712688751063637,
+   "d_gl": -1.4234601149202895
+  },
+  {
+   "molecule_id": "h1_VTVQSHZE",
+   "fired": false,
+   "d_rrf": 0.7749676846672187,
+   "d_gl": -0.2348212529788567
+  },
+  {
+   "molecule_id": "h1_VTXOXVCC",
+   "fired": false,
+   "d_rrf": 0.3767187679444959,
+   "d_gl": -0.18155912124262108
+  },
+  {
+   "molecule_id": "h1_VTYGLPVV",
+   "fired": false,
+   "d_rrf": 0.7316479005033498,
+   "d_gl": -3.172720070907589
+  },
+  {
+   "molecule_id": "h1_VWCAQGDT",
+   "fired": false,
+   "d_rrf": 2.8470489163631894,
+   "d_gl": -2.951181647875801
+  },
+  {
+   "molecule_id": "h1_VXDOZDRE",
+   "fired": false,
+   "d_rrf": 2.655843157799717,
+   "d_gl": -2.6880951505480155
+  },
+  {
+   "molecule_id": "h1_WAOFGZGU",
+   "fired": false,
+   "d_rrf": -1.334614078032005,
+   "d_gl": -3.3624332581959604
+  },
+  {
+   "molecule_id": "h1_WAXKUPZE",
+   "fired": false,
+   "d_rrf": 1.1631327957974635,
+   "d_gl": 0.4483597640409147
+  },
+  {
+   "molecule_id": "h1_WBCWDGWV",
+   "fired": false,
+   "d_rrf": 0.7251484486396345,
+   "d_gl": -1.1441157771742394
+  },
+  {
+   "molecule_id": "h1_WBMSLSSN",
+   "fired": false,
+   "d_rrf": 0.03967531643667188,
+   "d_gl": -0.556263007972731
+  },
+  {
+   "molecule_id": "h1_WEQIDYQQ",
+   "fired": false,
+   "d_rrf": 2.980183257471458,
+   "d_gl": 0.013581162265915658
+  },
+  {
+   "molecule_id": "h1_WFPHDKDL",
+   "fired": false,
+   "d_rrf": 2.7365583201344257,
+   "d_gl": -0.11520334159957346
+  },
+  {
+   "molecule_id": "h1_WGJJUVDO",
+   "fired": false,
+   "d_rrf": 1.7174656502027426,
+   "d_gl": -0.2526939178209971
+  },
+  {
+   "molecule_id": "h1_WGSCVCVF",
+   "fired": false,
+   "d_rrf": 1.6285167617856409,
+   "d_gl": 0.307300096540543
+  },
+  {
+   "molecule_id": "h1_WKMNLMRR",
+   "fired": false,
+   "d_rrf": 1.1994868927284923,
+   "d_gl": -0.9995746293445186
+  },
+  {
+   "molecule_id": "h1_WKRXXMJH",
+   "fired": false,
+   "d_rrf": 0.8843847712043735,
+   "d_gl": -0.6052335372297326
+  },
+  {
+   "molecule_id": "h1_WLMKWKGC",
+   "fired": false,
+   "d_rrf": 0.14734890184559113,
+   "d_gl": -2.8689199845557556
+  },
+  {
+   "molecule_id": "h1_WNJVVZUL",
+   "fired": false,
+   "d_rrf": 2.8191539704926605,
+   "d_gl": 0.9997514063280567
+  },
+  {
+   "molecule_id": "h1_WOFIYUUU",
+   "fired": false,
+   "d_rrf": -0.1365581595503529,
+   "d_gl": -3.3774267391306
+  },
+  {
+   "molecule_id": "h1_WPWDBGWV",
+   "fired": false,
+   "d_rrf": 0.950243827482081,
+   "d_gl": -0.08839293758631372
+  },
+  {
+   "molecule_id": "h1_WQTQOCMN",
+   "fired": false,
+   "d_rrf": 3.3014922713401713,
+   "d_gl": 1.4827769602661647
+  },
+  {
+   "molecule_id": "h1_WVQSOBDJ",
+   "fired": false,
+   "d_rrf": 0.8629888267875092,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_WYZDNFMJ",
+   "fired": false,
+   "d_rrf": 1.218956788947902,
+   "d_gl": -2.0094896692573325
+  },
+  {
+   "molecule_id": "h1_XCJFTPKS",
+   "fired": false,
+   "d_rrf": 3.2606720584952074,
+   "d_gl": -0.16084818161117864
+  },
+  {
+   "molecule_id": "h1_XHBZNJHE",
+   "fired": false,
+   "d_rrf": 1.401247418619737,
+   "d_gl": -0.508132014202362
+  },
+  {
+   "molecule_id": "h1_XJPRSAZU",
+   "fired": false,
+   "d_rrf": 2.140713277878885,
+   "d_gl": -3.3794744338204925
+  },
+  {
+   "molecule_id": "h1_XKGGFKQJ",
+   "fired": false,
+   "d_rrf": 0.0,
+   "d_gl": -0.3843805654872303
+  },
+  {
+   "molecule_id": "h1_XKHSNAAM",
+   "fired": false,
+   "d_rrf": 2.4473155761739287,
+   "d_gl": -2.815152872207069
+  },
+  {
+   "molecule_id": "h1_XKTADQZJ",
+   "fired": false,
+   "d_rrf": 0.9870499711149545,
+   "d_gl": -2.6162769861090385
+  },
+  {
+   "molecule_id": "h1_XLHMZNBS",
+   "fired": false,
+   "d_rrf": 2.638859091465128,
+   "d_gl": -2.234631521191454
+  },
+  {
+   "molecule_id": "h1_XNPMCNDN",
+   "fired": true,
+   "d_rrf": 1.3419615517247663,
+   "d_gl": 2.3701563608086347
+  },
+  {
+   "molecule_id": "h1_XNQXVSSK",
+   "fired": false,
+   "d_rrf": 2.6757202406180687,
+   "d_gl": -2.365027303336401
+  },
+  {
+   "molecule_id": "h1_XOPKECLI",
+   "fired": false,
+   "d_rrf": -1.2618878186911329,
+   "d_gl": -2.561107278238906
+  },
+  {
+   "molecule_id": "h1_XPGYYLSP",
+   "fired": false,
+   "d_rrf": 0.988173639577975,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_XPVHHCJG",
+   "fired": false,
+   "d_rrf": 3.257924226153822,
+   "d_gl": -1.4649688843183823
+  },
+  {
+   "molecule_id": "h1_XQDXKTRE",
+   "fired": false,
+   "d_rrf": 1.7920499608808962,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_XQXMMVFA",
+   "fired": true,
+   "d_rrf": 1.2300825733411167,
+   "d_gl": 1.0355627249740857
+  },
+  {
+   "molecule_id": "h1_XUDBKRGO",
+   "fired": false,
+   "d_rrf": 0.9878013504684315,
+   "d_gl": -2.5465132312568057
+  },
+  {
+   "molecule_id": "h1_XVKHNAUH",
+   "fired": false,
+   "d_rrf": -1.2800073874938407,
+   "d_gl": -1.106795600822591
+  },
+  {
+   "molecule_id": "h1_YBRRKOAD",
+   "fired": false,
+   "d_rrf": 2.1917269413088976,
+   "d_gl": 0.5057086101761418
+  },
+  {
+   "molecule_id": "h1_YIRZIBQQ",
+   "fired": false,
+   "d_rrf": 2.9630899665946995,
+   "d_gl": 0.1706663250578231
+  },
+  {
+   "molecule_id": "h1_YKMNAYRM",
+   "fired": false,
+   "d_rrf": 3.2853339654374407,
+   "d_gl": 0.7537056721253854
+  },
+  {
+   "molecule_id": "h1_YLKCKIFO",
+   "fired": false,
+   "d_rrf": 2.707197378883974,
+   "d_gl": -0.574376395776262
+  },
+  {
+   "molecule_id": "h1_YLTIJUDT",
+   "fired": false,
+   "d_rrf": 0.9041814471734555,
+   "d_gl": -1.5406930180051992
+  },
+  {
+   "molecule_id": "h1_YOHOPNJD",
+   "fired": false,
+   "d_rrf": 2.7034369903113094,
+   "d_gl": -0.41366654503763
+  },
+  {
+   "molecule_id": "h1_YORHIVCD",
+   "fired": true,
+   "d_rrf": 1.2700686125936533,
+   "d_gl": 1.3111537246771459
+  },
+  {
+   "molecule_id": "h1_YQYLRAIO",
+   "fired": false,
+   "d_rrf": 2.453676371156357,
+   "d_gl": -4.291249896408906
+  },
+  {
+   "molecule_id": "h1_YRTCXQVB",
+   "fired": false,
+   "d_rrf": 0.3130270484506583,
+   "d_gl": -1.1834876827376055
+  },
+  {
+   "molecule_id": "h1_YTBATGQW",
+   "fired": false,
+   "d_rrf": 0.9548168997869602,
+   "d_gl": -0.01803774738484032
+  },
+  {
+   "molecule_id": "h1_YTJMSKCC",
+   "fired": false,
+   "d_rrf": 3.1901345179897964,
+   "d_gl": 0.618393335734706
+  },
+  {
+   "molecule_id": "h1_YUWSZRNS",
+   "fired": false,
+   "d_rrf": 1.5604531492345637,
+   "d_gl": -4.287051906814125
+  },
+  {
+   "molecule_id": "h1_YVVTXEPR",
+   "fired": false,
+   "d_rrf": -0.8624798743290205,
+   "d_gl": -0.9344432850711061
+  },
+  {
+   "molecule_id": "h1_YWCZDHKA",
+   "fired": false,
+   "d_rrf": 1.8127528091432161,
+   "d_gl": -2.145870096623375
+  },
+  {
+   "molecule_id": "h1_YXFCZMRF",
+   "fired": false,
+   "d_rrf": 3.2520130360995667,
+   "d_gl": -0.11747705573237877
+  },
+  {
+   "molecule_id": "h1_YYJLNZVP",
+   "fired": false,
+   "d_rrf": 1.317615840693715,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_YYWHKENN",
+   "fired": false,
+   "d_rrf": 1.2983918245471404,
+   "d_gl": -0.4172249530318408
+  },
+  {
+   "molecule_id": "h1_ZANHCYNB",
+   "fired": false,
+   "d_rrf": 3.359586443178456,
+   "d_gl": -1.0176247579595608
+  },
+  {
+   "molecule_id": "h1_ZCIGNNXD",
+   "fired": false,
+   "d_rrf": -1.4539459262037,
+   "d_gl": -3.10959336458119
+  },
+  {
+   "molecule_id": "h1_ZHGCTRVO",
+   "fired": false,
+   "d_rrf": 0.8908009240354362,
+   "d_gl": 0.18928593119033987
+  },
+  {
+   "molecule_id": "h1_ZHJBPLLY",
+   "fired": false,
+   "d_rrf": 2.9814455295916473,
+   "d_gl": 0.02118678108500438
+  },
+  {
+   "molecule_id": "h1_ZIPGFCDJ",
+   "fired": true,
+   "d_rrf": 1.295265700283182,
+   "d_gl": 1.2543740975567745
+  },
+  {
+   "molecule_id": "h1_ZNLMFWUL",
+   "fired": false,
+   "d_rrf": 1.1607413044263184,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_ZOBWROQF",
+   "fired": false,
+   "d_rrf": 2.2983382997324053,
+   "d_gl": -4.024509377192352
+  },
+  {
+   "molecule_id": "h1_ZOVXHQNY",
+   "fired": false,
+   "d_rrf": 1.2069881741548931,
+   "d_gl": 0.4209384137782345
+  },
+  {
+   "molecule_id": "h1_ZRBBZQRL",
+   "fired": false,
+   "d_rrf": 1.4543375938058274,
+   "d_gl": -0.06574552069434114
+  },
+  {
+   "molecule_id": "h1_ZRNNVKOP",
+   "fired": false,
+   "d_rrf": 1.3522139977254937,
+   "d_gl": -0.7374438839171852
+  },
+  {
+   "molecule_id": "h1_ZSEOKAWG",
+   "fired": false,
+   "d_rrf": 2.7651327283183456,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_ZTCWHXIU",
+   "fired": false,
+   "d_rrf": 1.6899714010757452,
+   "d_gl": -0.6675093319109628
+  },
+  {
+   "molecule_id": "h1_ZTEGDUOG",
+   "fired": false,
+   "d_rrf": 2.7133967230956566,
+   "d_gl": 0.0
+  },
+  {
+   "molecule_id": "h1_ZUPUCKSF",
+   "fired": false,
+   "d_rrf": 2.938707657736776,
+   "d_gl": 0.11426082036281415
+  },
+  {
+   "molecule_id": "h1_ZVVHEPUW",
+   "fired": false,
+   "d_rrf": 1.2131656214290503,
+   "d_gl": 0.3373404905014815
+  }
+ ]
+}

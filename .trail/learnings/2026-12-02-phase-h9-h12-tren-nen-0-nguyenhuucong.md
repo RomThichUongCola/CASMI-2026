@@ -3,7 +3,7 @@ title: "Phase H9-H12 tren nen 0.515: khoa 100% Positive Ranks 1..3, chi phau thu
 author: Nguyenhuucong
 date: 2026-12-02
 branch: main
-cost: { minutes: 224, tokens: 1298261 }
+cost: { minutes: 238, tokens: 1324598 }
 id: l-ead02568
 scope: repo
 status: active
@@ -66,6 +66,23 @@ Ngày 02/12/2026 đã xác định cách đọc tiến độ nghiên cứu do ph
   - **`CopyEdit-v3` đơn lẻ (`with ΔFormula`, `df=True`)**: `valid 83.9%`, **`exact_mass_ok = 35.89%` (gấp 7.25× `v2`!)**, **`novel = 98.2%`**, **`Recall = 21/37 (56.8%!)`** (Easy **`4/5 80.0%`**, Medium **`15/18 83.3%`**, Hard **`2/14 14.3%`**) — nâng trần `pure de-novo C3` từ `40.3% → 74.2%`!
   - **Paired Bootstrap `v3` vs `v2`**: **`ΔRecall = +27.0%`, `95% CI = [+10.8%, +43.2%]`, `p = 0.0000`, `W/T/L = 11/25/1`**!
 Ngày 02/12/2026, khi phân tích điểm yếu CopyEdit-v3: phân tích đầu tiên (của tôi) dựa trên benchmark oracle tier (Hard 2/14, mass_ok 35.9%) và đề xuất #1 là "mở rộng parent gallery bằng thư viện cấu trúc công khai (COCONUT/PubChemLite/LOTUS/ChEBI)". Đề xuất đó là NGÕ CỤT, đúng như người dùng đoán: repo đã đo sẵn timsTOF chỉ trùng 0.3% PubChemLite, edit-channel candidates 0.01% PubChemLite, 0% COCONUT — gallery mở rộng thêm cấu trúc mà gần như không phân tử nào gần về cấu trúc với truy vấn timsTOF, nên ceiling không nhích. Nguyên nhân sai phương pháp: đo trên tier đã được cấp parent tốt (oracle) nên thấy "generator là nút thắt", trong khi chuỗi thật (non-oracle: formula → parent retrieval → generation) có nút thắt ở khâu truy hồi parent (mean max_Tan=0.244, chỉ 2/37 đạt ≥0.55 — đo bởi eval_c3_copyedit_nonoracle.py của phiên Antigravity). Bài học: luôn tách chuỗi end-to-end thật thành từng khâu và đo từng khâu TRƯỚC khi chọn đòn bẩy; benchmark có điều kiện oracle chỉ chẩn đoán được khâu cuối.
+- Kiểm chứng **100% Non-Oracle** trên 37 ca `c3_pure_denovo_not_in_pc` bị hụt (`scripts/eval_c3_copyedit_nonoracle.py`, `scripts/bench_c3_ms2_analog_retriever.py`) khoanh vùng chính xác **100% nút thắt nằm ở khâu Truy hồi Cross-Mass Analog**, KHÔNG phải ở `CopyEdit-v3` hay Formula:
+  - **Formula Non-Oracle (từ base Top-5)**: Top-1 `24/37 (64.9%)`, Top-2 **`27/37 (73.0%)`**.
+  - **Sức mạnh sinh `CopyEdit-v3` khi có analog `Tan ≥ 0.55`**: **`19/23 (82.6%)`** (Oracle) và **`2/2 (100%)`** (Non-Oracle).
+  - **Chất lượng Cross-Mass Analog Non-Oracle hiện tại (`≥ 0.55` trên 275k `train_structs`)**:
+    - Base Top-3 same-mass FP: `2/37` (`mean max_Tan = 0.244`) -> End-to-End Recall `2/37` (`0302`, `0308`).
+    - `SCR-v7 z_spec @ z_mol` Top-5/10/20: `0/37`, `1/37`, `2/37` (vì `SCR-v7` train InfoNCE cùng khối lượng -> đẩy analog khác khối lượng ra xa!).
+    - `MS2 Frag+NL Cosine (0.5 Da)` Top-5/10/20: `2/37`, `2/37`, `4/37` (`mean = 0.277`).
+    - Union (5 SCR-v7 + 5 MS2-NL): `2/37` -> End-to-End Recall `1/37` (`0313`).
+- **Đòn bẩy lớn nhất để mở khóa `+10..15/37` Class 3 Non-Oracle**: thay bộ truy hồi analog bằng (1) **`10,226-bit` Predicted-FP** của `0.515` (`casmi26-scorer-v2-model` + `casmi-scorer-x1full` × `pool_fp.npy` 710k chất) và/hoặc (2) train **`Spec2TanimotoNet`** (học trực tiếp `cos(z_spec, z_mol) ≈ Tanimoto(GT, cand)` trên cả cross-mass analogs, không đẩy analog `Tan=0.80` ra xa như InfoNCE!).
+- Hiện tại **`MS2 Frag+NL Cosine` (`0.5 Da`, `4/37 >= 0.55`, `mean = 0.277`)** là bộ truy hồi cross-mass vật lý mạnh nhất trên 37 ca khó. Nếu tiếp tục nhánh Class 3 sau khi có điểm `Phase H13 v4` (`59264101`), ưu tiên nâng **`MS2 Frag+NL Cosine` lên độ phân giải `0.02 Da` (Modified Cosine chuẩn GNPS)** kết hợp **`DreaMS` embedding** đã có sẵn trong `0.515`, thay vì train thêm dual-encoder FP.
+- Đã submit **`Phase H13` v4 (`59264101`)** (`PosLk3`, `alpha_neg=0.35`, `neg_rk1_margin=0.10`, 4-Model `Neg-GLACIER v1+v2+v3+v4`) — toàn bộ 5 checkpoint (`neg_glacier_v1..v4` + `copyedit_v3_deltaformula`) đã upload an toàn lên Kaggle.
+- **Enveda180_DreaMS (same `ionization_mode` + `|ΔMass| <= 120 Da`)** is the best 100% Non-Oracle cross-mass analog retriever tested on the 37 missed pure de-novo Class 3 molecules (0% leak, excl all 400 clean-val `ik14`s), requiring **0 training** and **0 extra Kaggle dataset uploads** (already mounted at `/kaggle/input/casmi26-attributed-v4g-reproduction-assets/hengck23-dreams-enveda-casmi26/`):
+  - `Top-5`: `5/37 >= 0.55 (13.5%)`, `mean_max_Tan = 0.229`
+  - `Top-20`: `6/37 >= 0.55 (16.2%)`, `8/37 >= 0.50 (21.6%)`, `9/37 >= 0.45 (24.3%)`, `mean_max_Tan = 0.284`
+  - `Top-50`: `6/37 >= 0.55`, `8/37 >= 0.50`, `10/37 >= 0.45`, `mean_max_Tan = 0.301`
+  - Speed: `10.5s` total on RTX 3060 GPU for all 96 spectra against 1,153,785 pre-embedded `Enveda180` spectra.
+- **100% Non-Oracle End-to-End `DreaMS + CopyEdit-v3-DeltaFormula`** (`nguynhucng/casmi26-c3-copyedit-v3-deltaformula-ckpt`, `57 MB`) recovered **`2/37 (5.4%)`** missed pure de-novo Class 3 molecules (`valclean_c3_0302` via `F1+DreaMS_r1 tan=0.62`, `valclean_c3_0313` via `F2+DreaMS_r5 tan=0.59`), both from **DreaMS Top-5** (`mean_cands = 150.9/mol`). Combined with `Base Top-3 FP` (`2/37`), non-oracle Class 3 pure de-novo recovery is **2–4/37** (+3.2% to +6.5% pure de-novo Recall, ~`+0.002 to +0.005` expected LB when triggered on low-confidence queries).
 
 ## Tried and ruled out
 - `Phase H5 (0.454)`, `H6 (0.451)`, `H8 (0.453)`: mở khóa `mol_lib_max < 0.85` và thay Rank 1..3 bằng ML meta-ranker -> mất nặng `library_max` `[0.45, 0.85)` và `aprior` + Parent Spectrum Reranking.
@@ -80,6 +97,12 @@ Ngày 02/12/2026, khi phân tích điểm yếu CopyEdit-v3: phân tích đầu 
 - **Hướng A2 (`scripts/bench_c3_crossmass_edit_gen.py`)**: Cross-mass 1-step SMARTS edits chỉ cứu `+2/37` dù `25/37` (`68%`) ca bị hụt có analog khác khối lượng `Tanimoto ≥ 0.50` (`median = 0.586`) — vì phần lớn ca Class 3 là đổi nguyên cụm R-group / nhiều bước.
 - "Mở rộng gallery parent bằng thư viện cấu trúc công khai" — bác bằng số đo sẵn có (timsTOF ∩ PubChemLite 0.3%; COCONUT 0%). Gallery không cứu được query anchor kém.
 - "Train parent khó hơn vì train quá dễ" — bác bằng đo phân bố Tanimoto của NN trong train: NN1 median 0.557 (47% Hard), NN3 median 0.472 (80% Hard). Train đã khó sẵn.
+- **Hướng 1 (`scripts/bench_c3_fpnet_crossmass_retriever.py`) — 5-fold `FPNet` (`10,226-bit`) Soft-Tanimoto quét toàn bộ 710k `pool_fp.npy` không khóa khối lượng**: `Top-5/10/20` chỉ đạt `mean max_Tan = 0.091/0.095/0.104`, **`0/37 >= 0.55`**, End-to-End `CopyEdit-v3` = **`0/37`** (vì `FPNet` chỉ hiệu chuẩn trong cửa sổ `±10 ppm`, mở tự do bị lệch sang các phân tử khổng lồ nhiều bit trùng nền).
+- **Hướng 2 (`scripts/train_c3_spec2tanimoto.py`, 8 epochs, `11.24M` params, `199k` mols)**: `Top-5/10/20` chỉ đạt `0.135/0.148/0.189`, **`1/37 >= 0.55`** — nguyên nhân: (1) 37 ca bị hụt là 37 ca khó nhất sau khi `0.512` (`vt_runner` + 3 neural FP + DreaMS) đã nhặt hết `25/62` ca dễ hơn, và (2) loss ListNet vẫn có đường chéo `i == j` (`T = 1.0`, chiếm `99.9%` softmax) + `mass` trong `mol_enc` nên vẫn ưu tiên khớp đúng khối lượng hơn là cấu trúc con.
+- **`Spec2TanimotoNet v1` & `v2`** (`scripts/train_c3_spec2tanimoto.py`, 11.23M bi-encoder trained from scratch on 199k spectra): v1 got `1/37 >= 0.55` (mass/self-match shortcut); v2 (removed `mass`/`prec_mz` + masked `t_gt >= 0.98`) got **`0/37 >= 0.55`** (`Top-20 mean_max_Tan = 0.161`) across 5 epochs — training a small `MS2 -> FP` bi-encoder from scratch cannot beat pre-trained spectrum-to-spectrum foundation models (`DreaMS`) over 275k molecules without a mass filter.
+- **`FPNet 10,226-bit` without mass window** (`scripts/bench_c3_fpnet_crossmass_retriever.py`): `0/37 >= 0.55`.
+- **`MassSpecGym_DreaMS` alone** (`231,104` spectra): `0/37 >= 0.55` (`Top-50 mean_max_Tan = 0.206`) — too small/domain-mismatched compared to `Enveda180_DreaMS` (`1.15M` spectra).
+- **`SCR-v7` same-mass InfoNCE**: `2/37 >= 0.55`; `MS2 Frag+NL Cosine (0.5 Da)`: `4/37 >= 0.55` (`mean = 0.277`).
 
 ## Watch out
 - Cache offline Clean 50/25/25 chạy trên nền `0.512` (chưa có Parent Spectrum Reranking của `0.515`), nên không được tin điểm tổng offline nếu điểm tăng đến từ việc đảo Rank 1 Positive Mode.
@@ -115,3 +138,5 @@ In the code: conversation id phiên đang chạy là e3b9d6e8-17d1-4312-9c48-f36
 3. Gate_Spec thật sự được implement ở train_c3_copyedit_v2.py:680 (Ep1 +0.0965 → Ep3 +0.0061); v3 train loop đánh rơi instrument này — đừng nói "gate chỉ là docstring".
 
 In the code: eval_c3_copyedit_nonoracle.py (mới, untracked) chứa phép tách chuỗi; kết quả: formula top-1 24/37 (64.9%), non-oracle analogs mean max_Tan 0.244, non-oracle end-to-end 2/37 vs oracle 21/37.
+- **`CopyEdit-v3` inference input scaling**: `CopyEditV3` (`scripts/train_c3_copyedit_v3_deltaformula.py`) expects **RAW** `m_target` (exact mass in Da, NOT `/500`), **RAW** `delta_mass` (in Da, NOT `/100`), **RAW** `collision_energy_ev` (NOT `/100`), and `parent_ids` encoded with `vocab.encode(smi, max_len=MAX_LEN, add_bos_eos=True)` padded to `MAX_LEN` with `PAD_ID`. Scaling them by `/500` or `/100` silently drops Recall to `0/37`!
+- **`CopyEdit-v3` checkpoint keys**: `/workspace/c2c3_dev/ckpts/c3_copyedit_v3/copyedit_v3_deltaformula_best.pt` stores weights under `model_state_dict` and vocab under `vocab` / `vocab_itos` (43 tokens).

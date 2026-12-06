@@ -1,0 +1,145 @@
+{
+  "candidates": "artifacts/c2_ltr_ranker/candidate_rows.parquet",
+  "pred_probs": "artifacts/c2_fpds/massbank_pred_union.npy",
+  "queries": 248,
+  "coverage": 193,
+  "rows": [
+    {
+      "name": "base_rrf",
+      "metrics": {
+        "molecules": 248,
+        "covered": 182,
+        "coverage": 0.7338709677419355,
+        "top1": 0.31048387096774194,
+        "mrr": 0.43421457786093004
+      },
+      "paired": null
+    },
+    {
+      "name": "tail_safe_glacier",
+      "metrics": {
+        "molecules": 248,
+        "covered": 184,
+        "coverage": 0.7419354838709677,
+        "top1": 0.31048387096774194,
+        "mrr": 0.4594638090318366
+      },
+      "paired": {
+        "delta": 0.025249231170906633,
+        "lo": 0.012750634264977268,
+        "hi": 0.03809566174834604,
+        "p_better": 1.0,
+        "better": 49,
+        "worse": 18
+      }
+    },
+    {
+      "name": "glacier+fp_full_w0.25",
+      "metrics": {
+        "molecules": 248,
+        "covered": 183,
+        "coverage": 0.7379032258064516,
+        "top1": 0.3629032258064516,
+        "mrr": 0.49788723785134426
+      },
+      "paired": {
+        "delta": 0.03842342881950767,
+        "lo": 0.015062209667338662,
+        "hi": 0.061051882844921135,
+        "p_better": 0.9995,
+        "better": 53,
+        "worse": 17
+      }
+    },
+    {
+      "name": "glacier+fp_tailsafe_w0.25",
+      "metrics": {
+        "molecules": 248,
+        "covered": 183,
+        "coverage": 0.7379032258064516,
+        "top1": 0.31048387096774194,
+        "mrr": 0.46303060702697146
+      },
+      "paired": {
+        "delta": 0.003566797995134907,
+        "lo": -0.0007122317277719189,
+        "hi": 0.008216815508224246,
+        "p_better": 0.944,
+        "better": 19,
+        "worse": 8
+      }
+    },
+    {
+      "name": "glacier+fp_full_w0.5",
+      "metrics": {
+        "molecules": 248,
+        "covered": 183,
+        "coverage": 0.7379032258064516,
+        "top1": 0.36693548387096775,
+        "mrr": 0.4981659634400745
+      },
+      "paired": {
+        "delta": 0.038702154408237856,
+        "lo": 0.013677358968737311,
+        "hi": 0.0636352208987318,
+        "p_better": 0.99875,
+        "better": 55,
+        "worse": 29
+      }
+    },
+    {
+      "name": "glacier+fp_tailsafe_w0.5",
+      "metrics": {
+        "molecules": 248,
+        "covered": 183,
+        "coverage": 0.7379032258064516,
+        "top1": 0.31048387096774194,
+        "mrr": 0.462206862057586
+      },
+      "paired": {
+        "delta": 0.00274305302574938,
+        "lo": -0.004341645375185434,
+        "hi": 0.01027541130221267,
+        "p_better": 0.775,
+        "better": 24,
+        "worse": 22
+      }
+    },
+    {
+      "name": "glacier+fp_full_w1.0",
+      "metrics": {
+        "molecules": 248,
+        "covered": 181,
+        "coverage": 0.7298387096774194,
+        "top1": 0.3346774193548387,
+        "mrr": 0.47071547851789786
+      },
+      "paired": {
+        "delta": 0.011251669486061244,
+        "lo": -0.01844617116830051,
+        "hi": 0.041309442531129725,
+        "p_better": 0.77625,
+        "better": 53,
+        "worse": 46
+      }
+    },
+    {
+      "name": "glacier+fp_tailsafe_w1.0",
+      "metrics": {
+        "molecules": 248,
+        "covered": 181,
+        "coverage": 0.7298387096774194,
+        "top1": 0.31048387096774194,
+        "mrr": 0.45525848927058604
+      },
+      "paired": {
+        "delta": -0.004205319761250583,
+        "lo": -0.013812677712373357,
+        "hi": 0.005504164006091835,
+        "p_better": 0.206,
+        "better": 25,
+        "worse": 32
+      }
+    }
+  ]
+}

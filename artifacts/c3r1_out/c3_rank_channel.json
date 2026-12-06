@@ -1,0 +1,14 @@
+{
+ "status": "applied",
+ "inserted": 341,
+ "processed": 400,
+ "gen_nonempty": 344,
+ "already_present": 50,
+ "errors": 0,
+ "budget_hit": 0,
+ "seconds": 806.4,
+ "pos": 1,
+ "k": 20,
+ "cap": 150,
+ "engine_seconds": 86.6
+}

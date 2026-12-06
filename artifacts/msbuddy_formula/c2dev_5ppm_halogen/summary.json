@@ -1,0 +1,33 @@
+{
+  "queries": 300,
+  "formula_coverage": 1.0,
+  "top1": 0.78,
+  "top3": 0.9566666666666667,
+  "top5": 0.9766666666666667,
+  "top10": 0.9933333333333333,
+  "top25": 1.0,
+  "mrr@25": 0.8653767806267805,
+  "median_truth_rank": 1.0,
+  "median_candidates": 48.0,
+  "max_candidates": 350,
+  "rank_counts": {
+    "1": 234,
+    "2": 35,
+    "3": 18,
+    "4": 2,
+    "5": 4,
+    "6": 1,
+    "7": 2,
+    "8": 1,
+    "9": 1,
+    "13": 1,
+    "21": 1
+  },
+  "dataset": "timstof_seed0",
+  "queries_path": "artifacts/c2_fpds/dev_queries_msbuddy.parquet",
+  "candidate_ppm": 5.0,
+  "ms2_ppm": 10.0,
+  "instrument": "qtof",
+  "halogen": true,
+  "uses_neutral_mass": false
+}

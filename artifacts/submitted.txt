@@ -537,3 +537,7 @@ Ky vong: 0.495 +- 0.002 (bang dinh, KHONG vuot). Neu ra >= 0.497 moi coi la cong
 59285749 | 0.508 | nguynhucng/casmi26-0516-h15-possurg v1 | 2026-12-04 COMPLETE
   VERDICT: -0.008. Pos surgery KHONG co lock (lib_cols bug) — rerank cả
   Class-1 library hits. Xác nhận lại luật rank-1 của repo.
+v214fork
+h17v2
+f523
+f524

@@ -1,0 +1,28 @@
+{
+ "n_spectra": 3649,
+ "n_structures": 297,
+ "in_pool": 104,
+ "in_pool_frac": 0.3502,
+ "formula_group_ok": 160,
+ "formula_group_frac": 0.5387,
+ "both": 63,
+ "by_instrument": {
+  "LC-ESI-QFT": 2847,
+  "LC-ESI-QTOF": 782,
+  "ESI-TOF": 14,
+  "GC-APCI-QTOF": 4,
+  "LC-ESI-ITFT": 2
+ },
+ "by_adduct": {
+  "[M+H]+": 2659,
+  "[M-H]-": 984,
+  "[M]+": 3,
+  "[M+CH3COO]-": 2,
+  "[M-H2O+H]+": 1
+ },
+ "by_mode": {
+  "1": 2663,
+  "-1": 986
+ },
+ "n_peaks_median": 18.0
+}

@@ -1,0 +1,183 @@
+{
+  "domain": {
+    "queries": 248,
+    "metric": "MRR@25"
+  },
+  "base": {
+    "molecules": 248,
+    "covered": 180,
+    "coverage": 0.7258064516129032,
+    "top1": 0.34274193548387094,
+    "mrr": 0.4509199593498429
+  },
+  "pc": {
+    "molecules": 248,
+    "covered": 90,
+    "coverage": 0.3629032258064516,
+    "top1": 0.10080645161290322,
+    "mrr": 0.1501912151129107
+  },
+  "eng": {
+    "molecules": 248,
+    "covered": 147,
+    "coverage": 0.592741935483871,
+    "top1": 0.12903225806451613,
+    "mrr": 0.23236859425127177
+  },
+  "pref": {
+    "molecules": 248,
+    "covered": 168,
+    "coverage": 0.6774193548387096,
+    "top1": 0.23387096774193547,
+    "mrr": 0.38100576276453885
+  },
+  "tail": {
+    "molecules": 248,
+    "covered": 91,
+    "coverage": 0.36693548387096775,
+    "top1": 0.3024193548387097,
+    "mrr": 0.3311155913978495
+  },
+  "overflow": {
+    "molecules": 248,
+    "covered": 4,
+    "coverage": 0.016129032258064516,
+    "top1": 0.008064516129032258,
+    "mrr": 0.01075268817204301
+  },
+  "rrf_union": {
+    "molecules": 248,
+    "covered": 182,
+    "coverage": 0.7338709677419355,
+    "top1": 0.31048387096774194,
+    "mrr": 0.43421457786093004
+  },
+  "glacier_blends": {
+    "glacier_w0": {
+      "molecules": 248,
+      "covered": 182,
+      "coverage": 0.7338709677419355,
+      "top1": 0.31048387096774194,
+      "mrr": 0.43421457786093004
+    },
+    "glacier_w0.1": {
+      "molecules": 248,
+      "covered": 182,
+      "coverage": 0.7338709677419355,
+      "top1": 0.34274193548387094,
+      "mrr": 0.4615074111267186
+    },
+    "glacier_w0.25": {
+      "molecules": 248,
+      "covered": 182,
+      "coverage": 0.7338709677419355,
+      "top1": 0.3709677419354839,
+      "mrr": 0.4822766245192715
+    },
+    "glacier_w0.5": {
+      "molecules": 248,
+      "covered": 183,
+      "coverage": 0.7379032258064516,
+      "top1": 0.3629032258064516,
+      "mrr": 0.48859362464438366
+    },
+    "glacier_w0.75": {
+      "molecules": 248,
+      "covered": 184,
+      "coverage": 0.7419354838709677,
+      "top1": 0.3588709677419355,
+      "mrr": 0.48806254552946216
+    },
+    "glacier_w1": {
+      "molecules": 248,
+      "covered": 184,
+      "coverage": 0.7419354838709677,
+      "top1": 0.35080645161290325,
+      "mrr": 0.4840045163960012
+    },
+    "glacier_w1.5": {
+      "molecules": 248,
+      "covered": 185,
+      "coverage": 0.7459677419354839,
+      "top1": 0.3588709677419355,
+      "mrr": 0.48077616797568223
+    },
+    "glacier_w2": {
+      "molecules": 248,
+      "covered": 185,
+      "coverage": 0.7459677419354839,
+      "top1": 0.3709677419354839,
+      "mrr": 0.4846711489698094
+    }
+  },
+  "formula_oracle": {
+    "molecules": 248,
+    "covered": 188,
+    "coverage": 0.7580645161290323,
+    "top1": 0.45161290322580644,
+    "mrr": 0.5559961096251418,
+    "deployable": false,
+    "reason": "uses the MassBank molecular formula at evaluation"
+  },
+  "formula_oracle_glacier_w0.5": {
+    "molecules": 248,
+    "covered": 188,
+    "coverage": 0.7580645161290323,
+    "top1": 0.43548387096774194,
+    "mrr": 0.538027933088417,
+    "deployable": false,
+    "reason": "uses the MassBank molecular formula at evaluation"
+  },
+  "selected": "glacier_w0.5",
+  "tail_safe_glacier_w0.5": {
+    "molecules": 248,
+    "covered": 183,
+    "coverage": 0.7379032258064516,
+    "top1": 0.34274193548387094,
+    "mrr": 0.4775049149669643
+  },
+  "paired_vs_base": {
+    "delta": 0.03767366529454075,
+    "lo": 0.01400935173386693,
+    "hi": 0.061928734400052865,
+    "p_better": 0.99875
+  },
+  "tail_safe_paired_vs_base": {
+    "delta": 0.026584955617121375,
+    "lo": 0.01601418157557208,
+    "hi": 0.037969929403818034,
+    "p_better": 1.0
+  },
+  "by_source": {
+    "Athens_Univ": {
+      "molecules": 2,
+      "base_mrr": 0.23809523809523808,
+      "variant_mrr": 0.29166666666666663,
+      "delta": 0.053571428571428575
+    },
+    "Eawag": {
+      "molecules": 185,
+      "base_mrr": 0.44592235249322343,
+      "variant_mrr": 0.490964392964393,
+      "delta": 0.04504204047116957
+    },
+    "MSSJ": {
+      "molecules": 1,
+      "base_mrr": 0.0,
+      "variant_mrr": 0.0,
+      "delta": 0.0
+    },
+    "MUI": {
+      "molecules": 48,
+      "base_mrr": 0.5789511992636992,
+      "variant_mrr": 0.5969832251082251,
+      "delta": 0.018032025844525845
+    },
+    "Qingdao_University": {
+      "molecules": 12,
+      "base_mrr": 0.08888888888888889,
+      "variant_mrr": 0.09202317290552585,
+      "delta": 0.003134284016636958
+    }
+  }
+}

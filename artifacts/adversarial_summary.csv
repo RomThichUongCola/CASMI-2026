@@ -1,0 +1,7 @@
+name,n_pos,n_neg,auc
+AV-3 timsTOF vs máy khác (bỏ instrument_type),64042,80002,1.0
+AV-1 test vs train ngẫu nhiên (đủ đặc trưng),1213,144044,0.8712754044909131
+AV-1b test vs train ngẫu nhiên (bỏ instrument_type),1213,144044,0.8708824266861015
+AV-2 test vs train timsTOF (mọi dải khối lượng),1213,60000,0.6963641636141638
+"AV-6 test vs train timsTOF trong cửa sổ, nền cân theo PHÂN TỬ",1213,6768,0.6051179249111303
+AV-5 test vs train timsTOF trong cửa sổ khối lượng của placeholder,1213,45553,0.586049460198809

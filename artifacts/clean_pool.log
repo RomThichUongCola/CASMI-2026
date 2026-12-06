@@ -1,0 +1,45 @@
+[pool] rowgroup 1/21 keys=22818
+[pool] rowgroup 2/21 keys=43606
+[pool] rowgroup 3/21 keys=64360
+[pool] rowgroup 4/21 keys=85107
+[pool] rowgroup 5/21 keys=105748
+[pool] rowgroup 6/21 keys=126517
+[pool] rowgroup 7/21 keys=147455
+[pool] rowgroup 8/21 keys=168317
+[pool] rowgroup 9/21 keys=189851
+[pool] rowgroup 10/21 keys=214774
+[pool] rowgroup 11/21 keys=229774
+[pool] rowgroup 12/21 keys=234052
+[pool] rowgroup 13/21 keys=239707
+[pool] rowgroup 14/21 keys=247010
+[pool] rowgroup 15/21 keys=254224
+[pool] rowgroup 16/21 keys=261402
+[pool] rowgroup 17/21 keys=264195
+[pool] rowgroup 18/21 keys=264646
+[pool] rowgroup 19/21 keys=265623
+[pool] rowgroup 20/21 keys=273544
+[pool] rowgroup 21/21 keys=273544
+[pool] 273544 cau truc, 2.19 GB
+  200/2000
+  400/2000
+  600/2000
+  800/2000
+  1000/2000
+  1200/2000
+  1400/2000
+  1600/2000
+  1800/2000
+  2000/2000
+  train: /var/home/nguyenhuucong/ExtendStorage/PycharmProjects/CASMI-2026/data/raw/train.parquet
+  queries: 2000
+  structures: 273544
+  ppm: 10.0
+  topk: 25
+  median_candidates: 57.0
+  coverage_at_25: 1.0
+  covered: 2000
+  top1_given_covered: 0.999
+  mrr: 0.9995
+  loss_from_ranking: 0.0005
+  loss_from_coverage: 0.0
+  share_of_loss_from_ranking: 1.0

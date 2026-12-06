@@ -1,0 +1,15 @@
+{
+  "V1": {
+    "w_top": 0.25,
+    "w_mid": 0.25,
+    "rescue": 0,
+    "label": "Neural RRF 0.25 - public 0.466 recipe",
+    "offset": 3.0,
+    "file": "submission_V1.csv",
+    "sha256": "0069938dadc8686f49a481244604ea551603a902034d2c3c9f537751bd77b878",
+    "active_rows": 12,
+    "changed_rows": 12,
+    "changed_top1": 0,
+    "rescued": 0
+  }
+}
