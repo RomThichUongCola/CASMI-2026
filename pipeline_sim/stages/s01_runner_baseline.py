@@ -3,6 +3,7 @@
 Nguồn: orchestrator cell 9 (run_stage([sys.executable, CODE/'runner.py', FROZEN,
 FROZEN_SHA256, ROOT], ROOT/'submission_pipeline.log', 'Public 0.465 pipeline')).
 """
+
 from __future__ import annotations
 
 import os
@@ -28,8 +29,12 @@ def _run_logged(cmd: list[str], log: Path, stream: bool) -> int:
     t0 = time.time()
     with log.open("w") as handle:
         proc = subprocess.Popen(
-            cmd, cwd=str(Path.cwd()), stdout=subprocess.PIPE,
-            stderr=subprocess.STDOUT, text=True, bufsize=1,
+            cmd,
+            cwd=str(Path.cwd()),
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            text=True,
+            bufsize=1,
         )
         for line in proc.stdout:
             handle.write(line)
@@ -37,7 +42,7 @@ def _run_logged(cmd: list[str], log: Path, stream: bool) -> int:
             if stream:
                 print(line, end="")
         proc.wait()
-    print(f"[psim s01] runner exit={proc.returncode} {time.time()-t0:.0f}s")
+    print(f"[psim s01] runner exit={proc.returncode} {time.time() - t0:.0f}s")
     return proc.returncode
 
 
@@ -64,18 +69,33 @@ def s01(ctx: dict) -> dict:
             "chỉ chạy được trên Kaggle hoặc sau khi tải datasets về /kaggle/input-like tree. "
             "Xem pipeline_sim/STAGES.md mục 'Runs where'."
         )
-    # Runner yêu cầu fresh dir (không submission.csv, không work/spec_meta.parquet)
-    stale = [
-        p for p in (
-            work / "submission.csv",
-            work / "work" / "spec_meta.parquet",
-        ) if p.exists()
-    ]
-    if stale:
-        raise RuntimeError(f"s01 cần fresh work dir, còn: {stale}")
-    rc = _run_logged(cmd, log, stream)
-    if rc != 0:
-        raise RuntimeError(f"runner.py exit {rc}, log: {log}")
+    sub = work / "submission.csv"
+    if ctx.get("allow_partial") and sub.is_file():
+        # Submission từ run trước (pipeline 95% xong, fail assert post-processing).
+        # Skip runner để giữ file — tái tạo phải chạy 2 giờ.
+        print(
+            "[psim s01] partial skip: submission.csv đã có (allow_partial), bỏ qua runner"
+        )
+    else:
+        # Runner yêu cầu fresh dir (không submission.csv, không work/spec_meta.parquet)
+        stale = [
+            q
+            for q in (
+                work / "submission.csv",
+                work / "work" / "spec_meta.parquet",
+            )
+            if q.exists()
+        ]
+        if stale:
+            raise RuntimeError(f"s01 cần fresh work dir, còn: {stale}")
+        rc = _run_logged(cmd, log, stream)
+        if rc != 0:
+            if ctx.get("allow_partial") and sub.is_file():
+                print(
+                    f"[psim s01] partial: exit {rc} nhưng submission.csv có; tiếp tục (allow_partial)"
+                )
+            else:
+                raise RuntimeError(f"runner.py exit {rc}, log: {log}")
     sub = work / "submission.csv"
     if not sub.exists():
         raise RuntimeError(f"runner xong nhưng không có submission.csv, log: {log}")

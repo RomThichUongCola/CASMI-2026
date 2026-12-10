@@ -8,6 +8,7 @@ import importlib
 import json
 import pkgutil
 import sys
+from pathlib import Path
 from typing import Any
 
 from omegaconf import OmegaConf
@@ -48,7 +49,9 @@ def main(argv: list[str] | None = None) -> None:
     ctx: dict[str, Any] = dict(cfg.get("ctx", {}))
     for name in targets:
         fn = registry.get(name)
-        key = stage_key(name, dict(cfg.get("stage_cfg", {}).get(name, {})), list(ctx.values()))
+        # inputs cache-key chỉ các ctx value là path tồn tại (bool/None không tính)
+        path_inputs = [v for v in ctx.values() if isinstance(v, str) and Path(v).exists()]
+        key = stage_key(name, dict((cfg.get("stage_cfg", {}) or {}).get(name, {})), path_inputs)
         if has_cached(name, key):
             d = cached_dir(name, key)
             meta = json.loads((d / "_done.json").read_text())
