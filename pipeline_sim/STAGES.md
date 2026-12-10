@@ -48,14 +48,15 @@ Sau đó quay lại lớp orchestrator:
 
 | psim stage | nguồn (outer cell / frozen cell) | I/O chính |
 |---|---|---|
-| `s00_materialise` | outer 33 + 8 | → `p2s_code/*.py` (8 module, pin verify từng module + FROZEN pin) |
+| `s00_materialise` | outer 33 + 8 | → `p2s_code/*.py` (8 module) + `frozen_0465.ipynb`, FROZEN pin verify |
 | `s01_runner_baseline` | runner.py = frozen 02–56 | subprocess: toàn bộ pipeline 0.465 → `work/submission.csv`, `submission_baseline0465.csv`, `frozen_candidate_evidence.parquet` |
-| `s02_sim_omni` | outer 35 | network synergy overlay |
-| `s03_snapshot` | outer 37 | → `submission_pre_overlay.csv` |
-| `s04_strat` | outer 38–40 | strat overlay (late stages by molecule group) |
-| `s05_rank1_swap` | outer 42 | neural rank-1 swap |
-| `s06_h20c` | outer 43 | FIORA-ft + NegGL + GL/ICE-ft + stacker + ConsSwap → `gl_ft_out.json`, `ice_ft_out.json`, `p2_in.json` |
-| `s07_write` | outer 44 | → `submission.csv` cuối |
+| `s02_overlay_cells` | outer 35–44 (trừ 41, xem exclusion) | subprocess driver chạy 9 overlay cells path-substituted |
+| `s03_final_check` | outer 44 checks | assert format + `000-psim-proof.json` |
+
+> **Chạy ở đâu:** s00/s03 local; s01/s02 cần `/kaggle/input` mounts (datasets cuộc thi
+> + checkpoints) — chỉ chạy trên Kaggle hoặc sau khi dựng input-like tree. Alias CLI:
+> `upto=s00` resolve `s00_materialise`. Overlays split tách theo outer cell —
+> s02 chứa 35–44 trừ 41; chi tiết từng cell xem bảng "Stage của lớp pipeline". |
 
 ## Quy tắc stage hoá
 

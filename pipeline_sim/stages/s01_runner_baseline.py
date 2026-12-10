@@ -44,12 +44,26 @@ def _run_logged(cmd: list[str], log: Path, stream: bool) -> int:
 @registry.register("s01_runner_baseline")
 def s01(ctx: dict) -> dict:
     """Chạy runner.py: replay frozen 0.465 → submission.csv + evidence parquet."""
-    code_dir = Path(ctx["engine_path"])
+    code_dir = Path(ctx["engine_path"]).resolve()
     frozen = code_dir / "frozen_0465.ipynb"
     sha = ctx["frozen_sha"]
-    work = Path(ctx["cache_dir"]) / "work"
+    work = (Path(ctx["cache_dir"]) / "work").resolve()
     cmd, log, stream = build_runner_cmd(code_dir, frozen, sha, work)
     work.mkdir(parents=True, exist_ok=True)
+    # Frozen cell 4 fallback Path("data/raw") — chạy CWD=work nên cần symlink
+    link = work / "data"
+    if not link.exists():
+        link.mkdir()
+        (link / "raw").symlink_to(Path("data/raw").resolve(), target_is_directory=True)
+    # Preflight Kaggle mounts: pipeline cần /kaggle/input tree (datasets này nằm
+    # trên Kaggle; local chỉ có kaggle_datasets/. Thiếu → fail rõ ràng TRƯỚC runner.)
+    input_root = Path("/kaggle/input")
+    if not input_root.exists():
+        raise RuntimeError(
+            "s01 cần /kaggle/input mounts (casmi26-fold-safe-fpnet v.v.) — "
+            "chỉ chạy được trên Kaggle hoặc sau khi tải datasets về /kaggle/input-like tree. "
+            "Xem pipeline_sim/STAGES.md mục 'Runs where'."
+        )
     # Runner yêu cầu fresh dir (không submission.csv, không work/spec_meta.parquet)
     stale = [
         p for p in (

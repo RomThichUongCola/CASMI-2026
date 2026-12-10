@@ -15,10 +15,13 @@ sys.path.insert(0, str(ROOT))
 FIXTURE = ROOT / "pipeline_sim" / "tests" / "fixtures" / "reference_smoke12.csv"
 
 
+_HAS_KAGGLE_INPUTS = Path("/kaggle/input").exists()
+
+
 @unittest.skipUnless(
-    FIXTURE.exists(),
-    "Chưa có reference_smoke12.csv — chạy Kaggle smoke kernel 12 visible, "
-    "`kaggle kernels output` rồi copy submission.csv vào fixture",
+    FIXTURE.exists() and _HAS_KAGGLE_INPUTS,
+    "Chưa có reference_smoke12.csv (kaggle kernels output → fixture) hoặc "
+    "không có /kaggle/input mounts — chỉ chạy được trên Kaggle",
 )
 class TestByteIdenticalSmoke(unittest.TestCase):
     def test_submission_csv_byte_identical(self):
@@ -33,6 +36,7 @@ class TestByteIdenticalSmoke(unittest.TestCase):
             cwd=str(ROOT),
             check=True,
             capture_output=True,
+            text=True,
         )
         sim = out / "work" / "submission.csv"
         assert filecmp.cmp(sim, FIXTURE, shallow=False), "submission khác reference"
