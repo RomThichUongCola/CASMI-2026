@@ -1,7 +1,9 @@
 """loguru helper dùng chung cho experiments và pipeline_sim.
 
 Idempotent: gọi get_logger cùng tên trả về cùng logger, không nhân đôi sink.
-Mặc định ghi ra artifacts/logs/<date>_<name>.log (dữ liệu bền — /tmp là tmpfs).
+Mỗi tên có file sink riêng — get_logger("b") không phá sink của "a" (remove
+chỉ sink của chính nó). Mặc định ghi ra artifacts/logs/<date>_<name>.log
+(dữ liệu bền — /tmp là tmpfs).
 """
 
 from __future__ import annotations
@@ -12,29 +14,33 @@ from pathlib import Path
 
 from loguru import logger
 
-_FORMAT = "[{time:YYYY-MM-DD HH:mm:ss}] {level} {name}: {message}"
+_FORMAT = "[{time:YYYY-MM-DD HH:mm:ss}] {level} {extra[name]}: {message}"
 
 
 class _LoggerBox:
-    """Giữ map tên -> (logger, sink_file_id) để idempotent."""
+    """Map tên -> logger; sink ids lưu toàn cục để remove đúng sink của mình."""
 
-    _cache: dict[str, tuple[object, int]] = {}  # noqa: RUF012
+    _cache: dict[str, object] = {}  # noqa: RUF012
+    _sink_ids: list[int] = []  # noqa: RUF012
+    _stderr_id: int | None = None
 
     @classmethod
     def get(cls, name: str, log_dir: Path | None = None):
         if name in cls._cache:
-            return cls._cache[name][0]
+            return cls._cache[name]
         lg = logger.bind(name=name)
-        # remove sink default stderr rồi thêm lại, để kiểm soát format
-        lg.remove()
-        lg.add(sys.stderr, format=_FORMAT, level="INFO")
+        # Sink stderr dùng chung, chỉ thêm một lần; file sink riêng mỗi tên.
+        if cls._stderr_id is None:
+            cls._stderr_id = lg.add(sys.stderr, format=_FORMAT, level="INFO")
         file_id = lg.add(
             _make_file_sink(log_dir, name),
             format=_FORMAT,
             level="DEBUG",
             rotation="50 MB",
+            filter=lambda rec, _n=name: rec["extra"].get("name") == _n,
         )
-        cls._cache[name] = (lg, file_id)
+        cls._sink_ids.append(file_id)
+        cls._cache[name] = lg
         return lg
 
 
@@ -46,5 +52,5 @@ def _make_file_sink(log_dir: Path | None, name: str) -> str:
 
 
 def get_logger(name: str, log_dir: Path | str | None = None):
-    """Trả về loguru logger ghi stderr + file, idempotent theo `name`."""
+    """Trả về loguru logger ghi stderr (dùng chung) + file riêng theo `name`."""
     return _LoggerBox.get(name, Path(log_dir) if log_dir else None)
