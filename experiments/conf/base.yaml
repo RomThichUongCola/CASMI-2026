@@ -1,0 +1,7 @@
+# Hydra base config cho experiments — mỗi experiment ghi đè trong conf/ riêng.
+paths:
+  train_parquet: data/raw/train.parquet
+  artifacts: artifacts/
+seed: 0
+device: auto
+val_frac: 0.05
