@@ -27,6 +27,30 @@ _DRIVER = textwrap.dedent(
     sys.path.insert(0, str(code_dir))
     # Ghi đè path: mỗi cell exec trong scope có __work__ thay /kaggle/working
     scope = {'__name__': '__main__'}
+    # Remap path /kaggle/working → work ngay tầng I/O: blob cells decode rồi exec
+    # với path literal bên trong — replace source ngoài không chạm tới. Hook open
+    # qua builtins + Path để mọi mở file qua /kaggle/working trỏ về work.
+    import io as _io
+    import builtins as _builtins
+
+    _real_open = _builtins.open
+
+    def _remap_open(file, *a, **k):
+        if isinstance(file, str) and '/kaggle/working' in file:
+            file = file.replace('/kaggle/working', str(work))
+        return _real_open(file, *a, **k)
+
+    _builtins.open = _remap_open
+    import pathlib as _pathlib
+    _orig_open_path = _pathlib.Path.open
+
+    def _path_open(self, *a, **k):
+        s = str(self)
+        if '/kaggle/working' in s:
+            self = _pathlib.Path(s.replace('/kaggle/working', str(work)))
+        return _orig_open_path(self, *a, **k)
+
+    _pathlib.Path.open = _path_open
     src = notebook.read_text()
     for idx in cells:
         cell = json.loads(src)['cells'][idx]
