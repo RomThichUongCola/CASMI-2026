@@ -52,9 +52,9 @@ _DRIVER = textwrap.dedent(
         _glob_pre.glob('/kaggle/input/**/sample_submission.csv', recursive=True), key=len
     )
     if _comp_hits and 'enveda-CASMI26' in _comp_hits[0]:
-        scope['COMP'] = str(_pathlib_pre.Path(_comp_hits[0]).parent)
+        scope['COMP'] = _pathlib_pre.Path(_comp_hits[0]).parent
     else:
-        scope['COMP'] = str(_os_pre.path.abspath('data/raw'))
+        scope['COMP'] = _pathlib_pre.Path(_os_pre.path.abspath('data/raw'))
     # Remap path /kaggle/working → work ngay tầng I/O: blob cells decode rồi exec
     # với path literal bên trong — replace source ngoài không chạm tới. Hook open
     # qua builtins + Path để mọi mở file qua /kaggle/working trỏ về work.
