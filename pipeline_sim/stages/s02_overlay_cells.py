@@ -36,6 +36,9 @@ _DRIVER = textwrap.dedent(
     )
     if not _os_pre.path.isfile(_os_pre.path.join(scope['OURS_BUNDLE'], 'final_model.pt')):
         scope['OURS_BUNDLE'] = '/missing_ours_bundle'  # giữ nguyên default để cell tự skip
+    # IS_RERUN: overlay cells đọc global này từ runner context (cell 30 commit switch).
+    # False = SMOKE mode (12 visible) — đúng replay Kaggle commit run.
+    scope['IS_RERUN'] = bool(_os_pre.environ.get('PSIM_IS_RERUN'))
     # Remap path /kaggle/working → work ngay tầng I/O: blob cells decode rồi exec
     # với path literal bên trong — replace source ngoài không chạm tới. Hook open
     # qua builtins + Path để mọi mở file qua /kaggle/working trỏ về work.
