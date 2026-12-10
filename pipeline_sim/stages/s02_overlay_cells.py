@@ -7,6 +7,7 @@ lớn nhất và phụ thuộc gl/ice site + checkpoints từ dataset mount.
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import textwrap
@@ -100,6 +101,13 @@ def s02(ctx: dict) -> dict:
     code_dir = Path(ctx["engine_path"])
     log = work / "overlay_cells.log"
     with log.open("w") as h:
+        env = dict(os.environ)
+        # libgomp (lightgbm): torch lib bundle có sẵn — thêm vào LD_LIBRARY_PATH nếu thiếu.
+        torch_lib = Path(sys.executable).parent.parent / "lib/python3.13/site-packages/torch/lib"
+        if torch_lib.is_dir():
+            ld = env.get("LD_LIBRARY_PATH", "")
+            if str(torch_lib) not in ld:
+                env["LD_LIBRARY_PATH"] = f"{torch_lib}{':' + ld if ld else ''}"
         proc = subprocess.Popen(
             [
                 sys.executable, "-c", _DRIVER,
@@ -112,6 +120,7 @@ def s02(ctx: dict) -> dict:
             stderr=subprocess.STDOUT,
             text=True,
             bufsize=1,
+            env=env,
         )
         for line in proc.stdout:
             h.write(line)
