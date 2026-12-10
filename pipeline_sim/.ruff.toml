@@ -1,0 +1,3 @@
+# p2s_code/ và frozen_0465.ipynb là code materialised từ notebook pin — KHÔNG lint/sửa.
+# Chỉ lint code pipeline_sim tự viết.
+exclude = ["cache/**", "stages/__pycache__/**"]
