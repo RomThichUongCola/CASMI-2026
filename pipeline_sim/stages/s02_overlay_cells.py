@@ -51,6 +51,17 @@ _DRIVER = textwrap.dedent(
         return _orig_open_path(self, *a, **k)
 
     _pathlib.Path.open = _path_open
+    # Patch os.path.join để makedirs / chdir / symlink cũng remap
+    import os as _os
+    _orig_join = _os.path.join
+
+    def _remap_join(*parts):
+        joined = _orig_join(*parts)
+        if isinstance(joined, str) and '/kaggle/working' in joined:
+            return joined.replace('/kaggle/working', str(work))
+        return joined
+
+    _os.path.join = _remap_join
     src = notebook.read_text()
     for idx in cells:
         cell = json.loads(src)['cells'][idx]
