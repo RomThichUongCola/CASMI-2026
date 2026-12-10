@@ -1,0 +1,6 @@
+# Hydra default cho pipeline_sim.run (struct=False để cho phép key CLI mới)
+# @package _global_
+stage: null
+upto: null
+stage_cfg: {}
+ctx: {}
