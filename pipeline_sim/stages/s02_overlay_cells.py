@@ -1,0 +1,77 @@
+"""Stage s02: chạy các outer overlay cells sau runner baseline (35..44).
+
+Cơ chế: giống runner.py — một subprocess chạy từng cell code bằng exec() vào
+scope chung, path /kaggle/working → work_dir (sim mount). Cell 43 (H20c) là
+lớn nhất và phụ thuộc gl/ice site + checkpoints từ dataset mount.
+"""
+from __future__ import annotations
+
+import json
+import subprocess
+import sys
+import textwrap
+from pathlib import Path
+
+from pipeline_sim import registry
+
+OVERLAY_CELL_ORDER = [35, 36, 37, 38, 39, 40, 42, 43, 44]
+
+_DRIVER = textwrap.dedent(
+    """
+    import json, sys, os, traceback
+    from pathlib import Path
+    work = Path(sys.argv[1])
+    notebook = Path(sys.argv[2])
+    cells = json.loads(sys.argv[3])
+    code_dir = Path(sys.argv[4])
+    sys.path.insert(0, str(code_dir))
+    # Ghi đè path: mỗi cell exec trong scope có __work__ thay /kaggle/working
+    scope = {'__name__': '__main__'}
+    src = notebook.read_text()
+    for idx in cells:
+        cell = json.loads(src)['cells'][idx]
+        assert cell['cell_type'] == 'code', f'cell {idx} không phải code'
+        code = ''.join(cell['source']).replace('/kaggle/working', str(work))
+        print(f'OVERLAY CELL {idx} START', flush=True)
+        try:
+            exec(compile(code, f'overlay_cell_{idx}', 'exec'), scope)
+            print(f'OVERLAY CELL {idx} DONE', flush=True)
+        except Exception:
+            traceback.print_exc()
+            raise
+    """
+)
+
+
+@registry.register("s02_overlay_cells")
+def s02(ctx: dict) -> dict:
+    """Chạy 9 overlay cells trong subprocess, work_dir = cache_dir/work."""
+    work = Path(ctx["work_dir"])
+    code_dir = Path(ctx["engine_path"])
+    log = work / "overlay_cells.log"
+    with log.open("w") as h:
+        proc = subprocess.Popen(
+            [
+                sys.executable, "-c", _DRIVER,
+                work.as_posix(),
+                "kaggle/phase-h20d-0531-pillar2/notebook.ipynb",
+                json.dumps(OVERLAY_CELL_ORDER),
+                code_dir.as_posix(),
+            ],
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            text=True,
+            bufsize=1,
+        )
+        for line in proc.stdout:
+            h.write(line)
+            h.flush()
+        proc.wait()
+    if proc.returncode != 0:
+        tail = log.read_text().splitlines()[-30:]
+        raise RuntimeError(f"overlay cells exit {proc.returncode}:\n" + "\n".join(tail))
+    sub = work / "submission.csv"
+    if not sub.exists():
+        raise RuntimeError("overlay xong nhưng submission.csv biến mất")
+    ctx["submission_csv"] = str(sub)
+    return ctx
