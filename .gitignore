@@ -22,7 +22,10 @@
 /submission_pipeline.log
 /casmi26-val-*.log
 /catboost_info/
-/__pycache__/
+__pycache__/
 /pc_lpmid.npy
 .superpowers/
 .claude/*.local.md
+pipeline_sim/cache/
+outputs/
+pipeline_sim/outputs/

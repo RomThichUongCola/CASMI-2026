@@ -63,7 +63,9 @@ def extract_from_cell8() -> tuple[dict[str, dict], str]:
     # MODULES entries — hỗ trợ cả single/double-quoted literal (bundle.py dùng ")
     pins = {}
     for name, _q, blob in re.findall(
-        r"""MODULES\['([^']+)'\] = (["'])(.*?)\2(?=\nMODULES\[|\nFROZEN|\nMODULE_SHA256)""", b8, re.DOTALL
+        r"""MODULES\['([^']+)'\] = (["'])(.*?)\2(?=\nMODULES\[|\nFROZEN|\nMODULE_SHA256)""",
+        b8,
+        re.DOTALL,
     ):
         pins[name] = {"sha": None, "blob": blob, "kind": "modules"}
     # FROZEN_B64 + pin
@@ -94,16 +96,22 @@ def s00(ctx: dict) -> dict:
     assert sha_f == frozen_sha, f"frozen pin mismatch: {sha_f} != {frozen_sha}"
     out.mkdir(parents=True, exist_ok=True)
     # Ghi 8 module từ MODULES dict (giá trị là source text nguyên văn, không blob)
-    for name, _q, blob in re.findall(r"""MODULES\['([^']+)\'] = (["'])(.*?)\2(?=\nMODULES\[|\nFROZEN|\nMODULE_SHA256)""", b8, re.DOTALL):
+    for name, _q, blob in re.findall(
+        r"""MODULES\['([^']+)\'] = (["'])(.*?)\2(?=\nMODULES\[|\nFROZEN|\nMODULE_SHA256)""",
+        b8,
+        re.DOTALL,
+    ):
         (out / name).write_text(_unquote(_q, blob))
+    # Verify per-module pin bằng MODULE_SHA256 dict (orchestrator assert từng cái)
+    blk = b8[b8.find("MODULE_SHA256 = {") :]
+    blk = blk[: blk.find("}") + 1]
+    module_pins = dict(re.findall(r'"([a-z_.]+)": "([a-f0-9]{64})"', blk))
+    for name, pin in module_pins.items():
+        actual = hashlib.sha256((out / name).read_bytes()).hexdigest()
+        assert actual == pin, f"module pin mismatch {name}: {actual[:12]} != {pin[:12]}"
     (out / "frozen_0465.ipynb").write_bytes(frozen_bytes)
     (out / "PINVERIFIED.json").write_text(
-        json.dumps(
-            {
-                "frozen_0465.ipynb": frozen_sha,
-            },
-            indent=2,
-        )
+        json.dumps({"frozen_0465.ipynb": frozen_sha, **module_pins}, indent=2)
     )
     ctx["engine_path"] = str(out)
     ctx["frozen_sha"] = frozen_sha
