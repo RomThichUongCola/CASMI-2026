@@ -16,13 +16,36 @@ The public pipeline the current best notebook descends from is a fork of `youngg
 
 ## Commands
 
-The repository environment is managed by `uv` (Python 3.12). In the current checkout, use `.venv/bin/python` for scripts and tests because the system Python does not have the project dependencies.
+The repository environment is managed by `uv` (Python 3.13, mặc định). Use `.venv/bin/python` for scripts and tests because the system Python does not have the project dependencies.
 
 ```bash
-.venv/bin/python scripts/<script>.py         # run any experiment script
+.venv/bin/python experiments/<dir>/<script>.py   # run a living experiment script
+.venv/bin/python scripts/<script>.py             # builder/gate scripts (unchanged)
 .venv/bin/python -m unittest discover -s tests -p 'test_*.py'
-uv add <pkg>                                  # add a dependency (pyproject.toml + uv.lock)
+.venv/bin/python -m pipeline_sim.run +stage=s00  # pipeline_sim stage (see STAGES.md)
+uv add <pkg>                                     # add a dependency (pyproject.toml + uv.lock)
+ruff check <path>                                # lint (auto-fix: ruff check --fix)
+ty check <path>                                  # type check
+tools/sync_vast1.sh up|down|status               # rsync code to / cache from vastai
 ```
+
+## Reorg map (2026-12-10) — đường dẫn cũ → mới
+
+| Cũ | Mới |
+|---|---|
+| `scripts/bench_*` | `archive/bench/` |
+| `scripts/audit_*`, `adversarial_*` | `archive/audit/` |
+| `scripts/_h17_*`, `_fclc_*`, `_smoke_*`, `_test_*` (dead) | `archive/gates/` |
+| `scripts/train_*` (dead) | `archive/train_old/` |
+| `scripts/eval_*`, `score_*` (dead) | `archive/eval_old/` |
+| `scripts/build_*`, `phase_*` (dead) | `archive/build_old/` |
+| còn lại (dead) | `archive/misc/` |
+| 19 living scripts (finetune/eval/train/score/submit) | `experiments/{glacier,iceberg,h20_stacker,dreams_gine,c3_crossmass,h21_score,submit_ops}/` |
+| `docs/*.md` nghiên cứu | `docs/research/` |
+
+Living scripts và các script được CLAUDE.md/tests nêu tên giữ nguyên `scripts/`. Learning
+trỏ tới đường dẫn cũ: dùng `git log --follow` hoặc bảng trên. File context copy-cho-chatbot:
+`docs/CONTEXT.md`; bài toán: `docs/PROBLEM.md`.
 
 Local smoke tests (no competition data needed):
 
