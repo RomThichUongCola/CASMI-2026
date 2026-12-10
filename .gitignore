@@ -25,3 +25,4 @@
 /__pycache__/
 /pc_lpmid.npy
 .superpowers/
+.claude/*.local.md
