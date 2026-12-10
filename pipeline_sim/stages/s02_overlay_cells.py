@@ -39,6 +39,9 @@ _DRIVER = textwrap.dedent(
     # IS_RERUN: overlay cells đọc global này từ runner context (cell 30 commit switch).
     # False = SMOKE mode (12 visible) — đúng replay Kaggle commit run.
     scope['IS_RERUN'] = bool(_os_pre.environ.get('PSIM_IS_RERUN'))
+    # NB_T0: session start từ outer cell 3 — overlay dùng cho time-guard logging.
+    import time as _time_pre
+    scope['NB_T0'] = _time_pre.time()
     # Remap path /kaggle/working → work ngay tầng I/O: blob cells decode rồi exec
     # với path literal bên trong — replace source ngoài không chạm tới. Hook open
     # qua builtins + Path để mọi mở file qua /kaggle/working trỏ về work.
