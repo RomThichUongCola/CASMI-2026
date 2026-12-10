@@ -15,7 +15,7 @@ class TestS02OverlayCells(unittest.TestCase):
         self.assertIn("s02_overlay_cells", names())
 
     def test_overlay_cell_order(self):
-        assert OVERLAY_CELL_ORDER == [35, 36, 37, 38, 39, 40, 42, 43, 44]
+        assert OVERLAY_CELL_ORDER == [33, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44]
 
 
 if __name__ == "__main__":

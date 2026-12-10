@@ -14,7 +14,7 @@ from pathlib import Path
 
 from pipeline_sim import registry
 
-OVERLAY_CELL_ORDER = [35, 36, 37, 38, 39, 40, 42, 43, 44]
+OVERLAY_CELL_ORDER = [33, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44]
 
 _DRIVER = textwrap.dedent(
     """
@@ -45,7 +45,7 @@ _DRIVER = textwrap.dedent(
 
 @registry.register("s02_overlay_cells")
 def s02(ctx: dict) -> dict:
-    """Chạy 9 overlay cells trong subprocess, work_dir = cache_dir/work."""
+    """Chạy 11 overlay cells (33–44 trừ 41) trong subprocess, work_dir = cache_dir/work."""
     work = Path(ctx["work_dir"])
     code_dir = Path(ctx["engine_path"])
     log = work / "overlay_cells.log"

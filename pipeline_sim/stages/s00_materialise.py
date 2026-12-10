@@ -33,7 +33,7 @@ def materialise_modules(pins: dict[str, dict], out_dir: Path) -> dict:
     module_pins = {}
     for name, pin in pins.items():
         body = lzma.decompress(base64.b85decode(pin["blob"])).decode()
-        sha = hashlib.sha256(pin["kind"] if False else body.encode()).hexdigest()
+        sha = hashlib.sha256(body.encode()).hexdigest()
         if sha != pin["sha"]:
             raise AssertionError(f"Pin mismatch cho {name}: {sha} != {pin['sha']}")
         (out_dir / name).write_text(body)
