@@ -33,13 +33,15 @@ case "${1:-}" in
     mkdir -p "$ROOT/artifacts/pipeline_cache" "$ROOT/artifacts/experiment_outputs"
     rsync -az "$REMOTE_HOST:$REMOTE_DIR/pipeline_sim/cache/" "$ROOT/artifacts/pipeline_cache/" || true
     rsync -az "$REMOTE_HOST:$REMOTE_DIR/experiments/" "$ROOT/artifacts/experiment_outputs/" \
-      --include '*/outputs/**' --include '*/' --exclude '*' 2>/dev/null || true
-    echo "[down] cache pulled to artifacts/pipeline_cache + artifacts/experiment_outputs"
+      --include '*/outputs/**' --include '*/' --exclude '*'
+    n_cache=$(find "$ROOT/artifacts/pipeline_cache" -type f 2>/dev/null | wc -l)
+    n_out=$(find "$ROOT/artifacts/experiment_outputs" -type f 2>/dev/null | wc -l)
+    echo "[down] cache files=$n_cache experiment_output files=$n_out"
     ;;
   status)
     preflight
     for d in experiments pipeline_sim analysis tools; do
-      n=$(rsync -azn --stats "$ROOT/$d/" "$REMOTE_HOST:$REMOTE_DIR/$d/" 2>/dev/null | grep -c '^\S' || true)
+      n=$(rsync -azn --stats "$ROOT/$d/" "$REMOTE_HOST:$REMOTE_DIR/$d/" 2>/dev/null | grep -E '^-?[a-zA-Z].*' | grep -v 'files' | grep -vc '^$' || true)
       echo "$d: $n files chênh"
     done
     ;;

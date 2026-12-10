@@ -15,6 +15,7 @@ import json, sys
 m = json.load(open(sys.argv[1]))
 assert m.get("id"), "dataset-metadata thiếu 'id'"
 assert m.get("license"), "dataset-metadata thiếu 'license'"
+assert str(m.get("version", "")).strip(), "dataset-metadata thiếu 'version' (Kaggle yêu cầu khi version-ing)"
 assert "/" in m["id"], "id phải dạng <owner>/<slug>"
 print(f"[push] metadata OK: id={m['id']} license={m.get('license')}")
 PYEOF
@@ -22,7 +23,7 @@ PYEOF
 # Xác định create vs version: dataset đã tồn tại?
 SLUG=$(.venv/bin/python -c "import json,sys; print(json.load(open(sys.argv[1]))['id'])" "$META")
 if kaggle datasets status "$SLUG" >/dev/null 2>&1; then
-  CMD=(kaggle datasets version -p "$DIR" -m "update")
+  CMD=(kaggle datasets version -p "$DIR" -m "${MSG:-update}")
 else
   CMD=(kaggle datasets create -p "$DIR")
 fi
