@@ -272,7 +272,7 @@ checkpoint gave 0.00048 / 0.00068 / 0.00139). `scripts/gate_c3_conditioning.py` 
 probe must perturb the representation the model actually consumes — `--condition-margin-weight`
 was a no-op for peak tokens until it was patched to shuffle them.
 
-Read `docs/class3-generator-input-pathway.md`.
+Read `docs/research/class3-generator-input-pathway.md`.
 
 ### Class-3 generator: the input pathway was the bottleneck
 
@@ -309,7 +309,7 @@ and sampled SMILES validity `>= 0.80`. Measure coverage with
 step; `beam_search` in `eval_gen_class3.py` runs one forward per beam per step, so width 200 is
 200 forwards per step, and beam search measures the mode rather than the support. Keep the
 `--encoder linear` default; `--encoder cnn` gives the decoder 125 memory tokens instead of 1.
-Read `docs/class3-generator-input-pathway.md`.
+Read `docs/research/class3-generator-input-pathway.md`.
 
 ### Class-3 generator: an oracle structure condition proves the decoder is the wall
 
@@ -343,7 +343,7 @@ and never approaches the gate. `fp_cond.weight` moves `max|dW| = 0.122` against 
 `max|0.039|`, so the layer trains and the null is not a dead layer.
 
 Reproduce with `scripts/probe_c3_oracle_fp.py`; the flag is
-`--oracle-fp-condition` and the gate is 0.20 nats. Read `docs/c3-edit-selector-result.md` for the
+`--oracle-fp-condition` and the gate is 0.20 nats. Read `docs/research/c3-edit-selector-result.md` for the
 ranking half of the same wall.
 
 ### Copy/edit decoder and its parent-oracle gate: the copy cannot localise the edit
@@ -433,7 +433,7 @@ verifier out of the submission; improve the analog/fragment channel instead.
 notebook and `scripts/eval_c3proxy_verifier.py` enforces the frozen-rank-1/
 tail-only rule. The no-FPNet model artifact is
 `artifacts/panel_verifier_no_fpnet_model/lightgbm_verifier.txt`. Read
-`docs/class3-panel-verifier.md` for the full result.
+`docs/research/class3-panel-verifier.md` for the full result.
 
 ### Class-3 formula research: measured boundary
 
@@ -490,7 +490,7 @@ are also CC BY-NC 4.0. Artifacts are under `artifacts/marlin_c3proxy_n32`,
 `artifacts/marlin_timstof_seed0_first31_n32`, plus
 `artifacts/marlin_timstof_baseline_hits16_n32` and
 `artifacts/marlin_timstof_fp_head_v1`. Read
-`docs/class3-solution-research.md` before changing the formula channel.
+`docs/research/class3-solution-research.md` before changing the formula channel.
 
 Fingerprint rerank has real oracle headroom but the deployable predictor does
 not transfer yet. On the 31-case proxy, reranking the frozen candidate lists
@@ -511,7 +511,7 @@ generated MRR `0.0807 -> 0.0587` and mixed MRR `0.0685 -> 0.0254`; every tested
 threshold and leader protection also lose MRR there. Treat fingerprint rerank
 as domain-specific MassBank evidence, use `scripts/eval_massbank_fp_rerank.py`
 for downstream checks, and do not wire it into the timsTOF submission. Read the
-artifact section in `docs/class3-solution-research.md`; never train on proxy or
+artifact section in `docs/research/class3-solution-research.md`; never train on proxy or
 evaluation keys.
 
 ### Class-3 sodium-salt tail rescue: coverage positive, not submitted
@@ -532,7 +532,7 @@ top-19 change. It is an exact no-op on MassBank splits A/B and timsTOF seeds
 candidate-coverage fix, not a leaderboard gain. The compact dataset has not
 been published and the built notebook
 `kaggle/fork-c3salt-487/` has not been pushed or scored. Read
-`docs/c3-sodium-salt-tail.md` before changing the mass window, prefix guard,
+`docs/research/c3-sodium-salt-tail.md` before changing the mass window, prefix guard,
 pool snapshot, or submission integration.
 
 ### TimsTOF analog editing: measured boundary
@@ -543,7 +543,7 @@ seed 0 found `5/192` exact structures (`Recall@25 = 0.0260`, generated `MRR@25 =
 seed 1 found `2/192` (`Recall@25 = 0.0104`, `MRR@25 = 0.0078`). Oracle formula kept the
 same hits and only reduced candidate counts. The 8-to-16 parent gain did not reproduce
 on seed 1, so 8 remains the default. This is real but too sparse to integrate into the
-submission. Read `docs/timstof-analog-editing.md` before changing parent count, edit
+submission. Read `docs/research/timstof-analog-editing.md` before changing parent count, edit
 rules, candidate ranking, or claiming Class-3 generation quality.
 
 ### TimsTOF fragment vocabulary: measured boundary
@@ -557,7 +557,7 @@ full-gallery audit found zero query/gallery metric collisions. The same frozen m
 scored `0/31` on the MassBank Class-3 proxy: 22/31 queries produced no candidate and
 median parent Tanimoto was `0.185`. Treat this as a strong in-domain timsTOF generator
 and a failed out-of-domain stress test, not a general Class-3 solution. Read
-`docs/timstof-fragment-vocabulary.md` before changing support thresholds, attachment
+`docs/research/timstof-fragment-vocabulary.md` before changing support thresholds, attachment
 context, candidate scoring or proxy claims.
 
 Expanding the gallery vocabulary to support `3` and top-200 per context,
@@ -568,7 +568,7 @@ in-domain coverage. With union-excluded vocabularies, Recall@25 moved
 `+0.01785`, 95% CI `[+0.00574, +0.03112]`. Seed 2's independent CI is above
 zero. The evaluator also has a raw-InChIKey fallback for older RDKit builds
 whose `TautomerEnumerator` binding fails; that fallback is not a
-tautomer-standardized key. Read `docs/timstof-expanded-vocabulary.md` before
+tautomer-standardized key. Read `docs/research/timstof-expanded-vocabulary.md` before
 changing this branch.
 
 The final Code Competition path must generate candidates from the live
@@ -578,13 +578,13 @@ package `nguynhucng/casmi26-c3-runtime-expanded-v1` computes adapted DreaMS
 query embeddings, retrieves from the 270k-key gallery, applies the expanded
 vocabulary, and fuses only weak-library tails after revalidating metric
 identity and 10 ppm mass. The package was validated on the full gallery with
-the exact runtime arguments. Read `docs/c3-runtime-expanded.md` and
+the exact runtime arguments. Read `docs/research/c3-runtime-expanded.md` and
 `kaggle/overlays/c3_runtime_expanded.py` before changing its parent count,
 vocabulary, gate, or submission contract.
 
 ### Class-3 edit selector: falsification passes, no signal exists (CLOSED)
 
-The edit channel was reframed as a **selection** problem in `docs/c3-edit-selector.md`. Both
+The edit channel was reframed as a **selection** problem in `docs/research/c3-edit-selector.md`. Both
 checks are now measured, and the first passes while the second fails.
 
 The falsification check required counting, among the hits, how many queries have more than one
@@ -631,7 +631,7 @@ sample, so the fault damages *selection* experiments, not *rate* estimates.
 Do not build an LTR selector on these features. The prerequisite for returning is a spectral
 scorer that is correct on dimer adducts and discriminating across formulae; `casmi.frag_rescore`
 is built to separate isomers *within* one formula and is neither. Read
-`docs/c3-edit-selector-result.md`.
+`docs/research/c3-edit-selector-result.md`.
 
 ### The timsTOF domain is a synthetic library with no public overlap
 
@@ -685,7 +685,7 @@ On split A, 16 parents plus vocabulary raised exact Recall@25 from `6/64` to
 (MRR `0.0238` to `0.1111`). Parent count 32 did not improve split A over 16.
 
 Treat this as domain-matched MassBank evidence, not a hidden timsTOF gain. Read
-`docs/massbank-class3-holdout.md` before integrating the MassBank vocabulary,
+`docs/research/massbank-class3-holdout.md` before integrating the MassBank vocabulary,
 changing split exclusions, or claiming submission impact.
 
 The cross-domain check rejected that vocabulary on timsTOF: it dropped Recall@25
@@ -708,7 +708,7 @@ pipeline on 12 visible molecules before submitting; its fast-commit sibling does
 not create `e004_candidate_inputs.json`. The older `0.479` fork is kept only for
 reproducibility. Do not call the union a submission improvement until the
 `0.487` smoke run and Kaggle score finish. Read
-`docs/class2-candidate-union.md` before changing source weights, GLACIER weight,
+`docs/research/class2-candidate-union.md` before changing source weights, GLACIER weight,
 library gate, or rank-1 protection.
 
 ### Class-2 learned ranker: strong in-domain, negative transfer
@@ -732,7 +732,7 @@ using those columns.
 
 Do not wire this ranker into a submission. The next valid step is a separate
 timsTOF development set with evaluation keys removed from the pool and a
-fold-safe FPNet. Read `docs/class2-ltr-ranker.md` and keep
+fold-safe FPNet. Read `docs/research/class2-ltr-ranker.md` and keep
 `artifacts/c2_ltr_transfer_smoke/report.json` as the negative control.
 
 ### Class-2 honest source-count mass prior: gated positive, transfer-neutral
@@ -827,7 +827,7 @@ and adapted top-25 lists (`base_weight=0.5`, `rank_constant=2`) improves seed
 0/1/2 MRR to `0.08950/0.04151/0.06129`; across 543 unique keys the paired delta
 is `+0.00694`, 95% CI `[+0.00326, +0.01137]`, 18 keys better and 1 worse.
 Fragment-support bonus is rejected because it loses on seed 2. Read
-`docs/dreams-retrieval-adapter.md` and use `scripts/train_dreams_adapter.py` before
+`docs/research/dreams-retrieval-adapter.md` and use `scripts/train_dreams_adapter.py` before
 changing the loss, split exclusions, checkpoint criterion, or downstream claim.
 Use `scripts/build_timstof_holdout_keys.py` for new splits and
 `scripts/eval_c3_dreams_ensemble.py` for the paired ensemble report.
@@ -848,7 +848,7 @@ median rising to `0.242`.
 Parent 16 is rejected: seed 0 raises coverage to `33/192` but lowers top-1, and
 seed 1 keeps `15/192` while lowering MRR from `0.04606` to `0.04369`; its RRF
 with parent 8 adds no seed-1 coverage.
-Read `docs/class3-solution-research.md` §11-13 and use
+Read `docs/research/class3-solution-research.md` §11-13 and use
 `scripts/merge_c3_gallery_channels.py`;
 `scripts/eval_c3_dreams_ensemble.py` is the reproducible three-split report.
 
@@ -878,7 +878,7 @@ Useful commands:
 
 External data status, licenses, hashes, and download state live in
 `data/external/MANIFEST.md`; source decisions and leakage audits live in
-`docs/external-ms-data-search.md`. Keep those files authoritative. The March
+`docs/research/external-ms-data-search.md`. Keep those files authoritative. The March
 2026 FragHub POS/NEG snapshots and `scripts/prepare_fraghub_train.py` provide
 additional paired experimental spectra in the generator parquet schema.
 Enveda-180 public is the highest-value domain-adaptation source: 3,717
@@ -899,11 +899,11 @@ models (30,000 vs 41,230 rows). Both scored Recall@25 `0` on 400 held-out
 Enveda queries, but external training reduced median min mass error from
 `383.30` to `3.00 Da` and raised candidates within 0.1 Da from `0/400` to
 `61/400`. It did not transfer to the Class-3 MassBank proxy. Read
-`docs/enveda-external-experiment.md` before treating Enveda as a structure
+`docs/research/enveda-external-experiment.md` before treating Enveda as a structure
 generation fix; the measured use so far is mass/candidate conditioning.
 
 The 2026-11-11 Kaggle audit is in
-`docs/kaggle-external-data-research.md`. Open MS/MS has 421,671 spectra but
+`docs/research/kaggle-external-data-research.md`. Open MS/MS has 421,671 spectra but
 only 3,353 balanced novel rows / 1,663 keys and zero timsTOF rows; its matched
 control/external reranker run is rejected because timsTOF generated and mixed
 MRR fell on both seeds. MassBank harmonized retrieval is proxy-only/leakage:

@@ -20,6 +20,16 @@ class TestNoBrokenScriptRefs(unittest.TestCase):
         ]
         assert missing == [], f"CLAUDE.md trỏ tới script đã mất: {missing}"
 
+    def test_claude_md_referenced_docs_exist(self):
+        text = (ROOT / "CLAUDE.md").read_text()
+        missing = [
+            m
+            for m in re.findall(r"docs/[\w/.-]+\.md", text)
+            if not (ROOT / m).exists()
+            and not (ROOT / "docs/research" / m.split("/")[-1]).exists()
+        ]
+        assert missing == [], f"CLAUDE.md trỏ tới doc đã mất: {missing}"
+
 
 if __name__ == "__main__":
     unittest.main()
