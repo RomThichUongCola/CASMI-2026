@@ -25,5 +25,11 @@ def get(name: str) -> Callable[[dict], dict]:
     return _REGISTRY[name]
 
 
+# Thứ tự thực thi — số sNN prefix quyết định; names() trả theo prefix, không alphabetical accident.
 def names() -> list[str]:
-    return sorted(_REGISTRY)
+    def _key(n: str) -> tuple[int, str]:
+        prefix = n.split("_", 1)[0]
+        num = int(prefix.lstrip("s")) if prefix.startswith("s") and prefix.lstrip("s").isdigit() else 999
+        return (num, n)
+
+    return sorted(_REGISTRY, key=_key)
