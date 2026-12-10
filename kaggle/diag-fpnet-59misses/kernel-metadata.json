@@ -1,0 +1,20 @@
+{
+ "id": "nguynhucng/casmi26-diag-fpnet-59misses",
+ "title": "Casmi26 Diag FPNet 59misses",
+ "code_file": "notebook.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_tpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "ahmedberatozer/casmi26-pubchem-tier",
+  "dmitriigluzdov/casmi26-pubchem-popularity-prior",
+  "dmitriigluzdov/casmi26-fold-safe-fpnet",
+  "dmitriigluzdov/casmi26-attributed-v4g-reproduction-assets"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

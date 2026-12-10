@@ -1,4 +1,3 @@
-h18crosspol 1 f524 + crosspol Arm B (offline reweighted +0.00473 CI>0 P=0.981 C1=0)
-h17b 1 h17v2 + PG rerank (GL+PG gate offline +0.00276) — fallback nếu h18 chưa COMPLETE
-h18barma 1 f524 + crosspol Arm A rank1-locked (bảo hiểm +0.00289)
-f524salt 1 f524 + salt-tail piggyback (dự phòng)
+h18crosspol 1 f524 + crosspol Arm B (offline reweighted +0.00473 CI>0 P=0.981 C1=0) — slot 17h ĐÃ NỘP 59435243
+h20stacker 1 f524 + H20b 5-Fold HEAD-ONLY FIORA-PosNeg + 6-feat OOF Stacker + ConsSwap (offline rw +0.01659 P=1.000 W:L=12:0)
+h19posv4 1 f524 + H19 Pos-only swap-only v4 (FIORA-ZS + GL AND-gate, fixed swap/lib_max/apex_hit/no-tail-reorder)

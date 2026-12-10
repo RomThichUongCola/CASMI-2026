@@ -14,3 +14,14 @@
 
 # Cấu hình riêng của từng máy (quyền công cụ) — không commit.
 .claude/settings.local.json
+
+# Junk pre-reorg (2026-12-10): log tạm, cache tool, binary lớn sinh lại được.
+/enveda-CASMI26-molecule-id-mass-spectra.zip
+/lpmid*.log
+/bootstrap.log
+/submission_pipeline.log
+/casmi26-val-*.log
+/catboost_info/
+/__pycache__/
+/pc_lpmid.npy
+.superpowers/

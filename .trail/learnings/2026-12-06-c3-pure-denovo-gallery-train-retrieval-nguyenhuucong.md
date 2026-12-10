@@ -3,7 +3,7 @@ title: "C3 pure-denovo gallery-train retrieval FAIL: DreaMS non-oracle 1/62 Tan>
 author: Nguyenhuucong
 date: 2026-12-06
 branch: main
-cost: { minutes: 75, tokens: 366858 }
+cost: { minutes: 76, tokens: 367519 }
 id: l-11431dae
 scope: repo
 status: active
