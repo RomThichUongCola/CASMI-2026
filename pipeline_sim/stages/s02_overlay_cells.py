@@ -4,6 +4,7 @@ Cơ chế: giống runner.py — một subprocess chạy từng cell code bằng
 scope chung, path /kaggle/working → work_dir (sim mount). Cell 43 (H20c) là
 lớn nhất và phụ thuộc gl/ice site + checkpoints từ dataset mount.
 """
+
 from __future__ import annotations
 
 import json
@@ -43,6 +44,17 @@ _DRIVER = textwrap.dedent(
     # NB_T0: session start từ outer cell 3 — overlay dùng cho time-guard logging.
     import time as _time_pre
     scope['NB_T0'] = _time_pre.time()
+    # COMP: competition data dir (cell 26 frozen dùng find('test.parquet')).
+    # S02 driver dùng glob ngắn nhất trỏ đúng competition mount.
+    import glob as _glob_pre
+    import pathlib as _pathlib_pre
+    _comp_hits = sorted(
+        _glob_pre.glob('/kaggle/input/**/sample_submission.csv', recursive=True), key=len
+    )
+    if _comp_hits and 'enveda-CASMI26' in _comp_hits[0]:
+        scope['COMP'] = str(_pathlib_pre.Path(_comp_hits[0]).parent)
+    else:
+        scope['COMP'] = str(_os_pre.path.abspath('data/raw'))
     # Remap path /kaggle/working → work ngay tầng I/O: blob cells decode rồi exec
     # với path literal bên trong — replace source ngoài không chạm tới. Hook open
     # qua builtins + Path để mọi mở file qua /kaggle/working trỏ về work.
@@ -103,14 +115,19 @@ def s02(ctx: dict) -> dict:
     with log.open("w") as h:
         env = dict(os.environ)
         # libgomp (lightgbm): torch lib bundle có sẵn — thêm vào LD_LIBRARY_PATH nếu thiếu.
-        torch_lib = Path(sys.executable).parent.parent / "lib/python3.13/site-packages/torch/lib"
+        torch_lib = (
+            Path(sys.executable).parent.parent
+            / "lib/python3.13/site-packages/torch/lib"
+        )
         if torch_lib.is_dir():
             ld = env.get("LD_LIBRARY_PATH", "")
             if str(torch_lib) not in ld:
                 env["LD_LIBRARY_PATH"] = f"{torch_lib}{':' + ld if ld else ''}"
         proc = subprocess.Popen(
             [
-                sys.executable, "-c", _DRIVER,
+                sys.executable,
+                "-c",
+                _DRIVER,
                 work.as_posix(),
                 "kaggle/phase-h20d-0531-pillar2/notebook.ipynb",
                 json.dumps(OVERLAY_CELL_ORDER),
