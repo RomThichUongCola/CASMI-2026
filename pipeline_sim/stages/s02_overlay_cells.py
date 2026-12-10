@@ -27,6 +27,15 @@ _DRIVER = textwrap.dedent(
     sys.path.insert(0, str(code_dir))
     # Ghi đè path: mỗi cell exec trong scope có __work__ thay /kaggle/working
     scope = {'__name__': '__main__'}
+    # OURS_BUNDLE: bundle của notebook riêng (chấm candidate) — đường dẫn host thật.
+    # Trên Kaggle nó do dataset mount; ở local/vast1 dùng ours_bundle/ cạnh repo root.
+    import os as _os_pre
+    scope['OURS_BUNDLE'] = _os_pre.environ.get(
+        'PSIM_OURS_BUNDLE',
+        str((_builtins.__file__ if False else None) or (_os_pre.path.abspath('ours_bundle'))),
+    )
+    if not _os_pre.path.isfile(_os_pre.path.join(scope['OURS_BUNDLE'], 'final_model.pt')):
+        scope['OURS_BUNDLE'] = '/missing_ours_bundle'  # giữ nguyên default để cell tự skip
     # Remap path /kaggle/working → work ngay tầng I/O: blob cells decode rồi exec
     # với path literal bên trong — replace source ngoài không chạm tới. Hook open
     # qua builtins + Path để mọi mở file qua /kaggle/working trỏ về work.
