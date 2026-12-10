@@ -20,7 +20,7 @@ Design (from Gemini consultation q1/q3 + repo-measured constraints):
     #queries with max Tanimoto >= 0.55 in top-5/10/20 vs the truth structure.
 
 Usage:
-  .venv/bin/python scripts/train_c3_crossmass_blind.py --train data/raw/train.parquet \
+  .venv/bin/python experiments/c3_crossmass/train_c3_crossmass_blind.py --train data/raw/train.parquet \
       --out artifacts/mb_cmar_v1 --epochs 8 --batch-pairs 128
 """
 
