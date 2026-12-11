@@ -35,6 +35,6 @@ pipeline_sim/outputs/
 # Binary lớn đã có trên Kaggle (dataset) hoặc dựng lại được.
 /kaggle/c3-runtime-expanded-v1/assets/
 /kaggle/c3-runtime-expanded-v1/assets.tar
-/train/*.pt
-/train/ckpt/
+/experiments/spectrum_model/*.pt
+/experiments/spectrum_model/ckpt/
 /ours_bundle/
