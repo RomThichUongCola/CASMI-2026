@@ -8,3 +8,7 @@ visible, 388 dòng placeholder), dùng làm mốc cấu trúc cho `test_psim_smo
 tập ứng viên (overlap 5–17/25), vì version dataset/scorer trên host khác kernel. Dùng
 fixture để so cấu trúc (đủ id, ≤25 SMILES/dòng) và để phát hiện sim gãy, đừng kết luận
 "sai" từ chênh lệch nội dung.
+
+Đối chứng 2026-12-11: kernel `casmi26-h20d-0531-pillar2` **v3** chạy lại trên Kaggle
+cho submission.csv **trùng byte-exact fixture này** (cùng sha256), tức Kaggle rerun tất
+định và fixture đúng nguồn; lệch trên vast1 là do version dataset/scorer của host.
