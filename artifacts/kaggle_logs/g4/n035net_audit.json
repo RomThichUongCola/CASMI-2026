@@ -1,9 +1,0 @@
-{
-  "version": "L1-1.1.0",
-  "arm": "D",
-  "lock1": true,
-  "lambda_value": 0.35,
-  "cap_s": 1800.0,
-  "status": "fast commit: original bytes kept",
-  "elapsed_s": 1.8584000002874745e-05
-}

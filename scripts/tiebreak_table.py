@@ -40,7 +40,7 @@ def load_sub(p):
 
 
 def build(run: Path) -> pd.DataFrame:
-    truth = pd.read_csv(REPO / "holdout/truth.csv", dtype={"molecule_id": str})
+    truth = pd.read_csv(REPO / "data/holdout/truth.csv", dtype={"molecule_id": str})
     tmap = dict(zip(truth.molecule_id, truth.smiles))
     nq = dict(zip(truth.molecule_id, truth.n_query))
     groups = {str(k): str(v) for k, v in json.load(open(run / "holdout_groups.json")).items()}

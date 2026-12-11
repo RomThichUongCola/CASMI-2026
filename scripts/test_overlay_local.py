@@ -18,7 +18,7 @@ LAM = float(sys.argv[2]) if len(sys.argv) > 2 else 2.0
 
 tmp = Path(tempfile.mkdtemp())
 shutil.copy(RUN_DIR / "submission.csv", tmp / "submission.csv")
-truth = pd.read_csv("holdout/truth.csv")
+truth = pd.read_csv("data/holdout/truth.csv")
 want = dict(zip(truth.molecule_id, truth.inchikey14))
 
 def score(path):

@@ -1,8 +1,0 @@
-{
-  "experiment": "metric_identity_fusion",
-  "changed_molecules": 0,
-  "changed_top1": 0,
-  "reference_sha256": "65bab0a49c0c5916dc7146f33755604b67108bd82639abb9c354a55a2d53d40f",
-  "submission_sha256": "65bab0a49c0c5916dc7146f33755604b67108bd82639abb9c354a55a2d53d40f",
-  "measured_score": null
-}

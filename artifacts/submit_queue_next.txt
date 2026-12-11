@@ -1,7 +1,0 @@
-# HÀNG CHỜ — chỉ chuyển sang artifacts/submit_targets.txt SAU KHI kernel có lần chạy
-# hoàn tất. Phiên bản chưa chạy bị CreateCodeSubmission trả 400, và vòng nộp sẽ thử
-# lại mỗi 10 phút (đã có tiền lệ 429 vì gọi dồn).
-apexfull_ds_pub_n1x 1 BUOC 16: giu proxy GLACIER + xep lai CHUNG ICEBERG+GLACIER (+0,008 cong khai)
-apexfull_ds_pub_g075 1 pha hoa D=2.0 G=0.75 — de hon tb5
-apexfull_ds_pub_g10 1 pha hoa D=2.0 G=1.0 — bac xa hon
-apexfull_ds_pub_tice5 1 pha hoa GLACIER+ICEBERG qua overlay o G=0.5

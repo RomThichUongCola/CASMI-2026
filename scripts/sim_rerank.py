@@ -176,7 +176,7 @@ def load():
     gl = json.load(open(RUN / "gl_work/gl_out.json"))
     ref = pd.read_csv(RUN / "submission_reference.csv", dtype=str, keep_default_na=False)
     final = pd.read_csv(RUN / "submission.csv", dtype=str, keep_default_na=False)
-    truth = pd.read_csv("holdout/truth.csv")
+    truth = pd.read_csv("data/holdout/truth.csv")
     want = dict(zip(truth.molecule_id, truth.inchikey14))
     grp = dict(zip(truth.molecule_id, truth.group))
     return pref, eng, ice, gl, ref, final, want, grp

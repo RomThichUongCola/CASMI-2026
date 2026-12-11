@@ -39,7 +39,7 @@ from casmi.chem import ADDUCTS, adduct_delta  # noqa: E402
 
 TRAIN = "data/raw/train.parquet"
 ARTIFACTS = Path("artifacts")
-OUT = Path("holdout")
+OUT = Path("data/holdout")
 NEUTRAL_MIN, NEUTRAL_MAX = 246.0, 439.5
 SPECTRA_CAP = 9
 PEAK_WEIGHT = 0.25

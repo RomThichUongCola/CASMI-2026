@@ -1,2 +1,0 @@
-n_molecules,mrr,ranked,mix,n_class1,mrr_class1,top1_class1,n_class2,mrr_class2,top1_class2,n_class3,mrr_class3,top1_class3
-300,0.2936111111111111,100,"(0.3333333333333333, 0.3333333333333333, 0.3333333333333333)",100,0.8808333333333332,0.79,100,0.0,0.0,100,0.0,0.0

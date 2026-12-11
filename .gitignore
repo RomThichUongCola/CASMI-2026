@@ -29,3 +29,12 @@ __pycache__/
 pipeline_sim/cache/
 outputs/
 pipeline_sim/outputs/
+
+# Dọn 2026-12-11: toàn bộ artifacts/ là output dựng lại được (28G trên đĩa).
+/artifacts/
+# Binary lớn đã có trên Kaggle (dataset) hoặc dựng lại được.
+/kaggle/c3-runtime-expanded-v1/assets/
+/kaggle/c3-runtime-expanded-v1/assets.tar
+/train/*.pt
+/train/ckpt/
+/ours_bundle/

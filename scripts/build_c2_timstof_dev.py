@@ -57,7 +57,7 @@ from src.casmi.retrieval import cosine, prep_spectrum  # noqa: E402
 TRAIN = Path("data/raw/train.parquet")
 POOL = Path("artifacts/poolprobe/pool_meta.parquet")
 EXCLUDE = Path("artifacts/external_training_exclude_keys.parquet")
-HOLDOUT_QUERIES = Path("holdout/query_keys.csv")
+HOLDOUT_QUERIES = Path("data/holdout/query_keys.csv")
 OUT_DIR = Path("artifacts/c2_timstof_dev")
 
 META_COLUMNS = [

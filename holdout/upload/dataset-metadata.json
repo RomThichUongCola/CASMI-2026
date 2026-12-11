@@ -1,7 +1,0 @@
-{
-  "title": "casmi26-holdout-h1",
-  "id": "cngnguynhuuz/casmi26-holdout-h1",
-  "licenses": [{"name": "CC0-1.0"}],
-  "isPrivate": true,
-  "description": "Holdout spec for end-to-end local validation of the CASMI26 notebook. Private: contains the identity of the evaluation molecules."
-}
