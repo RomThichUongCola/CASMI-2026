@@ -3,7 +3,7 @@ title: "Tai cau truc repo ngay 4 ngay truoc deadline: archive theo loai, nang ca
 author: Nguyenhuucong
 date: 2026-12-10
 branch: main
-cost: { minutes: 198, tokens: 1637340 }
+cost: { minutes: 222, tokens: 2416538 }
 id: l-f50d8b9b
 scope: repo
 status: active
@@ -40,6 +40,12 @@ Ngày 10/12/2026, design doc tái cấu trúc repo (docs/superpowers/specs/2026-
 Khi lint toàn repo bằng ruff, chỉ lint code tự viết; code materialised từ blob pin của
 notebook (pipeline_sim/cache/*/p2s_code/*.py, frozen_0465.ipynb) phải loại bằng cấu hình
 exclude riêng (pipeline_sim/.ruff.toml) — đây là code nguồn gần (pinned), sửa nó là mất pin.
+Root cause "Engine 2 did not cover all active molecules" (cell 48 assert trên replay vast1):
+molecule `valclean_c3_0325` có 4 spectra thuộc 2 cặp khối lượng khác nhau (mz 233/320 và
+229/316). Engine tính `target = median(neutral mass của mọi spectrum trong nhóm)` → giá trị
+273.60 nằm GIỮA 2 cặp, pool (710k structures từ train) không có ứng viên nào trong ±100 ppm
+→ `pool_window(PPM_WIN=10)` và cả `PPM_FALLBACK=30` đều rỗng → `cand` rỗng →
+`score_molecules` skip → ENG 399/400 → assert fail.
 
 ## Tried and ruled out
 - Tầng cộng thêm (cây mới cạnh cây cũ, không đụng file cũ): bị loại vì hai nguồn sự thật trong 4 ngày cuối.
@@ -52,6 +58,9 @@ exclude riêng (pipeline_sim/.ruff.toml) — đây là code nguồn gần (pinne
 - Rewrite toàn bộ CLAUDE.md giữa sprint: bị loại — file context chính của mọi agent, nguy hiểm khi đụng to.
 - Ruff check toàn repo 1 lần: ~164 issues đến từ p2s_code + frozen notebook (C408, F401,
   BLE001, S102 exec...) — auto-fix sẽ phá byte-pin SHA-256 của engine.
+- Không phải phổ rỗng hay NaN: c3_0325 có 20 peaks sạch.
+- Không phải pool thiếu chung: mỗi cặp mz riêng lẻ có 1–122 candidates trong ±5 ppm.
+- Chỉ NHÓM (median) rơi vào khoảng trống.
 
 ## Watch out
 - Phải commit toàn bộ working tree (H19–H22 chưa commit) TRƯỚC khi dời file.
@@ -64,6 +73,12 @@ exclude riêng (pipeline_sim/.ruff.toml) — đây là code nguồn gần (pinne
   code tự viết (stages/*.py, cache.py, registry.py, run.py).
 - Materialised files có checksum verify ở stage s00; thay đổi byte = pin assert fail,
   đó là cơ chế bảo vệ, không phải lỗi.
+- Trên Kaggle commit run (SMOKE 12 molecules) assert pass vì valclean_c3_0325 không thuộc
+  12 visible. Trên vast1 test file (offline-val) nó có mặt → fail.
+- Nếu hidden test 400 có molecule multi-spectrum lệch khối lượng >30 ppm giữa các spectrum,
+  engine sẽ skip và cell 48 assert CRASH SCORING RUN → submission mất cả lượt. Theo dõi khi
+  host công bố hidden test; kiểm pool window của target-median trước khi nộp lần cuối.
+- pipeline_sim bắt được lỗi này ở phút thứ 76 — không tốn lượt nộp nào.
 
 ## In the code
 - 38 script sống: `find scripts -name "*.py" -mtime -7` (danh sách tại thời điểm 2026-12-10 gồm finetune_glacier_infonce, finetune_iceberg_infonce, eval_h20_400, eval_glacier_ft_400, eval_iceberg_ft_400, submit_loop_5x, train_dreams_gine{,_v2,_v3}, các build_h2x_notebook, phase_h17_overlay, phase_fclc_overlay…).
@@ -74,3 +89,8 @@ exclude riêng (pipeline_sim/.ruff.toml) — đây là code nguồn gần (pinne
 - SSH: ~/.ssh/config Host vast1 → ssh2.vast.ai:23716.
 - pipeline_sim/.ruff.toml: exclude cache/**
 - Verify: pipeline_sim/stages/s00_materialise.py assert 8/8 MODULE_SHA256 + FROZEN pin d1e757c2…
+- Engine: `/kaggle/working/eng/casmi_engine.py` (được materialise từ frozen cell 32):
+  `target = float(np.median(nms))` tại compute_channels; `score_molecules`: `if not len(r["cand"]): continue`.
+- pool_window: `pv.py` PPM_WIN=10.0, PPM_FALLBACK=30.0.
+- Replay fix: mount visible test (m_*) từ data/raw lên competition mount trên vast1;
+  valclean file backup tại `/kaggle/input/zzz_backup_offline_pipeline_val longer_path_than_competition/_moved/test_valclean_backup.parquet`.
