@@ -106,6 +106,12 @@ _DRIVER = textwrap.dedent(
         cell = json.loads(src)['cells'][idx]
         assert cell['cell_type'] == 'code', f'cell {idx} không phải code'
         code = ''.join(cell['source']).replace('/kaggle/working', str(work))
+        # pyteomics wheel (py3-nspkg .pth không activate với pip --target) sinh
+        # version.py __new__ NoneType trên py3.13 — pyteomics PyPI py313 đã cài vào
+        # site-packages; giữ site không có bản cũ mỗi cell.
+        import shutil as _shpre, glob as _gpre
+        for _pt in _gpre.glob('/kaggle/working/fiora_site/pyteomics*'):
+            _shpre.rmtree(_pt, ignore_errors=True)
         print(f'OVERLAY CELL {idx} START', flush=True)
         try:
             exec(compile(code, f'overlay_cell_{idx}', 'exec'), scope)
