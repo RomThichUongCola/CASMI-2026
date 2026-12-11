@@ -103,10 +103,14 @@ _DRIVER = textwrap.dedent(
             traceback.print_exc()
             # FIORA/PyG TorchScript stale-pycache retry: py3.12 wheels + torch_scatter shim
             # có thể để lại __pycache__ sai khiến source access fail; xóa và thử lại 1 lần.
-            import shutil as _sh, glob as _g
+            import shutil as _sh, glob as _g, sys as _sys
             _pyc = _g.glob('/kaggle/working/fiora_site/**/__pycache__', recursive=True)
             for _pc in _pyc:
                 _sh.rmtree(_pc, ignore_errors=True)
+            # Module cached dở từ lần 1 (circular import PyG) — purge trước retry
+            for _m in list(_sys.modules):
+                if _m == 'torch_geometric' or _m.startswith(('torch_geometric.', 'fiora', 'torch_scatter')):
+                    del _sys.modules[_m]
             print(f'OVERLAY CELL {idx} RETRY after pycache clean', flush=True)
             exec(compile(code, f'overlay_cell_{idx}', 'exec'), scope)
             print(f'OVERLAY CELL {idx} DONE (retry ok)', flush=True)
