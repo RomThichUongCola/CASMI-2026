@@ -3,7 +3,7 @@ title: "Tai cau truc repo ngay 4 ngay truoc deadline: archive theo loai, nang ca
 author: Nguyenhuucong
 date: 2026-12-10
 branch: main
-cost: { minutes: 222, tokens: 2416538 }
+cost: { minutes: 431, tokens: 8190492 }
 id: l-f50d8b9b
 scope: repo
 status: active
@@ -46,6 +46,7 @@ molecule `valclean_c3_0325` có 4 spectra thuộc 2 cặp khối lượng khác 
 273.60 nằm GIỮA 2 cặp, pool (710k structures từ train) không có ứng viên nào trong ±100 ppm
 → `pool_window(PPM_WIN=10)` và cả `PPM_FALLBACK=30` đều rỗng → `cand` rỗng →
 `score_molecules` skip → ENG 399/400 → assert fail.
+Driver mô phỏng notebook (pipeline_sim s02) tạo `types.ModuleType('__main__')`, đổ scope vào và gán `sys.modules['__main__']` TRƯỚC khi exec các cell. Cell H20c gọi `ProcessPoolExecutor.map(_feat_worker, …)`; pickle tra hàm theo `"__main__.<name>"`, nên exec vào dict thường ném `PicklingError: attribute lookup _feat_worker on __main__ failed` dù cell chạy được trên Kaggle.
 
 ## Tried and ruled out
 - Tầng cộng thêm (cây mới cạnh cây cũ, không đụng file cũ): bị loại vì hai nguồn sự thật trong 4 ngày cuối.
@@ -61,6 +62,9 @@ molecule `valclean_c3_0325` có 4 spectra thuộc 2 cặp khối lượng khác 
 - Không phải phổ rỗng hay NaN: c3_0325 có 20 peaks sạch.
 - Không phải pool thiếu chung: mỗi cặp mz riêng lẻ có 1–122 candidates trong ±5 ppm.
 - Chỉ NHÓM (median) rơi vào khoảng trống.
+Không đổi notebook sang start-method/không Pool: notebook thật chạy được trên Kaggle, sim phải bắt chước môi trường đó chứ không sửa code sản phẩm.
+
+In the code: `pipeline_sim/stages/s02_overlay_cells.py` (_DRIVER, khối `_types.ModuleType('__main__')`); log bằng chứng cell 43 `[H20d] DONE DO_CONSSWAP=True`, s03 proof rows=400.
 
 ## Watch out
 - Phải commit toàn bộ working tree (H19–H22 chưa commit) TRƯỚC khi dời file.
@@ -79,6 +83,7 @@ molecule `valclean_c3_0325` có 4 spectra thuộc 2 cặp khối lượng khác 
   engine sẽ skip và cell 48 assert CRASH SCORING RUN → submission mất cả lượt. Theo dõi khi
   host công bố hidden test; kiểm pool window của target-median trước khi nộp lần cuối.
 - pipeline_sim bắt được lỗi này ở phút thứ 76 — không tốn lượt nộp nào.
+Host py3.13 khác Kaggle: `pyteomics` (cài từ wheel rồi PyPI 4.7.5) gọi `VersionInfo(spectrum_utils.__version__)` và nhận `None` khi có bản `spectrum_utils` nửa cài trên sys.path (thiếu dist-info) → `TypeError: 'NoneType' object is not iterable` ở `version.py:35`. Kiểm tra `spectrum_utils`/dist-info và purge khỏi site trước khi kết luận cell hỏng.
 
 ## In the code
 - 38 script sống: `find scripts -name "*.py" -mtime -7` (danh sách tại thời điểm 2026-12-10 gồm finetune_glacier_infonce, finetune_iceberg_infonce, eval_h20_400, eval_glacier_ft_400, eval_iceberg_ft_400, submit_loop_5x, train_dreams_gine{,_v2,_v3}, các build_h2x_notebook, phase_h17_overlay, phase_fclc_overlay…).
