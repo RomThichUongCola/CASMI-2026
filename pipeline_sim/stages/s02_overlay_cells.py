@@ -67,17 +67,25 @@ _DRIVER = textwrap.dedent(
         if isinstance(file, str) and '/kaggle/working' in file:
             # Chỉ remap khi path gốc KHÔNG tồn tại (artifact của cell) — path thật dưới
             # /kaggle/working (vd fiora_site cho TorchScript source access) đi qua nguyên vẹn.
-            if not _os.exists(file):
+            if not _os_path_exists(file):
                 file = file.replace('/kaggle/working', str(work))
         return _real_open(file, *a, **k)
 
     _builtins.open = _remap_open
     import pathlib as _pathlib
+    import os as _osremap
+
+    def _os_path_exists(path):
+        try:
+            return _osremap.path.exists(path)
+        except Exception:
+            return False
+
     _orig_open_path = _pathlib.Path.open
 
     def _path_open(self, *a, **k):
         s = str(self)
-        if '/kaggle/working' in s and not _os.exists(s):
+        if '/kaggle/working' in s and not _os_path_exists(s):
             self = _pathlib.Path(s.replace('/kaggle/working', str(work)))
         return _orig_open_path(self, *a, **k)
 
