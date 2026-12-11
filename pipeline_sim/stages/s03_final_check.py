@@ -7,6 +7,7 @@ Chạy local khi có submission.csv + sample_submission.csv (sau overlay).
 from __future__ import annotations
 
 import csv
+import glob
 import hashlib
 import json
 from pathlib import Path
@@ -14,11 +15,27 @@ from pathlib import Path
 from pipeline_sim import registry
 
 
+def _resolve_sample(ctx: dict) -> Path:
+    """sample_csv từ ctx, hoặc mount competition trên Kaggle, hoặc data/raw local."""
+    explicit = ctx.get("sample_csv")
+    if explicit:
+        return Path(explicit)
+    hits = sorted(
+        glob.glob("/kaggle/input/**/sample_submission.csv", recursive=True), key=len
+    )
+    for h in hits:
+        if "enveda-CASMI26" in h:
+            return Path(h)
+    if hits:
+        return Path(hits[0])
+    return Path("data/raw/sample_submission.csv")
+
+
 @registry.register("s03_final_check")
 def s03(ctx: dict) -> dict:
     work = Path(ctx["work_dir"])
     sub = work / "submission.csv"
-    sample = Path(ctx.get("sample_csv", "data/raw/sample_submission.csv"))
+    sample = _resolve_sample(ctx)
     assert sub.is_file(), f"submission.csv missing: {sub}"
     with sub.open(encoding="utf8", newline="") as f:
         rows = list(csv.DictReader(f))
