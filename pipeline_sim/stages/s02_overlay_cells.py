@@ -65,7 +65,10 @@ _DRIVER = textwrap.dedent(
 
     def _remap_open(file, *a, **k):
         if isinstance(file, str) and '/kaggle/working' in file:
-            file = file.replace('/kaggle/working', str(work))
+            # Chỉ remap khi path gốc KHÔNG tồn tại (artifact của cell) — path thật dưới
+            # /kaggle/working (vd fiora_site cho TorchScript source access) đi qua nguyên vẹn.
+            if not _os.exists(file):
+                file = file.replace('/kaggle/working', str(work))
         return _real_open(file, *a, **k)
 
     _builtins.open = _remap_open
@@ -74,7 +77,7 @@ _DRIVER = textwrap.dedent(
 
     def _path_open(self, *a, **k):
         s = str(self)
-        if '/kaggle/working' in s:
+        if '/kaggle/working' in s and not _os.exists(s):
             self = _pathlib.Path(s.replace('/kaggle/working', str(work)))
         return _orig_open_path(self, *a, **k)
 
@@ -101,19 +104,7 @@ _DRIVER = textwrap.dedent(
             print(f'OVERLAY CELL {idx} DONE', flush=True)
         except Exception:
             traceback.print_exc()
-            # FIORA/PyG TorchScript stale-pycache retry: py3.12 wheels + torch_scatter shim
-            # có thể để lại __pycache__ sai khiến source access fail; xóa và thử lại 1 lần.
-            import shutil as _sh, glob as _g, sys as _sys
-            _pyc = _g.glob('/kaggle/working/fiora_site/**/__pycache__', recursive=True)
-            for _pc in _pyc:
-                _sh.rmtree(_pc, ignore_errors=True)
-            # Module cached dở từ lần 1 (circular import PyG) — purge trước retry
-            for _m in list(_sys.modules):
-                if _m == 'torch_geometric' or _m.startswith(('torch_geometric.', 'fiora', 'torch_scatter')):
-                    del _sys.modules[_m]
-            print(f'OVERLAY CELL {idx} RETRY after pycache clean', flush=True)
-            exec(compile(code, f'overlay_cell_{idx}', 'exec'), scope)
-            print(f'OVERLAY CELL {idx} DONE (retry ok)', flush=True)
+            raise
     """
 )
 
