@@ -47,6 +47,17 @@ Living scripts và các script được CLAUDE.md/tests nêu tên giữ nguyên 
 trỏ tới đường dẫn cũ: dùng `git log --follow` hoặc bảng trên. File context copy-cho-chatbot:
 `docs/CONTEXT.md`; bài toán: `docs/PROBLEM.md`.
 
+### Dọn dẹp 2026-12-11 — vị trí mới và git
+
+- `holdout/`, `holdout_v2/` → `data/holdout{,_v2}/` (`data/` gitignore; 5 script đọc
+  `truth.csv`/`query_keys.csv` đã cập nhật).
+- `train/` → `experiments/spectrum_model/` (checkpoint `.pt` untracked, còn trên đĩa).
+- `artifacts/`, `kaggle/c3-runtime-expanded-v1/assets{,.tar}`, `ours_bundle/`,
+  `experiments/spectrum_model/*.pt` đã untrack khỏi git — file vẫn nằm trên đĩa.
+- `.git` đã rewrite bằng `git-filter-repo --strip-blobs-bigger-than 5M`: 28 GB → 264 MB,
+  140 commit giữ nguyên. Remote `origin` vẫn giữ history cũ (`0f9d404`); mọi `git push`
+  từ local là force-push lịch sử khác — phải được xác nhận trước.
+
 Local smoke tests (no competition data needed):
 
 ```bash
