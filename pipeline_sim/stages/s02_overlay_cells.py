@@ -101,7 +101,14 @@ _DRIVER = textwrap.dedent(
             print(f'OVERLAY CELL {idx} DONE', flush=True)
         except Exception:
             traceback.print_exc()
-            raise
+            # FIORA/PyG TorchScript stale-pycache retry: py3.12 wheels + torch_scatter shim
+            # có thể để lại __pycache__ sai khiến source access fail; xóa và thử lại 1 lần.
+            import shutil as _sh
+            for _pc in (_site_glob_pycache(work),):
+                _sh.rmtree(_pc, ignore_errors=True)
+            print(f'OVERLAY CELL {idx} RETRY after pycache clean', flush=True)
+            exec(compile(code, f'overlay_cell_{idx}', 'exec'), scope)
+            print(f'OVERLAY CELL {idx} DONE (retry ok)', flush=True)
     """
 )
 
@@ -151,3 +158,10 @@ def s02(ctx: dict) -> dict:
         raise RuntimeError("overlay xong nhưng submission.csv biến mất")
     ctx["submission_csv"] = str(sub)
     return ctx
+
+
+def _site_glob_pycache(work):
+    import glob as _g
+
+    hits = _g.glob('/kaggle/working/fiora_site/**/__pycache__', recursive=True)
+    return Path(hits[0]) if hits else Path(work) / 'no_pycache_at_all'
