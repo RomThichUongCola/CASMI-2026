@@ -101,6 +101,14 @@ _DRIVER = textwrap.dedent(
         return joined
 
     _os.path.join = _remap_join
+    # multiprocessing pickle hàm theo "__main__.<name>" — biến scope exec thành
+    # module thật đăng ký vào sys.modules, nếu không cell 43 (H20c) ném
+    # PicklingError: attribute lookup _feat_worker on __main__ failed.
+    import types as _types
+    _main_mod = _types.ModuleType('__main__')
+    _main_mod.__dict__.update(scope)
+    sys.modules['__main__'] = _main_mod
+    scope = _main_mod.__dict__
     src = notebook.read_text()
     for idx in cells:
         cell = json.loads(src)['cells'][idx]
@@ -168,4 +176,3 @@ def s02(ctx: dict) -> dict:
         raise RuntimeError("overlay xong nhưng submission.csv biến mất")
     ctx["submission_csv"] = str(sub)
     return ctx
-
