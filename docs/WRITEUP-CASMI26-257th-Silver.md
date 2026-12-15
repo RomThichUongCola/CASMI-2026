@@ -115,7 +115,7 @@ Every row below is an actual scored Kaggle submission:
 
 ### 6.1 Environment & Repository Setup
 ```bash
-git clone https://github.com/MADandWOEFUL/CASMI-2026.git
+git clone https://github.com/RomThichUongCola/CASMI-2026.git
 cd CASMI-2026
 # Python 3.12+ managed via uv
 uv sync
